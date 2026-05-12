@@ -12,6 +12,7 @@ import {
   Star,
   TrendingUp,
   Type,
+  X,
 } from "lucide-react";
 
 const navItems = [
@@ -25,18 +26,32 @@ const navItems = [
   { href: "/progress", label: "My Progress", icon: TrendingUp },
 ];
 
-export function Sidebar() {
+interface SidebarProps {
+  open?: boolean;
+  onClose?: () => void;
+}
+
+export function Sidebar({ open = false, onClose }: SidebarProps) {
   const pathname = usePathname();
 
-  return (
-    <aside className="hidden md:flex flex-col w-64 min-h-screen bg-white dark:bg-gray-900 border-r border-gray-100 dark:border-gray-800 py-6 px-3 gap-1">
+  const content = (
+    <aside className="flex flex-col w-64 min-h-screen bg-white dark:bg-gray-900 border-r border-gray-100 dark:border-gray-800 py-6 px-3 gap-1">
       {/* Logo */}
-      <div className="flex items-center gap-2 px-3 mb-6">
-        <span className="text-2xl">🇯🇵</span>
-        <div>
-          <p className="font-bold text-gray-900 dark:text-gray-100 leading-tight">Nihongo</p>
-          <p className="text-xs text-gray-400 dark:text-gray-500">Master Japanese</p>
+      <div className="flex items-center justify-between px-3 mb-6">
+        <div className="flex items-center gap-2">
+          <span className="text-2xl">🇯🇵</span>
+          <div>
+            <p className="font-bold text-gray-900 dark:text-gray-100 leading-tight">Nihongo</p>
+            <p className="text-xs text-gray-400 dark:text-gray-500">Master Japanese</p>
+          </div>
         </div>
+        {/* Close button — mobile only */}
+        <button
+          className="md:hidden p-1 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800"
+          onClick={onClose}
+        >
+          <X className="w-4 h-4 text-gray-500 dark:text-gray-400" />
+        </button>
       </div>
 
       {/* Nav */}
@@ -47,6 +62,7 @@ export function Sidebar() {
             <Link
               key={href}
               href={href}
+              onClick={onClose}
               className={cn(
                 "flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors",
                 active
@@ -70,5 +86,25 @@ export function Sidebar() {
         <p className="text-xs text-orange-500 dark:text-orange-400 mt-0.5">Keep studying every day!</p>
       </div>
     </aside>
+  );
+
+  return (
+    <>
+      {/* Desktop sidebar — always visible */}
+      <div className="hidden md:flex">{content}</div>
+
+      {/* Mobile sidebar — slide-in overlay */}
+      {open && (
+        <div className="md:hidden fixed inset-0 z-50 flex">
+          {/* Backdrop */}
+          <div
+            className="fixed inset-0 bg-black/50"
+            onClick={onClose}
+          />
+          {/* Panel */}
+          <div className="relative z-10">{content}</div>
+        </div>
+      )}
+    </>
   );
 }

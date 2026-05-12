@@ -5,20 +5,19 @@ import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { LanguagePicker } from "@/components/layout/language-picker";
 import { LogOut, Menu, User } from "lucide-react";
-import { useState } from "react";
+
 
 interface NavbarProps {
   user?: { name?: string | null; email?: string | null; image?: string | null };
   locale?: string;
+  onMenuClick?: () => void;
 }
 
-export function Navbar({ user, locale = "en" }: NavbarProps) {
-  const [open, setOpen] = useState(false);
-
+export function Navbar({ user, locale = "en", onMenuClick }: NavbarProps) {
   return (
     <header className="sticky top-0 z-50 h-14 flex items-center justify-between px-4 bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800 shadow-sm">
       {/* Mobile menu */}
-      <button className="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" onClick={() => setOpen(!open)}>
+      <button className="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" onClick={onMenuClick}>
         <Menu className="w-5 h-5 text-gray-600 dark:text-gray-400" />
       </button>
 
