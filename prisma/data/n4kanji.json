@@ -1714,5 +1714,907 @@
     "example": "荷物があります。",
     "Hiragana": "なりげがあります。",
     "exampleTrans": "There is luggage."
+  },
+  {
+    "character": "品",
+    "onyomi": "ヒン",
+    "kunyomi": "しな",
+    "meaning": "goods; product",
+    "strokeCount": 10,
+    "commonWords": [
+      ["品", "しな", "Goods"],
+      ["品物", "しなもの", "Product"],
+      ["金額", "ごんがく", "Price"],
+      ["商品", "しょうひん", "Product"],
+      ["上品", "じょうひん", "Elegant"]
+    ],
+    "example": "品を買います。",
+    "Hiragana": "しなをかいます。",
+    "exampleTrans": "I buy goods."
+  },
+  {
+    "character": "色",
+    "onyomi": "シキ",
+    "kunyomi": "いろ",
+    "meaning": "color",
+    "strokeCount": 6,
+    "commonWords": [
+      ["色", "いろ", "Color"],
+      ["色", "シキ", "Color"],
+      ["白色", "はくしき", "White"],
+      ["赤色", "あかし", "Red"],
+      ["青色", "あおしき", "Blue"]
+    ],
+    "example": "色がきれいです。",
+    "Hiragana": "いろがかきれいです。",
+    "exampleTrans": "The color is beautiful."
+  },
+  {
+    "character": "音",
+    "onyomi": "オン",
+    "kunyomi": "ね, おと",
+    "meaning": "sound",
+    "strokeCount": 9,
+    "commonWords": [
+      ["音", "おと", "Sound"],
+      ["音", "オン", "Sound"],
+      ["音楽", "おんがく", "Music"],
+      ["音声", "おんせい", "Voice"],
+      ["音", "ね", "Sound"]
+    ],
+    "example": "音がきれいです。",
+    "Hiragana": "おとがかきれいです。",
+    "exampleTrans": "The sound is beautiful."
+  },
+  {
+    "character": "楽",
+    "onyomi": "ガク",
+    "kunyomi": "たの.しい",
+    "meaning": "music; pleasure",
+    "strokeCount": 13,
+    "commonWords": [
+      ["楽", "たの", "Pleasure"],
+      ["音楽", "おんがく", "Music"],
+      ["楽", "ガク", "Music"],
+      ["楽しい", "たのしい", "Fun"],
+      ["簡単", "かんたん", "Simple"]
+    ],
+    "example": "音楽が好きです。",
+    "Hiragana": "おんがくがかです。",
+    "exampleTrans": "I like music."
+  },
+  {
+    "character": "写",
+    "onyomi": "シャ",
+    "kunyomi": "うつ.す",
+    "meaning": "copy; photograph",
+    "strokeCount": 5,
+    "commonWords": [
+      ["写", "うつ", "Copy"],
+      ["写真", "しゃしん", "Photograph"],
+      ["写", "シャ", "Copy"],
+      ["写真", "シャシン", "Photo"],
+      ["写す", "うつす", "To photograph"]
+    ],
+    "example": "写真を使います。",
+    "Hiragana": "しゃしんをつかいます。",
+    "exampleTrans": "I use a photograph."
+  },
+  {
+    "character": "真",
+    "onyomi": "シン",
+    "kunyomi": "ま",
+    "meaning": "true; reality",
+    "strokeCount": 10,
+    "commonWords": [
+      ["真", "ま", "True"],
+      ["写真", "しゃしん", "Photograph"],
+      ["真", "シン", "True"],
+      ["正直", "しょうじ", "Honest"],
+      ["真実", "しんじつ", "Reality"]
+    ],
+    "example": "写真はきれいです。",
+    "Hiragana": "しゃしんがかきれいです。",
+    "exampleTrans": "The photograph is beautiful."
+  },
+  {
+    "character": "図",
+    "onyomi": "ズ",
+    "kunyomi": "",
+    "meaning": "diagram; map",
+    "strokeCount": 7,
+    "commonWords": [
+      ["図", "ズ", "Diagram"],
+      ["図", "ズ", "Map"],
+      ["地図", "ちず", "Map"],
+      ["図画", "ずが", "Picture"],
+      ["計画図", "けいかくず", "Plan diagram"]
+    ],
+    "example": "地図を使います。",
+    "Hiragana": "ちずをつかいます。",
+    "exampleTrans": "I use a map."
+  },
+  {
+    "character": "画",
+    "onyomi": "ガ",
+    "kunyomi": "",
+    "meaning": "picture; drawing",
+    "strokeCount": 8,
+    "commonWords": [
+      ["画", "ガ", "Drawing"],
+      ["図画", "ずが", "Picture"],
+      ["画", "ガ", "Picture"],
+      ["映画", "えいが", "Movie"],
+      ["画家", "がか", "Painter"]
+    ],
+    "example": "絵画がきれいです。",
+    "Hiragana": "えがかきれいです。",
+    "exampleTrans": "The painting is beautiful."
+  },
+  {
+    "character": "工",
+    "onyomi": "コウ",
+    "kunyomi": "",
+    "meaning": "craft; construction",
+    "strokeCount": 3,
+    "commonWords": [
+      ["工", "コウ", "Construction"],
+      ["工事", "こうじ", "Construction work"],
+      ["工", "ク", "Craft"],
+      ["工場", "こうじょう", "Factory"],
+      ["工業", "こうぎょう", "Industry"]
+    ],
+    "example": "工事が始まります。",
+    "Hiragana": "こうじがはまります。",
+    "exampleTrans": "Construction work begins."
+  },
+  {
+    "character": "形",
+    "onyomi": "ケイ",
+    "kunyomi": "かた, なが.い",
+    "meaning": "shape; form",
+    "strokeCount": 7,
+    "commonWords": [
+      ["形", "かたち", "Shape"],
+      ["形状", "けいじょう", "Shape"],
+      ["形式", "けいせい", "Form"],
+      ["形", "ケイ", "Shape"],
+      ["三角形", "さんかくけい", "Triangle"]
+    ],
+    "example": "形がきれいです。",
+    "Hiragana": "かたちがかきれいです。",
+    "exampleTrans": "The shape is beautiful."
+  },
+  {
+    "character": "開",
+    "onyomi": "カイ",
+    "kunyomi": "あ.く, あ.ける",
+    "meaning": "open",
+    "strokeCount": 12,
+    "commonWords": [
+      ["開", "あ", "Open"],
+      ["開く", "あく", "To open"],
+      ["開ける", "あける", "To open"],
+      ["開店", "かいてん", "Store opening"],
+      ["開催", "かいさい", "Holding event"]
+    ],
+    "example": "ドアを開きます。",
+    "Hiragana": "ドアをあけます。",
+    "exampleTrans": "I open the door."
+  },
+  {
+    "character": "閉",
+    "onyomi": "ヘイ",
+    "kunyomi": "しま.る, し.める",
+    "meaning": "close",
+    "strokeCount": 11,
+    "commonWords": [
+      ["閉", "しま", "Close"],
+      ["閉る", "しまる", "To close"],
+      ["閉める", "しめる", "To close"],
+      ["閉店", "へいてん", "Store closing"],
+      ["閉鎖", "へいさ", "Closure"]
+    ],
+    "example": "ドアを閉じます。",
+    "Hiragana": "ドアをしまします。",
+    "exampleTrans": "I close the door."
+  },
+  {
+    "character": "始",
+    "onyomi": "シ",
+    "kunyomi": "はじ.まる, はじ.める",
+    "meaning": "begin",
+    "strokeCount": 8,
+    "commonWords": [
+      ["始", "はじ", "Begin"],
+      ["始まる", "はじまる", "To begin"],
+      ["始める", "はじめる", "To start"],
+      ["最初", "さいしょ", "First"],
+      ["開始", "かき", "Start"]
+    ],
+    "example": "授業が始まります。",
+    "Hiragana": "じゅぎょうがはじまります。",
+    "exampleTrans": "The class begins."
+  },
+  {
+    "character": "終",
+    "onyomi": "シュウ",
+    "kunyomi": "お.わる, つ.く",
+    "meaning": "end",
+    "strokeCount": 11,
+    "commonWords": [
+      ["終", "お", "End"],
+      ["終わる", "おわる", "To end"],
+      ["終了", "しゅうりょう", "Completion"],
+      ["最終", "さいしゅう", "Final"],
+      ["終日", "しゅうじつ", "All day"]
+    ],
+    "example": "授業が終わります。",
+    "Hiragana": "じゅぎょうがおわります。",
+    "exampleTrans": "The class ends."
+  },
+  {
+    "character": "持",
+    "onyomi": "ジ",
+    "kunyomi": "も.つ",
+    "meaning": "hold; carry",
+    "strokeCount": 9,
+    "commonWords": [
+      ["持", "も", "Hold"],
+      ["持つ", "もつ", "To hold"],
+      ["持ち", "もち", "Carry"],
+      ["手持", "たて", "Hold"],
+      ["持ち物", "もちもの", "Possession"]
+    ],
+    "example": "バッグを持っています。",
+    "Hiragana": "バッグをもっています。",
+    "exampleTrans": "I have a bag."
+  },
+  {
+    "character": "待",
+    "onyomi": "タイ",
+    "kunyomi": "ま.つ",
+    "meaning": "wait",
+    "strokeCount": 9,
+    "commonWords": [
+      ["待", "ま", "Wait"],
+      ["待つ", "まつ", "To wait"],
+      ["待", "タイ", "Wait"],
+      ["期待", "きたい", "Expectation"],
+      ["待合", "まち", "Waiting"]
+    ],
+    "example": "駅で待っています。",
+    "Hiragana": "えきでまっています。",
+    "exampleTrans": "I wait at the station."
+  },
+  {
+    "character": "思",
+    "onyomi": "シ",
+    "kunyomi": "おも.う",
+    "meaning": "think",
+    "strokeCount": 9,
+    "commonWords": [
+      ["思", "おも", "Think"],
+      ["思う", "おもう", "To think"],
+      ["思", "シ", "Think"],
+      ["思想", "しそう", "Thought"],
+      ["思い出", "おもいで", "Memory"]
+    ],
+    "example": "日本語は難しいと思います。",
+    "Hiragana": "にほんごはむずかしいとおもいます。",
+    "exampleTrans": "I think Japanese is difficult."
+  },
+  {
+    "character": "知",
+    "onyomi": "チ",
+    "kunyomi": "し.る",
+    "meaning": "know",
+    "strokeCount": 8,
+    "commonWords": [
+      ["知", "し", "Know"],
+      ["知る", "しる", "To know"],
+      ["知", "チ", "Know"],
+      ["知識", "ちしき", "Knowledge"],
+      ["通知", "つうち", "Notification"]
+    ],
+    "example": "その人を知っています。",
+    "Hiragana": "そのひとをしっています。",
+    "exampleTrans": "I know that person."
+  },
+  {
+    "character": "教",
+    "onyomi": "キョウ",
+    "kunyomi": "おし.える, きた.える",
+    "meaning": "teach",
+    "strokeCount": 11,
+    "commonWords": [
+      ["教", "おし", "Teach"],
+      ["教える", "おしえる", "To teach"],
+      ["教", "キョウ", "Teach"],
+      ["教育", "きょういく", "Education"],
+      ["教室", "きょうしつ", "Classroom"]
+    ],
+    "example": "日本語を教えます。",
+    "Hiragana": "にほんごをおしえます。",
+    "exampleTrans": "I teach Japanese."
+  },
+  {
+    "character": "習",
+    "onyomi": "シュウ",
+    "kunyomi": "な.る, なら.ぶ",
+    "meaning": "learn",
+    "strokeCount": 11,
+    "commonWords": [
+      ["習", "なら", "Learn"],
+      ["習う", "な", "To learn"],
+      ["習", "シュウ", "Learn"],
+      ["学習", "がくしゅう", "Learning"],
+      ["習慣", "しゅうかん", "Habit"]
+    ],
+    "example": "日本語を勉強して習います。",
+    "Hiragana": "にほんごをべんきょうしてならいます。",
+    "exampleTrans": "I learn Japanese by studying."
+  },
+  {
+    "character": "勉",
+    "onyomi": "ブン",
+    "kunyomi": "",
+    "meaning": "effort; strive",
+    "strokeCount": 10,
+    "commonWords": [
+      ["努力", "どうりょ", "Effort"],
+      ["勉強", "べんきょう", "Study"],
+      ["勉", "ブン", "Effort"],
+      ["勤勉", "きんべん", "Diligent"],
+      ["勉", "べん", "Strive"]
+    ],
+    "example": "勉強します。",
+    "Hiragana": "べんきょうします。",
+    "exampleTrans": "I study."
+  },
+  {
+    "character": "強",
+    "onyomi": "キョウ",
+    "kunyomi": "つよ.い, こ.う",
+    "meaning": "strong",
+    "strokeCount": 11,
+    "commonWords": [
+      ["強", "つよ", "Strong"],
+      ["強い", "つよい", "Strong"],
+      ["勉強", "べんきょう", "Study"],
+      ["強度", "きょうど", "Strength"],
+      ["強調", "きょうちょう", "Emphasis"]
+    ],
+    "example": "日本語が強いです。",
+    "Hiragana": "にほんごがつよいです。",
+    "exampleTrans": "My Japanese is strong."
+  },
+  {
+    "character": "研",
+    "onyomi": "ケン",
+    "kunyomi": "き.る",
+    "meaning": "research; polish",
+    "strokeCount": 9,
+    "commonWords": [
+      ["研", "ケン", "Research"],
+      ["研究", "けんきゅう", "Research"],
+      ["研", "き", "Polish"],
+      ["研究所", "けんきゅうしょ", "Research institute"],
+      ["研磨", "けんま", "Polishing"]
+    ],
+    "example": "研究します。",
+    "Hiragana": "けんきゅうします。",
+    "exampleTrans": "I research."
+  },
+  {
+    "character": "取",
+    "onyomi": "シュ",
+    "kunyomi": "と.る",
+    "meaning": "take",
+    "strokeCount": 8,
+    "commonWords": [
+      ["取", "と", "Take"],
+      ["取る", "とる", "To take"],
+      ["取", "シュ", "Take"],
+      ["取得", "しゅうとり", "Acquisition"],
+      ["取り", "とり", "Take"]
+    ],
+    "example": "本を取ります。",
+    "Hiragana": "ほんをとります。",
+    "exampleTrans": "I take the book."
+  },
+  {
+    "character": "注",
+    "onyomi": "チュウ",
+    "kunyomi": "そ.ぐ",
+    "meaning": "pour; note",
+    "strokeCount": 8,
+    "commonWords": [
+      ["注", "チュウ", "Note"],
+      ["注意", "ちゅうい", "Attention"],
+      ["注", "そ", "Pour"],
+      ["注入", "ちゅうにゅう", "Injection"],
+      ["注目", "ちゅうもく", "Attention"]
+    ],
+    "example": "注意します。",
+    "Hiragana": "ちゅういします。",
+    "exampleTrans": "I pay attention."
+  },
+  {
+    "character": "心",
+    "onyomi": "シン",
+    "kunyomi": "こころ",
+    "meaning": "heart; mind",
+    "strokeCount": 4,
+    "commonWords": [
+      ["心", "こころ", "Heart"],
+      ["心", "シン", "Mind"],
+      ["心理", "しんり", "Psychology"],
+      ["安心", "あんしん", "Relief"],
+      ["心配", "しんぱい", "Worry"]
+    ],
+    "example": "心がきれいです。",
+    "Hiragana": "こころがかきれいです。",
+    "exampleTrans": "The heart is beautiful."
+  },
+  {
+    "character": "意",
+    "onyomi": "イ",
+    "kunyomi": "",
+    "meaning": "idea; meaning",
+    "strokeCount": 13,
+    "commonWords": [
+      ["意", "イ", "Meaning"],
+      ["意味", "いみ", "Meaning"],
+      ["意", "イ", "Idea"],
+      ["注意", "ちゅうい", "Attention"],
+      ["感情", "けんじょう", "Emotion"]
+    ],
+    "example": "意味を知っています。",
+    "Hiragana": "いみをしっています。",
+    "exampleTrans": "I know the meaning."
+  },
+  {
+    "character": "思",
+    "onyomi": "シ",
+    "kunyomi": "おも.う",
+    "meaning": "think",
+    "strokeCount": 9,
+    "commonWords": [
+      ["思", "おも", "Think"],
+      ["思う", "おもう", "To think"],
+      ["思", "シ", "Think"],
+      ["思想", "しそう", "Thought"],
+      ["思い出", "おもいで", "Memory"]
+    ],
+    "example": "思います。",
+    "Hiragana": "おもいます。",
+    "exampleTrans": "I think."
+  },
+  {
+    "character": "悪",
+    "onyomi": "アク",
+    "kunyomi": "わる.い",
+    "meaning": "bad",
+    "strokeCount": 11,
+    "commonWords": [
+      ["悪", "わる", "Bad"],
+      ["悪い", "わるい", "Bad"],
+      ["悪", "アク", "Bad"],
+      ["悪意", "あくい", "Malice"],
+      ["最悪", "さいあく", "Worst"]
+    ],
+    "example": "悪いです。",
+    "Hiragana": "わるいです。",
+    "exampleTrans": "It is bad."
+  },
+  {
+    "character": "良",
+    "onyomi": "リョウ",
+    "kunyomi": "よ.い",
+    "meaning": "good",
+    "strokeCount": 7,
+    "commonWords": [
+      ["良", "よ", "Good"],
+      ["良い", "よい", "Good"],
+      ["良", "リョウ", "Good"],
+      ["良好", "りょうこ", "Good condition"],
+      ["良", "よ", "Good"]
+    ],
+    "example": "良いです。",
+    "Hiragana": "よいです。",
+    "exampleTrans": "It is good."
+  },
+  {
+    "character": "特",
+    "onyomi": "トク",
+    "kunyomi": "",
+    "meaning": "special",
+    "strokeCount": 10,
+    "commonWords": [
+      ["特", "トク", "Special"],
+      ["特別", "とくべ", "Special"],
+      ["特", "トク", "Special"],
+      ["特徴", "とくちょう", "Characteristic"],
+      ["特典", "とくてん", "Special benefit"]
+    ],
+    "example": "特別です。",
+    "Hiragana": "とくべつです。",
+    "exampleTrans": "It is special."
+  },
+  {
+    "character": "軽",
+    "onyomi": "ケイ",
+    "kunyomi": "かる.い, かろ.や",
+    "meaning": "light; easy",
+    "strokeCount": 12,
+    "commonWords": [
+      ["軽", "かる", "Light"],
+      ["軽い", "かるい", "Light"],
+      ["軽", "ケイ", "Light"],
+      ["軽量", "けいりょう", "Light weight"],
+      ["軽車", "けいしゃ", "Light car"]
+    ],
+    "example": "荷物が軽いです。",
+    "Hiragana": "にもつがかかるいです。",
+    "exampleTrans": "The luggage is light."
+  },
+  {
+    "character": "早",
+    "onyomi": "ソウ",
+    "kunyomi": "はや.い",
+    "meaning": "early",
+    "strokeCount": 6,
+    "commonWords": [
+      ["早", "はや", "Early"],
+      ["早い", "はやい", "Early"],
+      ["早", "ソウ", "Early"],
+      ["早起", "はやおき", "Early rise"],
+      ["早", "はや", "Fast"]
+    ],
+    "example": "朝は早いです。",
+    "Hiragana": "あさははやいです。",
+    "exampleTrans": "Morning is early."
+  },
+  {
+    "character": "低",
+    "onyomi": "テイ",
+    "kunyomi": "ひく.い",
+    "meaning": "low",
+    "strokeCount": 7,
+    "commonWords": [
+      ["低", "ひく", "Low"],
+      ["低い", "ひくい", "Low"],
+      ["低", "テイ", "Low"],
+      ["温度", "おんど", "Temperature"],
+      ["低", "ひく", "Low"]
+    ],
+    "example": "温度が低いです。",
+    "Hiragana": "おんどがひくいです。",
+    "exampleTrans": "The temperature is low."
+  },
+  {
+    "character": "広",
+    "onyomi": "コウ",
+    "kunyomi": "ひろ.い",
+    "meaning": "wide; broad",
+    "strokeCount": 5,
+    "commonWords": [
+      ["広", "ひろ", "Wide"],
+      ["広い", "ひろい", "Wide"],
+      ["広", "コウ", "Wide"],
+      ["広場", "ひろば", "Plaza"],
+      ["広島", "ひろしま", "Hiroshima"]
+    ],
+    "example": "部屋が広いです。",
+    "Hiragana": "へやがひろいです。",
+    "exampleTrans": "The room is wide."
+  },
+  {
+    "character": "長",
+    "onyomi": "チョウ",
+    "kunyomi": "なが.い",
+    "meaning": "long",
+    "strokeCount": 7,
+    "commonWords": [
+      ["長", "なが", "Long"],
+      ["長い", "ながい", "Long"],
+      ["長", "チョウ", "Long"],
+      ["温度", "おんど", "Temperature"],
+      ["長", "ちょう", "Chief"]
+    ],
+    "example": "髪が長いです。",
+    "Hiragana": "かみがながいです。",
+    "exampleTrans": "The hair is long."
+  },
+  {
+    "character": "短",
+    "onyomi": "タン",
+    "kunyomi": "みじか.い",
+    "meaning": "short",
+    "strokeCount": 12,
+    "commonWords": [
+      ["短", "みじか", "Short"],
+      ["短い", "みじかい", "Short"],
+      ["短", "タン", "Short"],
+      ["短歌", "たんか", "Short poem"],
+      ["短", "みじか", "Short"]
+    ],
+    "example": "時間が短いです。",
+    "Hiragana": "じかんがみじかいです。",
+    "exampleTrans": "The time is short."
+  },
+  {
+    "character": "漢",
+    "onyomi": "カン",
+    "kunyomi": "",
+    "meaning": "Chinese",
+    "strokeCount": 13,
+    "commonWords": [
+      ["漢", "カン", "Chinese"],
+      ["漢字", "かんじ", "Kanji"],
+      ["漢", "カン", "Chinese"],
+      ["漢語", "かんご", "Chinese word"],
+      ["漢文", "かんぶん", "Chinese text"]
+    ],
+    "example": "漢字を勉強します。",
+    "Hiragana": "かんじをべんきょうします。",
+    "exampleTrans": "I study kanji."
+  },
+  {
+    "character": "字",
+    "onyomi": "ジ",
+    "kunyomi": "",
+    "meaning": "character; letter",
+    "strokeCount": 6,
+    "commonWords": [
+      ["字", "ジ", "Character"],
+      ["漢字", "かんじ", "Kanji"],
+      ["字", "ジ", "Letter"],
+      ["文字", "もじ", "Letter"],
+      ["字", "あざ", "Name"]
+    ],
+    "example": "漢字が難 しいです。",
+    "Hiragana": "かんじがむずかしいです。",
+    "exampleTrans": "Kanji is difficult."
+  },
+  {
+    "character": "文",
+    "onyomi": "ブン",
+    "kunyomi": "",
+    "meaning": "sentence; writing",
+    "strokeCount": 4,
+    "commonWords": [
+      ["文", "ブン", "Sentence"],
+      ["文章", "ぶんじょう", "Sentence"],
+      ["文", "ブン", "Writing"],
+      ["文化", "ぶんか", "Culture"],
+      ["文学", "ぶんがく", "Literature"]
+    ],
+    "example": "文章を書きます。",
+    "Hiragana": "ぶんじょうをかきます。",
+    "exampleTrans": "I write a sentence."
+  },
+  {
+    "character": "化",
+    "onyomi": "カ",
+    "kunyomi": "",
+    "meaning": "change; culture",
+    "strokeCount": 4,
+    "commonWords": [
+      ["化", "カ", "Change"],
+      ["文化", "ぶんか", "Culture"],
+      ["化", "カ", "Change"],
+      ["化学", "かがく", "Chemistry"],
+      ["変化", "へんか", "Change"]
+    ],
+    "example": "文化が好きです。",
+    "Hiragana": "ぶんかがかすきです。",
+    "exampleTrans": "I like culture."
+  },
+  {
+    "character": "英",
+    "onyomi": "エイ",
+    "kunyomi": "",
+    "meaning": "England; English",
+    "strokeCount": 8,
+    "commonWords": [
+      ["英", "エイ", "English"],
+      ["英語", "えいご", "English language"],
+      ["英", "エイ", "England"],
+      ["英国", "えいこく", "England"],
+      ["英", "え", "Hero"]
+    ],
+    "example": "英語を勉強します。",
+    "Hiragana": "えいごをべんきょうします。",
+    "exampleTrans": "I study English."
+  },
+  {
+    "character": "語",
+    "onyomi": "ゴ",
+    "kunyomi": "",
+    "meaning": "language; word",
+    "strokeCount": 14,
+    "commonWords": [
+      ["語", "ゴ", "Language"],
+      ["英語", "えいご", "English language"],
+      ["語", "ゴ", "Word"],
+      ["日本語", "にほんご", "Japanese language"],
+      ["言葉", "ことば", "Word"]
+    ],
+    "example": "日本語を話します。",
+    "Hiragana": "にほんごをはなします。",
+    "exampleTrans": "I speak Japanese."
+  },
+  {
+    "character": "説",
+    "onyomi": "セツ",
+    "kunyomi": "と.く",
+    "meaning": "explain; theory",
+    "strokeCount": 14,
+    "commonWords": [
+      ["説", "セツ", "Theory"],
+      ["説明", "せつめい", "Explanation"],
+      ["説", "と", "Explain"],
+      ["小説", "しょうせつ", "Novel"],
+      ["説", "セツ", "View"]
+    ],
+    "example": "説明をします。",
+    "Hiragana": "せつめいをします。",
+    "exampleTrans": "I explain."
+  },
+  {
+    "character": "話",
+    "onyomi": "ワ",
+    "kunyomi": "はな.す",
+    "meaning": "talk; speak",
+    "strokeCount": 13,
+    "commonWords": [
+      ["話", "はな", "Talk"],
+      ["話す", "はなす", "To speak"],
+      ["話", "ワ", "Talk"],
+      ["会話", "かいわ", "Conversation"],
+      ["物語", "ものがたり", "Story"]
+    ],
+    "example": "日本語を話します。",
+    "Hiragana": "にほんごをはなします。",
+    "exampleTrans": "I speak Japanese."
+  },
+  {
+    "character": "記",
+    "onyomi": "キ",
+    "kunyomi": "しる.す",
+    "meaning": "record; write",
+    "strokeCount": 10,
+    "commonWords": [
+      ["記", "キ", "Record"],
+      ["記す", "しるす", "To write down"],
+      ["記", "キ", "Write"],
+      ["記者", "きしゃ", "Reporter"],
+      ["記録", "きろく", "Record"]
+    ],
+    "example": "日記を書きます。",
+    "Hiragana": "にっきをかきます。",
+    "exampleTrans": "I write a diary."
+  },
+  {
+    "character": "計",
+    "onyomi": "ケイ",
+    "kunyomi": "はか.る",
+    "meaning": "plan; measure",
+    "strokeCount": 9,
+    "commonWords": [
+      ["計", "ケイ", "Plan"],
+      ["計画", "けいかく", "Plan"],
+      ["計", "はか", "Measure"],
+      ["時計", "とき", "Clock"],
+      ["合計", "ごうけい", "Total"]
+    ],
+    "example": "計画があります。",
+    "Hiragana": "けいかくがあります。",
+    "exampleTrans": "There is a plan."
+  },
+  {
+    "character": "界",
+    "onyomi": "カイ",
+    "kunyomi": "",
+    "meaning": "world",
+    "strokeCount": 9,
+    "commonWords": [
+      ["界", "カイ", "World"],
+      ["世界", "せかい", "World"],
+      ["界", "カイ", "World"],
+      ["業界", "ぎょうかい", "Industry"],
+      ["自然界", "しぜんかい", "Natural world"]
+    ],
+    "example": "世界は大きいです。",
+    "Hiragana": "せかいはおおきいです。",
+    "exampleTrans": "The world is big."
+  },
+  {
+    "character": "発",
+    "onyomi": "ハツ",
+    "kunyomi": "た.つ",
+    "meaning": "depart; emit",
+    "strokeCount": 5,
+    "commonWords": [
+      ["発", "ハツ", "Depart"],
+      ["発車", "はっしゃ", "Departure"],
+      ["出発", "しゅつぱつ", "Departure"],
+      ["発生", "はっせい", "Occurrence"],
+      ["発表", "ほうべん", "Announcement"]
+    ],
+    "example": "電車が発車します。",
+    "Hiragana": "でんしゃははっしゃします。",
+    "exampleTrans": "The train departs."
+  },
+  {
+    "character": "有",
+    "onyomi": "ユウ",
+    "kunyomi": "",
+    "meaning": "exist; have",
+    "strokeCount": 6,
+    "commonWords": [
+      ["有", "ユウ", "Exist"],
+      ["ある", "ある", "To exist"],
+      ["有", "ユウ", "Have"],
+      ["有名", "ゆうめい", "Famous"],
+      ["存在", "そんざい", "Existence"]
+    ],
+    "example": "時間があります。",
+    "Hiragana": "じかんがあります。",
+    "exampleTrans": "There is time."
+  },
+  {
+    "character": "無",
+    "onyomi": "ム",
+    "kunyomi": "",
+    "meaning": "none; nothing",
+    "strokeCount": 12,
+    "commonWords": [
+      ["無", "ム", "Nothing"],
+      ["ない", "ない", "Not exist"],
+      ["無", "ム", "None"],
+      ["無理", "むり", "Impossible"],
+      ["無料", "むりょう", "Free"]
+    ],
+    "example": "お金がありません。",
+    "Hiragana": "おかねがありません。",
+    "exampleTrans": "I have no money."
+  },
+  {
+    "character": "真",
+    "onyomi": "シン",
+    "kunyomi": "ま",
+    "meaning": "true; reality",
+    "strokeCount": 10,
+    "commonWords": [
+      ["真", "ま", "True"],
+      ["写真", "しゃしん", "Photograph"],
+      ["真", "シン", "True"],
+      ["正直", "しょうじき", "Honest"],
+      ["真実", "しんじつ", "Reality"]
+    ],
+    "example": "写真はきれいです。",
+    "Hiragana": "しゃしんはきれいです。",
+    "exampleTrans": "The photograph is beautiful."
+  },
+  {
+    "character": "料",
+    "onyomi": "リョウ",
+    "kunyomi": "",
+    "meaning": "fee; material",
+    "strokeCount": 10,
+    "commonWords": [
+      ["料", "リョウ", "Fee"],
+      ["料理", "りょうり", "Cooking"],
+      ["料", "リョウ", "Material"],
+      ["料金", "りょうきん", "Fee"],
+      ["無料", "むりょう", "Free"]
+    ],
+    "example": "料金が安いです。",
+    "Hiragana": "りょうきんがやすいです。",
+    "exampleTrans": "The fee is cheap."
   }
 ]
+
