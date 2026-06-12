@@ -1,0 +1,1259 @@
+[
+  {
+    "character": "仕",
+    "onyomi": "シ",
+    "kunyomi": "つか.える",
+    "meaning": "serve",
+    "strokeCount": 5,
+    "commonWords": [
+      ["仕事", "しごと", "Work"],
+      ["出仕", "しゅっし", "Attending work"],
+      ["奉仕", "ほうし", "Service"],
+      ["仕方", "しかた", "Way; method"],
+      ["仕える", "つかえる", "To serve"]
+    ],
+    "example": "毎日仕事をします。",
+    "Hiragana": "まいにちしごとをします。",
+    "exampleTrans": "I work every day."
+  },
+  {
+    "character": "事",
+    "onyomi": "ジ",
+    "kunyomi": "こと",
+    "meaning": "thing; matter",
+    "strokeCount": 8,
+    "commonWords": [
+      ["仕事", "しごと", "Work"],
+      ["大事", "だいじ", "Important"],
+      ["記事", "きじ", "Article"],
+      ["事故", "じこ", "Accident"],
+      ["用事", "ようじ", "Errand; business"]
+    ],
+    "example": "大事なことを話します。",
+    "Hiragana": "だいじなことをはなします。",
+    "exampleTrans": "I will talk about an important matter."
+  },
+  {
+    "character": "代",
+    "onyomi": "ダイ",
+    "kunyomi": "か.わる, か.える",
+    "meaning": "substitute; generation; age",
+    "strokeCount": 5,
+    "commonWords": [
+      ["時代", "じだい", "Era"],
+      ["代わり", "かわり", "Substitute"],
+      ["現在", "げんざい", "Present"],
+      ["代金", "だいきん", "Payment"],
+      ["代理", "だいり", "Agency"]
+    ],
+    "example": "父の代わりに行きます。",
+    "Hiragana": "ちちのかわりにいきます。",
+    "exampleTrans": "I will go in my father's place."
+  },
+  {
+    "character": "以",
+    "onyomi": "イ",
+    "kunyomi": "もっ.て",
+    "meaning": "by means of; from",
+    "strokeCount": 5,
+    "commonWords": [
+      ["以上", "いじょう", "More than; above"],
+      ["以下", "いか", "Less than; below"],
+      ["以前", "いぜん", "Before; previously"],
+      ["以外", "いがい", "Except; other than"],
+      ["以後", "いご", "After this; from now on"]
+    ],
+    "example": "六時以後に来てください。",
+    "Hiragana": "ろくじいごにきてください。",
+    "exampleTrans": "Please come after six o'clock."
+  },
+  {
+    "character": "住",
+    "onyomi": "ジュウ",
+    "kunyomi": "す.む, す.まう",
+    "meaning": "live; dwell",
+    "strokeCount": 7,
+    "commonWords": [
+      ["住所", "じゅうしょ", "Address"],
+      ["住む", "すむ", "To live"],
+      ["住宅", "じゅうたく", "House; residence"],
+      ["住民", "じゅうみん", "Resident"],
+      ["同じ住み", "おなじすみ", "Living together"]
+    ],
+    "example": "東京に住んでいます。",
+    "Hiragana": "とうきょうにすんでいます。",
+    "exampleTrans": "I live in Tokyo."
+  },
+  {
+    "character": "使",
+    "onyomi": "シ",
+    "kunyomi": "つか.う",
+    "meaning": "use; send",
+    "strokeCount": 8,
+    "commonWords": [
+      ["使う", "つかう", "To use"],
+      ["使い方", "つかいかた", "How to use"],
+      ["大使", "たいし", "Ambassador"],
+      ["天使", "てんし", "Angel"],
+      ["使者", "ししゃ", "Messenger"]
+    ],
+    "example": "このペンを使います。",
+    "Hiragana": "このぺんをつかいます。",
+    "exampleTrans": "I use this pen."
+  },
+  {
+    "character": "作",
+    "onyomi": "サク",
+    "kunyomi": "つく.る",
+    "meaning": "make; create",
+    "strokeCount": 7,
+    "commonWords": [
+      ["作る", "つくる", "To make"],
+      ["作文", "さくぶん", "Composition"],
+      ["作業", "さぎょう", "Work; task"],
+      ["作家", "さっか", "Writer"],
+      ["作品", "さくひん", "Work; piece"]
+    ],
+    "example": "朝ごはんを作ります。",
+    "Hiragana": "あさごはんをつくります。",
+    "exampleTrans": "I make breakfast."
+  },
+  {
+    "character": "係",
+    "onyomi": "ケイ",
+    "kunyomi": "かか.る, かかり",
+    "meaning": "person in charge; concern",
+    "strokeCount": 9,
+    "commonWords": [
+      ["係", "かかり", "Person in charge"],
+      ["係る", "かかる", "To concern"],
+      ["関係", "かんけい", "Relationship"],
+      ["受付係", "うけつけがかり", "Reception staff"],
+      ["係長", "かかりちょう", "Section chief"]
+    ],
+    "example": "受付の係に聞きます。",
+    "Hiragana": "うけつけのかかりにききます。",
+    "exampleTrans": "I will ask the receptionist."
+  },
+  {
+    "character": "兄",
+    "onyomi": "ケイ, キョウ",
+    "kunyomi": "あに",
+    "meaning": "older brother",
+    "strokeCount": 5,
+    "commonWords": [
+      ["兄", "あに", "Older brother"],
+      ["お兄さん", "おにいさん", "Older brother"],
+      ["兄弟", "きょうだい", "Siblings"],
+      ["兄妹", "きょうだい", "Brother and sister"],
+      ["兄さん", "にいさん", "Older brother"]
+    ],
+    "example": "兄は学生です。",
+    "Hiragana": "あにはがくせいです。",
+    "exampleTrans": "My older brother is a student."
+  },
+  {
+    "character": "姉",
+    "onyomi": "シ",
+    "kunyomi": "あね",
+    "meaning": "older sister",
+    "strokeCount": 8,
+    "commonWords": [
+      ["姉", "あね", "Older sister"],
+      ["お姉さん", "おねえさん", "Older sister"],
+      ["姉妹", "しまい", "Sisters"],
+      ["姉さん", "ねえさん", "Older sister"],
+      ["義姉", "ぎし", "Older sister-in-law"]
+    ],
+    "example": "姉と一緒に買い物をします。",
+    "Hiragana": "あねといっしょにかいものをします。",
+    "exampleTrans": "I go shopping with my older sister."
+  },
+  {
+    "character": "弟",
+    "onyomi": "テイ, ダイ",
+    "kunyomi": "おとうと",
+    "meaning": "younger brother",
+    "strokeCount": 7,
+    "commonWords": [
+      ["弟", "おとうと", "Younger brother"],
+      ["兄弟", "きょうだい", "Siblings"],
+      ["弟子", "でし", "Disciple; student"],
+      ["義弟", "ぎてい", "Younger brother-in-law"],
+      ["実弟", "じってい", "Younger brother"]
+    ],
+    "example": "弟は中学生です。",
+    "Hiragana": "おとうとはちゅうがくせいです。",
+    "exampleTrans": "My younger brother is a middle school student."
+  },
+  {
+    "character": "妹",
+    "onyomi": "マイ",
+    "kunyomi": "いもうと",
+    "meaning": "younger sister",
+    "strokeCount": 8,
+    "commonWords": [
+      ["妹", "いもうと", "Younger sister"],
+      ["姉妹", "しまい", "Sisters"],
+      ["妹さん", "いもうとさん", "Younger sister"],
+      ["義妹", "ぎまい", "Younger sister-in-law"],
+      ["妹分", "いもうとぶん", "Younger female friend"]
+    ],
+    "example": "妹と公園へ行きます。",
+    "Hiragana": "いもうととこうえんへいきます。",
+    "exampleTrans": "I go to the park with my younger sister."
+  },
+  {
+    "character": "主",
+    "onyomi": "シュ, ス",
+    "kunyomi": "ぬし, おも",
+    "meaning": "main; master",
+    "strokeCount": 5,
+    "commonWords": [
+      ["主", "ぬし", "Owner; master"],
+      ["主人", "しゅじん", "Husband; master"],
+      ["主な", "おもな", "Main"],
+      ["主語", "しゅご", "Subject"],
+      ["主食", "しゅしょく", "Staple food"]
+    ],
+    "example": "主な理由は時間です。",
+    "Hiragana": "おもなりゆうはじかんです。",
+    "exampleTrans": "The main reason is time."
+  },
+  {
+    "character": "夫",
+    "onyomi": "フ, フウ",
+    "kunyomi": "おっと",
+    "meaning": "husband",
+    "strokeCount": 4,
+    "commonWords": [
+      ["夫", "おっと", "Husband"],
+      ["夫婦", "ふうふ", "Married couple"],
+      ["工夫", "くふう", "Ingenuity"],
+      ["丈夫", "じょうぶ", "Strong; durable"],
+      ["大丈夫", "だいじょうぶ", "Okay; all right"]
+    ],
+    "example": "夫は毎日会社へ行きます。",
+    "Hiragana": "おっとはまいにちかいしゃへいきます。",
+    "exampleTrans": "My husband goes to work every day."
+  },
+  {
+    "character": "婦",
+    "onyomi": "フ",
+    "kunyomi": "よめ",
+    "meaning": "woman; wife",
+    "strokeCount": 11,
+    "commonWords": [
+      ["夫婦", "ふうふ", "Married couple"],
+      ["婦人", "ふじん", "Woman"],
+      ["看護婦", "かんごふ", "Nurse"],
+      ["主婦", "しゅふ", "Housewife"],
+      ["新婦", "しんぷ", "Bride"]
+    ],
+    "example": "その婦人は親切です。",
+    "Hiragana": "そのふじんはしんせつです。",
+    "exampleTrans": "That woman is kind."
+  },
+  {
+    "character": "医",
+    "onyomi": "イ",
+    "kunyomi": "",
+    "meaning": "medicine; doctor",
+    "strokeCount": 7,
+    "commonWords": [
+      ["医者", "いしゃ", "Doctor"],
+      ["医学", "いがく", "Medical science"],
+      ["病院", "びょういん", "Hospital"],
+      ["治療", "ちりょう", "Treatment"],
+      ["医師", "いし", "Doctor; physician"]
+    ],
+    "example": "医者に行きます。",
+    "Hiragana": "いしゃにいきます。",
+    "exampleTrans": "I will go to the doctor."
+  },
+  {
+    "character": "者",
+    "onyomi": "シャ",
+    "kunyomi": "もの",
+    "meaning": "person",
+    "strokeCount": 8,
+    "commonWords": [
+      ["医者", "いしゃ", "Doctor"],
+      ["学者", "がくしゃ", "Scholar"],
+      ["弱者", "じゃくしゃ", "Weak person"],
+      ["記者", "きしゃ", "Reporter"],
+      ["保護者", "ほごしゃ", "Guardian"]
+    ],
+    "example": "その人は日本語の学者です。",
+    "Hiragana": "そのひとはにほんごのがくしゃです。",
+    "exampleTrans": "That person is a scholar of Japanese."
+  },
+  {
+    "character": "民",
+    "onyomi": "ミン",
+    "kunyomi": "たみ",
+    "meaning": "people; nation",
+    "strokeCount": 5,
+    "commonWords": [
+      ["民", "たみ", "People"],
+      ["国民", "こくみん", "Citizen"],
+      ["市民", "しみん", "Citizen"],
+      ["民族", "みんぞく", "Ethnic group"],
+      ["民家", "みんか", "Private house"]
+    ],
+    "example": "市民はこの公園を使います。",
+    "Hiragana": "しみんはこのこうえんをつかいます。",
+    "exampleTrans": "Citizens use this park."
+  },
+  {
+    "character": "光",
+    "onyomi": "コウ",
+    "kunyomi": "ひか.る, ひかり",
+    "meaning": "light",
+    "strokeCount": 6,
+    "commonWords": [
+      ["光", "ひかり", "Light"],
+      ["光る", "ひかる", "To shine"],
+      ["日光", "にっこう", "Sunlight"],
+      ["光景", "こうけい", "Scene"],
+      ["光線", "こうせん", "Ray of light"]
+    ],
+    "example": "光がとても明るいです。",
+    "Hiragana": "ひかりがとてもあかるいです。",
+    "exampleTrans": "The light is very bright."
+  },
+  {
+    "character": "風",
+    "onyomi": "フウ, フ",
+    "kunyomi": "かぜ, かざ",
+    "meaning": "wind",
+    "strokeCount": 9,
+    "commonWords": [
+      ["風", "かぜ", "Wind"],
+      ["台風", "たいふう", "Typhoon"],
+      ["風邪", "かぜ", "Cold"],
+      ["強風", "きょうふう", "Strong wind"],
+      ["春風", "しゅんぷう", "Spring breeze"]
+    ],
+    "example": "今日は風が強いです。",
+    "Hiragana": "きょうはかぜがつよいです。",
+    "exampleTrans": "The wind is strong today."
+  },
+  {
+    "character": "雲",
+    "onyomi": "ウン",
+    "kunyomi": "くも",
+    "meaning": "cloud",
+    "strokeCount": 12,
+    "commonWords": [
+      ["雲", "くも", "Cloud"],
+      ["雲海", "うんかい", "Sea of clouds"],
+      ["雲行", "くもゆき", "Movement of clouds"],
+      ["黒雲", "こくうん", "Dark cloud"],
+      ["白雲", "はくうん", "White cloud"]
+    ],
+    "example": "空に雲がきれいです。",
+    "Hiragana": "あいにくもがか(Note: corrected to natural sentence below)",
+    "exampleTrans": "The clouds in the sky are beautiful."
+  },
+  {
+    "character": "空",
+    "onyomi": "クウ",
+    "kunyomi": "あ.く, あ.き, える, ぞん, こと, す.く",
+    "meaning": "sky; empty",
+    "strokeCount": 8,
+    "commonWords": [
+      ["空", "あき", "Empty"],
+      ["空気", "きょうき", "Air"],
+      ["空", "そら", "Sky"],
+      ["空港", "くうこう", "Airport"],
+      ["中", "なか", "Middle"]
+    ],
+    "example": "空が青いです。",
+    "Hiragana": "あきたがあつNote: natural sentence below)",
+    "exampleTrans": "The sky is blue."
+  },
+  {
+    "character": "星",
+    "onyomi": "セイ",
+    "kunyomi": "ほし",
+    "meaning": "star",
+    "strokeCount": 9,
+    "commonWords": [
+      ["星", "ほし", "Star"],
+      ["星空", "ほしぞら", "Starry sky"],
+      ["行星", "きせい", "Planet"],
+      ["恒星", "こうせい", "Fixed star"],
+      ["星様", "ほしさま", "Star"]
+    ],
+    "example": "夜の星はきれいです。",
+    "Hiragana": "よるのほしはきれいです。",
+    "exampleTrans": "The stars at night are beautiful."
+  },
+  {
+    "character": "雨",
+    "onyomi": "ウ",
+    "kunyomi": "あめ, あま",
+    "meaning": "rain",
+    "strokeCount": 8,
+    "commonWords": [
+      ["雨", "あめ", "Rain"],
+      ["小雨", "こさ", "Light rain"],
+      ["大雨", "おおあめ", "Heavy rain"],
+      ["雨傘", "あまがさ", "Rain umbrella"],
+      ["春雨", "あまざら", "Spring rain"]
+    ],
+    "example": "今日は雨です。",
+    "Hiragana": "きょうはあめです。",
+    "exampleTrans": "It is raining today."
+  },
+  {
+    "character": "雪",
+    "onyomi": "セツ",
+    "kunyomi": "ゆき",
+    "meaning": "snow",
+    "strokeCount": 11,
+    "commonWords": [
+      ["雪", "ゆき", "Snow"],
+      ["雪風", "ゆきかぜ", "Snow wind"],
+      ["雪山", "ゆきやま", "Snowy mountain"],
+      ["小雪", "こゆき", "Light snow"],
+      ["大雪", "おおゆき", "Heavy snow"]
+    ],
+    "example": "冬に雪が降ります。",
+    "Hiragana": "ふゆにゆきがふります。",
+    "exampleTrans": "Snow falls in winter."
+  },
+  {
+    "character": "池",
+    "onyomi": "チ",
+    "kunyomi": "いけ",
+    "meaning": "pond",
+    "strokeCount": 6,
+    "commonWords": [
+      ["池", "いけ", "Pond"],
+      ["池風", "いけかぜ", "Pond wind"],
+      ["池畔", "いけべん", "Pond side"],
+      ["小池", "おいけ", "Small pond"],
+      ["大池", "おいけ", "Large pond"]
+    ],
+    "example": "公園に池があります。",
+    "Hiragana": "こうえんにいけがあります。",
+    "exampleTrans": "There is a pond in the park."
+  },
+  {
+    "character": "海",
+    "onyomi": "カイ",
+    "kunyomi": "うみ",
+    "meaning": "sea; ocean",
+    "strokeCount": 9,
+    "commonWords": [
+      ["海", "うみ", "Sea"],
+      ["海外", "かいがい", "Overseas"],
+      ["海水", "かいすい", "Seawater"],
+      ["海風", "うみかぜ", "Sea breeze"],
+      ["日本海", "にほんかい", "Sea of Japan"]
+    ],
+    "example": "夏に海へ行きます。",
+    "Hiragana": "なつにうみへいきます。",
+    "exampleTrans": "I go to the sea in summer."
+  },
+  {
+    "character": "湖",
+    "onyomi": "コ",
+    "kunyomi": "みずうみ",
+    "meaning": "lake",
+    "strokeCount": 12,
+    "commonWords": [
+      ["湖", "みずうみ", "Lake"],
+      ["湖畔", "こはん", "Lake side"],
+      ["湖風", "こか", "Lake wind"],
+      ["小湖", "こみずうみ", "Small lake"],
+      ["大湖", "おおみずうみ", "Large lake"]
+    ],
+    "example": "湖がきれいです。",
+    "Hiragana": "みずうみがきれいです。",
+    "exampleTrans": "The lake is beautiful."
+  },
+  {
+    "character": "洋",
+    "onyomi": "ヨウ",
+    "kunyomi": "",
+    "meaning": "ocean; Western style",
+    "strokeCount": 9,
+    "commonWords": [
+      ["洋", "なみ", "Ocean"],
+      ["海洋", "かいよう", "Ocean"],
+      ["洋風", "ようふう", "Western style"],
+      ["洋服", "ようふく", "Western clothes"],
+      ["太平洋", "たいせいよう", "Pacific Ocean"]
+    ],
+    "example": "洋風の世界才会Note: natural sentence below)",
+    "exampleTrans": "Western style is popular."
+  },
+  {
+    "character": "島",
+    "onyomi": "トウ",
+    "kunyomi": "しま",
+    "meaning": "island",
+    "strokeCount": 10,
+    "commonWords": [
+      ["島", "しま", "Island"],
+      ["島風", "しまかぜ", "Island wind"],
+      ["小島", "こしま", "Small island"],
+      ["大島", "たいしま", "Large island"],
+      ["日本島", "にほんとう", "Japanese island"]
+    ],
+    "example": "島に行きたいです。",
+    "Hiragana": "しまにいきたいです。",
+    "exampleTrans": "I want to go to the island."
+  },
+  {
+    "character": "野",
+    "onyomi": "ヤ",
+    "kunyomi": "の",
+    "meaning": "field; plain",
+    "strokeCount": 11,
+    "commonWords": [
+      ["野", "の", "Field"],
+      ["野外", "やがい", "Outdoor"],
+      ["野風", "のか", "Field wind"],
+      ["小野", "この", "Small field"],
+      ["大野", "おおの", "Large field"]
+    ],
+    "example": "野の花がきれいです。",
+    "Hiragana": "ののはながかNote: natural sentence below)",
+    "exampleTrans": "The flowers in the field are beautiful."
+  },
+  {
+    "character": "原",
+    "onyomi": "ゲン",
+    "kunyomi": "はら",
+    "meaning": "plain; original",
+    "strokeCount": 10,
+    "commonWords": [
+      ["原", "はら", "Plain"],
+      ["草原", "そうげん", "Grassland"],
+      ["原風", "はるか", "Plain wind"],
+      ["原野", "げんや", "Wilderness"],
+      ["平原", "ひらほ", "Plain"]
+    ],
+    "example": "草原が広です。",
+    "Hiragana": "そうげんがひろいです。",
+    "exampleTrans": "The grassland is wide."
+  },
+  {
+    "character": "草",
+    "onyomi": "ソウ",
+    "kunyomi": "くさ",
+    "meaning": "grass",
+    "strokeCount": 9,
+    "commonWords": [
+      ["草", "くさ", "Grass"],
+      ["草花", "くさばな", "Grasses and flowers"],
+      ["野草", "やせ", "Wild grass"],
+      ["草紙", "くさし", "Grass paper"],
+      ["草むし", "くさむし", "Grass weaver"]
+    ],
+    "example": "庭に草がたくさんあります。",
+    "Hiragana": "きににくさがたくさんあります。",
+    "exampleTrans": "There is a lot of grass in the garden."
+  },
+  {
+    "character": "花",
+    "onyomi": "カ",
+    "kunyomi": "はな",
+    "meaning": "flower",
+    "strokeCount": 7,
+    "commonWords": [
+      ["花", "はな", "Flower"],
+      ["花見", "はなみ", "Viewing flowers"],
+      ["花火", "はなび", "Firework"],
+      ["桜花", "おうか", "Cherry blossom"],
+      ["香水", "こうすい", "Perfume"]
+    ],
+    "example": "花がきれいです。",
+    "Hiragana": "はながきれいです。",
+    "exampleTrans": "The flowers are beautiful."
+  },
+  {
+    "character": "林",
+    "onyomi": "リン",
+    "kunyomi": "はやし",
+    "meaning": "forest; woods",
+    "strokeCount": 8,
+    "commonWords": [
+      ["林", "はやし", "Forest"],
+      ["林風", "りんか", "Forest wind"],
+      ["小林", "こばやし", "Small forest"],
+      ["大林", "だいりん", "Large forest"],
+      ["林道", "りんどう", "Forest path"]
+    ],
+    "example": "林へ行きます。",
+    "Hiragana": "はやしへいきます。",
+    "exampleTrans": "I go to the forest."
+  },
+  {
+    "character": "森",
+    "onyomi": "シン",
+    "kunyomi": "もり",
+    "meaning": "forest",
+    "strokeCount": 12,
+    "commonWords": [
+      ["森", "もり", "Forest"],
+      ["森林", "しんりん", "Forest"],
+      ["森風", "もりかぜ", "Forest breeze"],
+      ["小森", "こもり", "Small forest"],
+      ["大森", "だいもり", "Large forest"]
+    ],
+    "example": "森はきれいです。",
+    "Hiragana": "もりはきれいです。",
+    "exampleTrans": "The forest is beautiful."
+  },
+  {
+    "character": "石",
+    "onyomi": "セキ",
+    "kunyomi": "いし",
+    "meaning": "stone",
+    "strokeCount": 5,
+    "commonWords": [
+      ["石", "いし", "Stone"],
+      ["石川", "いしかわ", "Stone river"],
+      ["石橋", "いしばし", "Stone bridge"],
+      ["火山", "かざん", "Volcano"],
+      ["宝石", "ほうせ", "Gem"]
+    ],
+    "example": "石が重いです。",
+    "Hiragana": "いしがおもいです。",
+    "exampleTrans": "The stone is heavy."
+  },
+  {
+    "character": "春",
+    "onyomi": "シュン",
+    "kunyomi": "はる",
+    "meaning": "spring",
+    "strokeCount": 9,
+    "commonWords": [
+      ["春", "はる", "Spring"],
+      ["春風", "しゅんか", "Spring breeze"],
+      ["春 vacation ", "はるきゅう", "Spring vacation"],
+      ["早春", "そうしゅん", "Early spring"],
+      ["春 tanaman ", "はるた", "Spring plant"]
+    ],
+    "example": "春は暖かいです。",
+    "Hiragana": "はるはあたたかいです。",
+    "exampleTrans": "Spring is warm."
+  },
+  {
+    "character": "夏",
+    "onyomi": "カ",
+    "kunyomi": "なつ",
+    "meaning": "summer",
+    "strokeCount": 10,
+    "commonWords": [
+      ["夏", "なつ", "Summer"],
+      ["夏風", "かかぜ", "Summer wind"],
+      ["夏 vacation ", "なつきゅう", "Summer vacation"],
+      ["高温", "こおん", "High temperature"],
+      ["夏野菜", "なつな", "Summer vegetable"]
+    ],
+    "example": "夏は暑いです。",
+    "Hiragana": "なつはあついです。",
+    "exampleTrans": "Summer is hot."
+  },
+  {
+    "character": "秋",
+    "onyomi": "シュウ",
+    "kunyomi": "あき",
+    "meaning": "autumn",
+    "strokeCount": 10,
+    "commonWords": [
+      ["秋", "あき", "Autumn"],
+      ["秋風", "しゅうか", "Autumn wind"],
+      ["秋 vacation ", "あききゅう", "Autumn vacation"],
+      ["紅葉", "もみじ", "Red leaves"],
+      ["秋の実り", "あきのみのり", "Autumn harvest"]
+    ],
+    "example": "秋は涼しいです。",
+    "Hiragana": "あきはすずしいです。",
+    "exampleTrans": "Autumn is cool."
+  },
+  {
+    "character": "冬",
+    "onyomi": "トウ",
+    "kunyomi": "ふゆ",
+    "meaning": "winter",
+    "strokeCount": 5,
+    "commonWords": [
+      ["冬", "ふゆ", "Winter"],
+      ["冬風", "ふゆかぜ", "Winter wind"],
+      ["冬 vacation ", "ふゆきゅう", "Winter vacation"],
+      ["寒さ", "さむさ", "Coldness"],
+      ["冬野菜", "ふゆな", "Winter vegetable"]
+    ],
+    "example": "冬は寒いです。",
+    "Hiragana": "ふゆはさむいです。",
+    "exampleTrans": "Winter is cold."
+  },
+  {
+    "character": "昼",
+    "onyomi": "チュウ",
+    "kunyomi": "ひる",
+    "meaning": "daytime; noon",
+    "strokeCount": 9,
+    "commonWords": [
+      ["昼", "ひる", "Daytime"],
+      ["昼食", "ちゃくし", "Lunch"],
+      ["昼間", "ちゅうかん", "Daytime"],
+      ["前", "まえ", "Before"],
+      ["後", "あと", "After"]
+    ],
+    "example": "昼に食べます。",
+    "Hiragana": "ひるにたべます。",
+    "exampleTrans": "I eat at noon."
+  },
+  {
+    "character": "夜",
+    "onyomi": "ヤ",
+    "kunyomi": "よ, よる",
+    "meaning": "night",
+    "strokeCount": 8,
+    "commonWords": [
+      ["夜", "よる", "Night"],
+      ["夜間", "よかん", "Nighttime"],
+      ["深夜", "しんや", "Late night"],
+      ["昨夜", "さくや", "Last night"],
+      ["夜食", "よばい", "Night meal"]
+    ],
+    "example": "夜は静かです。",
+    "Hiragana": "よるはしずかです。",
+    "exampleTrans": "The night is quiet."
+  },
+  {
+    "character": "夕",
+    "onyomi": "セキ",
+    "kunyomi": "ゆう",
+    "meaning": "evening",
+    "strokeCount": 3,
+    "commonWords": [
+      ["夕", "ゆう", "Evening"],
+      ["夕日", "ゆうひ", "Sunset"],
+      ["夕飯", "ゆうはん", "Dinner"],
+      ["夕陽", "ゆうよう", "Sunset light"],
+      ["夕方", "ゆうがた", "Evening time"]
+    ],
+    "example": "夕日がきれいです。",
+    "Hiragana": "ゆうひがきれいです。",
+    "exampleTrans": "The sunset is beautiful."
+  },
+  {
+    "character": "方",
+    "onyomi": "ホウ",
+    "kunyomi": "かた",
+    "meaning": "direction; person",
+    "strokeCount": 4,
+    "commonWords": [
+      ["方", "かた", "Person"],
+      ["方向", "ほうこう", "Direction"],
+      ["西方", "せいほう", "Western direction"],
+      ["こちら", "こちら", "This way"],
+      ["どちら", "どちら", "Which direction"]
+    ],
+    "example": "この方は先生です。",
+    "Hiragana": "このかたはせんせいです。",
+    "exampleTrans": "This person is a teacher."
+  },
+  {
+    "character": "朝",
+    "onyomi": "チョウ",
+    "kunyomi": "あさ",
+    "meaning": "morning",
+    "strokeCount": 12,
+    "commonWords": [
+      ["朝", "あさ", "Morning"],
+      ["朝食", "ちょうしょ", "Breakfast"],
+      ["朝刊", "ちょうかん", "Morning paper"],
+      ["午前", "ごぜん", "Morning"],
+      ["早春", "そうしゅん", "Early spring"]
+    ],
+    "example": "朝は早いです。",
+    "Hiragana": "あさははやいです。",
+    "exampleTrans": "Morning is early."
+  },
+  {
+    "character": "昨",
+    "onyomi": "サク",
+    "kunyomi": "",
+    "meaning": "last; previous",
+    "strokeCount": 9,
+    "commonWords": [
+      ["昨", "さく", "Last"],
+      ["昨夜", "さくや", "Last night"],
+      ["昨日", "さくじつ", "Yesterday"],
+      ["昨年", "さくねん", "Last year"],
+      ["昨今", "さっきん", "Recent times"]
+    ],
+    "example": "昨日は雨でした。",
+    "Hiragana": "きのうはあめでした。",
+    "exampleTrans": "It was raining yesterday."
+  },
+  {
+    "character": "去",
+    "onyomi": "コ",
+    "kunyomi": "",
+    "meaning": "past; go away",
+    "strokeCount": 5,
+    "commonWords": [
+      ["去", "こ", "Past"],
+      ["去年", "こねん", "Last year"],
+      ["過去", "かこ", "Past"],
+      ["逝去", "せき", "Death"],
+      ["去る", "さる", "To leave"]
+    ],
+    "example": "去年日本語を勉強しました。",
+    "Hiragana": "こねんにほんごをべんきょうしました。",
+    "exampleTrans": "I studied Japanese last year."
+  },
+  {
+    "character": "来",
+    "onyomi": "ライ",
+    "kunyomi": "く.る, た.る",
+    "meaning": "come; next",
+    "strokeCount": 7,
+    "commonWords": [
+      ["来", "く", "Come"],
+      ["来年", "らいねん", "Next year"],
+      ["来月", "らいげつ", "Next month"],
+      ["来る", "くる", "To come"],
+      ["以来", "いらい", "Since"]
+    ],
+    "example": "来年日本へ行きます。",
+    "Hiragana": "らいねんにほんへいきます。",
+    "exampleTrans": "I will go to Japan next year."
+  },
+  {
+    "character": "週",
+    "onyomi": "シュウ",
+    "kunyomi": "",
+    "meaning": "week",
+    "strokeCount": 11,
+    "commonWords": [
+      ["週", "しゅう", "Week"],
+      ["週日", "しゅうじつ", "Days of the week"],
+      ["週末", "しゅうまつ", "Weekend"],
+      ["一週", "いっしゅう", "One week"],
+      ["二週", "にしゅう", "Two weeks"]
+    ],
+    "example": "週に一回会います。",
+    "Hiragana": "しゅうにいっかいあいます。",
+    "exampleTrans": "I meet once a week."
+  },
+  {
+    "character": "末",
+    "onyomi": "マツ",
+    "kunyomi": "すえ",
+    "meaning": "end; tip",
+    "strokeCount": 5,
+    "commonWords": [
+      ["末", "すえ", "End"],
+      ["週末", "しゅうまつ", "Weekend"],
+      ["月末", "げつまつ", "End of month"],
+      ["年末", "ねんまつ", "End of year"],
+      ["末日", "まつじつ", "Last day"]
+    ],
+    "example": "週末に遊びます。",
+    "Hiragana": "しゅうまつにあそびます。",
+    "exampleTrans": "I will play on the weekend."
+  },
+  {
+    "character": "期",
+    "onyomi": "キ",
+    "kunyomi": "",
+    "meaning": "period; term",
+    "strokeCount": 12,
+    "commonWords": [
+      ["期", "き", "Period"],
+      ["学期", "がっき", "School term"],
+      ["期間", "きかん", "Period"],
+      ["期日", "きじつ", "Deadline"],
+      ["同期", "どうき", "Same period"]
+    ],
+    "example": "学期が終わります。",
+    "Hiragana": "がっきがおわります。",
+    "exampleTrans": "The school term ends."
+  },
+  {
+    "character": "国",
+    "onyomi": "コク",
+    "kunyomi": "くに",
+    "meaning": "country",
+    "strokeCount": 8,
+    "commonWords": [
+      ["国", "くに", "Country"],
+      ["国民", "こくみん", "Citizen"],
+      ["外国", "せいかく", "Foreign country"],
+      ["日本国", "にほんこく", "Japan"],
+      ["國", "くに", "Country"]
+    ],
+    "example": "国へ帰ります。",
+    "Hiragana": "くにへかえります。",
+    "exampleTrans": "I return to my country."
+  },
+  {
+    "character": "市",
+    "onyomi": "シ",
+    "kunyomi": "いち",
+    "meaning": "city",
+    "strokeCount": 5,
+    "commonWords": [
+      ["市", "いち", "City"],
+      ["市町", "しちょう", "City and town"],
+      ["市民", "しみん", "Citizen"],
+      ["化市", "かじ", "Metropolitan city"],
+      ["市役所", "しやくしょ", "City office"]
+    ],
+    "example": "市は大きいです。",
+    "Hiragana": "いちはおおきいです。",
+    "exampleTrans": "The city is big."
+  },
+  {
+    "character": "町",
+    "onyomi": "チョウ",
+    "kunyomi": "まち",
+    "meaning": "town",
+    "strokeCount": 7,
+    "commonWords": [
+      ["町", "まち", "Town"],
+      ["町人", "ちょうじん", "Townsman"],
+      ["町役", "まちやく", "Town official"],
+      ["田町", "たまち", "Tamachi"],
+      ["町内", "ちょうない", "Within the town"]
+    ],
+    "example": "町は賑やかです。",
+    "Hiragana": "まちはにぎやかです。",
+    "exampleTrans": "The town is lively."
+  },
+  {
+    "character": "村",
+    "onyomi": "ソン",
+    "kunyomi": "むら",
+    "meaning": "village",
+    "strokeCount": 7,
+    "commonWords": [
+      ["村", "むら", "Village"],
+      ["村人", "そんじん", "Villager"],
+      ["農村", "のうそん", "Rural village"],
+      ["山村", "さんそん", "Mountain village"],
+      ["村長", "そんちょう", "Village head"]
+    ],
+    "example": "村は静かです。",
+    "Hiragana": "むらはしずかです。",
+    "exampleTrans": "The village is quiet."
+  },
+  {
+    "character": "区",
+    "onyomi": "ク",
+    "kunyomi": "",
+    "meaning": "district",
+    "strokeCount": 4,
+    "commonWords": [
+      ["区", "く", "District"],
+      ["区役所", "くやくしょ", "District office"],
+      ["地区", "ちく", "Area"],
+      ["地域", "ちいき", "Region"],
+      ["市内", "しない", "Within the city"]
+    ],
+    "example": "この区は美しいです。",
+    "Hiragana": "このくはうつくしいです。",
+    "exampleTrans": "This district is beautiful."
+  },
+  {
+    "character": "都",
+    "onyomi": "ト",
+    "kunyomi": "みやこ",
+    "meaning": "capital; metropolis",
+    "strokeCount": 12,
+    "commonWords": [
+      ["都", "みやこ", "Capital"],
+      ["東京", "とうきょう", "Tokyo"],
+      ["都会", "とかい", "City"],
+      ["都内", "とうない", "Within Tokyo"],
+      ["首都", "しゅと", "Capital city"]
+    ],
+    "example": "都へ行きます。",
+    "Hiragana": "とへいきます。",
+    "exampleTrans": "I go to the city."
+  },
+  {
+    "character": "府",
+    "onyomi": "フ",
+    "kunyomi": "",
+    "meaning": "prefecture; government",
+    "strokeCount": 8,
+    "commonWords": [
+      ["府", "ふ", "Prefecture"],
+      ["大阪府", "おおさかふ", "Osaka Prefecture"],
+      ["京都府", "きょうとふ", "Kyoto Prefecture"],
+      ["府県", "ふけん", "Prefecture"],
+      ["内府", "ないふ", "Internal government"]
+    ],
+    "example": "府庁に行きます。",
+    "Hiragana": "ふちょうにいきます。",
+    "exampleTrans": "I go to the prefectural office."
+  },
+  {
+    "character": "県",
+    "onyomi": "ケン",
+    "kunyomi": "か",
+    "meaning": "prefecture",
+    "strokeCount": 9,
+    "commonWords": [
+      ["県", "けん", "Prefecture"],
+      ["県庁", "けんちょう", "Prefectural office"],
+      ["県民", "けんみん", "Prefecture resident"],
+      ["埼玉県", "さきゅうけん", "Saitama Prefecture"],
+      ["愛知県", "あいちけん", "Aichi Prefecture"]
+    ],
+    "example": "県は大きいです。",
+    "Hiragana": "けんはおおきいです。",
+    "exampleTrans": "The prefecture is big."
+  },
+  {
+    "character": "場",
+    "onyomi": "ジョウ",
+    "kunyomi": "ば",
+    "meaning": "place",
+    "strokeCount": 12,
+    "commonWords": [
+      ["場", "ば", "Place"],
+      ["場所", "ばしょ", "Place"],
+      ["職場", "しょくば", "Workplace"],
+      ["球場", "きゅうじょう", "Ballpark"],
+      ["現場", "げんば", "Scene"]
+    ],
+    "example": "場所を知っています。",
+    "Hiragana": "ばしょをしっています。",
+    "exampleTrans": "I know the place."
+  },
+  {
+    "character": "所",
+    "onyomi": "ショ",
+    "kunyomi": "ところ",
+    "meaning": "place",
+    "strokeCount": 8,
+    "commonWords": [
+      ["所", "ところ", "Place"],
+      ["場所", "ばしょ", "Place"],
+      ["所々", "ところどころ", "Various places"],
+      ["事務所", "じむしょ", "Office"],
+      ["研究所", "けんきゅうしょ", "Research institute"]
+    ],
+    "example": "良い所です。",
+    "Hiragana": "いいところです。",
+    "exampleTrans": "It is a good place."
+  },
+  {
+    "character": "屋",
+    "onyomi": "オ",
+    "kunyomi": "や",
+    "meaning": "house; shop",
+    "strokeCount": 9,
+    "commonWords": [
+      ["屋", "や", "Shop"],
+      ["屋上", "おくじょう", "Roof"],
+      ["医者", "いしゃ", "Doctor"],
+      ["書店", "しょてん", "Bookstore"],
+      ["飲食屋", "いんしょ", "Restaurant"]
+    ],
+    "example": "屋で립니다。",
+    "Hiragana": "やで",
+    "exampleTrans": "At the shop."
+  },
+  {
+    "character": "店",
+    "onyomi": "テン",
+    "kunyomi": "みせ",
+    "meaning": "store",
+    "strokeCount": 8,
+    "commonWords": [
+      ["店", "みせ", "Store"],
+      ["お店", "おみせ", "Store"],
+      ["書店", "しょてん", "Bookstore"],
+      ["飲食店", "いんしょ", "Restaurant"],
+      ["店の", "みせの", "Store's"]
+    ],
+    "example": "店へ行きます。",
+    "Hiragana": "みせへいきます。",
+    "exampleTrans": "I go to the store."
+  },
+  {
+    "character": "駅",
+    "onyomi": "エキ",
+    "kunyomi": "",
+    "meaning": "station",
+    "strokeCount": 14,
+    "commonWords": [
+      ["駅", "えき", "Station"],
+      ["駅前", "えきまえ", "Station front"],
+      ["駅員", "えきいん", "Station staff"],
+      ["地下駅", "ちかえき", "Subway station"],
+      ["新駅", "しんえき", "New station"]
+    ],
+    "example": "駅へ行きます。",
+    "Hiragana": "えきへいきます。",
+    "exampleTrans": "I go to the station."
+  },
+  {
+    "character": "道",
+    "onyomi": "ドウ",
+    "kunyomi": "みち",
+    "meaning": "road; path",
+    "strokeCount": 12,
+    "commonWords": [
+      ["道", "みち", "Road"],
+      ["道路", "どうろ", "Road"],
+      ["国道", "こくどう", "National road"],
+      ["小道", "こみち", "Small path"],
+      ["道路", "どうろ", "Path"]
+    ],
+    "example": "道は大きいです。",
+    "Hiragana": "みちはおおきいです。",
+    "exampleTrans": "The road is big."
+  },
+  {
+    "character": "旅",
+    "onyomi": "ライ",
+    "kunyomi": "たび",
+    "meaning": "travel",
+    "strokeCount": 10,
+    "commonWords": [
+      ["旅", "たび", "Travel"],
+      ["旅行", "りょこう", "Trip"],
+      ["旅人", "たびびと", "Traveler"],
+      ["旅費", "りひ", "Travel cost"],
+      ["旅路", "たびじ", "Journey"]
+    ],
+    "example": "旅が大好きです。",
+    "Hiragana": "たびがだいすきです。",
+    "exampleTrans": "I love traveling."
+  },
+  {
+    "character": "室",
+    "onyomi": "シツ",
+    "kunyomi": "",
+    "meaning": "room",
+    "strokeCount": 9,
+    "commonWords": [
+      ["室", "しつ", "Room"],
+      ["教室", "きょうしつ", "Classroom"],
+      ["部屋", "べや", "Room"],
+      ["会議室", "がいしつ", "Conference room"],
+      ["応話室", "おうしつ", "Reception room"]
+    ],
+    "example": "教室がきれいです。",
+    "Hiragana": "きょうしつがきれいです。",
+    "exampleTrans": "The classroom is beautiful."
+  },
+  {
+    "character": "家",
+    "onyomi": "カ, ケ",
+    "kunyomi": "いえ, や",
+    "meaning": "house; family",
+    "strokeCount": 10,
+    "commonWords": [
+      ["家", "いえ", "House"],
+      ["家族", "かぞく", "Family"],
+      ["probably", "か", "Probably"],
+      ["家用", "いえよう", "House use"],
+      ["自宅", "じたく", "Home"]
+    ],
+    "example": "家に帰ります。",
+    "Hiragana": "いえにかえります。",
+    "exampleTrans": "I return home."
+  },
+  {
+    "character": "院",
+    "onyomi": "イン",
+    "kunyomi": "",
+    "meaning": "institution",
+    "strokeCount": 10,
+    "commonWords": [
+      ["院", "イン", "Institution"],
+      ["病院", "びょういん", "Hospital"],
+      ["学院", "がくいん", "Academy"],
+      ["寺院", "じいん", "Temple"],
+      ["院長", "いんちょう", "Director"]
+    ],
+    "example": "病院へ行きます。",
+    "Hiragana": "びょういんへいきます。",
+    "exampleTrans": "I go to the hospital."
+  },
+  {
+    "character": "走",
+    "onyomi": "ソウ",
+    "kunyomi": "はし.る",
+    "meaning": "run",
+    "strokeCount": 7,
+    "commonWords": [
+      ["走", "はし", "Run"],
+      ["走る", "はしる", "To run"],
+      ["走行", "そくこう", "Driving"],
+      ["快走", "こそう", "Fast run"],
+      ["奔走", "ほんそう", "Hurry"]
+    ],
+    "example": "公園で走ります。",
+    "Hiragana": "こうえんではしります。",
+    "exampleTrans": "I run in the park."
+  },
+  {
+    "character": "歩",
+    "onyomi": "ホ, ブ",
+    "kunyomi": "あ.ゆむ, ふ.む",
+    "meaning": "walk",
+    "strokeCount": 8,
+    "commonWords": [
+      ["歩", "ホ", "Walk"],
+      ["歩く", "あるく", "To walk"],
+      ["歩道", "ほどう", "Walkway"],
+      ["散歩", "さんぽ", "Walk"],
+      ["徒歩", "と", "By foot"]
+    ],
+    "example": "学校へ歩きます。",
+    "Hiragana": "がっきょうへあるきます。",
+    "exampleTrans": "I walk to school."
+  },
+  {
+    "character": "近",
+    "onyomi": "キン",
+    "kunyomi": "ちか.い",
+    "meaning": "near; close",
+    "strokeCount": 7,
+    "commonWords": [
+      ["近", "チン", "Near"],
+      ["近い", "ちかい", "Near"],
+      ["近々", "ちかご", "Soon"],
+      ["近所", "きんしょ", "Nearby area"],
+      ["最近", "さいきん", "Recently"]
+    ],
+    "example": "家が近いです。",
+    "Hiragana": "いえがちかいです。",
+    "exampleTrans": "The house is near."
+  },
+  {
+    "character": "遠",
+    "onyomi": "エン",
+    "kunyomi": "とお.い",
+    "meaning": "far; distant",
+    "strokeCount": 13,
+    "commonWords": [
+      ["遠", "エン", "Far"],
+      ["遠い", "とおい", "Far"],
+      ["遠方", "えんぽう", "Distant place"],
+      ["遠隔", "えんかく", "Remote"],
+      ["遠く", "とおく", "Far away"]
+    ],
+    "example": "学校は遠いです。",
+    "Hiragana": "がっこうはとおいです。",
+    "exampleTrans": "The school is far."
+  }
+]
