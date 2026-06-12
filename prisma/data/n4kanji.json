@@ -1255,5 +1255,464 @@
     "example": "学校は遠いです。",
     "Hiragana": "がっこうはとおいです。",
     "exampleTrans": "The school is far."
+  },
+  {
+    "character": "通",
+    "onyomi": "ツウ",
+    "kunyomi": "と.う, つか.う",
+    "meaning": "pass; through",
+    "strokeCount": 10,
+    "commonWords": [
+      ["通", "ツウ", "Pass"],
+      ["通信", "つうしん", "Communication"],
+      ["通通", "つうつう", "Standard"],
+      ["交通", "こうつう", "Traffic"],
+      ["通学", "つうがく", "Attending school"]
+    ],
+    "example": "教室に通います。",
+    "Hiragana": "きょうしつにつおいます。",
+    "exampleTrans": "I go to the classroom."
+  },
+  {
+    "character": "通",
+    "onyomi": "ツウ",
+    "kunyomi": "と.う, つか.う",
+    "meaning": "pass; through",
+    "strokeCount": 10,
+    "commonWords": [
+      ["通常", " normally", "Usually"],
+      ["通知", "つうち", "Notification"],
+      ["通路", "つうり", "Passage"],
+      ["通過", "つうか", "Passage"],
+      ["通勤", "つうきん", "Commute"]
+    ],
+    "example": "通勤します。",
+    "Hiragana": "つうきんします。",
+    "exampleTrans": "I commute."
+  },
+  {
+    "character": "進",
+    "onyomi": "シュン",
+    "kunyomi": "すす.む",
+    "meaning": "advance",
+    "strokeCount": 11,
+    "commonWords": [
+      ["進", "進", "Advance"],
+      ["進む", "すすむ", "To advance"],
+      ["進歩", "しんぽ", "Progress"],
+      ["進学", "しんがく", "Further study"],
+      ["進行", "しんこう", "Progress"]
+    ],
+    "example": "勉強が進みます。",
+    "Hiragana": "べんきょうがすすみます。",
+    "exampleTrans": "My study progresses."
+  },
+  {
+    "character": "送",
+    "onyomi": "ソウ",
+    "kunyomi": "おこ.す",
+    "meaning": "send",
+    "strokeCount": 9,
+    "commonWords": [
+      ["送", "送", "Send"],
+      ["送る", "おくる", "To send"],
+      ["送信", "そんしん", "Transmission"],
+      ["送信", "そうしん", "Sending"],
+      ["送金", "おうきん", "Money transfer"]
+    ],
+    "example": "メールを送ります。",
+    "Hiragana": "めいるをおきます。",
+    "exampleTrans": "I send a mail."
+  },
+  {
+    "character": "返",
+    "onyomi": "ハン",
+    "kunyomi": "か.える",
+    "meaning": "return",
+    "strokeCount": 7,
+    "commonWords": [
+      ["返", "返", "Return"],
+      ["返す", "かえる", "To return"],
+      ["返事", "へんじ", "Reply"],
+      ["返品", "へんぴん", "Return product"],
+      ["戻返", "もちゃん", "Return"]
+    ],
+    "example": "返事をします。",
+    "Hiragana": "へんじをします。",
+    "exampleTrans": "I reply."
+  },
+  {
+    "character": "起",
+    "onyomi": "キ",
+    "kunyomi": "お.きる, お.こ.る",
+    "meaning": "rise; wake up",
+    "strokeCount": 10,
+    "commonWords": [
+      ["起", "起", "Rise"],
+      ["起きる", "おきる", "To wake up"],
+      ["起床", "きしょう", "Waking up"],
+      ["起因", "きいん", "Cause"],
+      ["起", "お", "Rise"]
+    ],
+    "example": "朝起きます。",
+    "Hiragana": "あさおきます。",
+    "exampleTrans": "I wake up in the morning."
+  },
+  {
+    "character": "発",
+    "onyomi": "ハツ",
+    "kunyomi": "た.つ",
+    "meaning": "depart; emit",
+    "strokeCount": 5,
+    "commonWords": [
+      ["発", "発", "Depart"],
+      ["発車", "はっしゃ", "Departure"],
+      ["出発", "しゅつぱつ", "Departure"],
+      ["発生", "はっせい", "Occurrence"],
+      ["発表", "ほうぶん", "Announcement"]
+    ],
+    "example": "駅で発車します。",
+    "Hiragana": "えきではっしゃします。",
+    "exampleTrans": "The train departs at the station."
+  },
+  {
+    "character": "着",
+    "onyomi": "チョ",
+    "kunyomi": "つ.く, つ.ける",
+    "meaning": "arrive; wear",
+    "strokeCount": 12,
+    "commonWords": [
+      ["着", "着", "Arrive"],
+      ["着く", "つく", "To arrive"],
+      ["着衣", "ちゃい", "Clothing"],
+      ["到着", "とうちゃ", "Arrival"],
+      ["着物", "づ", "Clothes"]
+    ],
+    "example": "東京に着きます。",
+    "Hiragana": "とうきょうにつきます。",
+    "exampleTrans": "I arrive in Tokyo."
+  },
+  {
+    "character": "動",
+    "onyomi": "ドウ",
+    "kunyomi": "うご.く",
+    "meaning": "move",
+    "strokeCount": 11,
+    "commonWords": [
+      ["動", "動", "Move"],
+      ["動く", "うごく", "To move"],
+      ["運動", "おんどう", "Exercise"],
+      ["動", "うご", "Move"],
+      ["自動車", "じどうしゃ", "Car"]
+    ],
+    "example": "車が動きます。",
+    "Hiragana": "くるまがうごくします。",
+    "exampleTrans": "The car moves."
+  },
+  {
+    "character": "転",
+    "onyomi": "テン",
+    "kunyomi": "ころ.ぶ",
+    "meaning": "turn; roll",
+    "strokeCount": 11,
+    "commonWords": [
+      ["転", "転", "Turn"],
+      ["転ぶ", "ころぶ", "To fall"],
+      ["転", "ころ", "Turn"],
+      ["転校", "てんこう", "Changing school"],
+      ["運転", "いんてん", "Driving"]
+    ],
+    "example": "転びます。",
+    "Hiragana": "ころびます。",
+    "exampleTrans": "I fall down."
+  },
+  {
+    "character": "紙",
+    "onyomi": "シ",
+    "kunyomi": "かみ",
+    "meaning": "paper",
+    "strokeCount": 10,
+    "commonWords": [
+      ["紙", "かみ", "Paper"],
+      ["紙", "シ", "Paper"],
+      ["雑誌", "さいし", "Magazine"],
+      ["新聞紙", "しんぶんし", "Newspaper"],
+      ["紙袋", "かみば", "Paper bag"]
+    ],
+    "example": "紙を使います。",
+    "Hiragana": "かみをつかいます。",
+    "exampleTrans": "I use paper."
+  },
+  {
+    "character": "皿",
+    "onyomi": "バ",
+    "kunyomi": "そば",
+    "meaning": "plate",
+    "strokeCount": 5,
+    "commonWords": [
+      ["皿", "さ", "Plate"],
+      ["お皿", "おそば", "Plate"],
+      ["皿", "そば", "Plate"],
+      ["食皿", "しょくそば", "Dish"],
+      ["皿", "さもの", "Plate"]
+    ],
+    "example": "皿がきれいです。",
+    "Hiragana": "そばがきれいです。",
+    "exampleTrans": "The plate is beautiful."
+  },
+  {
+    "character": "服",
+    "onyomi": "フク",
+    "kunyomi": "",
+    "meaning": "clothes",
+    "strokeCount": 8,
+    "commonWords": [
+      ["服", "ふく", "Clothes"],
+      ["服装", "ふくそう", "Clothing"],
+      ["洋服", "ようふく", "Western clothes"],
+      ["服", "フク", "Clothes"],
+      ["和服", "わふく", "Japanese clothes"]
+    ],
+    "example": "服を買います。",
+    "Hiragana": "ふくをかいます。",
+    "exampleTrans": "I buy clothes."
+  },
+  {
+    "character": "物",
+    "onyomi": "ブツ",
+    "kunyomi": "もの",
+    "meaning": "thing; object",
+    "strokeCount": 8,
+    "commonWords": [
+      ["物", "もの", "Thing"],
+      ["物", "ブツ", "Thing"],
+      ["物", "もの", "Thing"],
+      ["食べ物", "た", "Food"],
+      ["荷物", "に", "Luggage"]
+    ],
+    "example": "物があります。",
+    "Hiragana": "ものがアル",
+    "exampleTrans": "There is something."
+  },
+  {
+    "character": "通",
+    "onyomi": "ツウ",
+    "kunyomi": "と.う, つか.う",
+    "meaning": "pass; through",
+    "strokeCount": 10,
+    "commonWords": [
+      ["通勤", "つうきん", "Commute"],
+      ["交通", "こうつう", "Traffic"],
+      ["通信", "つうしん", "Communication"],
+      ["通学", "つうがく", "Attending school"],
+      ["通常", "つじょウ", "Normal"]
+    ],
+    "example": "毎日通勤します。",
+    "Hiragana": "まいにちつうきんします。",
+    "exampleTrans": "I commute every day."
+  },
+  {
+    "character": "進",
+    "onyomi": "シュン",
+    "kunyomi": "すす.む",
+    "meaning": "advance",
+    "strokeCount": 11,
+    "commonWords": [
+      ["進む", "すすむ", "To advance"],
+      ["進歩", "しんぽ", "Progress"],
+      ["進学", "しんがく", "Further study"],
+      ["進行", "しんこう", "Progress"],
+      ["前進", "ぜんしん", "Advance"]
+    ],
+    "example": "日本語が進みます。",
+    "Hiragana": "にほんごがすすみます。",
+    "exampleTrans": "My Japanese progresses."
+  },
+  {
+    "character": "送",
+    "onyomi": "ソウ",
+    "kunyomi": "おこ.す",
+    "meaning": "send",
+    "strokeCount": 9,
+    "commonWords": [
+      ["送る", "おくる", "To send"],
+      ["送信", "そうしん", "Transmission"],
+      ["送金", "おうきん", "Money transfer"],
+      ["発送", "はっそう", "Shipping"],
+      ["送別", "そうべつ", "Farewell"]
+    ],
+    "example": "メールを送ります。",
+    "Hiragana": "メールをおくります。",
+    "exampleTrans": "I send a message."
+  },
+  {
+    "character": "返",
+    "onyomi": "ハン",
+    "kunyomi": "か.える",
+    "meaning": "return",
+    "strokeCount": 7,
+    "commonWords": [
+      ["返す", "かえす", "To return"],
+      ["返事", "へんじ", "Reply"],
+      ["返品", "へんぴん", "Return product"],
+      ["返却", "へんきゃく", "Return"],
+      ["返", "かえ", "Return"]
+    ],
+    "example": "本を返します。",
+    "Hiragana": "ほんをかえします。",
+    "exampleTrans": "I return the book."
+  },
+  {
+    "character": "起",
+    "onyomi": "キ",
+    "kunyomi": "お.きる, お.こ.る",
+    "meaning": "rise; wake up",
+    "strokeCount": 10,
+    "commonWords": [
+      ["起きる", "おきる", "To wake up"],
+      ["起床", "きしょう", "Waking up"],
+      ["起因", "きいん", "Cause"],
+      ["起", "お", "Rise"],
+      ["出勤", "しっきん", "Go to work"]
+    ],
+    "example": "朝七時に起きます。",
+    "Hiragana": "あさしちじにおきます。",
+    "exampleTrans": "I wake up at 7 a.m."
+  },
+  {
+    "character": "発",
+    "onyomi": "ハツ",
+    "kunyomi": "た.つ",
+    "meaning": "depart; emit",
+    "strokeCount": 5,
+    "commonWords": [
+      ["発車", "はっしゃ", "Departure"],
+      ["出発", "しゅつぱつ", "Departure"],
+      ["発生", "はっせい", "Occurrence"],
+      ["発表", "ほうべん", "Announcement"],
+      ["発", "はつ", "Depart"]
+    ],
+    "example": "電車が発車します。",
+    "Hiragana": "でんしゃははっしゃします。",
+    "exampleTrans": "The train departs."
+  },
+  {
+    "character": "着",
+    "onyomi": "チョク",
+    "kunyomi": "つ.く, つ.ける",
+    "meaning": "arrive; wear",
+    "strokeCount": 12,
+    "commonWords": [
+      ["着く", "つく", "To arrive"],
+      ["到着", "とうちゃく", "Arrival"],
+      ["着る", "きる", "To wear"],
+      ["着衣", "ちゃい", "Clothing"],
+      ["着物", "よ", "Clothes"]
+    ],
+    "example": "東京に着きます。",
+    "Hiragana": "東京につきます。",
+    "exampleTrans": "I arrive in Tokyo."
+  },
+  {
+    "character": "動",
+    "onyomi": "ドウ",
+    "kunyomi": "うご.く",
+    "meaning": "move",
+    "strokeCount": 11,
+    "commonWords": [
+      ["動く", "うごく", "To move"],
+      ["運動", "おんどう", "Exercise"],
+      ["自動車", "じどうしゃ", "Car"],
+      ["動", "うご", "Move"],
+      ["行動", "こうどう", "Action"]
+    ],
+    "example": "車が動きます。",
+    "Hiragana": "くるまがうご動",
+    "exampleTrans": "The car moves."
+  },
+  {
+    "character": "転",
+    "onyomi": "テン",
+    "kunyomi": "ころ.ぶ",
+    "meaning": "turn; roll",
+    "strokeCount": 11,
+    "commonWords": [
+      ["転ぶ", "ころぶ", "To fall"],
+      ["転校", "てんこう", "Changing school"],
+      ["転", "ころ", "Turn"],
+      ["回転", "かい", "Rotation"],
+      ["転", "テン", "Turn"]
+    ],
+    "example": "地面に転びます。",
+    "Hiragana": "じめんにころびます。",
+    "exampleTrans": "I fall on the ground."
+  },
+  {
+    "character": "紙",
+    "onyomi": "シ",
+    "kunyomi": "かみ",
+    "meaning": "paper",
+    "strokeCount": 10,
+    "commonWords": [
+      ["紙", "かみ", "Paper"],
+      ["雑誌", "さいし", "Magazine"],
+      ["新聞紙", "しんぶんし", "Newspaper"],
+      ["紙袋", "かみばかり", "Paper bag"],
+      ["紙", "シ", "Paper"]
+    ],
+    "example": "紙を書きます。",
+    "Hiragana": "かみにか",
+    "exampleTrans": "I write on paper."
+  },
+  {
+    "character": "皿",
+    "onyomi": "バ",
+    "kunyomi": "そば",
+    "meaning": "plate",
+    "strokeCount": 5,
+    "commonWords": [
+      ["お皿", "おそば", "Plate"],
+      ["皿", "さ", "Plate"],
+      ["食皿", "しょくそば", "Dish"],
+      ["皿", "さもの", "Plate"],
+      ["皿", "バ", "Plate"]
+    ],
+    "example": "皿を使います。",
+    "Hiragana": " おそばをつかいます。",
+    "exampleTrans": "I use a plate."
+  },
+  {
+    "character": "服",
+    "onyomi": "フク",
+    "kunyomi": "",
+    "meaning": "clothes",
+    "strokeCount": 8,
+    "commonWords": [
+      ["服", "ふく", "Clothes"],
+      ["洋服", "ようふく", "Western clothes"],
+      ["和服", "わふく", "Japanese clothes"],
+      ["服装", "ふく", "Clothing"],
+      ["服", "フク", "Clothes"]
+    ],
+    "example": "服を買います。",
+    "Hiragana": "ふくをかいます。",
+    "exampleTrans": "I buy clothes."
+  },
+  {
+    "character": "物",
+    "onyomi": "ブツ",
+    "kunyomi": "もの",
+    "meaning": "thing; object",
+    "strokeCount": 8,
+    "commonWords": [
+      ["物", "もの", "Thing"],
+      ["食べ物", "た", "Food"],
+      ["荷物", "に", "Luggage"],
+      ["物", "ブツ", "Thing"],
+      ["動く物", "うご", "Moving thing"]
+    ],
+    "example": "荷物があります。",
+    "Hiragana": "なりげがあります。",
+    "exampleTrans": "There is luggage."
   }
 ]
