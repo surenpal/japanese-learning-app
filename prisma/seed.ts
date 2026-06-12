@@ -6,6 +6,7 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import n5VocabData from "./data/n5vocabulary.json";
 import n5KanjiData from "./data/n5kanji.json";
 import n5GrammarData from "./data/n5grammar.json";
+import n4KanjiData from "./data/n4kanji.json";
 import n4VocabData from "./data/n4vocabulary.json";
 
 
@@ -296,7 +297,80 @@ async function main() {
     console.log(`  ✓ N4 Vocab Set ${setNum}/${totalN4Sets} — ${setData.length} words`);
   }
 
- // ─── JLPT N5 Grammar Lesson ───────────────────────────────────────────────────
+  // ─── JLPT N4 Kanji Lesson ────────────────────────────────────────────────────
+  const n4KanjiLesson = await prisma.lesson.upsert({
+    where: { id: "n4-kanji-1" },
+    update: {},
+    create: {
+      id: "n4-kanji-1",
+      title: "N4 Kanji — Basic Characters",
+      description: "Essential kanji for N4: numbers, days, common words",
+      examType: "JLPT",
+      level: "N4",
+      contentType: "KANJI",
+      order: 1,
+    },
+  });
+
+  const n4Kanji = n4KanjiData as {
+    character: string;
+    onyomi?: string;
+    kunyomi?: string;
+    meaning: string;
+    strokeCount?: number;
+    commonWords?: string[][];
+    example?: string;
+    Hiragana?: string;
+    exampleTrans?: string;
+  }[];
+
+  // Remove stale kanji records (e.g. from old index-based IDs) before upserting
+  const n4ValidKanjiIds = n4Kanji.map((k) => `n4-k-${k.character}`);
+
+  await prisma.kanjiItem.deleteMany({
+    where: {
+      lessonId: n4KanjiLesson.id,
+      id: { notIn: n4ValidKanjiIds },
+    },
+  });
+
+  for (let i = 0; i < n4Kanji.length; i++) {
+    const k = n4Kanji[i];
+    const id = `n4-k-${k.character}`;
+
+    try {
+      await prisma.kanjiItem.upsert({
+        where: { id },
+        update: {
+          commonWords: k.commonWords ?? [],
+          example: k.example,
+          hiragana: k.Hiragana,
+          exampleTrans: k.exampleTrans,
+        },
+        create: {
+          id,
+          character: k.character,
+          onyomi: k.onyomi,
+          kunyomi: k.kunyomi,
+          meaning: k.meaning,
+          strokeCount: k.strokeCount,
+          commonWords: k.commonWords ?? [],
+          example: k.example,
+          hiragana: k.Hiragana,
+          exampleTrans: k.exampleTrans,
+          examType: "JLPT",
+          level: "N4",
+          lessonId: n4KanjiLesson.id,
+        },
+      });
+    } catch (err) {
+      console.error(`Failed to upsert kanji item ${id} (${k.character}):`, err);
+    }
+  }
+
+  console.log(`✓ N4 Kanji — ${n4Kanji.length} characters`);
+
+  // ─── JLPT N5 Grammar Lesson ───────────────────────────────────────────────────
   const n5GrammarLesson = await prisma.lesson.upsert({
     where: { id: "n5-grammar-1" },
     update: {},
