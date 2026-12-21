@@ -1,0 +1,184 @@
+{
+ "level": "N5",
+ "can_do_summary": "The ability to understand some basic Japanese: read typical expressions and sentences in hiragana, katakana and basic kanji; listen to slow, short conversations about everyday topics in classrooms and daily life.",
+ "test_dates": "First Sunday of July and December (in Japan and many countries; some countries hold only one).",
+ "sections": [
+  {
+   "order": 1,
+   "name_ja": "言語知識（文字・語彙）",
+   "name_en": "Language Knowledge (Vocabulary)",
+   "minutes": 20,
+   "mondai": [
+    {
+     "no": 1,
+     "ja": "漢字読み",
+     "en": "Kanji reading",
+     "questions": 7,
+     "task": "Choose the hiragana reading of an underlined word written in kanji."
+    },
+    {
+     "no": 2,
+     "ja": "表記",
+     "en": "Orthography",
+     "questions": 5,
+     "task": "Choose how an underlined word written in hiragana is written in kanji or katakana."
+    },
+    {
+     "no": 3,
+     "ja": "文脈規定",
+     "en": "Contextually-defined expressions",
+     "questions": 6,
+     "task": "Choose the word that fits the blank in the sentence."
+    },
+    {
+     "no": 4,
+     "ja": "言い換え類義",
+     "en": "Paraphrases",
+     "questions": 3,
+     "task": "Choose the sentence (or expression) closest in meaning to the given sentence."
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "name_ja": "言語知識（文法）・読解",
+   "name_en": "Language Knowledge (Grammar) and Reading",
+   "minutes": 40,
+   "mondai": [
+    {
+     "no": 1,
+     "ja": "文の文法1（文法形式の判断）",
+     "en": "Sentential grammar 1 (selecting grammar form)",
+     "questions": 9,
+     "task": "Choose the particle, ending or form that fits the blank."
+    },
+    {
+     "no": 2,
+     "ja": "文の文法2（文の組み立て）",
+     "en": "Sentential grammar 2 (sentence composition)",
+     "questions": 4,
+     "task": "Put four pieces in order; choose the piece that goes in the ★ slot."
+    },
+    {
+     "no": 3,
+     "ja": "文章の文法",
+     "en": "Text grammar",
+     "questions": 4,
+     "task": "Fill blanks in a short passage (often a student's composition) with the right word or form."
+    },
+    {
+     "no": 4,
+     "ja": "内容理解（短文）",
+     "en": "Comprehension (short passages)",
+     "questions": 2,
+     "task": "Read a passage of about 80 characters (memo, message, everyday topic) and answer 1 question each."
+    },
+    {
+     "no": 5,
+     "ja": "内容理解（中文）",
+     "en": "Comprehension (mid-size passages)",
+     "questions": 2,
+     "task": "Read a passage of about 250 characters (simple daily-life text) and answer 2 questions."
+    },
+    {
+     "no": 6,
+     "ja": "情報検索",
+     "en": "Information retrieval",
+     "questions": 1,
+     "task": "Find information in a notice, guide, timetable or advert of about 250 characters."
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "name_ja": "聴解",
+   "name_en": "Listening",
+   "minutes": 30,
+   "mondai": [
+    {
+     "no": 1,
+     "ja": "課題理解",
+     "en": "Task-based comprehension",
+     "questions": 7,
+     "task": "Listen to a conversation and decide what the person will do next. Picture or text options."
+    },
+    {
+     "no": 2,
+     "ja": "ポイント理解",
+     "en": "Point comprehension",
+     "questions": 6,
+     "task": "Listen for one point (time, place, reason, thing) asked before the conversation."
+    },
+    {
+     "no": 3,
+     "ja": "発話表現",
+     "en": "Utterance expressions",
+     "questions": 5,
+     "task": "Look at a picture with an arrow on a person; choose what that person says. 3 options, heard only."
+    },
+    {
+     "no": 4,
+     "ja": "即時応答",
+     "en": "Quick response",
+     "questions": 6,
+     "task": "Hear one short line; choose the right reply. 3 options, heard only, no picture."
+    }
+   ]
+  }
+ ],
+ "total_minutes": 90,
+ "question_counts_note": "Counts are the official 目安 (approximate number) in force since the December 2020 test, when N4/N5 times and counts were cut. The real test may differ slightly and may include unscored trial items. Totals: Vocabulary 21, Grammar 17, Reading 5, Listening 24 = 67.",
+ "options_per_question": {
+  "vocabulary": 4,
+  "grammar": 4,
+  "reading": 4,
+  "listening_mondai_1_2": 4,
+  "listening_mondai_3_4": 3
+ },
+ "scoring": {
+  "scoring_sections": [
+   {
+    "name": "Language Knowledge (Vocabulary/Grammar)・Reading",
+    "covers_test_sections": [
+     1,
+     2
+    ],
+    "range": [
+     0,
+     120
+    ],
+    "sectional_pass_mark": 38
+   },
+   {
+    "name": "Listening",
+    "covers_test_sections": [
+     3
+    ],
+    "range": [
+     0,
+     60
+    ],
+    "sectional_pass_mark": 19
+   }
+  ],
+  "total_range": [
+   0,
+   180
+  ],
+  "overall_pass_mark": 80,
+  "rules": [
+   "You must reach the overall pass mark AND both sectional pass marks.",
+   "Scores are scaled scores (equated), not raw counts of correct answers, so no fixed points per question are published.",
+   "If you are absent from any test section you are not graded and get no score for the whole test.",
+   "The score report also gives reference information (A/B/C) for vocabulary and grammar; it does not affect pass/fail."
+  ]
+ },
+ "mock_test_scoring_suggestion": {
+  "note": "Our own suggestion for self-marking a mock test (not official): convert raw scores to the official ranges.",
+  "language_and_reading": "raw correct out of 43 (21 vocab + 17 grammar + 5 reading) x 120 / 43, rounded",
+  "listening": "raw correct out of 24 x 60 / 24 = raw x 2.5",
+  "pass_guide": "Aim for 80+ total, 38+ in section 1+2 and 19+ in listening; for safety aim for 60% in each."
+ },
+ "answer_sheet": "Mark sheet with HB pencil; options numbered 1-4 (listening 3 and 4: 1-3). Listening audio is played once.",
+ "passage_lengths_note": "Passage lengths (about 80 / 250 / 250 characters) are the figures usually quoted from the official question-aims table; jlpt.jp was down for maintenance on 9 Dec 2026, so re-check them there when it is back."
+}

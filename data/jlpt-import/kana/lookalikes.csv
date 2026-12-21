@@ -1,0 +1,56 @@
+﻿Type,Group,How to tell them apart
+hiragana,あ お,あ has a short cross stroke on top; お has a separate dot on the top right.
+hiragana,ぬ め,ぬ ends with a small loop; め does not.
+hiragana,ね れ わ,"ね ends with a loop, れ ends with a tail that kicks out, わ ends with a round curve back in."
+hiragana,る ろ,る ends with a loop; ろ does not.
+hiragana,い り こ,"い: two strokes side by side, the right one shorter. り: two strokes side by side, the right one longer. こ: two strokes on top of each other."
+hiragana,さ ち,"Mirror images: さ opens to the left at the bottom, ち opens to the right."
+hiragana,き さ,き has two cross bars; さ has one.
+hiragana,は ほ け,"は: one cross bar with a loop. ほ: two cross bars with a loop. け: no loop, a long hook."
+hiragana,ま も,ま: the vertical stroke ends in a loop and has two bars. も: the hook curves up and the bars cross a fish-hook shape.
+hiragana,ま よ,ま has two bars; よ has one bar on the right side only.
+hiragana,う ら つ,"う: dot on top, curve opens to the left. ら: dot on top, curve has a vertical start. つ: no dot, a single wave."
+hiragana,く へ,く points left like <; へ points up like a mountain.
+hiragana,し つ,し goes down then curves right; つ goes right then curves down.
+hiragana,そ て,そ has zig-zags on top; て is one bar with a curve.
+hiragana,た な,た has こ on the right; な has a small loop on the bottom right.
+hiragana,に こ,に has a vertical line on the left; こ does not.
+hiragana,ゆ よ,ゆ has a loop that crosses a vertical; よ has one short bar and a loop at the bottom.
+hiragana,ろ ら,ら starts with a dot; ろ starts with a horizontal bar.
+hiragana,ぱ ば,"ぱ has a small circle (handakuten, p); ば has two dashes (dakuten, b)."
+hiragana,ゃ や,Small ゃ joins the kana before it (きゃ = kya); full-size や is its own sound (きや = kiya).
+hiragana,っ つ,"Small っ is a pause (doubles the next consonant); full-size つ is ""tsu""."
+katakana,シ ツ,"シ: dots stacked on the left, long stroke goes up from the bottom. ツ: dots side by side on top, long stroke goes down from the top."
+katakana,ソ ン,"ソ: both strokes go down, the short one on top. ン: the short one on the left, the long stroke goes up from the bottom."
+katakana,ク ケ タ,ク: two strokes. ケ: the second stroke crosses and a third goes down. タ: ク with a short stroke inside.
+katakana,ウ ワ フ ラ,"ウ: dot and roof. ワ: roof only. フ: one stroke, no left side. ラ: short bar on top of フ."
+katakana,チ テ ナ,チ: slanted top + cross bar + down stroke. テ: two flat bars + down stroke. ナ: one cross bar + slanted stroke.
+katakana,ス ヌ,ヌ has an extra short stroke crossing the middle; ス does not.
+katakana,マ ム,"マ: the dot is in the middle, under a bar. ム: a triangle with a dot on the right."
+katakana,コ ユ ロ,"コ: open on the left. ユ: open on the top-left, with a long bottom bar. ロ: closed square."
+katakana,ア マ,ア has a stroke going down to the left; マ has a short dot.
+katakana,ル レ,ル has two strokes; レ has one.
+katakana,ノ メ,メ is ノ with an extra short stroke crossing it.
+katakana,セ サ,セ has one vertical with a hook; サ has two verticals.
+katakana,ヨ ヲ,ヨ has three bars and a vertical on the right; ヲ has two bars and a down-left stroke.
+katakana,ホ ネ,"ホ: cross with two dots at the bottom. ネ: a dot on top, and only one dot at the bottom."
+katakana,ハ ヘ,ハ: two separate strokes. ヘ: one stroke like a roof.
+katakana,ー 一,The long-vowel mark ー is written like the kanji 一 (one) in horizontal text; in vertical text ー becomes a vertical line.
+cross,へ ヘ,Hiragana へ and katakana ヘ look almost the same; the script of the word tells you which.
+cross,り リ,Hiragana り and katakana リ look very similar.
+cross,か カ,Katakana カ is hiragana か without the dot.
+cross,き キ,Katakana キ is hiragana き without the bottom curve.
+cross,や ヤ,"Katakana ヤ is a straighter, simpler や."
+cross,も モ,モ is a straighter も; the bars stay inside.
+cross,せ セ,"セ is a simpler, straighter せ."
+cross,う ウ,ウ is う with a roof shape.
+cross,ら ラ,ラ is a straighter ら.
+cross,に ニ,ニ is に without the left stroke.
+kanji,カ 力,Katakana カ (ka) vs kanji 力 (power); the kanji is a little bigger and taller in print.
+kanji,エ 工,Katakana エ (e) vs kanji 工 (craft).
+kanji,ニ 二,Katakana ニ (ni) vs kanji 二 (two).
+kanji,ロ 口,Katakana ロ (ro) vs kanji 口 (mouth).
+kanji,ハ 八,Katakana ハ (ha) vs kanji 八 (eight).
+kanji,タ 夕,Katakana タ (ta) vs kanji 夕 (evening).
+kanji,ト 卜,Katakana ト (to) vs kanji 卜 (divination).
+kanji,ー 一,Long-vowel mark ー vs kanji 一 (one).

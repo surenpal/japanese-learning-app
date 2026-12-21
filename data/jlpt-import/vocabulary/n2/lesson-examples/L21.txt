@@ -1,0 +1,46 @@
+木材|wood; timber||木材{もくざい}を使{つか}う=use wood;木材{もくざい}の家{いえ}=a wooden house;木材{もくざい}を輸入{ゆにゅう}する=import timber|このテーブルは国産{こくさん}の[[木材]]で作{つく}られている。|This table is made from Japanese wood.
+モーター|motor||モーターが回{まわ}る=a motor turns;電気{でんき}モーター=an electric motor;モーターの音{おと}=the sound of a motor|扇風機{せんぷうき}の[[モーター]]が壊{こわ}れて、動{うご}かなくなった。|The fan's motor broke and it stopped working.
+れんが|brick||れんがの建物{たてもの}=a brick building;赤{あか}いれんが=red bricks;れんがを積{つ}む=lay bricks|東京{とうきょう}駅{えき}は赤{あか}い[[れんが]]の建物{たてもの}だ。|Tokyo Station is a red brick building.
+レンズ|lens||カメラのレンズ=a camera lens;コンタクトレンズ=contact lenses;レンズを拭{ふ}く=wipe the lens|カメラの[[レンズ]]に指紋{しもん}がついている。|There's a fingerprint on the camera lens.
+イコール|equals; the same as||イコールで結{むす}ぶ=link with an equals sign;二{に}たす三{さん}イコール五{ご}=two plus three equals five;お金{かね}イコール幸{しあわ}せ=money equals happiness|お金{かね}持{も}ち[[イコール]]幸{しあわ}せ、とは限{かぎ}らない。|Being rich doesn't necessarily mean being happy.
+円周|circumference||円周{えんしゅう}率{りつ}=pi;円周{えんしゅう}の長{なが}さ=the length of the circumference;円周{えんしゅう}を測{はか}る=measure the circumference|[[円周]]率{りつ}は約{やく}三{さん}・一四{いちよん}だ。|Pi is about 3.14.
+角度|angle||角度{かくど}を測{はか}る=measure an angle;角度{かくど}を変{か}える=change the angle;違{ちが}う角度{かくど}から=from a different angle|問題{もんだい}を違{ちが}う[[角度]]から考{かんが}えてみよう。|Let's look at the problem from a different angle.
+確率|probability; chance||雨{あめ}の確率{かくりつ}=chance of rain;確率{かくりつ}が高{たか}い=highly likely;確率{かくりつ}は低{ひく}い=unlikely|明日{あした}の雨{あめ}の[[確率]]は七十{ななじゅう}パーセントだ。|There's a 70% chance of rain tomorrow.
+掛け算|multiplication||掛{か}け算{ざん}をする=multiply;掛{か}け算{ざん}の九九{くく}=the times tables;掛{か}け算{ざん}と割{わ}り算{ざん}=multiplication and division|小学校{しょうがっこう}二年生{にねんせい}で[[掛け算]]を習{なら}う。|Children learn multiplication in the second year of primary school.
+曲線|curve; curved line||曲線{きょくせん}を描{えが}く=draw a curve;美{うつく}しい曲線{きょくせん}=a beautiful curve;曲線{きょくせん}グラフ=a curved graph|この橋{はし}は、ゆるやかな[[曲線]]を描{えが}いている。|This bridge forms a gentle curve.
+偶数|even number||偶数{ぐうすう}と奇数{きすう}=even and odd numbers;偶数{ぐうすう}の日{ひ}=even-numbered days;偶数{ぐうすう}にする=make it even|二{に}、四{よん}、六{ろく}は[[偶数]]だ。|Two, four and six are even numbers.
+桁|digit; place (in a number)||桁{けた}が違{ちが}う=be in a different league;三桁{みけた}=three digits;桁{けた}を間違{まちが}える=put a number in the wrong place|値段{ねだん}の[[桁]]を一{ひと}つ間違{まちが}えて、びっくりした。|I got a digit wrong in the price and had a shock.
+差し引き|subtraction; balance||差{さ}し引{ひ}きする=deduct;差{さ}し引{ひ}きゼロ=it evens out;給料{きゅうりょう}から差{さ}し引{ひ}き=deducted from pay|収入{しゅうにゅう}と支出{ししゅつ}を[[差し引き]]すると、一万円{いちまんえん}残{のこ}る。|Taking spending from income leaves 10,000 yen.
+三角|triangle||三角{さんかく}形{けい}=a triangle;三角{さんかく}に切{き}る=cut into triangles;三角{さんかく}の屋根{やね}=a triangular roof|サンドイッチを[[三角]]に切{き}った。|I cut the sandwiches into triangles.
+算数|arithmetic; maths (primary school)||算数{さんすう}の問題{もんだい}=a maths problem;算数{さんすう}が得意{とくい}=good at maths;算数{さんすう}の授業{じゅぎょう}=a maths lesson|弟{おとうと}は[[算数]]が得意{とくい}だ。|My little brother is good at maths.
+四角い|square; rectangular||四角{しかく}い箱{はこ}=a square box;四角{しかく}い顔{かお}=a square face;四角{しかく}いテーブル=a rectangular table|[[四角い]]テーブルより、丸{まる}いテーブルがほしい。|I'd like a round table rather than a square one.
+四捨五入|rounding (numbers)||小数点{しょうすうてん}以下{いか}を四捨五入{ししゃごにゅう}=round off the decimals;四捨五入{ししゃごにゅう}する=round;四捨五入{ししゃごにゅう}すると=rounded off|三{さん}・六{ろく}を[[四捨五入]]すると四{よん}になる。|3.6 rounded off is 4.
+小数|decimal||小数{しょうすう}点{てん}=a decimal point;小数{しょうすう}第一位{だいいちい}=the first decimal place;小数{しょうすう}の計算{けいさん}=decimal arithmetic|[[小数]]点{てん}の位置{いち}を間違{まちが}えないように。|Be careful where you put the decimal point.
+垂直|vertical; perpendicular||垂直{すいちょく}に立{た}てる=stand upright;垂直{すいちょく}な線{せん}=a vertical line;垂直{すいちょく}に交{まじ}わる=cross at right angles|この壁{かべ}は[[垂直]]に立{た}っていない。|This wall isn't standing straight up.
+水平|horizontal; level||水平{すいへい}に置{お}く=put level;水平{すいへい}線{せん}=the horizon;水平{すいへい}に保{たも}つ=keep level|棚{たな}が[[水平]]になるように、取{と}り付{つ}けた。|I put up the shelf so that it's level.
+図形|shape; figure (in maths)||図形{ずけい}の問題{もんだい}=a geometry problem;図形{ずけい}を描{か}く=draw shapes;平面{へいめん}図形{ずけい}=a flat shape|算数{さんすう}の中{なか}で、[[図形]]の問題{もんだい}が一番{いちばん}好{す}きだ。|Of all maths problems, I like the ones about shapes best.
+図表|chart; graph||図表{ずひょう}を使{つか}う=use charts;図表{ずひょう}で示{しめ}す=show in a chart;図表{ずひょう}を見{み}る=look at the graph|[[図表]]を使{つか}うと、説明{せつめい}がわかりやすくなる。|Using charts makes an explanation easier to follow.
+整数|whole number; integer||整数{せいすう}と小数{しょうすう}=whole numbers and decimals;正{せい}の整数{せいすう}=positive integers;整数{せいすう}で答{こた}える=answer in whole numbers|答{こた}えは[[整数]]で書{か}いてください。|Please write your answer as a whole number.
+正方形|square (shape)||正方形{せいほうけい}の紙{かみ}=a square piece of paper;正方形{せいほうけい}に切{き}る=cut into squares;正方形{せいほうけい}の部屋{へや}=a square room|折{お}り紙{がみ}は[[正方形]]の紙{かみ}で折{お}る。|Origami is folded from square paper.
+センチ|centimetre||一{いっ}センチ=one centimetre;身長{しんちょう}百{ひゃく}六十{ろくじゅっ}センチ=160 cm tall;センチ単位{たんい}=in centimetres|一年{いちねん}で身長{しんちょう}が五[[センチ]]伸{の}びた。|I grew five centimetres in a year.
+そろばん|abacus||そろばんを習{なら}う=learn the abacus;そろばん教室{きょうしつ}=an abacus class;そろばんで計算{けいさん}する=calculate on an abacus|子{こ}どものころ、[[そろばん]]教室{きょうしつ}に通{かよ}っていた。|As a child I went to abacus classes.
+体積|volume (space taken up)||体積{たいせき}を求{もと}める=find the volume;体積{たいせき}が大{おお}きい=large in volume;箱{はこ}の体積{たいせき}=the volume of a box|この箱{はこ}の[[体積]]を計算{けいさん}しなさい。|Calculate the volume of this box.
+楕円|oval; ellipse||楕円{だえん}形{けい}=an oval shape;楕円{だえん}の鏡{かがみ}=an oval mirror;楕円{だえん}を描{か}く=draw an oval|洗面所{せんめんじょ}に[[楕円]]形{けい}の鏡{かがみ}がある。|There's an oval mirror in the washroom.
+長方形|rectangle||長方形{ちょうほうけい}の部屋{へや}=a rectangular room;長方形{ちょうほうけい}の面積{めんせき}=the area of a rectangle;縦長{たてなが}の長方形{ちょうほうけい}=a tall rectangle|[[長方形]]の面積{めんせき}は、縦{たて}かける横{よこ}で求{もと}める。|The area of a rectangle is length times width.
+直線|straight line||直線{ちょくせん}を引{ひ}く=draw a straight line;直線{ちょくせん}距離{きょり}=distance as the crow flies;直線{ちょくせん}コース=a straight course|駅{えき}から家{いえ}まで、[[直線]]距離{きょり}で一{いち}キロだ。|It's one kilometre from the station to my house as the crow flies.
+直角|right angle||直角{ちょっかく}に曲{ま}がる=turn at a right angle;直角{ちょっかく}三角形{さんかくけい}=a right-angled triangle;直角{ちょっかく}に交{まじ}わる=meet at right angles|この道{みち}は交差点{こうさてん}で[[直角]]に曲{ま}がっている。|This road turns at a right angle at the crossroads.
+直径|diameter||直径{ちょっけい}十{じゅっ}センチ=10 cm across;円{えん}の直径{ちょっけい}=the diameter of a circle;直径{ちょっけい}を測{はか}る=measure the diameter|このピザは[[直径]]三十{さんじゅっ}センチある。|This pizza is 30 cm across.
+等分|dividing equally||三等分{さんとうぶん}する=divide into three;等分{とうぶん}に分{わ}ける=split equally;四等分{よんとうぶん}=quarters|ケーキを四{よん}[[等分]]して、みんなで食{た}べた。|We cut the cake into four equal pieces and ate it together.
+斜め|diagonal; slanting||斜{なな}めに切{き}る=cut diagonally;斜{なな}め前{まえ}=diagonally in front;ご機嫌{きげん}斜{なな}め=in a bad mood|ねぎを[[斜め]]に切{き}ってください。|Please cut the spring onions diagonally.
+ナンバー|number; number plate||車{くるま}のナンバー=a car number plate;ナンバーワン=number one;背{せ}ナンバー=a shirt number|事故{じこ}を起{お}こした車{くるま}の[[ナンバー]]を覚{おぼ}えていた。|I remembered the number plate of the car that caused the accident.
+半径|radius||半径{はんけい}五{ご}キロ=a five-kilometre radius;円{えん}の半径{はんけい}=the radius of a circle;半径{はんけい}以内{いない}=within a radius|駅{えき}から[[半径]]一{いち}キロ以内{いない}に、店{みせ}が百{ひゃく}以上{いじょう}ある。|There are over 100 shops within a 1 km radius of the station.
+引き算|subtraction||引{ひ}き算{ざん}をする=subtract;足{た}し算{ざん}と引{ひ}き算{ざん}=addition and subtraction;引{ひ}き算{ざん}の答{こた}え=the answer to a subtraction|[[引き算]]を間違{まちが}えて、おつりが足{た}りなかった。|I got the subtraction wrong and the change came out short.
+分数|fraction||分数{ぶんすう}の計算{けいさん}=fraction sums;二分{にぶん}の一{いち}は分数{ぶんすう}=a half is a fraction;分数{ぶんすう}で表{あらわ}す=show as a fraction|小学生{しょうがくせい}のとき、[[分数]]の計算{けいさん}が苦手{にがて}だった。|At primary school I was bad at fraction sums.
+方程式|equation||方程式{ほうていしき}を解{と}く=solve an equation;一次{いちじ}方程式{ほうていしき}=a linear equation;成功{せいこう}の方程式{ほうていしき}=a formula for success|中学{ちゅうがく}の数学{すうがく}で[[方程式]]を習{なら}った。|We learned equations in junior high maths.
+ミリメートル|millimetre||一{いち}ミリメートル=one millimetre;ミリメートル単位{たんい}=in millimetres;数{すう}ミリメートル=a few millimetres|雨{あめ}の量{りょう}は[[ミリメートル]]で表{あらわ}す。|Rainfall is measured in millimetres.
+#syn 垂直 or 水平?|垂直{すいちょく}=vertical: straight up and down (│).|水平{すいへい}=horizontal: flat and level (─).|柱{はしら}を垂直{すいちょく}に立{た}てる。=Stand the post up straight.=1|テーブルを水平{すいへい}に置{お}く。=Set the table level.=1|床{ゆか}を垂直{すいちょく}にする。=A floor should be flat: use 水平.=0
+#syn 直径 or 半径?|直径{ちょっけい}=the full width of a circle, through the centre.|半径{はんけい}=half of that: from the centre to the edge.|直径{ちょっけい}二十{にじゅっ}センチの皿{さら}=a plate 20 cm across=1|駅{えき}から半径{はんけい}一{いち}キロ=within 1 km of the station=1|駅{えき}から直径{ちょっけい}一{いち}キロ以内{いない}の店{みせ}=From a centre point: use 半径.=0
+#reg 算数{さんすう}|数学{すうがく}|maths (school levels)
+#reg 長方形{ちょうほうけい}|四角{しかく}|rectangle
+#reg 確率{かくりつ}|可能性{かのうせい}|chance
+#use 角度 斜め 確率

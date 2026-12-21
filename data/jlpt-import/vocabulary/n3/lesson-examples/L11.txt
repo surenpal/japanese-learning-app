@@ -1,0 +1,54 @@
+役|role; part; use||役{やく}に立{た}つ=be useful;主役{しゅやく}=lead role;役{やく}を演{えん}じる=play a role|この辞書{じしょ}は、とても[[役]]に立{た}つ。|This dictionary is very useful.
+役割|role; part (one plays)||役割{やくわり}を果{は}たす=play one's part;役割{やくわり}分担{ぶんたん}=dividing up roles;大切{たいせつ}な役割{やくわり}=an important role|チームの中{なか}で、自分{じぶん}の[[役割]]を考{かんが}えよう。|Think about your role in the team.
+雇う|to hire; to employ||人{ひと}を雇{やと}う=hire someone;アルバイトを雇{やと}う=take on part-timers;雇{やと}い主{ぬし}=an employer|店{みせ}が忙{いそが}しくなったので、アルバイトを二人{ふたり}[[雇っ]]た。|The shop got busy, so we hired two part-timers.
+辞める|to quit (a job or school)||会社{かいしゃ}を辞{や}める=quit one's job;学校{がっこう}を辞{や}める=leave school;仕事{しごと}を辞{や}める=quit one's job|兄{あに}は会社{かいしゃ}を[[辞め]]て、自分{じぶん}の店{みせ}を始{はじ}めた。|My brother quit his job and opened his own shop.
+労働|labour; work|書|労働{ろうどう}時間{じかん}=working hours;労働{ろうどう}者{しゃ}=worker;労働{ろうどう}条件{じょうけん}=working conditions|日本{にほん}の[[労働]]時間{じかん}は、長{なが}いと言{い}われている。|Working hours in Japan are said to be long.
+暗記|learning by heart||暗記{あんき}する=memorise;丸暗記{まるあんき}=rote learning;暗記{あんき}が得意{とくい}=good at memorising|毎日{まいにち}、新{あたら}しい単語{たんご}を十{じゅう}個{こ}[[暗記]]している。|I memorise ten new words every day.
+教わる|to be taught; to learn (from someone)||先生{せんせい}に教{おそ}わる=be taught by a teacher;料理{りょうり}を教{おそ}わる=learn cooking;祖母{そぼ}に教{おそ}わる=learn from one's grandmother|ピアノは、子どものころ祖母{そぼ}に[[教わっ]]た。|I learned the piano from my grandmother as a child.
+課|lesson; section (of a company)||第{だい}五{ご}課{か}=Lesson 5;課{か}長{ちょう}=section chief;人事{じんじ}課{か}=the personnel section|今日{きょう}は、教科書{きょうかしょ}の第{だい}三[[課]]を勉強{べんきょう}します。|Today we'll study Lesson 3 in the textbook.
+化学|chemistry||化学{かがく}の実験{じっけん}=chemistry experiment;化学{かがく}反応{はんのう}=chemical reaction;化学{かがく}物質{ぶっしつ}=a chemical|高校{こうこう}では、[[化学]]の授業{じゅぎょう}がいちばん好{す}きだった。|In high school I liked chemistry lessons best.
+課題|task; assignment; issue||課題{かだい}を出{だ}す=set an assignment;今後{こんご}の課題{かだい}=a challenge for the future;夏休{なつやす}みの課題{かだい}=summer homework|週末{しゅうまつ}までに、レポートの[[課題]]を出{だ}さなければならない。|I have to hand in my report assignment by the weekend.
+課程|course (of study)|書|博士{はかせ}課程{かてい}=doctoral course;課程{かてい}を修了{しゅうりょう}する=complete a course;教職{きょうしょく}課程{かてい}=a teacher-training course|姉{あね}は大学院{だいがくいん}の博士{はかせ}[[課程]]で研究{けんきゅう}している。|My sister is doing research on a doctoral course.
+科目|(school) subject||得意{とくい}な科目{かもく}=one's best subject;試験{しけん}科目{かもく}=exam subjects;必修{ひっしゅう}科目{かもく}=a compulsory subject|好{す}きな[[科目]]は、数学{すうがく}と音楽{おんがく}です。|My favourite subjects are maths and music.
+観察|observation; watching closely||観察{かんさつ}する=observe;観察{かんさつ}日記{にっき}=observation diary;観察{かんさつ}力{りょく}=powers of observation|夏休{なつやす}みに、あさがおの成長{せいちょう}を[[観察]]した。|In the summer holidays I watched how my morning glories grew.
+学|learning; study|書|学{がく}がある=be educated;語学{ごがく}=language study;学{がく}を修{おさ}める=complete one's studies|祖父{そふ}は[[学]]はないが、とても賢{かしこ}い人だった。|My grandfather had little schooling, but he was a very wise man.
+学者|scholar; academic||有名{ゆうめい}な学者{がくしゃ}=a famous scholar;歴史{れきし}学者{がくしゃ}=historian;学者{がくしゃ}になる=become a scholar|その[[学者]]は、日本{にほん}の歴史{れきし}を研究{けんきゅう}している。|That scholar researches Japanese history.
+学習|study; learning|書|学習{がくしゅう}する=study;学習{がくしゅう}方法{ほうほう}=study method;学習{がくしゅう}者{しゃ}=a learner|毎日{まいにち}少{すこ}しずつ[[学習]]することが大切{たいせつ}だ。|It's important to study a little every day.
+学問|learning; academic study||学問{がくもん}をする=pursue study;学問{がくもん}の自由{じゆう}=academic freedom;学問{がくもん}に励{はげ}む=work hard at one's studies|[[学問]]に終{お}わりはない。|There is no end to learning.
+学歴|educational background||学歴{がくれき}が高{たか}い=be highly educated;学歴{がくれき}社会{しゃかい}=a society that values degrees;学歴{がくれき}を問{と}わない=no degree required|この会社{かいしゃ}は[[学歴]]より経験{けいけん}を大切{たいせつ}にする。|This company values experience more than education.
+学期|school term; semester||一学期{いちがっき}=first term;学期{がっき}末{まつ}試験{しけん}=end-of-term exam;新学期{しんがっき}=the new term|新{あたら}しい[[学期]]が四月{しがつ}から始{はじ}まる。|The new term starts in April.
+級|grade; level; class||一級{いっきゅう}=grade 1;上級{じょうきゅう}=advanced level;級{きゅう}が上{あ}がる=move up a grade|わたしは今年{ことし}、漢字{かんじ}検定{けんてい}の三[[級]]を受{う}ける。|This year I'm taking level 3 of the kanji test.
+教師|teacher (as a job)|書|教師{きょうし}になる=become a teacher;英語{えいご}教師{きょうし}=English teacher;教師{きょうし}を目指{めざ}す=aim to be a teacher|母{はは}は中学校{ちゅうがっこう}で[[教師]]をしている。|My mother works as a junior high school teacher.
+教授|professor||大学{だいがく}教授{きょうじゅ}=university professor;教授{きょうじゅ}の研究室{けんきゅうしつ}=a professor's office;教授{きょうじゅ}に相談{そうだん}する=talk to one's professor|わたしの[[教授]]は、とても厳{きび}しい。|My professor is very strict.
+欠席|absence||欠席{けっせき}する=be absent;無断{むだん}欠席{けっせき}=absence without notice;欠席{けっせき}届{とどけ}=an absence note|かぜで三日間{みっかかん}学校{がっこう}を[[欠席]]した。|I was off school for three days with a cold.
+校舎|school building||新{あたら}しい校舎{こうしゃ}=a new school building;校舎{こうしゃ}の中{なか}=inside the school;校舎{こうしゃ}を建{た}てる=build a school building|今年{ことし}、学校{がっこう}の[[校舎]]が新{あたら}しくなった。|The school got a new building this year.
+国語|Japanese (as a school subject); national language||国語{こくご}の授業{じゅぎょう}=Japanese class;国語{こくご}辞典{じてん}=Japanese dictionary;国語{こくご}の先生{せんせい}=a Japanese teacher|小学校{しょうがっこう}の[[国語]]の教科書{きょうかしょ}は、読{よ}みやすい。|Primary school Japanese textbooks are easy to read.
+合格|passing (an exam)||合格{ごうかく}する=pass;合格{ごうかく}発表{はっぴょう}=announcement of results;合格{ごうかく}点{てん}=a pass mark|やっとN3に[[合格]]した。|I finally passed N3.
+参考|reference; help||参考{さんこう}にする=use as a reference;参考{さんこう}書{しょ}=study guide;参考{さんこう}になる=be useful|先輩{せんぱい}のレポートを[[参考]]にして書{か}いた。|I wrote it using a senior student's report as a guide.
+指導|teaching; coaching||指導{しどう}する=coach; teach;指導{しどう}を受{う}ける=be taught;指導{しどう}者{しゃ}=a leader; a coach|田中{たなか}先生{せんせい}の[[指導]]のおかげで、作文{さくぶん}がうまくなった。|Thanks to Ms Tanaka's teaching, my essays improved.
+奨学金|scholarship; student loan||奨学金{しょうがくきん}をもらう=get a scholarship;奨学金{しょうがくきん}を返{かえ}す=repay a student loan;奨学金{しょうがくきん}制度{せいど}=a scholarship scheme|[[奨学金]]をもらって、日本{にほん}の大学{だいがく}に留学{りゅうがく}した。|I got a scholarship and studied at a Japanese university.
+進学|going on to further study||大学{だいがく}に進学{しんがく}する=go on to university;進学{しんがく}率{りつ}=percentage going on to higher education;進学{しんがく}先{さき}=the school one goes on to|高校{こうこう}を卒業{そつぎょう}したら、専門{せんもん}学校{がっこう}に[[進学]]したい。|After high school I want to go on to a vocational school.
+実験|experiment||実験{じっけん}する=do an experiment;実験{じっけん}室{しつ}=laboratory;実験{じっけん}に成功{せいこう}する=succeed in an experiment|理科{りか}の授業{じゅぎょう}で、水{みず}を使{つか}った[[実験]]をした。|In science class we did an experiment with water.
+上達|improvement (in a skill)||上達{じょうたつ}する=get better;上達{じょうたつ}が早{はや}い=improve fast;上達{じょうたつ}の秘訣{ひけつ}=the secret to improving|毎日{まいにち}練習{れんしゅう}したので、ギターが[[上達]]した。|I practised every day, so my guitar playing got better.
+推薦|recommendation||推薦{すいせん}する=recommend;推薦{すいせん}状{じょう}=letter of recommendation;推薦{すいせん}入試{にゅうし}=admission by recommendation|先生{せんせい}の[[推薦]]で、その大学{だいがく}に入{はい}ることができた。|I got into that university with my teacher's recommendation.
+成績|grades; results||成績{せいせき}が上{あ}がる=grades go up;いい成績{せいせき}=good marks;成績{せいせき}表{ひょう}=a school report|今学期{こんがっき}は、数学{すうがく}の[[成績]]が上{あ}がった。|My maths grade went up this term.
+専攻|major (subject at university)||経済{けいざい}を専攻{せんこう}する=major in economics;専攻{せんこう}科目{かもく}=major subject;専攻{せんこう}を変{か}える=change one's major|大学{だいがく}では、日本{にほん}文学{ぶんがく}を[[専攻]]しています。|At university I'm majoring in Japanese literature.
+体育|PE; physical education||体育{たいいく}の授業{じゅぎょう}=PE class;体育{たいいく}館{かん}=gym;体育{たいいく}の先生{せんせい}=a PE teacher|雨{あめ}の日{ひ}は、[[体育]]館{かん}でバスケットボールをする。|On rainy days we play basketball in the gym.
+退学|leaving school or university (before finishing)||退学{たいがく}する=drop out;退学{たいがく}処分{しょぶん}=expulsion;退学{たいがく}届{とどけ}=a notice of withdrawal|彼{かれ}はお金{かね}がなくて、大学{だいがく}を[[退学]]した。|He dropped out of university because he had no money.
+中学|junior high school||中学{ちゅうがく}生{せい}=junior high school student;中学{ちゅうがく}時代{じだい}=one's junior high days;中学{ちゅうがく}の友{とも}だち=a friend from junior high|弟{おとうと}は今年{ことし}[[中学]]生{せい}になった。|My little brother started junior high this year.
+調査|survey; investigation||調査{ちょうさ}する=investigate;アンケート調査{ちょうさ}=questionnaire survey;調査{ちょうさ}結果{けっか}=survey results|若{わか}い人{ひと}の読書{どくしょ}について、[[調査]]を行{おこな}った。|We carried out a survey on young people's reading.
+通学|going to school (travelling)||電車{でんしゃ}で通学{つうがく}する=go to school by train;通学{つうがく}路{ろ}=route to school;通学{つうがく}時間{じかん}=time to get to school|わたしは自転車{じてんしゃ}で[[通学]]している。|I cycle to school.
+提出|handing in; submitting||提出{ていしゅつ}する=hand in;提出{ていしゅつ}期限{きげん}=deadline;宿題{しゅくだい}を提出{ていしゅつ}する=hand in homework|宿題{しゅくだい}は、金曜日{きんようび}までに[[提出]]してください。|Please hand in your homework by Friday.
+哲学|philosophy||哲学{てつがく}を学{まな}ぶ=study philosophy;人生{じんせい}哲学{てつがく}=philosophy of life;哲学{てつがく}者{しゃ}=a philosopher|大学{だいがく}で[[哲学]]を勉強{べんきょう}して、考{かんが}え方{かた}が変{か}わった。|Studying philosophy at university changed the way I think.
+答案|answer sheet; exam paper||答案{とうあん}用紙{ようし}=answer sheet;答案{とうあん}を出{だ}す=hand in one's paper;答案{とうあん}を返{かえ}す=give back test papers|試験{しけん}が終{お}わったら、[[答案]]を前{まえ}に出{だ}してください。|When the exam is over, please hand your papers to the front.
+博士|doctor (PhD); expert||博士{はかせ}になる=become a doctor (PhD);物知{ものし}り博士{はかせ}=a walking encyclopedia;ロボット博士{はかせ}=a robot expert|兄{あに}は虫{むし}のことなら何{なん}でも知{し}っている、虫{むし}[[博士]]だ。|My brother knows everything about insects; he's a real bug expert.
+発見|discovery||発見{はっけん}する=discover;新{あたら}しい発見{はっけん}=a new discovery;大{だい}発見{はっけん}=a great discovery|この星{ほし}は、百年{ひゃくねん}前{まえ}に[[発見]]された。|This star was discovered a hundred years ago.
+物理|physics||物理{ぶつり}学{がく}=physics;物理{ぶつり}的{てき}に=physically;物理{ぶつり}の授業{じゅぎょう}=a physics class|[[物理]]の問題{もんだい}は難{むずか}しいが、おもしろい。|Physics problems are hard but interesting.
+分析|analysis||分析{ぶんせき}する=analyse;データの分析{ぶんせき}=data analysis;分析{ぶんせき}結果{けっか}=the results of an analysis|アンケートの結果{けっか}を[[分析]]して、報告{ほうこく}書{しょ}にまとめた。|I analysed the survey results and wrote them up in a report.
+分野|field; area||専門{せんもん}分野{ぶんや}=one's specialist field;得意{とくい}な分野{ぶんや}=one's strong area;分野{ぶんや}別{べつ}=by field|彼女{かのじょ}は医学{いがく}の[[分野]]で活躍{かつやく}している。|She is doing great work in the field of medicine.
+#syn 学習 or 勉強?|学習{がくしゅう}=study; learning. Formal: textbooks, schools, the news.|勉強{べんきょう}=study. The everyday word.|日本語{にほんご}学習{がくしゅう}者{しゃ}が増{ふ}えている。=The number of Japanese learners is growing.=1|図書館{としょかん}で勉強{べんきょう}しよう。=Let's study at the library.=1|今晩{こんばん}、いっしょに学習{がくしゅう}しない？=Too formal for chat: use 勉強.=0
+#syn 欠席 or 休む?|欠席{けっせき}=not attend (class, a meeting, a party). Formal.|休{やす}む=take a day off; rest. Everyday word, wider meaning.|会議{かいぎ}を欠席{けっせき}いたします。=I will be absent from the meeting.=1|今日{きょう}は疲{つか}れたから、休{やす}もう。=I'm tired today, so let's rest.=1|疲{つか}れたから、ソファで欠席{けっせき}する。=欠席 is not for resting: use 休む.=0
+#reg 学習{がくしゅう}する|勉強{べんきょう}する|study
+#reg 教師{きょうし}|先生{せんせい}|teacher
+#reg 欠席{けっせき}する|休{やす}む|be absent
+#use 成績 合格 参考

@@ -1,0 +1,1971 @@
+[
+ {
+  "id": "T1-listening-M1-01",
+  "test": 1,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 1,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "男の人は 何を 買いますか。",
+  "script": [
+   "F: すみません、スーパーで たまごを 買って きて ください。",
+   "M: たまごだけですか。",
+   "F: あ、ぎゅうにゅうも おねがいします。パンは まだ ありますから、いいです。",
+   "M: わかりました。"
+  ],
+  "options": [
+   "たまご と パン",
+   "たまご だけ",
+   "ぎゅうにゅう と パン",
+   "たまご と ぎゅうにゅう"
+  ],
+  "answer": 4,
+  "picture": "pictures of eggs, milk, bread",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T1-listening-M1-02",
+  "test": 1,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 2,
+  "situation": "先生と 学生が 話して います。",
+  "question": "学生は あした 何時までに 学校へ 来ますか。",
+  "script": [
+   "F: あしたは テストですから、いつもより はやく 来て ください。テストは 九時からですが、八時半までに 来て ください。",
+   "M: はい、八時半ですね。"
+  ],
+  "options": [
+   "9:30",
+   "8:30",
+   "9:00",
+   "8:00"
+  ],
+  "answer": 2,
+  "picture": "four clocks",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T1-listening-M1-03",
+  "test": 1,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 3,
+  "situation": "男の 学生と 女の 学生が 話して います。",
+  "question": "女の 学生は あした 何を もって 行きますか。",
+  "script": [
+   "M: あしたの ピクニック、ぼくは おべんとうを もって 行きます。マリアさんは 飲みものを おねがいします。",
+   "F: いいですよ。おかしも もって 行きましょうか。",
+   "M: おかしは 山下さんが もって 来ますから、だいじょうぶです。",
+   "F: わかりました。"
+  ],
+  "options": [
+   "飲みもの",
+   "おべんとう",
+   "飲みもの と おかし",
+   "おかし"
+  ],
+  "answer": 1,
+  "picture": "pictures of food and drinks",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T1-listening-M1-04",
+  "test": 1,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 4,
+  "situation": "店で 女の人と 店の 人が 話して います。",
+  "question": "女の人は どの シャツを 買いますか。",
+  "script": [
+   "F: その 白い シャツを 見せて ください。",
+   "M: はい、どうぞ。",
+   "F: うーん、ちょっと 小さいですね。もう 少し 大きいのは ありますか。",
+   "M: 白は ありませんが、あおなら あります。",
+   "F: じゃ、それを ください。"
+  ],
+  "options": [
+   "大きい 白い シャツ",
+   "小さい 白い シャツ",
+   "大きい あおい シャツ",
+   "小さい あおい シャツ"
+  ],
+  "answer": 3,
+  "picture": "four shirts",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T1-listening-M1-05",
+  "test": 1,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 5,
+  "situation": "会社で 女の人と 男の人が 話して います。",
+  "question": "男の人は はじめに 何を しますか。",
+  "script": [
+   "F: 山下さん、この てがみを 出して きて ください。それから、会ぎの へやの そうじを おねがいします。",
+   "M: はい。あ、でも 会ぎは 一時からですね。先に そうじを しましょうか。",
+   "F: そうですね。じゃ、そうじを 先に おねがいします。"
+  ],
+  "options": [
+   "会ぎに 出ます。",
+   "会ぎの へやを そうじします。",
+   "てがみを 出します。",
+   "てがみを 書きます。"
+  ],
+  "answer": 2,
+  "picture": "four actions",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T1-listening-M1-06",
+  "test": 1,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 6,
+  "situation": "男の人と 女の人が 話して います。",
+  "question": "二人は どこで 会いますか。",
+  "script": [
+   "M: あしたの えいが、どこで 会いましょうか。",
+   "F: えいがかんの まえは 人が 多いですから、駅の 北口は どうですか。",
+   "M: 北口ですね。わかりました。"
+  ],
+  "options": [
+   "駅の 南口",
+   "えいがかんの 中",
+   "えいがかんの まえ",
+   "駅の 北口"
+  ],
+  "answer": 4,
+  "picture": "map",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T1-listening-M1-07",
+  "test": 1,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 7,
+  "situation": "先生が 話して います。",
+  "question": "学生は きょう、何ページの しゅくだいを しますか。",
+  "script": [
+   "F: きょうの しゅくだいは 二十ページです。二十一ページは 来週 します。二十ページだけ して ください。"
+  ],
+  "options": [
+   "21ページ",
+   "22ページ",
+   "20ページ",
+   "20ページ と 21ページ"
+  ],
+  "answer": 3,
+  "picture": "text options",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T2-listening-M1-01",
+  "test": 2,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 1,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "男の人は 何で 行きますか。",
+  "script": [
+   "F: あしたは 何で 来ますか。バスですか。",
+   "M: バスは 時間が かかりますから、電車で 行きます。",
+   "F: 駅から ここまでは あるいて 十分ですよ。",
+   "M: わかりました。"
+  ],
+  "options": [
+   "電車",
+   "バス",
+   "タクシー",
+   "じてんしゃ"
+  ],
+  "answer": 1,
+  "picture": "pictures of vehicles",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T2-listening-M1-02",
+  "test": 2,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 2,
+  "situation": "男の 学生と 女の 学生が 話して います。",
+  "question": "女の 学生は きょう 何を しますか。",
+  "script": [
+   "M: きょう、いっしょに テニスを しませんか。",
+   "F: すみません、きょうは アルバイトが あります。あしたは どうですか。",
+   "M: いいですよ。じゃ、あした。"
+  ],
+  "options": [
+   "テニス",
+   "べんきょう",
+   "アルバイト",
+   "かいもの"
+  ],
+  "answer": 3,
+  "picture": "four activities",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T2-listening-M1-03",
+  "test": 2,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 3,
+  "situation": "店で 男の人と 店の 人が 話して います。",
+  "question": "男の人は いくら はらいますか。",
+  "script": [
+   "M: この りんごは 一つ いくらですか。",
+   "F: 一つ 百二十円です。",
+   "M: じゃ、三つ ください。",
+   "F: はい、三百六十円です。"
+  ],
+  "options": [
+   "300円",
+   "360円",
+   "120円",
+   "380円"
+  ],
+  "answer": 2,
+  "picture": "prices",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T2-listening-M1-04",
+  "test": 2,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 4,
+  "situation": "先生と 学生が 話して います。",
+  "question": "学生は あした 何を もって 来ますか。",
+  "script": [
+   "F: あしたは あおい 本は いりません。あかい 本と ノートを もって 来て ください。",
+   "M: じしょも いりますか。",
+   "F: じしょは いりません。"
+  ],
+  "options": [
+   "あかい 本 と ノート",
+   "あおい 本 と ノート",
+   "あかい 本 と ノート と じしょ",
+   "あかい 本 と じしょ"
+  ],
+  "answer": 1,
+  "picture": "pictures of books",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T2-listening-M1-05",
+  "test": 2,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 5,
+  "situation": "会社に 電話が かかりました。",
+  "question": "男の人は 何時ごろ また 電話を しますか。",
+  "script": [
+   "M: もしもし、山下ですが、川口さんは いますか。",
+   "F: すみません、川口は いま 会ぎ中です。三時に おわります。",
+   "M: そうですか。じゃ、三時半ごろ また 電話します。"
+  ],
+  "options": [
+   "4:00",
+   "2:00",
+   "3:00",
+   "3:30"
+  ],
+  "answer": 4,
+  "picture": "four clocks",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T2-listening-M1-06",
+  "test": 2,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 6,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "男の人は どこに かばんを おきますか。",
+  "script": [
+   "F: かばんは いすの 上に おかないで ください。つくえの 下に おいて ください。",
+   "M: はい、わかりました。"
+  ],
+  "options": [
+   "いすの 下",
+   "つくえの 下",
+   "つくえの 上",
+   "いすの 上"
+  ],
+  "answer": 2,
+  "picture": "room picture",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T2-listening-M1-07",
+  "test": 2,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 7,
+  "situation": "男の人と 女の人が 話して います。",
+  "question": "二人は 何を 食べますか。",
+  "script": [
+   "M: おなかが すきましたね。何を 食べましょうか。",
+   "F: ラーメンは どうですか。",
+   "M: きのう 食べましたから、きょうは ちょっと…。すしは どうですか。",
+   "F: いいですね。そう しましょう。"
+  ],
+  "options": [
+   "ラーメン",
+   "パン",
+   "すし",
+   "カレー"
+  ],
+  "answer": 3,
+  "picture": "pictures of food",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T3-listening-M1-01",
+  "test": 3,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 1,
+  "situation": "お母さんと 男の子が 話して います。",
+  "question": "男の子は はじめに 何を しますか。",
+  "script": [
+   "F: 先に 手を あらって ください。それから、ごはんを 食べましょう。",
+   "M: はい。"
+  ],
+  "options": [
+   "手を あらいます。",
+   "おふろに 入ります。",
+   "ごはんを 食べます。",
+   "ねます。"
+  ],
+  "answer": 1,
+  "picture": "four actions",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T3-listening-M1-02",
+  "test": 3,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 2,
+  "situation": "駅で 女の人と 駅の 人が 話して います。",
+  "question": "女の人は 何ばんの 電車に のりますか。",
+  "script": [
+   "F: すみません、みどり駅へ 行きたいんですが…。",
+   "M: 三ばんの 電車に のって ください。二つ目の 駅です。",
+   "F: 三ばんですね。ありがとうございます。"
+  ],
+  "options": [
+   "2ばん",
+   "1ばん",
+   "4ばん",
+   "3ばん"
+  ],
+  "answer": 4,
+  "picture": "platform numbers",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T3-listening-M1-03",
+  "test": 3,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 3,
+  "situation": "ゆうびんきょくで 男の人と 女の人が 話して います。",
+  "question": "男の人は きってを 何まい 買いますか。",
+  "script": [
+   "M: すみません、この きってを 五まい ください。あ、すみません、六まい おねがいします。",
+   "F: はい、六まいですね。"
+  ],
+  "options": [
+   "8まい",
+   "5まい",
+   "4まい",
+   "6まい"
+  ],
+  "answer": 4,
+  "picture": "numbers",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T3-listening-M1-04",
+  "test": 3,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 4,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "女の人は あした 何を きますか。",
+  "script": [
+   "F: あしたは さむいですか。",
+   "M: ええ、とても さむいですよ。コートを きて ください。",
+   "F: そうですね。じゃ、セーターと コートを きます。"
+  ],
+  "options": [
+   "セーター と コート",
+   "セーター",
+   "シャツ",
+   "コート"
+  ],
+  "answer": 1,
+  "picture": "pictures of clothes",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T3-listening-M1-05",
+  "test": 3,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 5,
+  "situation": "先生と 学生が 話して います。",
+  "question": "学生は どこに さくぶんを 書きますか。",
+  "script": [
+   "F: さくぶんは あしたまでに 出して ください。ノートに 書かないで、この かみに 書いて ください。",
+   "M: はい、わかりました。"
+  ],
+  "options": [
+   "ノート",
+   "こくばん",
+   "かみ",
+   "本"
+  ],
+  "answer": 3,
+  "picture": "four things",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T3-listening-M1-06",
+  "test": 3,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 6,
+  "situation": "バスていで 男の人と 女の人が 話して います。",
+  "question": "男の人は 何時の バスに のりますか。",
+  "script": [
+   "M: すみません、つぎの バスは 何時ですか。",
+   "F: 十時十五分です。でも、日よう日は 十時四十分ですよ。",
+   "M: あ、きょうは 日よう日ですね。じゃ、十時四十分ですね。"
+  ],
+  "options": [
+   "10:50",
+   "10:40",
+   "10:05",
+   "10:15"
+  ],
+  "answer": 2,
+  "picture": "four clocks",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T3-listening-M1-07",
+  "test": 3,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 7,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "女の人は きょう はじめに どこへ 行きますか。",
+  "script": [
+   "F: 先に ぎんこうへ 行って、それから ゆうびんきょくへ 行きます。",
+   "M: デパートは？",
+   "F: デパートは あしたに します。"
+  ],
+  "options": [
+   "ゆうびんきょく",
+   "駅",
+   "ぎんこう",
+   "デパート"
+  ],
+  "answer": 3,
+  "picture": "map",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T4-listening-M1-01",
+  "test": 4,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 1,
+  "situation": "女の人と 男の人が パーティーの ことを 話して います。",
+  "question": "男の人は 何を もって 行きますか。",
+  "script": [
+   "F: あしたの パーティー、飲みものは たくさん ありますから、もって 来ないで ください。",
+   "M: じゃ、ケーキを もって 行きましょうか。",
+   "F: ケーキは 母が つくります。くだものを おねがいします。",
+   "M: わかりました。"
+  ],
+  "options": [
+   "くだもの",
+   "おかし",
+   "ケーキ",
+   "飲みもの"
+  ],
+  "answer": 1,
+  "picture": "pictures of food and drinks",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T4-listening-M1-02",
+  "test": 4,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 2,
+  "situation": "びょういんで 男の人と 女の人が 話して います。",
+  "question": "女の人は 何よう日に びょういんへ 来ますか。",
+  "script": [
+   "M: この びょういんは 水よう日が 休みです。",
+   "F: そうですか。じゃ、木よう日に 来ます。"
+  ],
+  "options": [
+   "金よう日",
+   "木よう日",
+   "水よう日",
+   "火よう日"
+  ],
+  "answer": 2,
+  "picture": "calendar",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T4-listening-M1-03",
+  "test": 4,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 3,
+  "situation": "きっさてんで 男の人と 店の 人が 話して います。",
+  "question": "男の人は ケーキを いくつ たのみますか。",
+  "script": [
+   "M: すみません、コーヒーを 二つと ケーキを 一つ ください。",
+   "F: はい。",
+   "M: あ、ケーキも 二つ おねがいします。"
+  ],
+  "options": [
+   "一つ",
+   "三つ",
+   "四つ",
+   "二つ"
+  ],
+  "answer": 4,
+  "picture": "numbers",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T4-listening-M1-04",
+  "test": 4,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 4,
+  "situation": "女の 学生と 男の 学生が 話して います。",
+  "question": "女の 学生は としょかんで はじめに 何を しますか。",
+  "script": [
+   "F: としょかんで 本を かえして、それから しゅくだいを します。",
+   "M: ぼくも 本を かりに 行きます。いっしょに 行きましょう。"
+  ],
+  "options": [
+   "本を かえします。",
+   "本を かります。",
+   "しゅくだいを します。",
+   "しんぶんを 読みます。"
+  ],
+  "answer": 1,
+  "picture": "four actions",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T4-listening-M1-05",
+  "test": 4,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 5,
+  "situation": "びじゅつかんで 女の人と 男の人が 話して います。",
+  "question": "男の人は どこで しゃしんを とりますか。",
+  "script": [
+   "F: すみません、この へやの 中で しゃしんを とらないで ください。外で とって ください。",
+   "M: あ、すみません。"
+  ],
+  "options": [
+   "入口の 中",
+   "へやの 中",
+   "二かい",
+   "外"
+  ],
+  "answer": 4,
+  "picture": "building picture",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T4-listening-M1-06",
+  "test": 4,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 6,
+  "situation": "男の人と 女の人が 話して います。",
+  "question": "女の人の かさは どれですか。",
+  "script": [
+   "M: マリアさんの かさは どれですか。",
+   "F: あの 長い くろい かさです。",
+   "M: これですか。",
+   "F: いいえ、それは みじかいでしょう。その となりのです。"
+  ],
+  "options": [
+   "みじかい 白い かさ",
+   "長い 白い かさ",
+   "長い くろい かさ",
+   "みじかい くろい かさ"
+  ],
+  "answer": 3,
+  "picture": "four umbrellas",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T4-listening-M1-07",
+  "test": 4,
+  "section": "listening",
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "no": 7,
+  "situation": "先生が 学生に 話して います。",
+  "question": "学生は あした 九時までに どこへ 行きますか。",
+  "script": [
+   "F: あしたは 学校の 前に あつまって、バスで こうえんへ 行きます。九時までに 学校の 前に 来て ください。"
+  ],
+  "options": [
+   "こうえん",
+   "学校の 前",
+   "バスの 中",
+   "駅"
+  ],
+  "answer": 2,
+  "picture": "map",
+  "audio_order": "situation → question → dialogue → question again"
+ },
+ {
+  "id": "T1-listening-M2-01",
+  "test": 1,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 1,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "男の人は きのう 何を しましたか。",
+  "script": [
+   "F: きのうは 何を しましたか。",
+   "M: 友だちと えいがを 見に 行く つもりでしたが、雨でしたから、うちで 本を 読みました。"
+  ],
+  "options": [
+   "本を 読みました。",
+   "かいものを しました。",
+   "えいがを 見ました。",
+   "友だちに 会いました。"
+  ],
+  "answer": 1,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T1-listening-M2-02",
+  "test": 1,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 2,
+  "situation": "男の人と 女の人が 話して います。",
+  "question": "女の人の たんじょうびは いつですか。",
+  "script": [
+   "M: マリアさんの たんじょうびは いつですか。",
+   "F: 四月八日です。",
+   "M: そうですか。ぼくは 八月四日です。"
+  ],
+  "options": [
+   "8月8日",
+   "8月4日",
+   "4月4日",
+   "4月8日"
+  ],
+  "answer": 4,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T1-listening-M2-03",
+  "test": 1,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 3,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "男の人の かぞくは 何人ですか。",
+  "script": [
+   "F: ごかぞくは 何人ですか。",
+   "M: 父と 母と あねと ぼくの 四人です。あ、いぬも います。"
+  ],
+  "options": [
+   "5人",
+   "4人",
+   "6人",
+   "3人"
+  ],
+  "answer": 2,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T1-listening-M2-04",
+  "test": 1,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 4,
+  "situation": "男の人と 女の人が 話して います。",
+  "question": "女の人は どうして きのう 学校を 休みましたか。",
+  "script": [
+   "M: きのうは どうして 休みましたか。かぜですか。",
+   "F: いいえ、かぜでは ありません。母が びょうきでしたから、いっしょに びょういんへ 行きました。"
+  ],
+  "options": [
+   "アルバイトが あったからです。",
+   "かぜを ひいたからです。",
+   "お母さんが びょうきだったからです。",
+   "雨だったからです。"
+  ],
+  "answer": 3,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T1-listening-M2-05",
+  "test": 1,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 5,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "男の人は 毎あさ 何を 飲みますか。",
+  "script": [
+   "F: 毎あさ コーヒーを 飲みますか。",
+   "M: いいえ、コーヒーは 飲みません。いつも おちゃです。日よう日は ときどき ジュースも 飲みますが。"
+  ],
+  "options": [
+   "ジュース",
+   "おちゃ",
+   "ぎゅうにゅう",
+   "コーヒー"
+  ],
+  "answer": 2,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T1-listening-M2-06",
+  "test": 1,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 6,
+  "situation": "男の人と 女の人が 話して います。",
+  "question": "女の人の へやは 何かいですか。",
+  "script": [
+   "M: マリアさんの へやは 三がいですか。",
+   "F: いいえ、五かいです。三がいは あねの へやです。"
+  ],
+  "options": [
+   "5かい",
+   "2かい",
+   "4かい",
+   "3がい"
+  ],
+  "answer": 1,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T2-listening-M2-01",
+  "test": 2,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 1,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "男の人は けさ 何時に おきましたか。",
+  "script": [
+   "F: けさは 何時に おきましたか。",
+   "M: いつもは 六時ですが、けさは 七時半に おきました。"
+  ],
+  "options": [
+   "7:00",
+   "6:30",
+   "7:30",
+   "6:00"
+  ],
+  "answer": 3,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T2-listening-M2-02",
+  "test": 2,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 2,
+  "situation": "男の人と 女の人が 話して います。",
+  "question": "女の人は きのう 何を 買いましたか。",
+  "script": [
+   "M: いい かばんですね。",
+   "F: ありがとう。かばんは あねに もらいました。きのう この くつを 買いました。"
+  ],
+  "options": [
+   "かばん",
+   "ぼうし",
+   "シャツ",
+   "くつ"
+  ],
+  "answer": 4,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T2-listening-M2-03",
+  "test": 2,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 3,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "男の人は 日本に 何年 いますか。",
+  "script": [
+   "F: 日本は 長いですか。",
+   "M: 二年です。来年 国へ かえります。"
+  ],
+  "options": [
+   "2年",
+   "3年",
+   "4年",
+   "1年"
+  ],
+  "answer": 1,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T2-listening-M2-04",
+  "test": 2,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 4,
+  "situation": "男の人と 女の人が 話して います。",
+  "question": "女の人は 週まつ どこへ 行きましたか。",
+  "script": [
+   "M: 週まつは 山へ 行きましたか。",
+   "F: いいえ、山は 来週 行きます。週まつは うみへ 行きました。"
+  ],
+  "options": [
+   "川",
+   "デパート",
+   "うみ",
+   "山"
+  ],
+  "answer": 3,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T2-listening-M2-05",
+  "test": 2,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 5,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "男の人は どうして おくれましたか。",
+  "script": [
+   "F: きょうは どうして おくれましたか。",
+   "M: すみません。電車が 二十分 おくれました。"
+  ],
+  "options": [
+   "道が わからなかったからです。",
+   "あさ おそく おきたからです。",
+   "バスに のったからです。",
+   "電車が おくれたからです。"
+  ],
+  "answer": 4,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T2-listening-M2-06",
+  "test": 2,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 6,
+  "situation": "男の人と 女の人が 話して います。",
+  "question": "女の人は りんごを いくつ 買いましたか。",
+  "script": [
+   "M: りんごを いくつ 買いましたか。",
+   "F: 五つ 買いました。でも 一つ 食べましたから、いまは 四つです。"
+  ],
+  "options": [
+   "四つ",
+   "五つ",
+   "一つ",
+   "六つ"
+  ],
+  "answer": 2,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T3-listening-M2-01",
+  "test": 3,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 1,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "男の人は いつも 何で 会社へ 行きますか。",
+  "script": [
+   "F: 毎日 バスで 会社へ 行きますか。",
+   "M: いいえ、いつもは じてんしゃです。雨の 日は バスです。"
+  ],
+  "options": [
+   "バス",
+   "車",
+   "電車",
+   "じてんしゃ"
+  ],
+  "answer": 4,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T3-listening-M2-02",
+  "test": 3,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 2,
+  "situation": "男の人と 女の人が 話して います。",
+  "question": "女の人は どこに すんで いますか。",
+  "script": [
+   "M: 駅の ちかくに すんで いますか。",
+   "F: いいえ、大学の ちかくです。駅から バスで 十五分です。"
+  ],
+  "options": [
+   "大学の ちかく",
+   "会社の ちかく",
+   "びょういんの ちかく",
+   "駅の ちかく"
+  ],
+  "answer": 1,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T3-listening-M2-03",
+  "test": 3,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 3,
+  "situation": "先生と 学生が 話して います。",
+  "question": "テストは 何よう日ですか。",
+  "script": [
+   "M: 先生、テストは 月よう日ですか。",
+   "F: いいえ、月よう日は 休みですから、火よう日に なりました。"
+  ],
+  "options": [
+   "水よう日",
+   "月よう日",
+   "火よう日",
+   "木よう日"
+  ],
+  "answer": 3,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T3-listening-M2-04",
+  "test": 3,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 4,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "男の人が よく する スポーツは 何ですか。",
+  "script": [
+   "F: スポーツは 何が すきですか。",
+   "M: サッカーを 見るのが すきです。でも、よく するのは テニスです。"
+  ],
+  "options": [
+   "すいえい",
+   "テニス",
+   "サッカー",
+   "やきゅう"
+  ],
+  "answer": 2,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T3-listening-M2-05",
+  "test": 3,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 5,
+  "situation": "男の人と 女の人が 話して います。",
+  "question": "女の人は きのう 何時に ねましたか。",
+  "script": [
+   "M: きのうは 何時に ねましたか。",
+   "F: 十二時に ねる つもりでしたが、しゅくだいが おわりませんでした。二時に ねました。"
+  ],
+  "options": [
+   "2時",
+   "11時",
+   "12時",
+   "10時"
+  ],
+  "answer": 1,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T3-listening-M2-06",
+  "test": 3,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 6,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "男の人の 先生は どの 人ですか。",
+  "script": [
+   "F: 山川先生は どの 人ですか。",
+   "M: あの めがねを かけて いる 人です。",
+   "F: せが たかい 人ですか。",
+   "M: いいえ、せが ひくい 人です。"
+  ],
+  "options": [
+   "めがねを かけて いなくて、せが たかい 人",
+   "めがねを かけて いなくて、せが ひくい 人",
+   "めがねを かけて いて、せが たかい 人",
+   "めがねを かけて いて、せが ひくい 人"
+  ],
+  "answer": 4,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T4-listening-M2-01",
+  "test": 4,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 1,
+  "situation": "男の人と 女の人が 話して います。",
+  "question": "女の人は きのう 何時間 べんきょうしましたか。",
+  "script": [
+   "M: きのう 何時間 べんきょうしましたか。",
+   "F: 三時間 する つもりでしたが、二時間だけ しました。"
+  ],
+  "options": [
+   "1時間",
+   "3時間",
+   "2時間",
+   "4時間"
+  ],
+  "answer": 3,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T4-listening-M2-02",
+  "test": 4,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 2,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "男の人は きょう どこで ばんごはんを 食べますか。",
+  "script": [
+   "F: きょうは うちで ばんごはんを 食べますか。",
+   "M: いいえ、きょうは 会社の 人と レストランで 食べます。"
+  ],
+  "options": [
+   "会社",
+   "レストラン",
+   "うち",
+   "友だちの うち"
+  ],
+  "answer": 2,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T4-listening-M2-03",
+  "test": 4,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 3,
+  "situation": "男の人と 女の人が 話して います。",
+  "question": "女の人の おとうとは 何さいですか。",
+  "script": [
+   "M: おとうとさんは いくつですか。",
+   "F: 十二さいです。いもうとは 九さいです。"
+  ],
+  "options": [
+   "12さい",
+   "15さい",
+   "9さい",
+   "10さい"
+  ],
+  "answer": 1,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T4-listening-M2-04",
+  "test": 4,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 4,
+  "situation": "女の人と 男の人が 話して います。",
+  "question": "男の人は 何を わすれましたか。",
+  "script": [
+   "F: どう しましたか。",
+   "M: かさは もって 来ましたが、さいふを うちに わすれました。"
+  ],
+  "options": [
+   "かぎ",
+   "かさ",
+   "さいふ",
+   "けいたい"
+  ],
+  "answer": 3,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T4-listening-M2-05",
+  "test": 4,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 5,
+  "situation": "男の人と 店の 人が 話して います。",
+  "question": "きょう、店は 何時までですか。",
+  "script": [
+   "M: すみません、この 店は 何時までですか。",
+   "F: 月よう日から 金よう日までは 八時までです。土よう日と 日よう日は 六時までです。",
+   "M: きょうは 土よう日ですね。わかりました。"
+  ],
+  "options": [
+   "7時",
+   "8時",
+   "9時",
+   "6時"
+  ],
+  "answer": 4,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T4-listening-M2-06",
+  "test": 4,
+  "section": "listening",
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "no": 6,
+  "situation": "男の人と 女の人が 話して います。",
+  "question": "女の人は きょう 何で 来ましたか。",
+  "script": [
+   "M: きょうは 車で 来ましたか。",
+   "F: いいえ、車は 父が つかって いますから、バスで 来ました。"
+  ],
+  "options": [
+   "電車",
+   "バス",
+   "車",
+   "タクシー"
+  ],
+  "answer": 2,
+  "picture": "text or pictures of the options",
+  "audio_order": "situation → question → pause (about 20 s, to read options) → dialogue → question again"
+ },
+ {
+  "id": "T1-listening-M3-01",
+  "test": 1,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 1,
+  "situation": "あさ、学校で 先生に 会いました。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: あさ、学校で 先生に 会いました。",
+  "options": [
+   "おはよう ございます。",
+   "おやすみなさい。",
+   "こんばんは。"
+  ],
+  "answer": 1,
+  "options_printed": false
+ },
+ {
+  "id": "T1-listening-M3-02",
+  "test": 1,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 2,
+  "situation": "友だちの うちに 入ります。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: 友だちの うちに 入ります。",
+  "options": [
+   "いってきます。",
+   "おじゃまします。",
+   "ただいま。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T1-listening-M3-03",
+  "test": 1,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 3,
+  "situation": "ごはんを 食べる まえです。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: ごはんを 食べる まえです。",
+  "options": [
+   "いってらっしゃい。",
+   "ごちそうさまでした。",
+   "いただきます。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T1-listening-M3-04",
+  "test": 1,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 4,
+  "situation": "店で ペンを 見たいです。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: 店で ペンを 見たいです。",
+  "options": [
+   "その ペンを 見て ください。",
+   "その ペンを 見ましょう。",
+   "その ペンを 見せて ください。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T1-listening-M3-05",
+  "test": 1,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 5,
+  "situation": "友だちの かさを かりたいです。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: 友だちの かさを かりたいです。",
+  "options": [
+   "かさを かして ください。",
+   "かさを かりて ください。",
+   "かさを かえして ください。"
+  ],
+  "answer": 1,
+  "options_printed": false
+ },
+ {
+  "id": "T2-listening-M3-01",
+  "test": 2,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 1,
+  "situation": "あさ、うちを 出ます。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: あさ、うちを 出ます。",
+  "options": [
+   "いってらっしゃい。",
+   "いってきます。",
+   "おかえりなさい。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T2-listening-M3-02",
+  "test": 2,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 2,
+  "situation": "電車の 中で 人の 足を ふみました。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: 電車の 中で 人の 足を ふみました。",
+  "options": [
+   "ありがとう。",
+   "すみません。",
+   "どういたしまして。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T2-listening-M3-03",
+  "test": 2,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 3,
+  "situation": "先生に しつもんが あります。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: 先生に しつもんが あります。",
+  "options": [
+   "先生、しつもんして ください。",
+   "先生、しつもんしませんか。",
+   "先生、ちょっと しつもんしても いいですか。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T2-listening-M3-04",
+  "test": 2,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 4,
+  "situation": "友だちが かえります。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: 友だちが かえります。",
+  "options": [
+   "じゃ、また あした。",
+   "いらっしゃい。",
+   "おかえりなさい。"
+  ],
+  "answer": 1,
+  "options_printed": false
+ },
+ {
+  "id": "T2-listening-M3-05",
+  "test": 2,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 5,
+  "situation": "友だちに 本を あげます。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: 友だちに 本を あげます。",
+  "options": [
+   "これ、いただきます。",
+   "これ、ください。",
+   "これ、どうぞ。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T3-listening-M3-01",
+  "test": 3,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 1,
+  "situation": "よる、ねる まえに かぞくに 言います。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: よる、ねる まえに かぞくに 言います。",
+  "options": [
+   "おやすみなさい。",
+   "おはよう。",
+   "こんにちは。"
+  ],
+  "answer": 1,
+  "options_printed": false
+ },
+ {
+  "id": "T3-listening-M3-02",
+  "test": 3,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 2,
+  "situation": "店に おきゃくさんが 入って 来ました。",
+  "question": "店の 人は 何と 言いますか。",
+  "picture": "person with an arrow: 店に おきゃくさんが 入って 来ました。",
+  "options": [
+   "いってきます。",
+   "いらっしゃいませ。",
+   "おじゃまします。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T3-listening-M3-03",
+  "test": 3,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 3,
+  "situation": "先生の へやに 入ります。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: 先生の へやに 入ります。",
+  "options": [
+   "いってらっしゃい。",
+   "しつれいします。",
+   "ごちそうさまでした。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T3-listening-M3-04",
+  "test": 3,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 4,
+  "situation": "駅への 道が わかりません。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: 駅への 道が わかりません。",
+  "options": [
+   "すみません、駅に いますか。",
+   "すみません、駅へ 行って ください。",
+   "すみません、駅は どこですか。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T3-listening-M3-05",
+  "test": 3,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 5,
+  "situation": "先生の 話が よく 聞こえませんでした。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: 先生の 話が よく 聞こえませんでした。",
+  "options": [
+   "もう いっかい 言って ください。",
+   "もう いっかい 言いましょう。",
+   "もう いっかい 言いました。"
+  ],
+  "answer": 1,
+  "options_printed": false
+ },
+ {
+  "id": "T4-listening-M3-01",
+  "test": 4,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 1,
+  "situation": "ごはんを 食べました。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: ごはんを 食べました。",
+  "options": [
+   "はじめまして。",
+   "いただきます。",
+   "ごちそうさまでした。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T4-listening-M3-02",
+  "test": 4,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 2,
+  "situation": "はじめて 会った 人に あいさつします。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: はじめて 会った 人に あいさつします。",
+  "options": [
+   "はじめまして。",
+   "おやすみなさい。",
+   "おかえりなさい。"
+  ],
+  "answer": 1,
+  "options_printed": false
+ },
+ {
+  "id": "T4-listening-M3-03",
+  "test": 4,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 3,
+  "situation": "うちに かえりました。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: うちに かえりました。",
+  "options": [
+   "おかえりなさい。",
+   "ただいま。",
+   "いってきます。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T4-listening-M3-04",
+  "test": 4,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 4,
+  "situation": "友だちが へやに 来ました。いすに すわって ほしいです。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: 友だちが へやに 来ました。いすに すわって ほしいです。",
+  "options": [
+   "すわりましょうか。",
+   "すわって いますよ。",
+   "どうぞ、すわって ください。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T4-listening-M3-05",
+  "test": 4,
+  "section": "listening",
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "no": 5,
+  "situation": "へやが あついです。まどを あけたいです。",
+  "question": "何と 言いますか。",
+  "picture": "person with an arrow: へやが あついです。まどを あけたいです。",
+  "options": [
+   "まどを あけましたか。",
+   "まどを あけても いいですか。",
+   "まどを あけて いますか。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T1-listening-M4-01",
+  "test": 1,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 1,
+  "line": "おげんきですか。",
+  "options": [
+   "いいえ、どういたしまして。",
+   "はい、げんきです。",
+   "はい、おげんきです。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T1-listening-M4-02",
+  "test": 1,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 2,
+  "line": "これは だれの かばんですか。",
+  "options": [
+   "わたしのです。",
+   "わたしが かばんです。",
+   "かばんは あそこです。"
+  ],
+  "answer": 1,
+  "options_printed": false
+ },
+ {
+  "id": "T1-listening-M4-03",
+  "test": 1,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 3,
+  "line": "いっしょに かえりませんか。",
+  "options": [
+   "ええ、かえりませんでした。",
+   "いいえ、かえりましょう。",
+   "ええ、かえりましょう。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T1-listening-M4-04",
+  "test": 1,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 4,
+  "line": "きのうは さむかったですね。",
+  "options": [
+   "ええ、とても さむかったですね。",
+   "ええ、あした さむいです。",
+   "いいえ、さむいです。"
+  ],
+  "answer": 1,
+  "options_printed": false
+ },
+ {
+  "id": "T1-listening-M4-05",
+  "test": 1,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 5,
+  "line": "すみません、いま 何時ですか。",
+  "options": [
+   "三日です。",
+   "三時半です。",
+   "三時間です。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T1-listening-M4-06",
+  "test": 1,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 6,
+  "line": "ありがとう ございました。",
+  "options": [
+   "いいえ、すみません。",
+   "はい、ありがとう。",
+   "いいえ、どういたしまして。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T2-listening-M4-01",
+  "test": 2,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 1,
+  "line": "おなまえは？",
+  "options": [
+   "キムです。",
+   "かんこくです。",
+   "二十さいです。"
+  ],
+  "answer": 1,
+  "options_printed": false
+ },
+ {
+  "id": "T2-listening-M4-02",
+  "test": 2,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 2,
+  "line": "どこから 来ましたか。",
+  "options": [
+   "きのう 来ました。",
+   "タイから 来ました。",
+   "バスで 来ました。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T2-listening-M4-03",
+  "test": 2,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 3,
+  "line": "コーヒー、もう 一ぱい いかがですか。",
+  "options": [
+   "いいえ、どうぞ。",
+   "はい、いかがです。",
+   "いいえ、けっこうです。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T2-listening-M4-04",
+  "test": 2,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 4,
+  "line": "しゅくだいは もう おわりましたか。",
+  "options": [
+   "いいえ、まだです。",
+   "いいえ、もうです。",
+   "はい、まだです。"
+  ],
+  "answer": 1,
+  "options_printed": false
+ },
+ {
+  "id": "T2-listening-M4-05",
+  "test": 2,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 5,
+  "line": "あしたは 何時に 来ますか。",
+  "options": [
+   "十時に 来ました。",
+   "十時間 来ます。",
+   "十時ごろ 来ます。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T2-listening-M4-06",
+  "test": 2,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 6,
+  "line": "この ペン、かりても いいですか。",
+  "options": [
+   "いいえ、どうぞ。",
+   "ええ、どうぞ。",
+   "ええ、かりて ください。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T3-listening-M4-01",
+  "test": 3,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 1,
+  "line": "すみません、トイレは どこですか。",
+  "options": [
+   "あそこです。",
+   "トイレです。",
+   "はい、そうです。"
+  ],
+  "answer": 1,
+  "options_printed": false
+ },
+ {
+  "id": "T3-listening-M4-02",
+  "test": 3,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 2,
+  "line": "日本語は むずかしいですか。",
+  "options": [
+   "いいえ、とても むずかしいです。",
+   "はい、むずかしくないです。",
+   "いいえ、あまり むずかしくないです。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T3-listening-M4-03",
+  "test": 3,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 3,
+  "line": "なにか 飲みますか。",
+  "options": [
+   "はい、飲みました。",
+   "じゃ、おちゃを おねがいします。",
+   "いいえ、飲みたいです。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T3-listening-M4-04",
+  "test": 3,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 4,
+  "line": "いつ 日本へ 来ましたか。",
+  "options": [
+   "きょねん 来ました。",
+   "来年 来ます。",
+   "ひこうきで 来ました。"
+  ],
+  "answer": 1,
+  "options_printed": false
+ },
+ {
+  "id": "T3-listening-M4-05",
+  "test": 3,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 5,
+  "line": "はじめまして。リンです。よろしく おねがいします。",
+  "options": [
+   "どういたしまして。",
+   "いってらっしゃい。",
+   "はじめまして。山下です。よろしく おねがいします。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T3-listening-M4-06",
+  "test": 3,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 6,
+  "line": "その りんご、いくらですか。",
+  "options": [
+   "一つ あります。",
+   "一つ 百円です。",
+   "りんごです。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T4-listening-M4-01",
+  "test": 4,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 1,
+  "line": "週まつは 何を しましたか。",
+  "options": [
+   "はい、しました。",
+   "来週 します。",
+   "友だちと テニスを しました。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T4-listening-M4-02",
+  "test": 4,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 2,
+  "line": "あの 人は だれですか。",
+  "options": [
+   "大学です。",
+   "山川さんです。",
+   "あそこです。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T4-listening-M4-03",
+  "test": 4,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 3,
+  "line": "すみません、しおを とって ください。",
+  "options": [
+   "はい、どうぞ。",
+   "はい、いただきます。",
+   "はい、とりました。"
+  ],
+  "answer": 1,
+  "options_printed": false
+ },
+ {
+  "id": "T4-listening-M4-04",
+  "test": 4,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 4,
+  "line": "どうぞ、すわって ください。",
+  "options": [
+   "どういたしまして。",
+   "すわりません。",
+   "しつれいします。"
+  ],
+  "answer": 3,
+  "options_printed": false
+ },
+ {
+  "id": "T4-listening-M4-05",
+  "test": 4,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 5,
+  "line": "おさきに しつれいします。",
+  "options": [
+   "いただきます。",
+   "おつかれさまでした。",
+   "いってらっしゃい。"
+  ],
+  "answer": 2,
+  "options_printed": false
+ },
+ {
+  "id": "T4-listening-M4-06",
+  "test": 4,
+  "section": "listening",
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "no": 6,
+  "line": "いい 天気ですね。",
+  "options": [
+   "そうですね。",
+   "そうですか。",
+   "どうですか。"
+  ],
+  "answer": 1,
+  "options_printed": false
+ }
+]

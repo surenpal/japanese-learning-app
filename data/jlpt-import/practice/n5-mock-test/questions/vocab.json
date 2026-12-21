@@ -1,0 +1,1458 @@
+[
+ {
+  "id": "T1-vocab-M1-01",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 1,
+  "stem": "あしたは 【水よう日】です。",
+  "options": [
+   "もくようび",
+   "すいようひ",
+   "みずようび",
+   "すいようび"
+  ],
+  "answer": 4,
+  "target_kanji": "水",
+  "explanation": "水 is すい in 水よう日 (Wednesday)."
+ },
+ {
+  "id": "T1-vocab-M1-02",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 2,
+  "stem": "この 【店】は やすいです。",
+  "options": [
+   "いえ",
+   "えき",
+   "みせ",
+   "まち"
+  ],
+  "answer": 3,
+  "target_kanji": "店",
+  "explanation": "店 (みせ) = shop."
+ },
+ {
+  "id": "T1-vocab-M1-03",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 3,
+  "stem": "【左】の ほうに ポストが あります。",
+  "options": [
+   "ひたり",
+   "ひだり",
+   "みぎ",
+   "ひだし"
+  ],
+  "answer": 2,
+  "target_kanji": "左",
+  "explanation": "左 (ひだり) = left; 右 is みぎ."
+ },
+ {
+  "id": "T1-vocab-M1-04",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 4,
+  "stem": "毎日 【学校】へ 行きます。",
+  "options": [
+   "がっこう",
+   "がこう",
+   "がっこ",
+   "かっこう"
+  ],
+  "answer": 1,
+  "target_kanji": "学校",
+  "explanation": "がっこう has small っ and a long こう."
+ },
+ {
+  "id": "T1-vocab-M1-05",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 5,
+  "stem": "その かばんは 【高い】です。",
+  "options": [
+   "ひろい",
+   "ながい",
+   "たがい",
+   "たかい"
+  ],
+  "answer": 4,
+  "target_kanji": "高",
+  "explanation": "高い (たかい) = expensive / tall."
+ },
+ {
+  "id": "T1-vocab-M1-06",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 6,
+  "stem": "【父】は 会社で はたらいて います。",
+  "options": [
+   "あに",
+   "そふ",
+   "ちち",
+   "はは"
+  ],
+  "answer": 3,
+  "target_kanji": "父",
+  "explanation": "父 (ちち) = (my) father."
+ },
+ {
+  "id": "T1-vocab-M1-07",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 7,
+  "stem": "けさ 【六時】に おきました。",
+  "options": [
+   "ろくじ",
+   "ろっじ",
+   "りくじ",
+   "むじ"
+  ],
+  "answer": 1,
+  "target_kanji": "六時",
+  "explanation": "六 is ろく; 時 is じ."
+ },
+ {
+  "id": "T2-vocab-M1-01",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 1,
+  "stem": "【電車】で 行きます。",
+  "options": [
+   "でんじゃ",
+   "でんしゃ",
+   "てんしゃ",
+   "でんしや"
+  ],
+  "answer": 2,
+  "target_kanji": "電車",
+  "explanation": "でんしゃ: small ゃ, no dakuten on しゃ."
+ },
+ {
+  "id": "T2-vocab-M1-02",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 2,
+  "stem": "へやに 【女の人】が います。",
+  "options": [
+   "じょのひと",
+   "おんなのひと",
+   "おとこのひと",
+   "おんなのにん"
+  ],
+  "answer": 2,
+  "target_kanji": "女",
+  "explanation": "女の人 (おんなのひと) = woman."
+ },
+ {
+  "id": "T2-vocab-M1-03",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 3,
+  "stem": "【雨】が ふって います。",
+  "options": [
+   "かぜ",
+   "ゆき",
+   "あめ",
+   "くも"
+  ],
+  "answer": 3,
+  "target_kanji": "雨",
+  "explanation": "雨 (あめ) = rain."
+ },
+ {
+  "id": "T2-vocab-M1-04",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 4,
+  "stem": "【先週】 えいがを 見ました。",
+  "options": [
+   "らいしゅう",
+   "ぜんしゅう",
+   "せんしゅ",
+   "せんしゅう"
+  ],
+  "answer": 4,
+  "target_kanji": "先週",
+  "explanation": "先週 (せんしゅう) = last week; long しゅう."
+ },
+ {
+  "id": "T2-vocab-M1-05",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 5,
+  "stem": "この 道は 【長い】です。",
+  "options": [
+   "ながい",
+   "たかい",
+   "なかい",
+   "ちょうい"
+  ],
+  "answer": 1,
+  "target_kanji": "長",
+  "explanation": "長い (ながい) = long."
+ },
+ {
+  "id": "T2-vocab-M1-06",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 6,
+  "stem": "【北】へ あるきます。",
+  "options": [
+   "にし",
+   "きた",
+   "ひがし",
+   "みなみ"
+  ],
+  "answer": 2,
+  "target_kanji": "北",
+  "explanation": "北 (きた) = north."
+ },
+ {
+  "id": "T2-vocab-M1-07",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 7,
+  "stem": "ケーキを 【半分】 食べました。",
+  "options": [
+   "はんぶん",
+   "はんぷん",
+   "ほんぶん",
+   "はんふん"
+  ],
+  "answer": 1,
+  "target_kanji": "半分",
+  "explanation": "半分 (はんぶん) = half; ぶ has dakuten."
+ },
+ {
+  "id": "T3-vocab-M1-01",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 1,
+  "stem": "【外国】へ 行きたいです。",
+  "options": [
+   "そとくに",
+   "がいごく",
+   "かいこく",
+   "がいこく"
+  ],
+  "answer": 4,
+  "target_kanji": "外国",
+  "explanation": "外国 (がいこく) = foreign country."
+ },
+ {
+  "id": "T3-vocab-M1-02",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 2,
+  "stem": "【母】と かいものを しました。",
+  "options": [
+   "あね",
+   "いもうと",
+   "はは",
+   "ちち"
+  ],
+  "answer": 3,
+  "target_kanji": "母",
+  "explanation": "母 (はは) = (my) mother."
+ },
+ {
+  "id": "T3-vocab-M1-03",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 3,
+  "stem": "【午後】 三時に 会いましょう。",
+  "options": [
+   "こご",
+   "ごこ",
+   "ごご",
+   "ごぜん"
+  ],
+  "answer": 3,
+  "target_kanji": "午後",
+  "explanation": "午後 (ごご) = p.m.; 午前 (ごぜん) = a.m."
+ },
+ {
+  "id": "T3-vocab-M1-04",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 4,
+  "stem": "【新しい】 くつを 買いました。",
+  "options": [
+   "あたらしい",
+   "あらたしい",
+   "ふるい",
+   "あたしい"
+  ],
+  "answer": 1,
+  "target_kanji": "新",
+  "explanation": "新しい (あたらしい) = new."
+ },
+ {
+  "id": "T3-vocab-M1-05",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 5,
+  "stem": "これは 【百円】の ペンです。",
+  "options": [
+   "ひゃくねん",
+   "はくえん",
+   "びゃくえん",
+   "ひゃくえん"
+  ],
+  "answer": 4,
+  "target_kanji": "百円",
+  "explanation": "百 (ひゃく) + 円 (えん)."
+ },
+ {
+  "id": "T3-vocab-M1-06",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 6,
+  "stem": "【川】で およぎました。",
+  "options": [
+   "やま",
+   "かわ",
+   "いけ",
+   "うみ"
+  ],
+  "answer": 2,
+  "target_kanji": "川",
+  "explanation": "川 (かわ) = river."
+ },
+ {
+  "id": "T3-vocab-M1-07",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 7,
+  "stem": "【毎ばん】 テレビを 見ます。",
+  "options": [
+   "まいばん",
+   "まいにち",
+   "まいぱん",
+   "まいあさ"
+  ],
+  "answer": 1,
+  "target_kanji": "毎",
+  "explanation": "毎ばん (まいばん) = every evening."
+ },
+ {
+  "id": "T4-vocab-M1-01",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 1,
+  "stem": "この 【本】は おもしろいです。",
+  "options": [
+   "ぼん",
+   "ほう",
+   "ほん",
+   "もと"
+  ],
+  "answer": 3,
+  "target_kanji": "本",
+  "explanation": "本 (ほん) = book."
+ },
+ {
+  "id": "T4-vocab-M1-02",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 2,
+  "stem": "【友だち】と あそびました。",
+  "options": [
+   "ともたち",
+   "ともだち",
+   "ともがち",
+   "ゆうだち"
+  ],
+  "answer": 2,
+  "target_kanji": "友",
+  "explanation": "友だち (ともだち) = friend."
+ },
+ {
+  "id": "T4-vocab-M1-03",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 3,
+  "stem": "【白い】 ねこが います。",
+  "options": [
+   "あおい",
+   "あかい",
+   "くろい",
+   "しろい"
+  ],
+  "answer": 4,
+  "target_kanji": "白",
+  "explanation": "白い (しろい) = white."
+ },
+ {
+  "id": "T4-vocab-M1-04",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 4,
+  "stem": "【入口】は あちらです。",
+  "options": [
+   "にゅうぐち",
+   "いりくち",
+   "でぐち",
+   "いりぐち"
+  ],
+  "answer": 4,
+  "target_kanji": "入口",
+  "explanation": "入口 (いりぐち) = entrance; ぐ has dakuten."
+ },
+ {
+  "id": "T4-vocab-M1-05",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 5,
+  "stem": "【九月】に りょこうします。",
+  "options": [
+   "くつき",
+   "くげつ",
+   "くがつ",
+   "きゅうがつ"
+  ],
+  "answer": 3,
+  "target_kanji": "九月",
+  "explanation": "September is くがつ, not きゅうがつ."
+ },
+ {
+  "id": "T4-vocab-M1-06",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 6,
+  "stem": "ここに 【名前】を 書いて ください。",
+  "options": [
+   "なまえ",
+   "ななえ",
+   "めいぜん",
+   "なめえ"
+  ],
+  "answer": 1,
+  "target_kanji": "名前",
+  "explanation": "名前 (なまえ) = name."
+ },
+ {
+  "id": "T4-vocab-M1-07",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 7,
+  "stem": "【休み】の 日は 何を しますか。",
+  "options": [
+   "やずみ",
+   "やすみ",
+   "すみ",
+   "きゅうみ"
+  ],
+  "answer": 2,
+  "target_kanji": "休",
+  "explanation": "休み (やすみ) = day off; holiday."
+ },
+ {
+  "id": "T1-vocab-M2-01",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 1,
+  "stem": "【やま】に のぼりました。",
+  "options": [
+   "川",
+   "田",
+   "出",
+   "山"
+  ],
+  "answer": 4,
+  "explanation": "山 = mountain."
+ },
+ {
+  "id": "T1-vocab-M2-02",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 2,
+  "stem": "【みみ】が いたいです。",
+  "options": [
+   "手",
+   "耳",
+   "口",
+   "目"
+  ],
+  "answer": 2,
+  "explanation": "耳 = ear."
+ },
+ {
+  "id": "T1-vocab-M2-03",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 3,
+  "stem": "【テスト】は あしたです。",
+  "options": [
+   "テヌト",
+   "チスト",
+   "テスト",
+   "ラスト"
+  ],
+  "answer": 3,
+  "explanation": "テスト = test."
+ },
+ {
+  "id": "T1-vocab-M2-04",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 4,
+  "stem": "先生の 【はなし】を 聞きました。",
+  "options": [
+   "話",
+   "語",
+   "言",
+   "読"
+  ],
+  "answer": 1,
+  "explanation": "話 (はなし) = talk; story."
+ },
+ {
+  "id": "T1-vocab-M2-05",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 5,
+  "stem": "【なんにん】 来ますか。",
+  "options": [
+   "何八",
+   "何人",
+   "何入",
+   "可人"
+  ],
+  "answer": 2,
+  "explanation": "何人 (なんにん) = how many people."
+ },
+ {
+  "id": "T2-vocab-M2-01",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 1,
+  "stem": "【みなみ】の 国へ 行きたいです。",
+  "options": [
+   "東",
+   "北",
+   "西",
+   "南"
+  ],
+  "answer": 4,
+  "explanation": "南 (みなみ) = south."
+ },
+ {
+  "id": "T2-vocab-M2-02",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 2,
+  "stem": "【ノート】を 買いました。",
+  "options": [
+   "ノート",
+   "ヌート",
+   "ノーメ",
+   "ソート"
+  ],
+  "answer": 1,
+  "explanation": "ノート = notebook."
+ },
+ {
+  "id": "T2-vocab-M2-03",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 3,
+  "stem": "ともだちに 【でんわ】を かけます。",
+  "options": [
+   "雪話",
+   "電語",
+   "電話",
+   "雷話"
+  ],
+  "answer": 3,
+  "explanation": "電話 (でんわ) = telephone."
+ },
+ {
+  "id": "T2-vocab-M2-04",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 4,
+  "stem": "【らいねん】 日本へ 行きます。",
+  "options": [
+   "末年",
+   "未年",
+   "来年",
+   "来牛"
+  ],
+  "answer": 3,
+  "explanation": "来年 (らいねん) = next year."
+ },
+ {
+  "id": "T2-vocab-M2-05",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 5,
+  "stem": "【しろい】 シャツを 買いました。",
+  "options": [
+   "百い",
+   "白い",
+   "日い",
+   "自い"
+  ],
+  "answer": 2,
+  "explanation": "白い (しろい) = white."
+ },
+ {
+  "id": "T3-vocab-M2-01",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 1,
+  "stem": "【タクシー】で かえりました。",
+  "options": [
+   "タクツー",
+   "タワシー",
+   "ククシー",
+   "タクシー"
+  ],
+  "answer": 4,
+  "explanation": "タクシー = taxi."
+ },
+ {
+  "id": "T3-vocab-M2-02",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 2,
+  "stem": "【ひだりて】で 書きます。",
+  "options": [
+   "左手",
+   "左毛",
+   "右手",
+   "在手"
+  ],
+  "answer": 1,
+  "explanation": "左手 (ひだりて) = left hand."
+ },
+ {
+  "id": "T3-vocab-M2-03",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 3,
+  "stem": "【まいしゅう】 プールへ 行きます。",
+  "options": [
+   "毎周",
+   "毎遇",
+   "母週",
+   "毎週"
+  ],
+  "answer": 4,
+  "explanation": "毎週 (まいしゅう) = every week."
+ },
+ {
+  "id": "T3-vocab-M2-04",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 4,
+  "stem": "【おおきい】 いぬが います。",
+  "options": [
+   "太きい",
+   "いぬきい",
+   "大きい",
+   "天きい"
+  ],
+  "answer": 3,
+  "explanation": "大きい (おおきい) = big."
+ },
+ {
+  "id": "T3-vocab-M2-05",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 5,
+  "stem": "【がっこう】の まえで まって います。",
+  "options": [
+   "学校",
+   "学枚",
+   "字校",
+   "学交"
+  ],
+  "answer": 1,
+  "explanation": "学校 (がっこう) = school."
+ },
+ {
+  "id": "T4-vocab-M2-01",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 1,
+  "stem": "【コーヒー】を 飲みます。",
+  "options": [
+   "コーヒイ",
+   "コーヒー",
+   "コーピー",
+   "ローヒー"
+  ],
+  "answer": 2,
+  "explanation": "コーヒー = coffee."
+ },
+ {
+  "id": "T4-vocab-M2-02",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 2,
+  "stem": "【そら】が あおいです。",
+  "options": [
+   "空",
+   "穴",
+   "宅",
+   "究"
+  ],
+  "answer": 1,
+  "explanation": "空 (そら) = sky."
+ },
+ {
+  "id": "T4-vocab-M2-03",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 3,
+  "stem": "しんぶんを 【よみます】。",
+  "options": [
+   "話みます",
+   "続みます",
+   "読みます",
+   "語みます"
+  ],
+  "answer": 3,
+  "explanation": "読みます (よみます) = read."
+ },
+ {
+  "id": "T4-vocab-M2-04",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 4,
+  "stem": "【ごぜん】 十時に 会いましょう。",
+  "options": [
+   "牛前",
+   "午箭",
+   "千前",
+   "午前"
+  ],
+  "answer": 4,
+  "explanation": "午前 (ごぜん) = a.m."
+ },
+ {
+  "id": "T4-vocab-M2-05",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 5,
+  "stem": "ごはんを 【たべます】。",
+  "options": [
+   "養べます",
+   "食べます",
+   "飲べます",
+   "良べます"
+  ],
+  "answer": 2,
+  "explanation": "食べます (たべます) = eat."
+ },
+ {
+  "id": "T1-vocab-M3-01",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 1,
+  "stem": "さむいですから、まどを （　） ください。",
+  "options": [
+   "あけて",
+   "つけて",
+   "しめて",
+   "けして"
+  ],
+  "answer": 3,
+  "explanation": "It is cold, so close (しめて) the window."
+ },
+ {
+  "id": "T1-vocab-M3-02",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 2,
+  "stem": "としょかんで 本を 三（　） かりました。",
+  "options": [
+   "こ",
+   "さつ",
+   "まい",
+   "ほん"
+  ],
+  "answer": 2,
+  "explanation": "Counter for books: さつ."
+ },
+ {
+  "id": "T1-vocab-M3-03",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 3,
+  "stem": "この コーヒーは （　）ですね。さとうを 入れましょう。",
+  "options": [
+   "にがい",
+   "ひろい",
+   "あまい",
+   "からい"
+  ],
+  "answer": 1,
+  "explanation": "Bitter (にがい), so add sugar."
+ },
+ {
+  "id": "T1-vocab-M3-04",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 4,
+  "stem": "毎あさ シャワーを （　）。",
+  "options": [
+   "ふきます",
+   "あらいます",
+   "はいります",
+   "あびます"
+  ],
+  "answer": 4,
+  "explanation": "シャワーを あびる = take a shower."
+ },
+ {
+  "id": "T1-vocab-M3-05",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 5,
+  "stem": "「（　）。」「いいえ、どういたしまして。」",
+  "options": [
+   "おはよう ございます",
+   "ありがとう ございました",
+   "いただきます",
+   "おやすみなさい"
+  ],
+  "answer": 2,
+  "explanation": "どういたしまして answers a thank-you."
+ },
+ {
+  "id": "T1-vocab-M3-06",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 6,
+  "stem": "駅の まえで タクシーを （　）。",
+  "options": [
+   "ひきました",
+   "かけました",
+   "よびました",
+   "おしました"
+  ],
+  "answer": 3,
+  "explanation": "タクシーを よぶ = call a taxi."
+ },
+ {
+  "id": "T2-vocab-M3-01",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 1,
+  "stem": "わたしは 毎ばん 十一時に （　）。",
+  "options": [
+   "ねます",
+   "たちます",
+   "おきます",
+   "でかけます"
+  ],
+  "answer": 1,
+  "explanation": "Every night at 11 I go to bed (ねます)."
+ },
+ {
+  "id": "T2-vocab-M3-02",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 2,
+  "stem": "この へやは （　）ですから、よく 見えません。",
+  "options": [
+   "あかるい",
+   "しずか",
+   "ひろい",
+   "くらい"
+  ],
+  "answer": 4,
+  "explanation": "Dark (くらい), so you cannot see well."
+ },
+ {
+  "id": "T2-vocab-M3-03",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 3,
+  "stem": "本やで じしょを 一（　） 買いました。",
+  "options": [
+   "だい",
+   "さつ",
+   "ほん",
+   "まい"
+  ],
+  "answer": 2,
+  "explanation": "Counter for books: さつ."
+ },
+ {
+  "id": "T2-vocab-M3-04",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 4,
+  "stem": "「トイレは どこですか。」「あの （　）の 右です。」",
+  "options": [
+   "ぼうし",
+   "てがみ",
+   "かいだん",
+   "きって"
+  ],
+  "answer": 3,
+  "explanation": "A place: the stairs (かいだん)."
+ },
+ {
+  "id": "T2-vocab-M3-05",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 5,
+  "stem": "日よう日は （　）ですから、うちで テレビを 見ます。",
+  "options": [
+   "ひま",
+   "じょうぶ",
+   "へた",
+   "にぎやか"
+  ],
+  "answer": 1,
+  "explanation": "Free (ひま), so I watch TV at home."
+ },
+ {
+  "id": "T2-vocab-M3-06",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 6,
+  "stem": "ギターを （　） ことが できますか。",
+  "options": [
+   "あそぶ",
+   "ふく",
+   "うたう",
+   "ひく"
+  ],
+  "answer": 4,
+  "explanation": "Play an instrument with strings: ひく."
+ },
+ {
+  "id": "T3-vocab-M3-01",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 1,
+  "stem": "のどが かわきましたから、（　）を 飲みたいです。",
+  "options": [
+   "にく",
+   "みず",
+   "パン",
+   "くつ"
+  ],
+  "answer": 2,
+  "explanation": "Only water can be drunk."
+ },
+ {
+  "id": "T3-vocab-M3-02",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 2,
+  "stem": "かぜを ひいて、あたまが （　）です。",
+  "options": [
+   "いたい",
+   "うすい",
+   "ふとい",
+   "せまい"
+  ],
+  "answer": 1,
+  "explanation": "Headache: あたまが いたい."
+ },
+ {
+  "id": "T3-vocab-M3-03",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 3,
+  "stem": "この へやは （　）ですから、人が たくさん 入ります。",
+  "options": [
+   "ちいさい",
+   "ひくい",
+   "ひろい",
+   "せまい"
+  ],
+  "answer": 3,
+  "explanation": "A big (ひろい) room holds many people."
+ },
+ {
+  "id": "T3-vocab-M3-04",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 4,
+  "stem": "「（　）」と 言って、ごはんを 食べました。",
+  "options": [
+   "ごちそうさまでした",
+   "いってきます",
+   "おかえりなさい",
+   "いただきます"
+  ],
+  "answer": 4,
+  "explanation": "Said before eating: いただきます."
+ },
+ {
+  "id": "T3-vocab-M3-05",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 5,
+  "stem": "ふゆは さむいですから、（　）を つけます。",
+  "options": [
+   "れいぞうこ",
+   "まど",
+   "ストーブ",
+   "エレベーター"
+  ],
+  "answer": 3,
+  "explanation": "Turn on the heater (ストーブ)."
+ },
+ {
+  "id": "T3-vocab-M3-06",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 6,
+  "stem": "「この りんごは （　）ですか。」「一つ 百円です。」",
+  "options": [
+   "いくら",
+   "いくつ",
+   "どれ",
+   "いつ"
+  ],
+  "answer": 1,
+  "explanation": "Asking a price: いくら."
+ },
+ {
+  "id": "T4-vocab-M3-01",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 1,
+  "stem": "わたしの へやは 二（　）に あります。",
+  "options": [
+   "まい",
+   "かい",
+   "だい",
+   "ばん"
+  ],
+  "answer": 2,
+  "explanation": "Floor counter: かい (二かい = 2nd floor)."
+ },
+ {
+  "id": "T4-vocab-M3-02",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 2,
+  "stem": "あたまが いたかったですから、会社を （　）。",
+  "options": [
+   "つとめました",
+   "はたらきました",
+   "すみました",
+   "やすみました"
+  ],
+  "answer": 4,
+  "explanation": "Headache, so I took a day off (やすみました)."
+ },
+ {
+  "id": "T4-vocab-M3-03",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 3,
+  "stem": "この 道を （　） 行くと、駅が あります。",
+  "options": [
+   "たくさん",
+   "まっすぐ",
+   "とても",
+   "ちょうど"
+  ],
+  "answer": 2,
+  "explanation": "Go straight (まっすぐ)."
+ },
+ {
+  "id": "T4-vocab-M3-04",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 4,
+  "stem": "「では、（　）。」「また あした。」",
+  "options": [
+   "いらっしゃいませ",
+   "いただきます",
+   "さようなら",
+   "こんにちは"
+  ],
+  "answer": 3,
+  "explanation": "Saying goodbye."
+ },
+ {
+  "id": "T4-vocab-M3-05",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 5,
+  "stem": "日本の なつは とても （　）ですから、よく シャワーを あびます。",
+  "options": [
+   "あつい",
+   "すずしい",
+   "さむい",
+   "つめたい"
+  ],
+  "answer": 1,
+  "explanation": "Hot (あつい), so showers."
+ },
+ {
+  "id": "T4-vocab-M3-06",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 6,
+  "stem": "「あの 人は （　）ですか。」「山下さんです。」",
+  "options": [
+   "どこ",
+   "なに",
+   "いつ",
+   "だれ"
+  ],
+  "answer": 4,
+  "explanation": "Asking who: だれ."
+ },
+ {
+  "id": "T1-vocab-M4-01",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 1,
+  "stem": "この へやは くらいです。",
+  "options": [
+   "この へやは あかるくないです。",
+   "この へやは しずかでは ありません。",
+   "この へやは ひろくないです。",
+   "この へやは きれいでは ありません。"
+  ],
+  "answer": 1,
+  "explanation": "くらい = not bright."
+ },
+ {
+  "id": "T1-vocab-M4-02",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 2,
+  "stem": "あさって 学校へ 行きます。",
+  "options": [
+   "きのうの つぎの 日に 学校へ 行きます。",
+   "あしたの まえの 日に 学校へ 行きます。",
+   "あしたの つぎの 日に 学校へ 行きます。",
+   "きのうの まえの 日に 学校へ 行きます。"
+  ],
+  "answer": 3,
+  "explanation": "あさって = the day after tomorrow."
+ },
+ {
+  "id": "T1-vocab-M4-03",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 3,
+  "stem": "わたしは りょうりが じょうずでは ありません。",
+  "options": [
+   "わたしは りょうりが きらいです。",
+   "わたしは りょうりが じょうずです。",
+   "わたしは りょうりが すきです。",
+   "わたしは りょうりが へたです。"
+  ],
+  "answer": 4,
+  "explanation": "not good at = へた."
+ },
+ {
+  "id": "T2-vocab-M4-01",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 1,
+  "stem": "おととい えいがを 見ました。",
+  "options": [
+   "きのう えいがを 見ました。",
+   "二日まえに えいがを 見ました。",
+   "三日まえに えいがを 見ました。",
+   "あした えいがを 見ます。"
+  ],
+  "answer": 2,
+  "explanation": "おととい = two days ago."
+ },
+ {
+  "id": "T2-vocab-M4-02",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 2,
+  "stem": "父の 母は 八十さいです。",
+  "options": [
+   "あねは 八十さいです。",
+   "おばは 八十さいです。",
+   "そぼは 八十さいです。",
+   "そふは 八十さいです。"
+  ],
+  "answer": 3,
+  "explanation": "Father's mother = grandmother (そぼ)."
+ },
+ {
+  "id": "T2-vocab-M4-03",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 3,
+  "stem": "この かばんは たかくないです。",
+  "options": [
+   "この かばんは かるいです。",
+   "この かばんは おもいです。",
+   "この かばんは あたらしいです。",
+   "この かばんは やすいです。"
+  ],
+  "answer": 4,
+  "explanation": "not expensive = cheap."
+ },
+ {
+  "id": "T3-vocab-M4-01",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 1,
+  "stem": "あさごはんの まえに シャワーを あびました。",
+  "options": [
+   "あさごはんを 食べてから、シャワーを あびました。",
+   "シャワーを あびてから、あさごはんを 食べました。",
+   "あさごはんを 食べないで、シャワーを あびました。",
+   "ひるごはんの まえに シャワーを あびました。"
+  ],
+  "answer": 2,
+  "explanation": "Shower first, then breakfast."
+ },
+ {
+  "id": "T3-vocab-M4-02",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 2,
+  "stem": "げんかんに だれも いません。",
+  "options": [
+   "げんかんに 人が いません。",
+   "げんかんに 人が います。",
+   "げんかんに 人が たくさん います。",
+   "げんかんに 人が 一人 います。"
+  ],
+  "answer": 1,
+  "explanation": "だれも いません = nobody is there."
+ },
+ {
+  "id": "T3-vocab-M4-03",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 3,
+  "stem": "この もんだいは やさしいです。",
+  "options": [
+   "この もんだいは おもしろくないです。",
+   "この もんだいは みじかいです。",
+   "この もんだいは むずかしくないです。",
+   "この もんだいは ながくないです。"
+  ],
+  "answer": 3,
+  "explanation": "やさしい = easy = not difficult."
+ },
+ {
+  "id": "T4-vocab-M4-01",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 1,
+  "stem": "来月 けっこんします。",
+  "options": [
+   "この 月に けっこんします。",
+   "まえの 月に けっこんしました。",
+   "先月 けっこんしました。",
+   "つぎの 月に けっこんします。"
+  ],
+  "answer": 4,
+  "explanation": "来月 = next month."
+ },
+ {
+  "id": "T4-vocab-M4-02",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 2,
+  "stem": "毎ばん 本を 読みます。",
+  "options": [
+   "よるは いつも 本を 読みます。",
+   "よるは あまり 本を 読みません。",
+   "あさは いつも 本を 読みます。",
+   "ときどき よる 本を 読みます。"
+  ],
+  "answer": 1,
+  "explanation": "毎ばん = every evening."
+ },
+ {
+  "id": "T4-vocab-M4-03",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 3,
+  "stem": "トイレは あちらです。",
+  "options": [
+   "きょうしつは あちらです。",
+   "おてあらいは あちらです。",
+   "げんかんは あちらです。",
+   "だいどころは あちらです。"
+  ],
+  "answer": 2,
+  "explanation": "トイレ = おてあらい."
+ }
+]

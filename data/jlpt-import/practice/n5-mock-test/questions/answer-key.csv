@@ -1,0 +1,269 @@
+﻿Test,Section,Mondai,No.,ID,Type,Answer,Correct option text
+1,vocab,1,1,T1-vocab-M1-01,Kanji reading 漢字読み,4,すいようび
+1,vocab,1,2,T1-vocab-M1-02,Kanji reading 漢字読み,3,みせ
+1,vocab,1,3,T1-vocab-M1-03,Kanji reading 漢字読み,2,ひだり
+1,vocab,1,4,T1-vocab-M1-04,Kanji reading 漢字読み,1,がっこう
+1,vocab,1,5,T1-vocab-M1-05,Kanji reading 漢字読み,4,たかい
+1,vocab,1,6,T1-vocab-M1-06,Kanji reading 漢字読み,3,ちち
+1,vocab,1,7,T1-vocab-M1-07,Kanji reading 漢字読み,1,ろくじ
+2,vocab,1,1,T2-vocab-M1-01,Kanji reading 漢字読み,2,でんしゃ
+2,vocab,1,2,T2-vocab-M1-02,Kanji reading 漢字読み,2,おんなのひと
+2,vocab,1,3,T2-vocab-M1-03,Kanji reading 漢字読み,3,あめ
+2,vocab,1,4,T2-vocab-M1-04,Kanji reading 漢字読み,4,せんしゅう
+2,vocab,1,5,T2-vocab-M1-05,Kanji reading 漢字読み,1,ながい
+2,vocab,1,6,T2-vocab-M1-06,Kanji reading 漢字読み,2,きた
+2,vocab,1,7,T2-vocab-M1-07,Kanji reading 漢字読み,1,はんぶん
+3,vocab,1,1,T3-vocab-M1-01,Kanji reading 漢字読み,4,がいこく
+3,vocab,1,2,T3-vocab-M1-02,Kanji reading 漢字読み,3,はは
+3,vocab,1,3,T3-vocab-M1-03,Kanji reading 漢字読み,3,ごご
+3,vocab,1,4,T3-vocab-M1-04,Kanji reading 漢字読み,1,あたらしい
+3,vocab,1,5,T3-vocab-M1-05,Kanji reading 漢字読み,4,ひゃくえん
+3,vocab,1,6,T3-vocab-M1-06,Kanji reading 漢字読み,2,かわ
+3,vocab,1,7,T3-vocab-M1-07,Kanji reading 漢字読み,1,まいばん
+4,vocab,1,1,T4-vocab-M1-01,Kanji reading 漢字読み,3,ほん
+4,vocab,1,2,T4-vocab-M1-02,Kanji reading 漢字読み,2,ともだち
+4,vocab,1,3,T4-vocab-M1-03,Kanji reading 漢字読み,4,しろい
+4,vocab,1,4,T4-vocab-M1-04,Kanji reading 漢字読み,4,いりぐち
+4,vocab,1,5,T4-vocab-M1-05,Kanji reading 漢字読み,3,くがつ
+4,vocab,1,6,T4-vocab-M1-06,Kanji reading 漢字読み,1,なまえ
+4,vocab,1,7,T4-vocab-M1-07,Kanji reading 漢字読み,2,やすみ
+1,vocab,2,1,T1-vocab-M2-01,Orthography 表記,4,山
+1,vocab,2,2,T1-vocab-M2-02,Orthography 表記,2,耳
+1,vocab,2,3,T1-vocab-M2-03,Orthography 表記,3,テスト
+1,vocab,2,4,T1-vocab-M2-04,Orthography 表記,1,話
+1,vocab,2,5,T1-vocab-M2-05,Orthography 表記,2,何人
+2,vocab,2,1,T2-vocab-M2-01,Orthography 表記,4,南
+2,vocab,2,2,T2-vocab-M2-02,Orthography 表記,1,ノート
+2,vocab,2,3,T2-vocab-M2-03,Orthography 表記,3,電話
+2,vocab,2,4,T2-vocab-M2-04,Orthography 表記,3,来年
+2,vocab,2,5,T2-vocab-M2-05,Orthography 表記,2,白い
+3,vocab,2,1,T3-vocab-M2-01,Orthography 表記,4,タクシー
+3,vocab,2,2,T3-vocab-M2-02,Orthography 表記,1,左手
+3,vocab,2,3,T3-vocab-M2-03,Orthography 表記,4,毎週
+3,vocab,2,4,T3-vocab-M2-04,Orthography 表記,3,大きい
+3,vocab,2,5,T3-vocab-M2-05,Orthography 表記,1,学校
+4,vocab,2,1,T4-vocab-M2-01,Orthography 表記,2,コーヒー
+4,vocab,2,2,T4-vocab-M2-02,Orthography 表記,1,空
+4,vocab,2,3,T4-vocab-M2-03,Orthography 表記,3,読みます
+4,vocab,2,4,T4-vocab-M2-04,Orthography 表記,4,午前
+4,vocab,2,5,T4-vocab-M2-05,Orthography 表記,2,食べます
+1,vocab,3,1,T1-vocab-M3-01,Contextually-defined expressions 文脈規定,3,しめて
+1,vocab,3,2,T1-vocab-M3-02,Contextually-defined expressions 文脈規定,2,さつ
+1,vocab,3,3,T1-vocab-M3-03,Contextually-defined expressions 文脈規定,1,にがい
+1,vocab,3,4,T1-vocab-M3-04,Contextually-defined expressions 文脈規定,4,あびます
+1,vocab,3,5,T1-vocab-M3-05,Contextually-defined expressions 文脈規定,2,ありがとう ございました
+1,vocab,3,6,T1-vocab-M3-06,Contextually-defined expressions 文脈規定,3,よびました
+2,vocab,3,1,T2-vocab-M3-01,Contextually-defined expressions 文脈規定,1,ねます
+2,vocab,3,2,T2-vocab-M3-02,Contextually-defined expressions 文脈規定,4,くらい
+2,vocab,3,3,T2-vocab-M3-03,Contextually-defined expressions 文脈規定,2,さつ
+2,vocab,3,4,T2-vocab-M3-04,Contextually-defined expressions 文脈規定,3,かいだん
+2,vocab,3,5,T2-vocab-M3-05,Contextually-defined expressions 文脈規定,1,ひま
+2,vocab,3,6,T2-vocab-M3-06,Contextually-defined expressions 文脈規定,4,ひく
+3,vocab,3,1,T3-vocab-M3-01,Contextually-defined expressions 文脈規定,2,みず
+3,vocab,3,2,T3-vocab-M3-02,Contextually-defined expressions 文脈規定,1,いたい
+3,vocab,3,3,T3-vocab-M3-03,Contextually-defined expressions 文脈規定,3,ひろい
+3,vocab,3,4,T3-vocab-M3-04,Contextually-defined expressions 文脈規定,4,いただきます
+3,vocab,3,5,T3-vocab-M3-05,Contextually-defined expressions 文脈規定,3,ストーブ
+3,vocab,3,6,T3-vocab-M3-06,Contextually-defined expressions 文脈規定,1,いくら
+4,vocab,3,1,T4-vocab-M3-01,Contextually-defined expressions 文脈規定,2,かい
+4,vocab,3,2,T4-vocab-M3-02,Contextually-defined expressions 文脈規定,4,やすみました
+4,vocab,3,3,T4-vocab-M3-03,Contextually-defined expressions 文脈規定,2,まっすぐ
+4,vocab,3,4,T4-vocab-M3-04,Contextually-defined expressions 文脈規定,3,さようなら
+4,vocab,3,5,T4-vocab-M3-05,Contextually-defined expressions 文脈規定,1,あつい
+4,vocab,3,6,T4-vocab-M3-06,Contextually-defined expressions 文脈規定,4,だれ
+1,vocab,4,1,T1-vocab-M4-01,Paraphrases 言い換え類義,1,この へやは あかるくないです。
+1,vocab,4,2,T1-vocab-M4-02,Paraphrases 言い換え類義,3,あしたの つぎの 日に 学校へ 行きます。
+1,vocab,4,3,T1-vocab-M4-03,Paraphrases 言い換え類義,4,わたしは りょうりが へたです。
+2,vocab,4,1,T2-vocab-M4-01,Paraphrases 言い換え類義,2,二日まえに えいがを 見ました。
+2,vocab,4,2,T2-vocab-M4-02,Paraphrases 言い換え類義,3,そぼは 八十さいです。
+2,vocab,4,3,T2-vocab-M4-03,Paraphrases 言い換え類義,4,この かばんは やすいです。
+3,vocab,4,1,T3-vocab-M4-01,Paraphrases 言い換え類義,2,シャワーを あびてから、あさごはんを 食べました。
+3,vocab,4,2,T3-vocab-M4-02,Paraphrases 言い換え類義,1,げんかんに 人が いません。
+3,vocab,4,3,T3-vocab-M4-03,Paraphrases 言い換え類義,3,この もんだいは むずかしくないです。
+4,vocab,4,1,T4-vocab-M4-01,Paraphrases 言い換え類義,4,つぎの 月に けっこんします。
+4,vocab,4,2,T4-vocab-M4-02,Paraphrases 言い換え類義,1,よるは いつも 本を 読みます。
+4,vocab,4,3,T4-vocab-M4-03,Paraphrases 言い換え類義,2,おてあらいは あちらです。
+1,grammar,1,1,T1-grammar-M1-01,Grammar form 文法形式の判断,2,に
+1,grammar,1,2,T1-grammar-M1-02,Grammar form 文法形式の判断,4,から
+1,grammar,1,3,T1-grammar-M1-03,Grammar form 文法形式の判断,3,が
+1,grammar,1,4,T1-grammar-M1-04,Grammar form 文法形式の判断,1,でした
+1,grammar,1,5,T1-grammar-M1-05,Grammar form 文法形式の判断,3,ありません
+1,grammar,1,6,T1-grammar-M1-06,Grammar form 文法形式の判断,2,ませんか
+1,grammar,1,7,T1-grammar-M1-07,Grammar form 文法形式の判断,1,が
+1,grammar,1,8,T1-grammar-M1-08,Grammar form 文法形式の判断,4,から
+1,grammar,1,9,T1-grammar-M1-09,Grammar form 文法形式の判断,4,ですが
+2,grammar,1,1,T2-grammar-M1-01,Grammar form 文法形式の判断,3,で
+2,grammar,1,2,T2-grammar-M1-02,Grammar form 文法形式の判断,1,と
+2,grammar,1,3,T2-grammar-M1-03,Grammar form 文法形式の判断,2,の
+2,grammar,1,4,T2-grammar-M1-04,Grammar form 文法形式の判断,2,に
+2,grammar,1,5,T2-grammar-M1-05,Grammar form 文法形式の判断,1,ないで
+2,grammar,1,6,T2-grammar-M1-06,Grammar form 文法形式の判断,3,も
+2,grammar,1,7,T2-grammar-M1-07,Grammar form 文法形式の判断,4,て
+2,grammar,1,8,T2-grammar-M1-08,Grammar form 文法形式の判断,3,まだ
+2,grammar,1,9,T2-grammar-M1-09,Grammar form 文法形式の判断,4,ました
+3,grammar,1,1,T3-grammar-M1-01,Grammar form 文法形式の判断,2,が
+3,grammar,1,2,T3-grammar-M1-02,Grammar form 文法形式の判断,1,では
+3,grammar,1,3,T3-grammar-M1-03,Grammar form 文法形式の判断,1,かった
+3,grammar,1,4,T3-grammar-M1-04,Grammar form 文法形式の判断,4,まえ
+3,grammar,1,5,T3-grammar-M1-05,Grammar form 文法形式の判断,3,ぐらい
+3,grammar,1,6,T3-grammar-M1-06,Grammar form 文法形式の判断,2,たい
+3,grammar,1,7,T3-grammar-M1-07,Grammar form 文法形式の判断,2,の
+3,grammar,1,8,T3-grammar-M1-08,Grammar form 文法形式の判断,3,で
+3,grammar,1,9,T3-grammar-M1-09,Grammar form 文法形式の判断,1,てから
+4,grammar,1,1,T4-grammar-M1-01,Grammar form 文法形式の判断,4,か
+4,grammar,1,2,T4-grammar-M1-02,Grammar form 文法形式の判断,4,ごろ
+4,grammar,1,3,T4-grammar-M1-03,Grammar form 文法形式の判断,3,より
+4,grammar,1,4,T4-grammar-M1-04,Grammar form 文法形式の判断,2,の
+4,grammar,1,5,T4-grammar-M1-05,Grammar form 文法形式の判断,1,で
+4,grammar,1,6,T4-grammar-M1-06,Grammar form 文法形式の判断,4,ください
+4,grammar,1,7,T4-grammar-M1-07,Grammar form 文法形式の判断,1,います
+4,grammar,1,8,T4-grammar-M1-08,Grammar form 文法形式の判断,2,つもり
+4,grammar,1,9,T4-grammar-M1-09,Grammar form 文法形式の判断,3,から
+1,grammar,2,1,T1-grammar-M2-01,Sentence composition 文の組み立て,2,中で
+1,grammar,2,2,T1-grammar-M2-02,Sentence composition 文の組み立て,1,いっしょに
+1,grammar,2,3,T1-grammar-M2-03,Sentence composition 文の組み立て,3,あまり
+1,grammar,2,4,T1-grammar-M2-04,Sentence composition 文の組み立て,4,ある
+2,grammar,2,1,T2-grammar-M2-01,Sentence composition 文の組み立て,4,おきて
+2,grammar,2,2,T2-grammar-M2-02,Sentence composition 文の組み立て,1,新しい
+2,grammar,2,3,T2-grammar-M2-03,Sentence composition 文の組み立て,3,話す
+2,grammar,2,4,T2-grammar-M2-04,Sentence composition 文の組み立て,2,かいた
+3,grammar,2,1,T3-grammar-M2-01,Sentence composition 文の組み立て,3,よく
+3,grammar,2,2,T3-grammar-M2-02,Sentence composition 文の組み立て,1,もらった
+3,grammar,2,3,T3-grammar-M2-03,Sentence composition 文の組み立て,4,も
+3,grammar,2,4,T3-grammar-M2-04,Sentence composition 文の組み立て,2,せまい
+4,grammar,2,1,T4-grammar-M2-01,Sentence composition 文の組み立て,3,からくて
+4,grammar,2,2,T4-grammar-M2-02,Sentence composition 文の組み立て,1,かけて
+4,grammar,2,3,T4-grammar-M2-03,Sentence composition 文の組み立て,2,すんで
+4,grammar,2,4,T4-grammar-M2-04,Sentence composition 文の組み立て,4,のんだ
+1,grammar,3,1,T1-grammar-M3-01,Text grammar 文章の文法,3,あるいてから
+1,grammar,3,2,T1-grammar-M3-02,Text grammar 文章の文法,1,だから
+1,grammar,3,3,T1-grammar-M3-03,Text grammar 文章の文法,4,そこ
+1,grammar,3,4,T1-grammar-M3-04,Text grammar 文章の文法,2,行きたいです
+2,grammar,3,1,T2-grammar-M3-01,Text grammar 文章の文法,3,はたらいて います
+2,grammar,3,2,T2-grammar-M3-02,Text grammar 文章の文法,2,して います
+2,grammar,3,3,T2-grammar-M3-03,Text grammar 文章の文法,4,だから
+2,grammar,3,4,T2-grammar-M3-04,Text grammar 文章の文法,1,国へ かえります
+3,grammar,3,1,T3-grammar-M3-01,Text grammar 文章の文法,3,ありません
+3,grammar,3,2,T3-grammar-M3-02,Text grammar 文章の文法,1,すわる ことが できません
+3,grammar,3,3,T3-grammar-M3-03,Text grammar 文章の文法,4,聞いたり
+3,grammar,3,4,T3-grammar-M3-04,Text grammar 文章の文法,2,大すきに なりました
+4,grammar,3,1,T4-grammar-M3-01,Text grammar 文章の文法,3,会って
+4,grammar,3,2,T4-grammar-M3-02,Text grammar 文章の文法,2,かかりました
+4,grammar,3,3,T4-grammar-M3-03,Text grammar 文章の文法,1,とても
+4,grammar,3,4,T4-grammar-M3-04,Text grammar 文章の文法,4,行きたいです
+1,reading,4,1,T1-reading-M4-01,Short passage 内容理解（短文）,1,かみを 五まい コピーします。
+1,reading,4,2,T1-reading-M4-02,Short passage 内容理解（短文）,2,友だちと ケーキを 食べて、ゲームを しました。
+2,reading,4,1,T2-reading-M4-01,Short passage 内容理解（短文）,4,くろい ペン
+2,reading,4,2,T2-reading-M4-02,Short passage 内容理解（短文）,3,一時半に 駅の まえへ 行きます。
+3,reading,4,1,T3-reading-M4-01,Short passage 内容理解（短文）,4,いぬと さんぽします。
+3,reading,4,2,T3-reading-M4-02,Short passage 内容理解（短文）,1,しゅくだいを します。
+4,reading,4,1,T4-reading-M4-01,Short passage 内容理解（短文）,3,本を 読みます。
+4,reading,4,2,T4-reading-M4-02,Short passage 内容理解（短文）,2,十一時
+1,reading,5,1,T1-reading-M5-01,Mid-size passage 内容理解（中文）,1,あまり すきでは ありませんでした。
+1,reading,5,2,T1-reading-M5-02,Mid-size passage 内容理解（中文）,4,ぜんぶ 食べる ことが できますが、まだ あまり すきでは ありません。
+2,reading,5,1,T2-reading-M5-01,Mid-size passage 内容理解（中文）,3,お父さん
+2,reading,5,2,T2-reading-M5-02,Mid-size passage 内容理解（中文）,2,学校の 入口で リンさんの しゃしんを 見る ことが できます。
+3,reading,5,1,T3-reading-M5-01,Mid-size passage 内容理解（中文）,3,二日
+3,reading,5,2,T3-reading-M5-02,Mid-size passage 内容理解（中文）,4,日本語が 上手に なったからです。
+4,reading,5,1,T4-reading-M5-01,Mid-size passage 内容理解（中文）,1,駅から ちかくて、へやが あかるいです。
+4,reading,5,2,T4-reading-M5-02,Mid-size passage 内容理解（中文）,2,となりの 人が よる おそくまで おんがくを 聞くからです。
+1,reading,6,1,T1-reading-M6-01,Information retrieval 情報検索,2,600円
+2,reading,6,1,T2-reading-M6-01,Information retrieval 情報検索,3,B
+3,reading,6,1,T3-reading-M6-01,Information retrieval 情報検索,1,8:30
+4,reading,6,1,T4-reading-M6-01,Information retrieval 情報検索,4,たまご と ぎゅうにゅう
+1,listening,1,1,T1-listening-M1-01,Task-based comprehension 課題理解,4,たまご と ぎゅうにゅう
+1,listening,1,2,T1-listening-M1-02,Task-based comprehension 課題理解,2,8:30
+1,listening,1,3,T1-listening-M1-03,Task-based comprehension 課題理解,1,飲みもの
+1,listening,1,4,T1-listening-M1-04,Task-based comprehension 課題理解,3,大きい あおい シャツ
+1,listening,1,5,T1-listening-M1-05,Task-based comprehension 課題理解,2,会ぎの へやを そうじします。
+1,listening,1,6,T1-listening-M1-06,Task-based comprehension 課題理解,4,駅の 北口
+1,listening,1,7,T1-listening-M1-07,Task-based comprehension 課題理解,3,20ページ
+2,listening,1,1,T2-listening-M1-01,Task-based comprehension 課題理解,1,電車
+2,listening,1,2,T2-listening-M1-02,Task-based comprehension 課題理解,3,アルバイト
+2,listening,1,3,T2-listening-M1-03,Task-based comprehension 課題理解,2,360円
+2,listening,1,4,T2-listening-M1-04,Task-based comprehension 課題理解,1,あかい 本 と ノート
+2,listening,1,5,T2-listening-M1-05,Task-based comprehension 課題理解,4,3:30
+2,listening,1,6,T2-listening-M1-06,Task-based comprehension 課題理解,2,つくえの 下
+2,listening,1,7,T2-listening-M1-07,Task-based comprehension 課題理解,3,すし
+3,listening,1,1,T3-listening-M1-01,Task-based comprehension 課題理解,1,手を あらいます。
+3,listening,1,2,T3-listening-M1-02,Task-based comprehension 課題理解,4,3ばん
+3,listening,1,3,T3-listening-M1-03,Task-based comprehension 課題理解,4,6まい
+3,listening,1,4,T3-listening-M1-04,Task-based comprehension 課題理解,1,セーター と コート
+3,listening,1,5,T3-listening-M1-05,Task-based comprehension 課題理解,3,かみ
+3,listening,1,6,T3-listening-M1-06,Task-based comprehension 課題理解,2,10:40
+3,listening,1,7,T3-listening-M1-07,Task-based comprehension 課題理解,3,ぎんこう
+4,listening,1,1,T4-listening-M1-01,Task-based comprehension 課題理解,1,くだもの
+4,listening,1,2,T4-listening-M1-02,Task-based comprehension 課題理解,2,木よう日
+4,listening,1,3,T4-listening-M1-03,Task-based comprehension 課題理解,4,二つ
+4,listening,1,4,T4-listening-M1-04,Task-based comprehension 課題理解,1,本を かえします。
+4,listening,1,5,T4-listening-M1-05,Task-based comprehension 課題理解,4,外
+4,listening,1,6,T4-listening-M1-06,Task-based comprehension 課題理解,3,長い くろい かさ
+4,listening,1,7,T4-listening-M1-07,Task-based comprehension 課題理解,2,学校の 前
+1,listening,2,1,T1-listening-M2-01,Point comprehension ポイント理解,1,本を 読みました。
+1,listening,2,2,T1-listening-M2-02,Point comprehension ポイント理解,4,4月8日
+1,listening,2,3,T1-listening-M2-03,Point comprehension ポイント理解,2,4人
+1,listening,2,4,T1-listening-M2-04,Point comprehension ポイント理解,3,お母さんが びょうきだったからです。
+1,listening,2,5,T1-listening-M2-05,Point comprehension ポイント理解,2,おちゃ
+1,listening,2,6,T1-listening-M2-06,Point comprehension ポイント理解,1,5かい
+2,listening,2,1,T2-listening-M2-01,Point comprehension ポイント理解,3,7:30
+2,listening,2,2,T2-listening-M2-02,Point comprehension ポイント理解,4,くつ
+2,listening,2,3,T2-listening-M2-03,Point comprehension ポイント理解,1,2年
+2,listening,2,4,T2-listening-M2-04,Point comprehension ポイント理解,3,うみ
+2,listening,2,5,T2-listening-M2-05,Point comprehension ポイント理解,4,電車が おくれたからです。
+2,listening,2,6,T2-listening-M2-06,Point comprehension ポイント理解,2,五つ
+3,listening,2,1,T3-listening-M2-01,Point comprehension ポイント理解,4,じてんしゃ
+3,listening,2,2,T3-listening-M2-02,Point comprehension ポイント理解,1,大学の ちかく
+3,listening,2,3,T3-listening-M2-03,Point comprehension ポイント理解,3,火よう日
+3,listening,2,4,T3-listening-M2-04,Point comprehension ポイント理解,2,テニス
+3,listening,2,5,T3-listening-M2-05,Point comprehension ポイント理解,1,2時
+3,listening,2,6,T3-listening-M2-06,Point comprehension ポイント理解,4,めがねを かけて いて、せが ひくい 人
+4,listening,2,1,T4-listening-M2-01,Point comprehension ポイント理解,3,2時間
+4,listening,2,2,T4-listening-M2-02,Point comprehension ポイント理解,2,レストラン
+4,listening,2,3,T4-listening-M2-03,Point comprehension ポイント理解,1,12さい
+4,listening,2,4,T4-listening-M2-04,Point comprehension ポイント理解,3,さいふ
+4,listening,2,5,T4-listening-M2-05,Point comprehension ポイント理解,4,6時
+4,listening,2,6,T4-listening-M2-06,Point comprehension ポイント理解,2,バス
+1,listening,3,1,T1-listening-M3-01,Utterance expressions 発話表現,1,おはよう ございます。
+1,listening,3,2,T1-listening-M3-02,Utterance expressions 発話表現,2,おじゃまします。
+1,listening,3,3,T1-listening-M3-03,Utterance expressions 発話表現,3,いただきます。
+1,listening,3,4,T1-listening-M3-04,Utterance expressions 発話表現,3,その ペンを 見せて ください。
+1,listening,3,5,T1-listening-M3-05,Utterance expressions 発話表現,1,かさを かして ください。
+2,listening,3,1,T2-listening-M3-01,Utterance expressions 発話表現,2,いってきます。
+2,listening,3,2,T2-listening-M3-02,Utterance expressions 発話表現,2,すみません。
+2,listening,3,3,T2-listening-M3-03,Utterance expressions 発話表現,3,先生、ちょっと しつもんしても いいですか。
+2,listening,3,4,T2-listening-M3-04,Utterance expressions 発話表現,1,じゃ、また あした。
+2,listening,3,5,T2-listening-M3-05,Utterance expressions 発話表現,3,これ、どうぞ。
+3,listening,3,1,T3-listening-M3-01,Utterance expressions 発話表現,1,おやすみなさい。
+3,listening,3,2,T3-listening-M3-02,Utterance expressions 発話表現,2,いらっしゃいませ。
+3,listening,3,3,T3-listening-M3-03,Utterance expressions 発話表現,2,しつれいします。
+3,listening,3,4,T3-listening-M3-04,Utterance expressions 発話表現,3,すみません、駅は どこですか。
+3,listening,3,5,T3-listening-M3-05,Utterance expressions 発話表現,1,もう いっかい 言って ください。
+4,listening,3,1,T4-listening-M3-01,Utterance expressions 発話表現,3,ごちそうさまでした。
+4,listening,3,2,T4-listening-M3-02,Utterance expressions 発話表現,1,はじめまして。
+4,listening,3,3,T4-listening-M3-03,Utterance expressions 発話表現,2,ただいま。
+4,listening,3,4,T4-listening-M3-04,Utterance expressions 発話表現,3,どうぞ、すわって ください。
+4,listening,3,5,T4-listening-M3-05,Utterance expressions 発話表現,2,まどを あけても いいですか。
+1,listening,4,1,T1-listening-M4-01,Quick response 即時応答,2,はい、げんきです。
+1,listening,4,2,T1-listening-M4-02,Quick response 即時応答,1,わたしのです。
+1,listening,4,3,T1-listening-M4-03,Quick response 即時応答,3,ええ、かえりましょう。
+1,listening,4,4,T1-listening-M4-04,Quick response 即時応答,1,ええ、とても さむかったですね。
+1,listening,4,5,T1-listening-M4-05,Quick response 即時応答,2,三時半です。
+1,listening,4,6,T1-listening-M4-06,Quick response 即時応答,3,いいえ、どういたしまして。
+2,listening,4,1,T2-listening-M4-01,Quick response 即時応答,1,キムです。
+2,listening,4,2,T2-listening-M4-02,Quick response 即時応答,2,タイから 来ました。
+2,listening,4,3,T2-listening-M4-03,Quick response 即時応答,3,いいえ、けっこうです。
+2,listening,4,4,T2-listening-M4-04,Quick response 即時応答,1,いいえ、まだです。
+2,listening,4,5,T2-listening-M4-05,Quick response 即時応答,3,十時ごろ 来ます。
+2,listening,4,6,T2-listening-M4-06,Quick response 即時応答,2,ええ、どうぞ。
+3,listening,4,1,T3-listening-M4-01,Quick response 即時応答,1,あそこです。
+3,listening,4,2,T3-listening-M4-02,Quick response 即時応答,3,いいえ、あまり むずかしくないです。
+3,listening,4,3,T3-listening-M4-03,Quick response 即時応答,2,じゃ、おちゃを おねがいします。
+3,listening,4,4,T3-listening-M4-04,Quick response 即時応答,1,きょねん 来ました。
+3,listening,4,5,T3-listening-M4-05,Quick response 即時応答,3,はじめまして。山下です。よろしく おねがいします。
+3,listening,4,6,T3-listening-M4-06,Quick response 即時応答,2,一つ 百円です。
+4,listening,4,1,T4-listening-M4-01,Quick response 即時応答,3,友だちと テニスを しました。
+4,listening,4,2,T4-listening-M4-02,Quick response 即時応答,2,山川さんです。
+4,listening,4,3,T4-listening-M4-03,Quick response 即時応答,1,はい、どうぞ。
+4,listening,4,4,T4-listening-M4-04,Quick response 即時応答,3,しつれいします。
+4,listening,4,5,T4-listening-M4-05,Quick response 即時応答,2,おつかれさまでした。
+4,listening,4,6,T4-listening-M4-06,Quick response 即時応答,1,そうですね。

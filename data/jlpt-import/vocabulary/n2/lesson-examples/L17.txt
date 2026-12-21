@@ -1,0 +1,54 @@
+緯度|latitude||緯度{いど}と経度{けいど}=latitude and longitude;北緯{ほくい}=north latitude;緯度{いど}が高{たか}い=far from the equator|北海道{ほっかいどう}は[[緯度]]が高{たか}いので、冬{ふゆ}がとても寒{さむ}い。|Hokkaido is at a high latitude, so its winters are very cold.
+運河|canal||運河{うんが}を作{つく}る=build a canal;運河{うんが}沿{ぞ}いの町{まち}=a canal town;パナマ運河{うんが}=the Panama Canal|古{ふる}い港町{みなとまち}の[[運河]]沿{ぞ}いを散歩{さんぽ}した。|I walked along the canal in an old port town.
+欧米|Europe and America; the West||欧米{おうべい}の国々{くにぐに}=Western countries;欧米{おうべい}文化{ぶんか}=Western culture;欧米{おうべい}人{じん}=Westerners|明治{めいじ}時代{じだい}、日本{にほん}は[[欧米]]の文化{ぶんか}を取{と}り入{い}れた。|In the Meiji era, Japan adopted Western culture.
+屋外|outdoors||屋外{おくがい}プール=an outdoor pool;屋外{おくがい}で遊{あそ}ぶ=play outdoors;屋外{おくがい}コンサート=an open-air concert|暑{あつ}い日{ひ}は、[[屋外]]での運動{うんどう}に気{き}をつけよう。|Be careful exercising outdoors on hot days.
+会館|hall (public building)||市民{しみん}会館{かいかん}=a civic hall;結婚{けっこん}会館{かいかん}=a wedding hall;会館{かいかん}で開{ひら}く=hold at a hall|コンサートは市民{しみん}[[会館]]で開{ひら}かれる。|The concert will be held at the civic hall.
+各地|various places; all over||全国{ぜんこく}各地{かくち}=all over the country;各地{かくち}で雨{あめ}=rain in many places;世界{せかい}各地{かくち}=all over the world|今日{きょう}は全国{ぜんこく}[[各地]]で雪{ゆき}が降{ふ}った。|It snowed all over the country today.
+箇所|place; spot; part||間違{まちが}った箇所{かしょ}=the wrong part;危険{きけん}な箇所{かしょ}=a dangerous spot;三{さん}箇所{かしょ}=three places|レポートの間違{まちが}っている[[箇所]]に、線{せん}を引{ひ}いた。|I underlined the parts of the report that were wrong.
+関西|Kansai (Osaka, Kyoto, Kobe area)||関西{かんさい}弁{べん}=Kansai dialect;関西{かんさい}出身{しゅっしん}=from Kansai;関西{かんさい}空港{くうこう}=Kansai Airport|わたしは[[関西]]の出身{しゅっしん}なので、関西{かんさい}弁{べん}を話{はな}す。|I'm from Kansai, so I speak Kansai dialect.
+関東|Kanto (Tokyo area)||関東{かんとう}地方{ちほう}=the Kanto region;関東{かんとう}と関西{かんさい}=Kanto and Kansai;関東{かんとう}出身{しゅっしん}=from Kanto|[[関東]]と関西{かんさい}では、うどんの味{あじ}が違{ちが}う。|Udon tastes different in Kanto and Kansai.
+看板|sign; signboard||店{みせ}の看板{かんばん}=a shop sign;看板{かんばん}を出{だ}す=put up a sign;看板{かんばん}メニュー=the signature dish|あの大{おお}きな[[看板]]の店{みせ}が、有名{ゆうめい}なラーメン屋{や}だ。|The shop with that big sign is a famous ramen place.
+外部|outside; external||外部{がいぶ}の人{ひと}=outsiders;外部{がいぶ}に漏{も}れる=leak out;外部{がいぶ}から見{み}る=see from outside|この情報{じょうほう}は[[外部]]の人{ひと}に話{はな}さないでください。|Please don't tell outsiders about this information.
+境界|boundary; border||境界{きょうかい}線{せん}=a boundary line;土地{とち}の境界{きょうかい}=a property boundary;国{くに}の境界{きょうかい}=a national border|となりの家{いえ}との[[境界]]に、木{き}を植{う}えた。|We planted trees along the boundary with next door.
+区域|zone; area||立入{たちいり}禁止{きんし}区域{くいき}=a no-entry zone;禁煙{きんえん}区域{くいき}=a no-smoking area;配達{はいたつ}区域{くいき}=a delivery area|ここは禁煙{きんえん}[[区域]]です。|This is a no-smoking area.
+経度|longitude||経度{けいど}と緯度{いど}=longitude and latitude;東経{とうけい}=east longitude;経度{けいど}を測{はか}る=measure longitude|地図{ちず}で場所{ばしょ}を[[経度]]と緯度{いど}で調{しら}べた。|I found the place on the map by longitude and latitude.
+高層|high-rise||高層{こうそう}ビル=a high-rise building;高層{こうそう}マンション=a high-rise apartment block;超{ちょう}高層{こうそう}=a skyscraper|駅前{えきまえ}に[[高層]]ビルが次々{つぎつぎ}に建{た}っている。|High-rise buildings are going up one after another by the station.
+下町|old downtown area||東京{とうきょう}の下町{したまち}=old Tokyo neighbourhoods;下町{したまち}の人情{にんじょう}=downtown warmth;下町{したまち}育{そだ}ち=raised downtown|祖父{そふ}は[[下町]]で生{う}まれ育{そだ}った。|My grandfather was born and raised in the old downtown.
+周辺|surrounding area||駅{えき}の周辺{しゅうへん}=around the station;周辺{しゅうへん}地域{ちいき}=the surrounding area;東京{とうきょう}周辺{しゅうへん}=the Tokyo area|駅{えき}の[[周辺]]には、店{みせ}がたくさんある。|There are lots of shops around the station.
+正面|front; straight ahead||正面{しょうめん}玄関{げんかん}=the main entrance;正面{しょうめん}から見{み}る=see from the front;駅{えき}の正面{しょうめん}=in front of the station|ホテルは駅{えき}の[[正面]]にあります。|The hotel is right in front of the station.
+正門|main gate||学校{がっこう}の正門{せいもん}=the school gate;正門{せいもん}前{まえ}=in front of the main gate;正門{せいもん}から入{はい}る=go in by the main gate|大学{だいがく}の[[正門]]の前{まえ}で写真{しゃしん}を撮{と}った。|I took a photo in front of the university's main gate.
+赤道|equator||赤道{せきどう}を越{こ}える=cross the equator;赤道{せきどう}直下{ちょっか}=right on the equator;赤道{せきどう}付近{ふきん}=near the equator|[[赤道]]に近{ちか}い国{くに}は、一年中{いちねんじゅう}暑{あつ}い。|Countries near the equator are hot all year round.
+地帯|zone; belt (of land)||工業{こうぎょう}地帯{ちたい}=an industrial zone;安全{あんぜん}地帯{ちたい}=a safe zone;砂漠{さばく}地帯{ちたい}=a desert area|この辺{へん}は工場{こうじょう}が多{おお}い工業{こうぎょう}[[地帯]]だ。|This area is an industrial zone with lots of factories.
+地点|spot; point (on a map)||出発{しゅっぱつ}地点{ちてん}=the starting point;中間{ちゅうかん}地点{ちてん}=the halfway point;同{おな}じ地点{ちてん}=the same spot|マラソンの中間{ちゅうかん}[[地点]]で、水{みず}を飲{の}んだ。|I drank water at the halfway point of the marathon.
+地名|place name||珍{めずら}しい地名{ちめい}=an unusual place name;地名{ちめい}の由来{ゆらい}=the origin of a place name;読{よ}めない地名{ちめい}=a place name you can't read|日本{にほん}には読{よ}み方{かた}が難{むずか}しい[[地名]]が多{おお}い。|Japan has many place names that are hard to read.
+丁目|block (in a Japanese address)||一{いっ}丁目{ちょうめ}=block 1;三{さん}丁目{ちょうめ}の角{かど}=the corner of block 3;何{なん}丁目{ちょうめ}=which block|わたしの家{いえ}は、駅{えき}の北{きた}の二[[丁目]]にある。|My house is in 2-chōme, north of the station.
+出入り口|entrance and exit; doorway||出入{でい}り口{ぐち}をふさぐ=block the doorway;店{みせ}の出入{でい}り口{ぐち}=a shop's entrance;非常{ひじょう}出入{でい}り口{ぐち}=an emergency exit|[[出入り口]]の前{まえ}に自転車{じてんしゃ}を置{お}かないでください。|Please don't leave bikes in front of the doorway.
+都心|city centre (esp. central Tokyo)||都心{としん}に住{す}む=live in the city centre;都心{としん}から離{はな}れる=move away from the centre;都心{としん}まで三十分{さんじゅっぷん}=30 minutes to the centre|[[都心]]は家賃{やちん}が高{たか}いので、郊外{こうがい}に住{す}んでいる。|Rent is high in the city centre, so I live in the suburbs.
+並木|row of trees; tree-lined||桜{さくら}並木{なみき}=a row of cherry trees;並木{なみき}道{みち}=a tree-lined road;いちょう並木{なみき}=a row of ginkgo trees|春{はる}は川沿{かわぞ}いの桜{さくら}[[並木]]がきれいだ。|In spring the cherry trees along the river are beautiful.
+南極|the South Pole; Antarctica||南極{なんきょく}大陸{たいりく}=Antarctica;南極{なんきょく}の氷{こおり}=Antarctic ice;南極{なんきょく}観測{かんそく}=Antarctic research|[[南極]]にはペンギンがたくさんいる。|There are lots of penguins in Antarctica.
+南米|South America||南米{なんべい}旅行{りょこう}=a trip to South America;南米{なんべい}の国{くに}=a South American country;南米{なんべい}出身{しゅっしん}=from South America|来年{らいねん}、一か月{げつ}かけて[[南米]]を旅行{りょこう}したい。|Next year I want to spend a month travelling in South America.
+半島|peninsula||半島{はんとう}の先{さき}=the tip of a peninsula;伊豆{いず}半島{はんとう}=the Izu Peninsula;半島{はんとう}をめぐる=tour a peninsula|[[半島]]の先{さき}まで車{くるま}でドライブした。|We drove to the tip of the peninsula.
+番地|house number (in an address)||住所{じゅうしょ}の番地{ばんち}=the house number;番地{ばんち}を書{か}く=write the house number;何番地{なんばんち}=which number|住所{じゅうしょ}は[[番地]]まで正{ただ}しく書{か}いてください。|Please write your address correctly, including the house number.
+人通り|people passing by; foot traffic||人通{ひとどお}りが多{おお}い=busy with people;人通{ひとどお}りが少{すく}ない=quiet;人通{ひとどお}りのない道{みち}=a deserted street|夜{よる}は[[人通り]]が少{すく}ないので、一人{ひとり}で歩{ある}かないほうがいい。|There aren't many people around at night, so it's better not to walk alone.
+広場|square; open space||駅前{えきまえ}広場{ひろば}=the station square;広場{ひろば}に集{あつ}まる=gather in the square;子{こ}どもの広場{ひろば}=a play area|お祭{まつ}りの日{ひ}は、[[広場]]に屋台{やたい}が並{なら}ぶ。|On festival days, food stalls line the square.
+ビルディング|building (old word for ビル)||高{たか}いビルディング=a tall building;オフィスビルディング=an office building;古{ふる}いビルディング=an old building|この[[ビルディング]]は百年{ひゃくねん}前{まえ}に建{た}てられた。|This building was built a hundred years ago.
+付近|neighbourhood; vicinity||駅{えき}の付近{ふきん}=near the station;この付近{ふきん}=around here;付近{ふきん}の住民{じゅうみん}=local residents|この[[付近]]に郵便局{ゆうびんきょく}はありますか。|Is there a post office around here?
+ふるさと|hometown; home||ふるさとに帰{かえ}る=go back to your hometown;心{こころ}のふるさと=a spiritual home;ふるさとの味{あじ}=a taste of home|お盆{ぼん}には毎年{まいとし}[[ふるさと]]に帰{かえ}る。|I go back to my hometown every year at Obon.
+噴水|fountain||公園{こうえん}の噴水{ふんすい}=a park fountain;噴水{ふんすい}の前{まえ}=in front of the fountain;噴水{ふんすい}で遊{あそ}ぶ=play in a fountain|公園{こうえん}の[[噴水]]の前{まえ}で待{ま}ち合{あ}わせた。|We met up in front of the fountain in the park.
+方面|direction; area||東京{とうきょう}方面{ほうめん}=towards Tokyo;各{かく}方面{ほうめん}=all directions;駅{えき}方面{ほうめん}=the station area|大阪{おおさか}[[方面]]の電車{でんしゃ}は三番線{さんばんせん}です。|Trains towards Osaka leave from track 3.
+北極|the North Pole; the Arctic||北極{ほっきょく}の氷{こおり}=Arctic ice;北極{ほっきょく}グマ=a polar bear;北極{ほっきょく}星{せい}=the North Star|[[北極]]の氷{こおり}が、少{すこ}しずつ溶{と}けている。|The Arctic ice is slowly melting.
+街角|street corner||街角{まちかど}に立{た}つ=stand on a street corner;街角{まちかど}で会{あ}う=meet on the street;街角{まちかど}の店{みせ}=a corner shop|[[街角]]で、偶然{ぐうぜん}昔{むかし}の友{とも}だちに会{あ}った。|I ran into an old friend on a street corner.
+名所|famous sight||桜{さくら}の名所{めいしょ}=a famous cherry blossom spot;観光{かんこう}名所{めいしょ}=a tourist sight;名所{めいしょ}を回{まわ}る=go round the sights|この公園{こうえん}は桜{さくら}の[[名所]]として有名{ゆうめい}だ。|This park is famous for its cherry blossoms.
+名物|local speciality||名物{めいぶつ}料理{りょうり}=a local speciality dish;京都{きょうと}の名物{めいぶつ}=a Kyoto speciality;名物{めいぶつ}先生{せんせい}=a well-known teacher|この町{まち}の[[名物]]は、新鮮{しんせん}な魚{さかな}だ。|This town is famous for its fresh fish.
+行方|whereabouts||行方{ゆくえ}不明{ふめい}=missing;行方{ゆくえ}を探{さが}す=look for someone;試合{しあい}の行方{ゆくえ}=how a match will turn out|山{やま}で[[行方]]不明{ふめい}になった人{ひと}が、無事{ぶじ}に見{み}つかった。|The person who went missing in the mountains was found safe.
+よそ|somewhere else; other people's||よその家{いえ}=other people's houses;よそ見{み}=looking away;よそから来{き}た人{ひと}=an outsider|運転中{うんてんちゅう}に[[よそ]]見{み}をしてはいけない。|Don't look away while you're driving.
+四つ角|crossroads||四{よ}つ角{かど}を曲{ま}がる=turn at the crossroads;次{つぎ}の四{よ}つ角{かど}=the next crossroads;四{よ}つ角{かど}の店{みせ}=a corner shop|二{ふた}つ目{め}の[[四つ角]]を左{ひだり}に曲{ま}がってください。|Turn left at the second crossroads.
+列島|chain of islands; archipelago||日本{にほん}列島{れっとう}=the Japanese islands;列島{れっとう}全体{ぜんたい}=across the islands;列島{れっとう}を縦断{じゅうだん}する=travel the length of Japan|台風{たいふう}が日本{にほん}[[列島]]を縦断{じゅうだん}した。|The typhoon swept along the length of Japan.
+ロビー|lobby||ホテルのロビー=a hotel lobby;ロビーで待{ま}つ=wait in the lobby;広{ひろ}いロビー=a large lobby|三時{さんじ}にホテルの[[ロビー]]で会{あ}いましょう。|Let's meet in the hotel lobby at three.
+荒れる|to be stormy; to get rough||海{うみ}が荒{あ}れる=the sea is rough;天気{てんき}が荒{あ}れる=the weather turns stormy;肌{はだ}が荒{あ}れる=your skin gets rough|台風{たいふう}で海{うみ}が[[荒れて]]、船{ふね}が出{で}なかった。|The sea was rough because of the typhoon, and the boats didn't go out.
+#syn 名所 or 名物?|名所{めいしょ}=a famous PLACE to visit.|名物{めいぶつ}=a famous THING from a place, often food.|京都{きょうと}の名所{めいしょ}を見{み}て回{まわ}った。=I toured Kyoto's famous sights.=1|この町{まち}の名物{めいぶつ}はうなぎだ。=This town's speciality is eel.=1|京都{きょうと}の名物{めいぶつ}は古{ふる}いお寺{てら}だ。=For a place to visit: use 名所.=0
+#syn 付近 or 周辺?|付近{ふきん}=near a point: "around here, near the station".|周辺{しゅうへん}=the whole area around something, often wider.|この付近{ふきん}にコンビニはありますか。=Is there a convenience store near here?=1|東京{とうきょう}周辺{しゅうへん}の地域{ちいき}=the areas around Tokyo=1|東京{とうきょう}付近{ふきん}の県{けん}を全部{ぜんぶ}調{しら}べた。=For a wide area: use 周辺.=0
+#reg 屋外{おくがい}|外{そと}|outdoors
+#reg 付近{ふきん}|近{ちか}く|nearby
+#reg ふるさと|地元{じもと}|hometown
+#use 方面 人通り 行方

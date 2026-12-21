@@ -1,0 +1,54 @@
+面積|area (size of a surface)||面積{めんせき}が広{ひろ}い=large in area;土地{とち}の面積{めんせき}=land area;面積{めんせき}を求{もと}める=find the area|この部屋{へや}の[[面積]]は二十{にじゅう}平方{へいほう}メートルだ。|This room is twenty square metres.
+容積|capacity; volume (inside)||容積{ようせき}が大{おお}きい=have a large capacity;冷蔵庫{れいぞうこ}の容積{ようせき}=a fridge's capacity;容積{ようせき}を測{はか}る=measure capacity|この冷蔵庫{れいぞうこ}は[[容積]]が大{おお}きい。|This fridge has a large capacity.
+リットル|litre||一{いち}リットル=one litre;二{に}リットルのペットボトル=a two-litre bottle;リットル単位{たんい}=in litres|毎日{まいにち}二[[リットル]]の水{みず}を飲{の}むようにしている。|I try to drink two litres of water every day.
+割り算|division (maths)||割{わ}り算{ざん}をする=divide;割{わ}り算{ざん}の余{あま}り=the remainder;割{わ}り算{ざん}が苦手{にがて}=bad at division|十{じゅう}を三{さん}で[[割り算]]すると、一{いち}余{あま}る。|Ten divided by three leaves a remainder of one.
+恩恵|benefit; blessing|書|恩恵{おんけい}を受{う}ける=benefit from;自然{しぜん}の恩恵{おんけい}=nature's gifts;技術{ぎじゅつ}の恩恵{おんけい}=the benefits of technology|この町{まち}は温泉{おんせん}の[[恩恵]]を受{う}けている。|This town benefits from its hot springs.
+開会|opening (of a meeting or event)||開会{かいかい}式{しき}=an opening ceremony;開会{かいかい}のあいさつ=an opening speech;開会{かいかい}する=open|オリンピックの[[開会]]式{しき}をテレビで見{み}た。|I watched the Olympic opening ceremony on TV.
+解散|breaking up; dissolution||ここで解散{かいさん}=we'll split up here;グループが解散{かいさん}する=a group breaks up;国会{こっかい}の解散{かいさん}=dissolving the Diet|遠足{えんそく}は、駅{えき}で[[解散]]になった。|The school trip ended and we split up at the station.
+解放|release; freedom||人質{ひとじち}を解放{かいほう}する=free hostages;仕事{しごと}から解放{かいほう}される=be free from work;解放{かいほう}感{かん}=a sense of freedom|試験{しけん}が終{お}わって、やっと勉強{べんきょう}から[[解放]]された。|The exams are over, and I'm finally free from studying.
+可決|passing (a bill or motion)|書|法案{ほうあん}が可決{かけつ}される=a bill is passed;賛成{さんせい}多数{たすう}で可決{かけつ}=passed by majority;可決{かけつ}と否決{ひけつ}=passed and rejected|新{あたら}しい法律{ほうりつ}が国会{こっかい}で[[可決]]された。|A new law was passed by the Diet.
+官庁|government office; the authorities|書|官庁{かんちょう}街{がい}=a government district;中央{ちゅうおう}官庁{かんちょう}=central government offices;官庁{かんちょう}に勤{つと}める=work for the government|霞{かすみ}が関{せき}には[[官庁]]が集{あつ}まっている。|Government offices are concentrated in Kasumigaseki.
+基地|base (military or expedition)||軍事{ぐんじ}基地{きち}=a military base;秘密{ひみつ}基地{きち}=a secret base;南極{なんきょく}基地{きち}=an Antarctic base|子{こ}どものころ、森{もり}に秘密{ひみつ}[[基地]]を作{つく}った。|As a child I built a secret base in the woods.
+共産|communist; communism|書|共産{きょうさん}主義{しゅぎ}=communism;共産{きょうさん}党{とう}=the Communist Party;共産{きょうさん}国{こく}=a communist country|その国{くに}は、昔{むかし}[[共産]]主義{しゅぎ}の国{くに}だった。|That country used to be communist.
+規律|discipline; order||規律{きりつ}を守{まも}る=keep discipline;規律{きりつ}正{ただ}しい=well-disciplined;厳{きび}しい規律{きりつ}=strict rules|この学校{がっこう}は[[規律]]が厳{きび}しい。|This school has strict discipline.
+県庁|prefectural office||県庁{けんちょう}所在地{しょざいち}=the prefectural capital;県庁{けんちょう}に勤{つと}める=work at the prefectural office;県庁{けんちょう}前{まえ}=in front of the prefectural office|父{ちち}は[[県庁]]で働{はたら}いている。|My father works at the prefectural office.
+公害|pollution||公害{こうがい}問題{もんだい}=pollution problems;公害{こうがい}病{びょう}=a pollution-related disease;騒音{そうおん}公害{こうがい}=noise pollution|昔{むかし}、この町{まち}は工場{こうじょう}の[[公害]]に苦{くる}しんだ。|Long ago this town suffered from factory pollution.
+公共|public||公共{こうきょう}の場{ば}=a public place;公共{こうきょう}施設{しせつ}=public facilities;公共{こうきょう}料金{りょうきん}=utility bills|[[公共]]の場{ば}では、大{おお}きな声{こえ}で話{はな}さないようにしよう。|Don't talk loudly in public places.
+公式|official; formula||公式{こうしき}発表{はっぴょう}=an official announcement;公式{こうしき}サイト=an official website;数学{すうがく}の公式{こうしき}=a maths formula|詳{くわ}しいことは[[公式]]サイトを見{み}てください。|See the official website for details.
+公衆|the public||公衆{こうしゅう}電話{でんわ}=a public phone;公衆{こうしゅう}トイレ=a public toilet;公衆{こうしゅう}の前{まえ}で=in public|今{いま}は[[公衆]]電話{でんわ}がほとんどない。|There are hardly any public phones these days.
+公表|official announcement||結果{けっか}を公表{こうひょう}する=announce the results;公表{こうひょう}される=be made public;公表{こうひょう}前{まえ}=before release|試験{しけん}の結果{けっか}は、来月{らいげつ}[[公表]]される。|The exam results will be announced next month.
+公務|official duties||公務{こうむ}員{いん}=a civil servant;公務{こうむ}で出張{しゅっちょう}する=travel on official business;公務{こうむ}中{ちゅう}=on duty|兄{あに}は市役所{しやくしょ}の[[公務]]員{いん}だ。|My brother is a civil servant at the city office.
+国立|national (run by the state)||国立{こくりつ}大学{だいがく}=a national university;国立{こくりつ}公園{こうえん}=a national park;国立{こくりつ}博物館{はくぶつかん}=a national museum|週末{しゅうまつ}に[[国立]]公園{こうえん}でキャンプをした。|We camped in a national park at the weekend.
+省|ministry (of government)||文部科学省{もんぶかがくしょう}=the Ministry of Education;外務省{がいむしょう}=the Foreign Ministry;省{しょう}の発表{はっぴょう}=a ministry announcement|姉{あね}は外務[[省]]で働{はたら}いている。|My sister works at the Foreign Ministry.
+申請|application (to an office)||ビザを申請{しんせい}する=apply for a visa;申請{しんせい}書{しょ}=an application form;申請{しんせい}が通{とお}る=an application is approved|入国{にゅうこく}管理局{かんりきょく}でビザの延長{えんちょう}を[[申請]]した。|I applied for a visa extension at the immigration office.
+自衛|self-defence||自衛{じえい}隊{たい}=the Self-Defense Forces;自衛{じえい}手段{しゅだん}=a means of self-defence;自衛{じえい}する=protect yourself|災害{さいがい}のとき、[[自衛]]隊{たい}が人々{ひとびと}を助{たす}けた。|The Self-Defense Forces helped people in the disaster.
+自治|self-government||地方{ちほう}自治{じち}=local self-government;自治{じち}体{たい}=a local government;自治{じち}会{かい}=a residents' association|ごみの出{だ}し方{かた}は、[[自治]]体{たい}によって違{ちが}う。|How you put out rubbish differs by local authority.
+政党|political party||政党{せいとう}に入{はい}る=join a party;新{あたら}しい政党{せいとう}=a new party;二大{にだい}政党{せいとう}=two big parties|選挙{せんきょ}の前{まえ}に、各{かく}[[政党]]が公約{こうやく}を発表{はっぴょう}した。|Before the election, each party announced its promises.
+成立|being formed; being passed||法律{ほうりつ}が成立{せいりつ}する=a law is passed;契約{けいやく}が成立{せいりつ}する=a contract is made;話{はなし}が成立{せいりつ}する=a deal is struck|二{ふた}つの会社{かいしゃ}の間{あいだ}で、契約{けいやく}が[[成立]]した。|A contract was agreed between the two companies.
+専制|autocracy; dictatorship|書|専制{せんせい}政治{せいじ}=autocratic rule;専制{せんせい}君主{くんしゅ}=a despot;専制{せんせい}的{てき}=dictatorial|昔{むかし}、この国{くに}は王{おう}の[[専制]]政治{せいじ}だった。|Long ago this country was ruled by an all-powerful king.
+総理大臣|prime minister||内閣{ないかく}総理大臣{そうりだいじん}=the prime minister;総理大臣{そうりだいじん}になる=become prime minister;総理大臣{そうりだいじん}の発言{はつげん}=the PM's remarks|新{あたら}しい[[総理大臣]]が記者{きしゃ}会見{かいけん}をした。|The new prime minister held a press conference.
+属する|to belong to||チームに属{ぞく}する=belong to a team;同{おな}じグループに属{ぞく}する=be in the same group;会社{かいしゃ}に属{ぞく}する=belong to a company|わたしは大学{だいがく}でテニス部{ぶ}に[[属して]]いる。|I belong to the tennis club at university.
+対策|measure; countermeasure||対策{たいさく}を立{た}てる=make a plan to deal with it;地震{じしん}対策{たいさく}=earthquake measures;試験{しけん}対策{たいさく}=exam preparation|市{し}は大雨{おおあめ}の[[対策]]を急{いそ}いでいる。|The city is rushing to prepare measures against heavy rain.
+体制|system; structure (of an organisation)||新{しん}体制{たいせい}=a new structure;二十四時間{にじゅうよじかん}体制{たいせい}=a 24-hour system;体制{たいせい}を整{ととの}える=get the system ready|この病院{びょういん}は二十四時間{にじゅうよじかん}[[体制]]で患者{かんじゃ}を受{う}け入{い}れる。|This hospital takes patients around the clock.
+対立|conflict; opposition||意見{いけん}が対立{たいりつ}する=opinions clash;対立{たいりつ}を避{さ}ける=avoid conflict;激{はげ}しい対立{たいりつ}=a fierce clash|会議{かいぎ}で二人{ふたり}の意見{いけん}が[[対立]]した。|The two clashed in the meeting.
+手続き|procedure; paperwork||手続{てつづ}きをする=do the paperwork;入学{にゅうがく}手続{てつづ}き=enrolment procedures;手続{てつづ}きが面倒{めんどう}=the paperwork is a pain|引{ひ}っ越{こ}したので、市役所{しやくしょ}で住所{じゅうしょ}変更{へんこう}の[[手続き]]をした。|I moved, so I did the paperwork to change my address at the city office.
+統一|unification; making uniform||国{くに}を統一{とういつ}する=unify a country;統一{とういつ}感{かん}=a sense of unity;意見{いけん}を統一{とういつ}する=agree on one view|資料{しりょう}の文字{もじ}の大{おお}きさを[[統一]]した。|I made the text the same size throughout the document.
+付属|attached; affiliated||大学{だいがく}付属{ふぞく}病院{びょういん}=a university hospital;付属{ふぞく}品{ひん}=accessories;付属{ふぞく}高校{こうこう}=an affiliated high school|このカメラには、[[付属]]品{ひん}としてケースがついている。|This camera comes with a case as an accessory.
+閉会|closing (of a meeting or event)||閉会{へいかい}式{しき}=a closing ceremony;閉会{へいかい}のあいさつ=closing remarks;閉会{へいかい}する=close|大会{たいかい}の[[閉会]]式{しき}で、優勝{ゆうしょう}チームが表彰{ひょうしょう}された。|The winning team received an award at the closing ceremony.
+身分|status; identity||身分{みぶん}証明書{しょうめいしょ}=an ID card;身分{みぶん}が高{たか}い=of high rank;身分{みぶん}を隠{かく}す=hide your identity|銀行{ぎんこう}で[[身分]]証明書{しょうめいしょ}を見{み}せてくださいと言{い}われた。|At the bank I was asked to show ID.
+民間|private (not government); civilian||民間{みんかん}企業{きぎょう}=a private company;民間{みんかん}人{じん}=a civilian;民間{みんかん}の力{ちから}=private-sector strength|彼{かれ}は公務員{こうむいん}を辞{や}めて、[[民間]]企業{きぎょう}に転職{てんしょく}した。|He left the civil service and moved to a private company.
+民主|democracy; democratic||民主{みんしゅ}主義{しゅぎ}=democracy;民主{みんしゅ}的{てき}=democratic;民主{みんしゅ}化{か}=democratisation|クラスの代表{だいひょう}は[[民主]]的{てき}に選挙{せんきょ}で決{き}めた。|We chose the class representative democratically by vote.
+役所|government office; town hall||市役所{しやくしょ}=city hall;区役所{くやくしょ}=a ward office;役所{やくしょ}の手続{てつづ}き=official paperwork|結婚{けっこん}届{とど}けを出{だ}しに、市[[役所]]へ行{い}った。|We went to city hall to register our marriage.
+役人|government official|話|役人{やくにん}になる=become an official;役人{やくにん}の仕事{しごと}=official work;お役人{やくにん}=bureaucrats|祖父{そふ}は昔{むかし}、県{けん}の[[役人]]だった。|My grandfather used to be a prefectural official.
+領|territory (of a country)|書|日本{にほん}領{りょう}=Japanese territory;領土{りょうど}=territory;領海{りょうかい}=territorial waters|その島{しま}は、昔{むかし}はフランス[[領]]だった。|That island used to be French territory.
+領事|consul||領事{りょうじ}館{かん}=a consulate;総{そう}領事{りょうじ}=a consul general;領事{りょうじ}に会{あ}う=meet the consul|パスポートをなくして、[[領事]]館{かん}に行{い}った。|I lost my passport and went to the consulate.
+連合|union; alliance||国際{こくさい}連合{れんごう}=the United Nations;連合{れんごう}チーム=a combined team;労働{ろうどう}組合{くみあい}の連合{れんごう}=a federation of unions|国際{こくさい}[[連合]]の本部{ほんぶ}はニューヨークにある。|The headquarters of the United Nations is in New York.
+落とし物|lost property; something dropped||落{お}とし物{もの}を届{とど}ける=hand in lost property;落{お}とし物{もの}をする=drop something;落{お}とし物{もの}係{がかり}=the lost property office|駅{えき}で財布{さいふ}を拾{ひろ}って、[[落とし物]]として届{とど}けた。|I found a wallet at the station and handed it in as lost property.
+改正|revision (of a law or rule)||法律{ほうりつ}を改正{かいせい}する=amend a law;ダイヤ改正{かいせい}=a timetable change;改正{かいせい}案{あん}=a revision plan|来年{らいねん}、交通{こうつう}ルールが[[改正]]される。|The traffic rules will be revised next year.
+過失|negligence; careless mistake|書|過失{かしつ}を認{みと}める=admit fault;運転{うんてん}の過失{かしつ}=driver error;重大{じゅうだい}な過失{かしつ}=gross negligence|事故{じこ}の原因{げんいん}は、運転手{うんてんしゅ}の[[過失]]だった。|The accident was caused by the driver's carelessness.
+#syn 開会 or 閉会?|開会{かいかい}=OPENING a meeting or event.|閉会{へいかい}=CLOSING a meeting or event.|開会{かいかい}式{しき}で選手{せんしゅ}が入場{にゅうじょう}した。=The athletes marched in at the opening ceremony.=1|閉会{へいかい}式{しき}で花火{はなび}が上{あ}がった。=Fireworks went up at the closing ceremony.=1|最後{さいご}に開会{かいかい}のあいさつをした。=At the end: use 閉会.=0
+#syn 役所 or 役人?|役所{やくしょ}=the government OFFICE (a place).|役人{やくにん}=a government OFFICIAL (a person).|役所{やくしょ}で書類{しょるい}をもらった。=I got the forms at the office.=1|役人{やくにん}が説明{せつめい}してくれた。=An official explained it to me.=1|役人{やくにん}に行{い}って手続{てつづ}きした。=For the place: use 役所.=0
+#reg 公表{こうひょう}する|発表{はっぴょう}する|announce
+#reg 申請{しんせい}する|申{もう}し込{こ}む|apply
+#reg 過失{かしつ}|ミス|mistake
+#use 対策 手続き 対立
