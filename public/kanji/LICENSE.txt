@@ -1,0 +1,13 @@
+Kanji stroke order data
+
+The files in this folder (one per kanji, named by its Unicode code point) are made
+from KanjiVG by scripts/build-kanji-strokes.ts.
+
+KanjiVG is copyright (C) 2009-2025 Ulrich Apel and the KanjiVG contributors.
+Website: https://kanjivg.tagaini.net
+Source:  https://github.com/KanjiVG/kanjivg
+
+It is distributed under the Creative Commons Attribution-Share Alike 3.0 licence
+(https://creativecommons.org/licenses/by-sa/3.0/). These files are a modified form
+of KanjiVG (the stroke paths and stroke number positions, saved as JSON) and are
+distributed under the same licence.
