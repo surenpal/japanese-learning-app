@@ -1,10 +1,7 @@
 import * as fs from "fs";
 import * as path from "path";
 
-// Import locale list — use dynamic require since this is a script
-const { LOCALES } = require("../src/lib/i18n-config") as {
-  LOCALES: { code: string; label: string; flag: string; myMemoryCode: string }[];
-};
+import { LOCALES } from "../src/lib/i18n-config";
 
 const MESSAGES_DIR = path.join(process.cwd(), "messages");
 const EN_FILE = path.join(MESSAGES_DIR, "en.json");

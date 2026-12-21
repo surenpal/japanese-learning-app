@@ -33,7 +33,7 @@ export function QuizClient({ questions, examType, level, contentType }: Props) {
   const [answered, setAnswered] = useState(false);
   const [answers, setAnswers] = useState<{ questionId: string; selected: string; correct: boolean }[]>([]);
   const [done, setDone] = useState(false);
-  const [startTime] = useState(Date.now());
+  const [startTime] = useState(() => Date.now());
   const router = useRouter();
 
   const q = questions[index];
