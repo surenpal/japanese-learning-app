@@ -53,12 +53,3 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: message }, { status: 500 });
   }
 }
-
-export async function GET() {
-  const key = process.env.GROQ_API_KEY;
-  return NextResponse.json({
-    hasKey: !!key,
-    keyLength: key?.length ?? 0,
-    keyStart: key?.slice(0, 8) ?? "missing",
-  });
-}
