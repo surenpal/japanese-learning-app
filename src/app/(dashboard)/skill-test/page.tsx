@@ -11,7 +11,7 @@ const sections = [
     icon: FileText,
     color: "bg-red-50 text-red-600",
     desc: "Grammar patterns and sentence structures required for the Specified Skills exam.",
-    href: "/skill-test/grammar",
+    href: null,
   },
   {
     id: "vocabulary",
@@ -19,7 +19,7 @@ const sections = [
     icon: BookOpen,
     color: "bg-blue-50 text-blue-600",
     desc: "Industry-specific and general vocabulary commonly tested in the Skills Test.",
-    href: "/skill-test/vocabulary",
+    href: null,
   },
   {
     id: "kanji",
@@ -27,19 +27,21 @@ const sections = [
     icon: Grid3x3,
     color: "bg-green-50 text-green-600",
     desc: "Kanji used in workplace settings and official documents.",
-    href: "/skill-test/kanji",
+    href: null,
   },
   {
     id: "practice",
     label: "Practice Exam Sets",
     icon: TestTube,
     color: "bg-purple-50 text-purple-600",
-    desc: "Multiple full-length practice exam sets with answer explanations.",
-    href: "/skill-test/practice",
+    desc: "Sample practice questions with answer explanations. More sets are coming soon.",
+    href: "/quizzes?examType=SKILL_TEST&setNumber=1&isPracticeExam=true",
   },
 ];
 
 const practiceSetCount = 5;
+// Only set 1 has questions so far (a short sample); the others are shown as coming soon.
+const readySets = [1];
 
 export default function SkillTestPage() {
   return (
@@ -83,16 +85,20 @@ export default function SkillTestPage() {
               <CardDescription>{desc}</CardDescription>
               {id === "practice" && (
                 <Badge variant="secondary" className="w-fit mt-1">
-                  {practiceSetCount} sets available
+                  Set 1 sample ready · more coming soon
                 </Badge>
               )}
             </CardHeader>
             <CardContent>
-              <Button asChild className="w-full" variant={id === "practice" ? "default" : "outline"}>
-                <Link href={href}>
-                  {id === "practice" ? "Start practice exam" : `Study ${label}`}
-                </Link>
-              </Button>
+              {href ? (
+                <Button asChild className="w-full" variant={id === "practice" ? "default" : "outline"}>
+                  <Link href={href}>{id === "practice" ? "Try the sample questions" : `Study ${label}`}</Link>
+                </Button>
+              ) : (
+                <Button className="w-full" variant="outline" disabled>
+                  Coming soon
+                </Button>
+              )}
             </CardContent>
           </Card>
         ))}
@@ -105,13 +111,17 @@ export default function SkillTestPage() {
         </CardHeader>
         <CardContent>
           <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
-            {Array.from({ length: practiceSetCount }, (_, i) => i + 1).map((n) => (
-              <Button key={n} variant="outline" asChild>
-                <Link href={`/quizzes?examType=SKILL_TEST&setNumber=${n}&isPracticeExam=true`}>
-                  Set {n}
-                </Link>
-              </Button>
-            ))}
+            {Array.from({ length: practiceSetCount }, (_, i) => i + 1).map((n) =>
+              readySets.includes(n) ? (
+                <Button key={n} variant="outline" asChild>
+                  <Link href={`/quizzes?examType=SKILL_TEST&setNumber=${n}&isPracticeExam=true`}>Set {n}</Link>
+                </Button>
+              ) : (
+                <Button key={n} variant="outline" disabled title="Coming soon">
+                  Set {n} · soon
+                </Button>
+              ),
+            )}
           </div>
         </CardContent>
       </Card>

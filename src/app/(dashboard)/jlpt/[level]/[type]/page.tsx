@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { CheckCircle } from "lucide-react";
 import { JLPT_LEVELS } from "@/lib/utils";
+import { PATH_STEPS } from "@/lib/learning-path";
 
 const VALID_TYPES = ["grammar", "vocabulary", "kanji"];
 
@@ -29,9 +30,9 @@ export default async function JLPTContentPage({
     orderBy: { order: "asc" },
     include: {
       userProgress: { where: { userId } },
-      grammarItems: contentType === "GRAMMAR",
-      vocabularyItems: contentType === "VOCABULARY",
-      kanjiItems: contentType === "KANJI",
+      grammarItems: contentType === "GRAMMAR" ? { orderBy: { sortOrder: "asc" } } : false,
+      vocabularyItems: contentType === "VOCABULARY" ? { orderBy: { sortOrder: "asc" } } : false,
+      kanjiItems: contentType === "KANJI" ? { orderBy: { sortOrder: "asc" } } : false,
     },
   });
 
@@ -43,7 +44,10 @@ export default async function JLPTContentPage({
           <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-100 capitalize">
             {level} {type}
           </h1>
-          <p className="text-sm text-gray-500">{lessons.length} lessons</p>
+          <p className="text-sm text-gray-500">
+            Step {PATH_STEPS.findIndex((s) => s.type === type) + 1} of 4 · {lessons.length} lessons ·{" "}
+            <Link href={`/jlpt/${levelParam}`} className="underline">See the whole {level} path</Link>
+          </p>
         </div>
       </div>
 
@@ -55,9 +59,7 @@ export default async function JLPTContentPage({
           </Link>
         </Button>
         <Button variant="secondary" asChild>
-          <Link href={`/flashcards?examType=JLPT&level=${level}`}>
-            Study flashcards
-          </Link>
+          <Link href="/flashcards">Study flashcards</Link>
         </Button>
       </div>
 

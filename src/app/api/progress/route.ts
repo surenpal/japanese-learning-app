@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
+import { addLessonFlashcards } from "@/lib/flashcards";
 
 export async function POST(req: NextRequest) {
   const session = await auth();
@@ -8,6 +9,7 @@ export async function POST(req: NextRequest) {
 
   const { lessonId, completed, score } = await req.json();
   const userId = session.user!.id as string;
+  if (typeof lessonId !== "string") return NextResponse.json({ error: "lessonId is required" }, { status: 400 });
 
   const progress = await prisma.userProgress.upsert({
     where: { userId_lessonId: { userId, lessonId } },
@@ -25,10 +27,13 @@ export async function POST(req: NextRequest) {
     },
   });
 
+  // A finished lesson's words and kanji go into the flashcard deck
+  const cardsAdded = completed ? await addLessonFlashcards(userId, lessonId) : 0;
+
   // Update streak
   await updateStreak(userId);
 
-  return NextResponse.json(progress);
+  return NextResponse.json({ ...progress, cardsAdded });
 }
 
 async function updateStreak(userId: string) {
