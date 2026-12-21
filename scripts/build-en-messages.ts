@@ -16,7 +16,7 @@ async function main() {
   };
 
   // Kanji
-  const kanjiItems = await (prisma as any).kanjiItem.findMany();
+  const kanjiItems = await prisma.kanjiItem.findMany();
   for (const k of kanjiItems) {
     const cw = (k.commonWords as string[][] | null) ?? [];
     messages.kanji[k.character] = {
@@ -27,7 +27,7 @@ async function main() {
   }
 
   // Vocabulary
-  const vocabItems = await (prisma as any).vocabularyItem.findMany();
+  const vocabItems = await prisma.vocabularyItem.findMany();
   for (const v of vocabItems) {
     messages.vocab[v.word] = {
       meaning: v.meaning,
@@ -36,7 +36,7 @@ async function main() {
   }
 
   // Grammar
-  const grammarItems = await (prisma as any).grammarItem.findMany();
+  const grammarItems = await prisma.grammarItem.findMany();
   for (const g of grammarItems) {
     const usage = g.usage as { a?: string; b?: string } | null;
     const exs = (g.examples as { jp: string; en: string }[] | null) ?? [];
@@ -50,7 +50,7 @@ async function main() {
   }
 
   // Lessons
-  const lessons = await (prisma as any).lesson.findMany();
+  const lessons = await prisma.lesson.findMany();
   for (const l of lessons) {
     messages.lessons[l.title] = {
       title: l.title,

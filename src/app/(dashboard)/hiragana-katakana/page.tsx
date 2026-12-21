@@ -14,7 +14,7 @@ export default async function HiraganaKatakanaPage() {
         <p className="text-sm text-gray-500 mt-1">
           Master both Japanese syllabaries — inspired by{" "}
           <a href="https://www.tofugu.com/japanese/learn-hiragana/" target="_blank" rel="noopener noreferrer" className="text-red-600 hover:underline">
-            Tofugu's method
+            Tofugu&apos;s method
           </a>
         </p>
       </div>

@@ -10,6 +10,10 @@ interface Props {
   currentLocale: string;
 }
 
+function saveLocaleCookie(code: string) {
+  document.cookie = `${LOCALE_COOKIE}=${code};path=/;max-age=${60 * 60 * 24 * 365};SameSite=Lax`;
+}
+
 export function LanguagePicker({ currentLocale }: Props) {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
@@ -35,7 +39,7 @@ export function LanguagePicker({ currentLocale }: Props) {
   }, [open]);
 
   function selectLocale(code: string) {
-    document.cookie = `${LOCALE_COOKIE}=${code};path=/;max-age=${60 * 60 * 24 * 365};SameSite=Lax`;
+    saveLocaleCookie(code);
     setOpen(false);
     startTransition(() => {
       window.location.reload();

@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nihongo Master
 
-## Getting Started
+A web app for learning Japanese and preparing for the JLPT. Learners can:
 
-First, run the development server:
+- Study hiragana and katakana.
+- Work through JLPT lessons by level, covering vocabulary, kanji (with stroke order) and grammar.
+- Review words with flashcards and test themselves with quizzes.
+- Track their progress on a personal dashboard.
+- Ask an AI assistant questions about Japanese.
+- Use the interface in many languages.
+
+It is built with Next.js 16 (App Router), React 19, Tailwind CSS 4, Prisma 7 with PostgreSQL, and Auth.js (NextAuth v5) for email and password sign-in. The AI assistant uses Groq.
+
+## Environment variables
+
+Create a `.env` file in the project root:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# PostgreSQL connection string
+DATABASE_URL="postgresql://user:password@localhost:5432/nihongo"
+
+# Secret used to sign sessions. Generate one with: npx auth secret
+AUTH_SECRET="..."
+
+# API key for the AI assistant, from https://console.groq.com/keys
+GROQ_API_KEY="..."
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+On hosts with a connection pooler (such as Vercel with Neon), you can also set `DATABASE_URL_UNPOOLED` to a direct connection. Prisma migrations use it when it is set.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Running locally
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+You need Node.js 20 or later and a PostgreSQL database.
 
-## Learn More
+```bash
+npm install
+npx prisma generate   # build the Prisma client
+npm run db:migrate    # create the database tables
+npm run db:seed       # load lessons, vocabulary, kanji and grammar
+npm run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+Then open [http://localhost:3000](http://localhost:3000) and register an account.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Useful scripts
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Generate the Prisma client and build for production |
+| `npm run lint` | Run ESLint |
+| `npm run db:seed` | Load study content into the database |
+| `npm run db:studio` | Open Prisma Studio to browse the data |
+| `npm run i18n:build-en` | Rebuild `messages/en.json` from the database |
+| `npm run i18n:translate` | Translate the English messages into the other languages |
 
-## Deploy on Vercel
+## Project layout
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `src/app` holds pages and API routes.
+- `src/components` holds UI components.
+- `prisma` holds the schema, migrations, seed script and seed data.
+- `messages` holds interface translations.
+- `data/jlpt-import` holds raw JLPT N5 to N1 data for future levels (see its README).
