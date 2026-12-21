@@ -2,7 +2,12 @@ import { NextRequest, NextResponse } from "next/server";
 import Groq from "groq-sdk";
 import { auth } from "@/lib/auth";
 
-const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
+// Created on first use so a missing key doesn't break `next build`.
+let groq: Groq | null = null;
+function getGroq() {
+  groq ??= new Groq({ apiKey: process.env.GROQ_API_KEY });
+  return groq;
+}
 
 const SYSTEM_PROMPT = `You are Sensei (先生), a friendly AI Japanese language learning assistant embedded in Nihongo Master, a Japanese learning app.
 
@@ -38,7 +43,7 @@ export async function POST(req: NextRequest) {
   const trimmed = firstUserIdx >= 0 ? allMessages.slice(firstUserIdx) : allMessages;
 
   try {
-    const completion = await groq.chat.completions.create({
+    const completion = await getGroq().chat.completions.create({
       model: "llama-3.1-8b-instant",
       messages: [{ role: "system", content: SYSTEM_PROMPT }, ...trimmed],
       max_tokens: 1024,
@@ -52,13 +57,4 @@ export async function POST(req: NextRequest) {
     const message = err instanceof Error ? err.message : String(err);
     return NextResponse.json({ error: message }, { status: 500 });
   }
-}
-
-export async function GET() {
-  const key = process.env.GROQ_API_KEY;
-  return NextResponse.json({
-    hasKey: !!key,
-    keyLength: key?.length ?? 0,
-    keyStart: key?.slice(0, 8) ?? "missing",
-  });
 }
