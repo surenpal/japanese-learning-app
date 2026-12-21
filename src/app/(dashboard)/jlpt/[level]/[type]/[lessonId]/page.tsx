@@ -97,7 +97,7 @@ export default async function LessonDetailPage({
                 {g.commonMistakes && (
                   <div className="border-l-2 border-amber-400 dark:border-amber-500 pl-3 py-1.5 space-y-0.5 bg-amber-50 dark:bg-amber-950/30 rounded-r-md">
                     <p className="text-xs font-semibold text-amber-700 dark:text-amber-400 uppercase tracking-wide">Common Mistake</p>
-                    <p className="text-sm text-amber-800 dark:text-amber-300">
+                    <p className="text-sm text-amber-800 dark:text-amber-300 whitespace-pre-line">
                       {tStr(messages, "grammar", g.pattern, "commonMistakes") ?? g.commonMistakes}
                     </p>
                   </div>

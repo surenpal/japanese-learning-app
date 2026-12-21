@@ -8,6 +8,7 @@ import n5KanjiData from "./data/n5kanji.json";
 import n5GrammarData from "./data/n5grammar.json";
 import n4KanjiData from "./data/n4kanji.json";
 import n4VocabData from "./data/n4vocabulary.json";
+import { seedN3N2 } from "./seed-n3-n2";
 
 
 // Load JSON produced by `npm run db:extract`, fall back to empty array
@@ -666,6 +667,9 @@ async function main() {
       console.error(`Failed to upsert skill-test question ${q.id}:`, err);
     }
   }
+
+  // ─── JLPT N3 and N2 (vocabulary, kanji, grammar, grammar quiz) ──────────────
+  await seedN3N2(prisma);
 
   console.log("✅ Seed complete!");
 }
