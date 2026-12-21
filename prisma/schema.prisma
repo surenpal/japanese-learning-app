@@ -102,6 +102,7 @@ model Lesson {
   vocabularyItems VocabularyItem[]
   kanjiItems      KanjiItem[]
   grammarItems    GrammarItem[]
+  quizQuestions   QuizQuestion[]
   userProgress    UserProgress[]
 }
 
@@ -118,6 +119,7 @@ model VocabularyItem {
   examType     ExamType
   level        JLPTLevel?
   lessonId     String?
+  sortOrder    Int        @default(0)
   createdAt    DateTime   @default(now())
 
   lesson     Lesson?        @relation(fields: [lessonId], references: [id])
@@ -140,6 +142,7 @@ model KanjiItem {
   examType     ExamType
   level       JLPTLevel?
   lessonId    String?
+  sortOrder   Int        @default(0)
   createdAt   DateTime   @default(now())
 
   lesson     Lesson?        @relation(fields: [lessonId], references: [id])
@@ -158,6 +161,7 @@ model GrammarItem {
   examType       ExamType
   level          JLPTLevel?
   lessonId       String?
+  sortOrder      Int        @default(0)
   createdAt      DateTime   @default(now())
 
   lesson Lesson? @relation(fields: [lessonId], references: [id])
@@ -190,9 +194,20 @@ model QuizQuestion {
   contentType   ContentType
   isPracticeExam Boolean    @default(false)
   setNumber     Int?
+  // Reading passage or document shown above the question (mock tests, review tests)
+  passage       String?     @db.Text
+  // Named set the question belongs to, e.g. "n5-review-3" or "n5-mock-1"
+  quizSet       String?
+  // Lesson the question checks (grammar quick checks)
+  lessonId      String?
+  sortOrder     Int         @default(0)
   createdAt     DateTime    @default(now())
 
+  lesson   Lesson?               @relation(fields: [lessonId], references: [id], onDelete: SetNull)
   attempts QuizAttemptQuestion[]
+
+  @@index([quizSet])
+  @@index([lessonId])
 }
 
 model QuizAttempt {
@@ -204,6 +219,8 @@ model QuizAttempt {
   score       Int
   total       Int
   timeTaken   Int?
+  // What was taken, e.g. "N5 mock test 1" or "Quiz: Food and drink"
+  title       String?
   createdAt   DateTime    @default(now())
 
   user      User                  @relation(fields: [userId], references: [id], onDelete: Cascade)

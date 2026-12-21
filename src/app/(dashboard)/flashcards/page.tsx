@@ -71,7 +71,7 @@ export default async function FlashcardsPage() {
             <p className="text-gray-500 font-medium">No cards due right now!</p>
             <p className="text-sm text-gray-400 mt-1">
               {totalCards === 0
-                ? "Study some lessons first, then add vocabulary or kanji as flashcards."
+                ? "Finish a words or kanji lesson (press \"Mark as complete\") and its cards appear here."
                 : "Come back later — your next review will be scheduled automatically."}
             </p>
             {totalCards === 0 && (
