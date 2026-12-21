@@ -61,21 +61,21 @@ export default async function JLPTPage() {
                 </div>
                 <div className="flex gap-2 flex-wrap">
                   <Button size="sm" variant="outline" asChild>
-                    <Link href={`/jlpt/${level.toLowerCase()}/grammar`}>
-                      <FileText className="w-3.5 h-3.5" />
-                      Grammar
-                    </Link>
-                  </Button>
-                  <Button size="sm" variant="outline" asChild>
                     <Link href={`/jlpt/${level.toLowerCase()}/vocabulary`}>
                       <BookOpen className="w-3.5 h-3.5" />
-                      Vocabulary
+                      1. Words
                     </Link>
                   </Button>
                   <Button size="sm" variant="outline" asChild>
                     <Link href={`/jlpt/${level.toLowerCase()}/kanji`}>
                       <Grid3x3 className="w-3.5 h-3.5" />
-                      Kanji
+                      2. Kanji
+                    </Link>
+                  </Button>
+                  <Button size="sm" variant="outline" asChild>
+                    <Link href={`/jlpt/${level.toLowerCase()}/grammar`}>
+                      <FileText className="w-3.5 h-3.5" />
+                      3. Grammar
                     </Link>
                   </Button>
                 </div>

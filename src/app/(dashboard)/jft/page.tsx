@@ -11,7 +11,7 @@ const sections = [
     icon: FileText,
     color: "bg-red-50 text-red-600",
     desc: "JFT grammar patterns and sentence structures used in everyday work situations.",
-    href: "/jft/grammar",
+    href: null,
   },
   {
     id: "vocabulary",
@@ -19,7 +19,7 @@ const sections = [
     icon: BookOpen,
     color: "bg-blue-50 text-blue-600",
     desc: "Essential vocabulary for the JFT exam covering workplace and daily life topics.",
-    href: "/jft/vocabulary",
+    href: null,
   },
   {
     id: "kanji",
@@ -27,15 +27,15 @@ const sections = [
     icon: Grid3x3,
     color: "bg-green-50 text-green-600",
     desc: "Kanji characters commonly tested in the JFT, with readings and usage examples.",
-    href: "/jft/kanji",
+    href: null,
   },
   {
     id: "practice",
     label: "Practice Exam",
     icon: TestTube,
     color: "bg-purple-50 text-purple-600",
-    desc: "Full-length practice tests with sample questions aligned to the official JFT format.",
-    href: "/jft/practice",
+    desc: "A few sample questions in the JFT style. Full practice tests are coming soon.",
+    href: "/quizzes?examType=JFT&isPracticeExam=true",
   },
 ];
 
@@ -79,11 +79,15 @@ export default function JFTPage() {
               <CardDescription>{desc}</CardDescription>
             </CardHeader>
             <CardContent>
-              <Button asChild className="w-full" variant={id === "practice" ? "default" : "outline"}>
-                <Link href={href}>
-                  {id === "practice" ? "Start practice exam" : `Study ${label}`}
-                </Link>
-              </Button>
+              {href ? (
+                <Button asChild className="w-full" variant={id === "practice" ? "default" : "outline"}>
+                  <Link href={href}>{id === "practice" ? "Try the sample questions" : `Study ${label}`}</Link>
+                </Button>
+              ) : (
+                <Button className="w-full" variant="outline" disabled>
+                  Coming soon
+                </Button>
+              )}
             </CardContent>
           </Card>
         ))}

@@ -219,6 +219,8 @@ model QuizAttempt {
   score       Int
   total       Int
   timeTaken   Int?
+  // What was taken, e.g. "N5 mock test 1" or "Quiz: Food and drink"
+  title       String?
   createdAt   DateTime    @default(now())
 
   user      User                  @relation(fields: [userId], references: [id], onDelete: Cascade)

@@ -6,10 +6,12 @@ import { Progress } from "@/components/ui/progress";
 import { cn } from "@/lib/utils";
 import { useRouter } from "next/navigation";
 import { CheckCircle, XCircle } from "lucide-react";
+import { JpText } from "@/components/ui/jp-text";
 
 type Question = {
   id: string;
   question: string;
+  passage?: string | null;
   optionA: string;
   optionB: string;
   optionC: string;
@@ -23,17 +25,30 @@ interface Props {
   examType: string;
   level?: string;
   contentType: string;
+  title?: string;
+  lessonId?: string;
+  backHref?: string;
+  backLabel?: string;
 }
 
 const OPTIONS = ["A", "B", "C", "D"] as const;
 
-export function QuizClient({ questions, examType, level, contentType }: Props) {
+export function QuizClient({
+  questions,
+  examType,
+  level,
+  contentType,
+  title,
+  lessonId,
+  backHref = "/quizzes",
+  backLabel = "Back to quizzes",
+}: Props) {
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<string | null>(null);
   const [answered, setAnswered] = useState(false);
   const [answers, setAnswers] = useState<{ questionId: string; selected: string; correct: boolean }[]>([]);
   const [done, setDone] = useState(false);
-  const [startTime] = useState(Date.now());
+  const [startTime, setStartTime] = useState(() => Date.now());
   const router = useRouter();
 
   const q = questions[index];
@@ -65,6 +80,8 @@ export function QuizClient({ questions, examType, level, contentType }: Props) {
           examType,
           level,
           contentType,
+          title,
+          lessonId,
           score: finalScore,
           total: questions.length,
           timeTaken,
@@ -77,6 +94,17 @@ export function QuizClient({ questions, examType, level, contentType }: Props) {
       setSelected(null);
       setAnswered(false);
     }
+  }
+
+  function restart() {
+    // Random quizzes get new questions from the server; the state starts again from question 1.
+    setIndex(0);
+    setSelected(null);
+    setAnswered(false);
+    setAnswers([]);
+    setDone(false);
+    setStartTime(Date.now());
+    router.refresh();
   }
 
   if (done) {
@@ -94,9 +122,9 @@ export function QuizClient({ questions, examType, level, contentType }: Props) {
           </p>
           <Progress value={pct} className="max-w-xs mx-auto" />
           <div className="flex gap-3 justify-center pt-2">
-            <Button onClick={() => router.refresh()}>Try again</Button>
-            <Button variant="secondary" onClick={() => router.push("/quizzes")}>
-              Back to quizzes
+            <Button onClick={restart}>Try again</Button>
+            <Button variant="secondary" onClick={() => router.push(backHref)}>
+              {backLabel}
             </Button>
           </div>
         </CardContent>
@@ -115,10 +143,22 @@ export function QuizClient({ questions, examType, level, contentType }: Props) {
         <Progress value={((index) / questions.length) * 100} />
       </div>
 
+      {/* Reading passage, when the question has one */}
+      {q.passage && (
+        <Card>
+          <CardContent className="pt-5">
+            <JpText text={q.passage} className="block whitespace-pre-line leading-loose text-gray-800 dark:text-gray-200" />
+          </CardContent>
+        </Card>
+      )}
+
       {/* Question */}
       <Card>
         <CardContent className="pt-6">
-          <p className="text-lg font-semibold text-gray-900 dark:text-gray-100 mb-6">{q.question}</p>
+          <JpText
+            text={q.question}
+            className="block whitespace-pre-line leading-loose text-lg font-semibold text-gray-900 dark:text-gray-100 mb-6"
+          />
           <div className="space-y-3">
             {OPTIONS.map((opt) => {
               const isSelected = selected === opt;
@@ -146,7 +186,7 @@ export function QuizClient({ questions, examType, level, contentType }: Props) {
                   )}>
                     {opt}
                   </span>
-                  <span className="flex-1">{optionMap[opt]}</span>
+                  <JpText text={optionMap[opt]} className="flex-1 leading-loose" />
                   {showResult && isCorrect && <CheckCircle className="w-4 h-4 text-green-500" />}
                   {showResult && isSelected && !isCorrect && <XCircle className="w-4 h-4 text-red-500" />}
                 </button>

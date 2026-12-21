@@ -5,6 +5,9 @@ ALTER TABLE "GrammarItem" ADD COLUMN     "sortOrder" INTEGER NOT NULL DEFAULT 0;
 ALTER TABLE "KanjiItem" ADD COLUMN     "sortOrder" INTEGER NOT NULL DEFAULT 0;
 
 -- AlterTable
+ALTER TABLE "QuizAttempt" ADD COLUMN     "title" TEXT;
+
+-- AlterTable
 ALTER TABLE "QuizQuestion" ADD COLUMN     "lessonId" TEXT,
 ADD COLUMN     "passage" TEXT,
 ADD COLUMN     "quizSet" TEXT,
