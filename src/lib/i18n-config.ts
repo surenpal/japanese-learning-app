@@ -8,6 +8,7 @@ export type Locale = {
 export const LOCALES: Locale[] = [
   { code: "en",    label: "English",                  flag: "🇬🇧", myMemoryCode: "en" },
   { code: "ne",    label: "Nepali",                   flag: "🇳🇵", myMemoryCode: "ne" },
+  { code: "my",    label: "Myanmar (Burmese)",        flag: "🇲🇲", myMemoryCode: "my" },
   { code: "hi",    label: "Hindi",                    flag: "🇮🇳", myMemoryCode: "hi" },
   { code: "bn",    label: "Bengali",                  flag: "🇧🇩", myMemoryCode: "bn" },
   { code: "zh",    label: "Chinese (Simplified)",     flag: "🇨🇳", myMemoryCode: "zh-CN" },
