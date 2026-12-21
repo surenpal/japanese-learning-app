@@ -37,8 +37,9 @@ export default async function JLPTPage() {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
         {levelData.map(({ level, totalLessons, completed }) => {
           const pct = totalLessons > 0 ? Math.round((completed / totalLessons) * 100) : 0;
+          const comingSoon = totalLessons === 0;
           return (
-            <Card key={level} className="hover:shadow-md transition-shadow">
+            <Card key={level} className={comingSoon ? "opacity-70" : "hover:shadow-md transition-shadow"}>
               <CardHeader className="pb-3">
                 <div className="flex items-start justify-between">
                   <Badge variant={level as keyof typeof LEVEL_COLORS} className="text-base px-3 py-0.5">
@@ -47,44 +48,55 @@ export default async function JLPTPage() {
                   {completed === totalLessons && totalLessons > 0 && (
                     <span className="text-xs text-green-600 font-medium">✓ Complete</span>
                   )}
+                  {comingSoon && (
+                    <span className="text-xs text-gray-500 dark:text-gray-400 font-medium">Coming soon</span>
+                  )}
                 </div>
                 <CardTitle className="mt-2">{level} — {levelLabel(level)}</CardTitle>
                 <CardDescription>{LEVEL_DESCRIPTIONS[level]}</CardDescription>
               </CardHeader>
-              <CardContent className="space-y-4">
-                <div>
-                  <div className="flex justify-between text-xs text-gray-500 dark:text-gray-400 mb-1">
-                    <span>{completed} / {totalLessons} lessons</span>
-                    <span>{pct}%</span>
+              {comingSoon ? (
+                <CardContent>
+                  <p className="text-sm text-gray-500 dark:text-gray-400">
+                    Lessons for this level are being prepared. Check back later!
+                  </p>
+                </CardContent>
+              ) : (
+                <CardContent className="space-y-4">
+                  <div>
+                    <div className="flex justify-between text-xs text-gray-500 dark:text-gray-400 mb-1">
+                      <span>{completed} / {totalLessons} lessons</span>
+                      <span>{pct}%</span>
+                    </div>
+                    <Progress value={pct} />
                   </div>
-                  <Progress value={pct} />
-                </div>
-                <div className="flex gap-2 flex-wrap">
-                  <Button size="sm" variant="outline" asChild>
-                    <Link href={`/jlpt/${level.toLowerCase()}/grammar`}>
-                      <FileText className="w-3.5 h-3.5" />
-                      Grammar
+                  <div className="flex gap-2 flex-wrap">
+                    <Button size="sm" variant="outline" asChild>
+                      <Link href={`/jlpt/${level.toLowerCase()}/grammar`}>
+                        <FileText className="w-3.5 h-3.5" />
+                        Grammar
+                      </Link>
+                    </Button>
+                    <Button size="sm" variant="outline" asChild>
+                      <Link href={`/jlpt/${level.toLowerCase()}/vocabulary`}>
+                        <BookOpen className="w-3.5 h-3.5" />
+                        Vocabulary
+                      </Link>
+                    </Button>
+                    <Button size="sm" variant="outline" asChild>
+                      <Link href={`/jlpt/${level.toLowerCase()}/kanji`}>
+                        <Grid3x3 className="w-3.5 h-3.5" />
+                        Kanji
+                      </Link>
+                    </Button>
+                  </div>
+                  <Button className="w-full" size="sm" asChild>
+                    <Link href={`/jlpt/${level.toLowerCase()}`}>
+                      {completed > 0 ? "Continue studying" : "Start studying"}
                     </Link>
                   </Button>
-                  <Button size="sm" variant="outline" asChild>
-                    <Link href={`/jlpt/${level.toLowerCase()}/vocabulary`}>
-                      <BookOpen className="w-3.5 h-3.5" />
-                      Vocabulary
-                    </Link>
-                  </Button>
-                  <Button size="sm" variant="outline" asChild>
-                    <Link href={`/jlpt/${level.toLowerCase()}/kanji`}>
-                      <Grid3x3 className="w-3.5 h-3.5" />
-                      Kanji
-                    </Link>
-                  </Button>
-                </div>
-                <Button className="w-full" size="sm" asChild>
-                  <Link href={`/jlpt/${level.toLowerCase()}`}>
-                    {completed > 0 ? "Continue studying" : "Start studying"}
-                  </Link>
-                </Button>
-              </CardContent>
+                </CardContent>
+              )}
             </Card>
           );
         })}

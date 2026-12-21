@@ -1,0 +1,4975 @@
+[
+ {
+  "id": "n3-grammar-L01",
+  "title": "N3 Grammar 1: Topics: about, toward, for",
+  "description": "について / に関して・に関する / に対して / にとって / として",
+  "order": 1,
+  "items": [
+   {
+    "id": "n3-g-N3-078",
+    "pattern": "について",
+    "meaning": "about; concerning",
+    "usage": {
+     "a": "Noun + について + verb. Noun + についての + noun.",
+     "b": "Says what something is about: \"about\", \"concerning\". It goes after the topic of talking, thinking, reading or studying."
+    },
+    "examples": [
+     {
+      "jp": "日本の歴史について調べています。",
+      "hiragana": "にほんのれきしについてしらべています。",
+      "en": "I'm researching Japanese history."
+     },
+     {
+      "jp": "将来について話し合った。",
+      "hiragana": "しょうらいについてはなしあった。",
+      "en": "We talked about the future."
+     },
+     {
+      "jp": "明日の会議について、何か聞いていますか。",
+      "hiragana": "あしたのかいぎについて、なにかきいていますか。",
+      "en": "Have you heard anything about tomorrow's meeting?"
+     }
+    ],
+    "commonMistakes": "✗ 日本の文化を話しました。 → ✓ 日本の文化について話しました。 (\"Talk about\" a topic: について.)\n✗ これは日本についてな本です。 → ✓ これは日本についての本です。 (Before a noun, use についての.)"
+   },
+   {
+    "id": "n3-g-N3-068",
+    "pattern": "に関して・に関する",
+    "meaning": "about; regarding; concerning",
+    "usage": {
+     "a": "Noun + に関して + verb. Noun + に関する + noun.",
+     "b": "A more formal way to say \"about\", \"regarding\". It is common in reports, meetings and notices."
+    },
+    "examples": [
+     {
+      "jp": "この問題に関して、何か意見はありますか。",
+      "hiragana": "このもんだいにかんして、なにかいけんはありますか。",
+      "en": "Do you have any opinions on this issue?"
+     },
+     {
+      "jp": "環境に関する本を読んだ。",
+      "hiragana": "かんきょうにかんするほんをよんだ。",
+      "en": "I read a book about the environment."
+     },
+     {
+      "jp": "旅行に関する質問は、こちらにお願いします。",
+      "hiragana": "りょこうにかんするしつもんは、こちらにおねがいします。",
+      "en": "Please send questions about the trip here."
+     }
+    ],
+    "commonMistakes": "✗ 旅行に関すの質問はこちらへ。 → ✓ 旅行に関する質問はこちらへ。 (Before a noun, use に関する.)"
+   },
+   {
+    "id": "n3-g-N3-076",
+    "pattern": "に対して",
+    "meaning": "toward; against; in contrast to",
+    "usage": {
+     "a": "Noun + に対して. Noun + に対する + noun. Plain form + の + に対して (contrast).",
+     "b": "Shows the person or thing an action or feeling is directed at: \"toward\", \"to\", \"against\". It can also contrast two things: \"while A…, B…\"."
+    },
+    "examples": [
+     {
+      "jp": "お客様に対して、失礼なことを言ってはいけない。",
+      "hiragana": "おきゃくさまにたいして、しつれいなことをいってはいけない。",
+      "en": "You mustn't say rude things to customers."
+     },
+     {
+      "jp": "兄が静かなのに対して、弟はよく話す。",
+      "hiragana": "あにがしずかなのにたいして、おとうとはよくはなす。",
+      "en": "While the older brother is quiet, the younger one talks a lot."
+     },
+     {
+      "jp": "先生の質問に対して、だれも答えられなかった。",
+      "hiragana": "せんせいのしつもんにたいして、だれもこたえられなかった。",
+      "en": "Nobody could answer the teacher's question."
+     }
+    ],
+    "commonMistakes": "✗ 子どもにとって、親切に話してください。 → ✓ 子どもに対して、親切に話してください。 (The person an action is aimed at: に対して. にとって is \"from their point of view\".)"
+   },
+   {
+    "id": "n3-g-N3-077",
+    "pattern": "にとって",
+    "meaning": "for; to (from the viewpoint of)",
+    "usage": {
+     "a": "Person / group + にとって (は / も) + judgment.",
+     "b": "Gives the point of view: \"for (me)\", \"to (children)\". A judgment such as important, hard or easy follows."
+    },
+    "examples": [
+     {
+      "jp": "私にとって、家族が一番大切です。",
+      "hiragana": "わたしにとって、かぞくがいちばんたいせつです。",
+      "en": "For me, family is the most important thing."
+     },
+     {
+      "jp": "この問題は子どもにとって難しすぎる。",
+      "hiragana": "このもんだいはこどもにとってむずかしすぎる。",
+      "en": "This question is too hard for children."
+     },
+     {
+      "jp": "留学生にとって、日本の家賃は高い。",
+      "hiragana": "りゅうがくせいにとって、にほんのやちんはたかい。",
+      "en": "For international students, rent in Japan is expensive."
+     }
+    ],
+    "commonMistakes": "✗ 先生は学生にとってきびしい。 → ✓ 先生は学生に対してきびしい。 (The teacher's attitude is aimed at students: に対して.)"
+   },
+   {
+    "id": "n3-g-N3-138",
+    "pattern": "として",
+    "meaning": "as; in the role of; as a",
+    "usage": {
+     "a": "Noun + として. Noun + としての + noun.",
+     "b": "Gives a role, position or kind: \"as (an interpreter)\", \"as (a hobby)\"."
+    },
+    "examples": [
+     {
+      "jp": "彼は通訳として働いている。",
+      "hiragana": "かれはつうやくとしてはたらいている。",
+      "en": "He works as an interpreter."
+     },
+     {
+      "jp": "趣味として、絵をかいています。",
+      "hiragana": "しゅみとして、えをかいています。",
+      "en": "I paint as a hobby."
+     },
+     {
+      "jp": "留学生として、日本に来ました。",
+      "hiragana": "りゅうがくせいとして、にほんにきました。",
+      "en": "I came to Japan as an international student."
+     }
+    ],
+    "commonMistakes": "✗ 彼は医者にとって働いている。 → ✓ 彼は医者として働いている。 (A role or job: として.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L02",
+  "title": "N3 Grammar 2: Topics: in, through, centred on",
+  "description": "において・における / を中心に / を通じて・を通して / にかけて (regarding skill) / と言えば・と言うと",
+  "order": 2,
+  "items": [
+   {
+    "id": "n3-g-N3-072",
+    "pattern": "において・における",
+    "meaning": "in; at; in the field of",
+    "usage": {
+     "a": "Noun + において + verb. Noun + における + noun.",
+     "b": "A formal way to say where or in what field something takes place: \"in\", \"at\". It is used in writing, speeches and news."
+    },
+    "examples": [
+     {
+      "jp": "会議は三階の会議室において行われる。",
+      "hiragana": "かいぎはさんがいのかいぎしつにおいておこなわれる。",
+      "en": "The meeting will be held in the third-floor meeting room."
+     },
+     {
+      "jp": "現代社会における問題について考える。",
+      "hiragana": "げんだいしゃかいにおけるもんだいについてかんがえる。",
+      "en": "I think about problems in modern society."
+     },
+     {
+      "jp": "日本における外国人の数は、毎年増えている。",
+      "hiragana": "にほんにおけるがいこくじんのかずは、まいとしふえている。",
+      "en": "The number of foreign people in Japan is rising year by year."
+     }
+    ],
+    "commonMistakes": "✗ 友だちと公園において遊んだ。 → ✓ 友だちと公園で遊んだ。 (において is formal. Everyday actions use で.)"
+   },
+   {
+    "id": "n3-g-N3-084",
+    "pattern": "を中心に",
+    "meaning": "centred on; mainly",
+    "usage": {
+     "a": "Noun + を中心に (して). Noun + を中心とした + noun.",
+     "b": "Says what is at the centre of an activity or an area: \"centred on\", \"mainly\"."
+    },
+    "examples": [
+     {
+      "jp": "この会は学生を中心に活動している。",
+      "hiragana": "このかいはがくせいをちゅうしんにかつどうしている。",
+      "en": "This group's activities centre on students."
+     },
+     {
+      "jp": "東京を中心に、大雨が降った。",
+      "hiragana": "とうきょうをちゅうしんに、おおあめがふった。",
+      "en": "Heavy rain fell, centred on Tokyo."
+     },
+     {
+      "jp": "今度のテストは、漢字を中心に勉強しよう。",
+      "hiragana": "こんどのテストは、かんじをちゅうしんにべんきょうしよう。",
+      "en": "For the next test, let's focus on kanji."
+     }
+    ],
+    "commonMistakes": "✗ 東京が中心に強い雨が降った。 → ✓ 東京を中心に強い雨が降った。 (The pattern is を中心に.)"
+   },
+   {
+    "id": "n3-g-N3-087",
+    "pattern": "を通じて・を通して",
+    "meaning": "through; via; throughout (a period)",
+    "usage": {
+     "a": "Noun + を通じて / を通して.",
+     "b": "\"Through\", \"via\": a means or a go-between. With a time word it means \"all through (the year)\"."
+    },
+    "examples": [
+     {
+      "jp": "友だちを通じて、彼女と知り合った。",
+      "hiragana": "ともだちをつうじて、かのじょとしりあった。",
+      "en": "I met her through a friend."
+     },
+     {
+      "jp": "この地方は一年を通して暖かい。",
+      "hiragana": "このちほうはいちねんをとおしてあたたかい。",
+      "en": "This region is warm all year round."
+     },
+     {
+      "jp": "この仕事を通じて、たくさんのことを学んだ。",
+      "hiragana": "このしごとをつうじて、たくさんのことをまなんだ。",
+      "en": "I learned a lot through this job."
+     }
+    ],
+    "commonMistakes": "✗ 友だちに通じて彼女と知り合った。 → ✓ 友だちを通じて彼女と知り合った。 (The pattern takes を.)"
+   },
+   {
+    "id": "n3-g-N3-067",
+    "pattern": "にかけて (regarding skill)",
+    "meaning": "when it comes to; in (skill)",
+    "usage": {
+     "a": "Noun (a skill or field) + にかけては + praise.",
+     "b": "Praises someone's skill: \"when it comes to (cooking), nobody is better\"."
+    },
+    "examples": [
+     {
+      "jp": "料理にかけては、母が一番だ。",
+      "hiragana": "りょうりにかけては、ははがいちばんだ。",
+      "en": "When it comes to cooking, my mother is the best."
+     },
+     {
+      "jp": "速さにかけては、だれにも負けない。",
+      "hiragana": "はやさにかけては、だれにもまけない。",
+      "en": "When it comes to speed, I won't lose to anyone."
+     },
+     {
+      "jp": "歌にかけては、彼女はクラスで一番だ。",
+      "hiragana": "うたにかけては、かのじょはクラスでいちばんだ。",
+      "en": "When it comes to singing, she's the best in the class."
+     }
+    ],
+    "commonMistakes": "✗ 料理にかけては、母は下手だ。 → ✓ 料理にかけては、母が一番だ。 (にかけては is for praise.)"
+   },
+   {
+    "id": "n3-g-N3-124",
+    "pattern": "と言えば・と言うと",
+    "meaning": "speaking of; when it comes to",
+    "usage": {
+     "a": "Noun + と言えば / と言うと.",
+     "b": "Takes a word someone has said and adds what it makes you think of: \"speaking of\", \"when it comes to\"."
+    },
+    "examples": [
+     {
+      "jp": "日本と言えば、富士山が有名ですね。",
+      "hiragana": "にほんといえば、ふじさんがゆうめいですね。",
+      "en": "Speaking of Japan, Mt Fuji is famous."
+     },
+     {
+      "jp": "夏と言うと、海を思い出します。",
+      "hiragana": "なつというと、うみをおもいだします。",
+      "en": "Summer makes me think of the sea."
+     },
+     {
+      "jp": "京都と言えば、お寺が有名です。",
+      "hiragana": "きょうとといえば、おてらがゆうめいです。",
+      "en": "Speaking of Kyoto, its temples are famous."
+     }
+    ],
+    "commonMistakes": "✗ 夏と言うのは、海を思い出します。 → ✓ 夏と言うと、海を思い出します。 (というのは explains a word; と言うと brings an idea to mind.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L03",
+  "title": "N3 Grammar 3: Adding and listing",
+  "description": "をはじめ / ばかりでなく・だけでなく / はもちろん / 上に / さらに / も〜ば〜も",
+  "order": 3,
+  "items": [
+   {
+    "id": "n3-g-N3-085",
+    "pattern": "をはじめ",
+    "meaning": "starting with; including; such as",
+    "usage": {
+     "a": "Noun + をはじめ (として) + others. Noun + をはじめとする + noun.",
+     "b": "Names the first or most important example, then the rest: \"starting with\", \"including\"."
+    },
+    "examples": [
+     {
+      "jp": "社長をはじめ、会社の人がみんな集まった。",
+      "hiragana": "しゃちょうをはじめ、かいしゃのひとがみんなあつまった。",
+      "en": "Everyone at the company, starting with the president, gathered."
+     },
+     {
+      "jp": "日本には京都をはじめ、古い町がたくさんある。",
+      "hiragana": "にほんにはきょうとをはじめ、ふるいまちがたくさんある。",
+      "en": "Japan has many old towns, Kyoto above all."
+     },
+     {
+      "jp": "この店では、すしをはじめ、いろいろな日本料理が食べられる。",
+      "hiragana": "このみせでは、すしをはじめ、いろいろなにほんりょうりがたべられる。",
+      "en": "At this restaurant you can eat many Japanese dishes, sushi first among them."
+     }
+    ],
+    "commonMistakes": "✗ 社長をはじめ、来ました。 → ✓ 社長をはじめ、会社の人がみんな来ました。 (After をはじめ, name the whole group.)"
+   },
+   {
+    "id": "n3-g-N3-009",
+    "pattern": "ばかりでなく・だけでなく",
+    "meaning": "not only ~ but also",
+    "usage": {
+     "a": "Noun / plain form + だけでなく / ばかりでなく + B + も.",
+     "b": "\"Not only A but also B\". The second point is often bigger or more surprising."
+    },
+    "examples": [
+     {
+      "jp": "彼は英語だけでなく、中国語も話せる。",
+      "hiragana": "かれはえいごだけでなく、ちゅうごくごもはなせる。",
+      "en": "He can speak not only English but Chinese too."
+     },
+     {
+      "jp": "この町は夏ばかりでなく、冬も観光客が多い。",
+      "hiragana": "このまちはなつばかりでなく、ふゆもかんこうきゃくがおおい。",
+      "en": "This town has lots of tourists not only in summer but in winter too."
+     },
+     {
+      "jp": "この料理は味だけでなく、色もきれいだ。",
+      "hiragana": "このりょうりはあじだけでなく、いろもきれいだ。",
+      "en": "This dish is not only tasty but also pretty in colour."
+     }
+    ],
+    "commonMistakes": "✗ 彼は英語だけ、フランス語も話せる。 → ✓ 彼は英語だけでなく、フランス語も話せる。 (だけ alone means \"only\". Add でなく.)"
+   },
+   {
+    "id": "n3-g-N3-150",
+    "pattern": "はもちろん",
+    "meaning": "not to mention; of course ~, and also",
+    "usage": {
+     "a": "Noun + はもちろん、noun + も.",
+     "b": "\"A, of course, and also B\": A is obvious, and B is added."
+    },
+    "examples": [
+     {
+      "jp": "この歌は子どもはもちろん、大人にも人気がある。",
+      "hiragana": "このうたはこどもはもちろん、おとなにもにんきがある。",
+      "en": "This song is popular with adults, not to mention children."
+     },
+     {
+      "jp": "彼は英語はもちろん、フランス語も話せる。",
+      "hiragana": "かれはえいごはもちろん、ふらんすごもはなせる。",
+      "en": "He speaks French, and English of course."
+     },
+     {
+      "jp": "この公園は春はもちろん、秋もきれいだ。",
+      "hiragana": "このこうえんははるはもちろん、あきもきれいだ。",
+      "en": "This park is beautiful in autumn, not to mention spring."
+     }
+    ],
+    "commonMistakes": "✗ 彼は英語はもちろんに、フランス語も話せる。 → ✓ 彼は英語はもちろん、フランス語も話せる。 (No に after はもちろん.)"
+   },
+   {
+    "id": "n3-g-N3-148",
+    "pattern": "上に",
+    "meaning": "in addition to; besides; not only ~ but",
+    "usage": {
+     "a": "Plain form / Noun の / な-adjective な + 上に.",
+     "b": "Adds one more point of the same kind: \"on top of\", \"besides\". Both points are good, or both are bad."
+    },
+    "examples": [
+     {
+      "jp": "この店は安い上に、おいしい。",
+      "hiragana": "このみせはやすいうえに、おいしい。",
+      "en": "This shop is cheap, and tasty on top of that."
+     },
+     {
+      "jp": "雨が降っている上に、風も強い。",
+      "hiragana": "あめがふっているうえに、かぜもつよい。",
+      "en": "It's raining, and the wind is strong too."
+     },
+     {
+      "jp": "道が狭い上に、車も多い。",
+      "hiragana": "みちがせまいうえに、くるまもおおい。",
+      "en": "The road is narrow, and there are lots of cars too."
+     }
+    ],
+    "commonMistakes": "✗ この店は安い上に、まずい。 → ✓ この店は安い上に、おいしい。 (Both points must go the same way (good + good, bad + bad).)\n✗ この店は親切の上に、安い。 → ✓ この店は親切な上に、安い。 (な-adjective + な上に.)"
+   },
+   {
+    "id": "n3-g-N3-095",
+    "pattern": "さらに",
+    "meaning": "furthermore; even more",
+    "usage": {
+     "a": "さらに + verb / adjective. Sentence。さらに、+ sentence.",
+     "b": "\"Even more\", \"furthermore\": a stronger degree, or one more point."
+    },
+    "examples": [
+     {
+      "jp": "雨はさらに強くなった。",
+      "hiragana": "あめはさらにつよくなった。",
+      "en": "The rain got even stronger."
+     },
+     {
+      "jp": "この店は安い。さらに、サービスもいい。",
+      "hiragana": "このみせはやすい。さらに、サービスもいい。",
+      "en": "This shop is cheap. What's more, the service is good."
+     },
+     {
+      "jp": "来月から、電車の料金がさらに上がるそうだ。",
+      "hiragana": "らいげつから、でんしゃのりょうきんがさらにあがるそうだ。",
+      "en": "I hear train fares will go up even more from next month."
+     }
+    ],
+    "commonMistakes": "✗ この店は安い。さらに、高い。 → ✓ この店は安い。さらに、サービスもいい。 (さらに adds a point in the same direction.)"
+   },
+   {
+    "id": "n3-g-N3-051",
+    "pattern": "も〜ば〜も",
+    "meaning": "both ~ and ~; neither ~ nor",
+    "usage": {
+     "a": "A + も + ば-form, B + も + verb. い-adjective: くもなければ、くもない.",
+     "b": "\"Both A and B\", or with negatives \"neither A nor B\". It lists two similar points."
+    },
+    "examples": [
+     {
+      "jp": "彼は歌も歌えば、ダンスもする。",
+      "hiragana": "かれはうたもうたえば、ダンスもする。",
+      "en": "He both sings and dances."
+     },
+     {
+      "jp": "この部屋は広くもなければ、明るくもない。",
+      "hiragana": "このへやはひろくもなければ、あかるくもない。",
+      "en": "This room is neither big nor bright."
+     },
+     {
+      "jp": "この店は安くもなければ、おいしくもない。",
+      "hiragana": "このみせはやすくもなければ、おいしくもない。",
+      "en": "This shop is neither cheap nor tasty."
+     }
+    ],
+    "commonMistakes": "✗ この部屋は広くもなければ、明るい。 → ✓ この部屋は広くもなければ、明るくもない。 (Both halves need も + negative.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L04",
+  "title": "N3 Grammar 4: Change",
+  "description": "につれて / にしたがって / とともに / 一方だ / ますます / に慣れる",
+  "order": 4,
+  "items": [
+   {
+    "id": "n3-g-N3-079",
+    "pattern": "につれて",
+    "meaning": "as; with (gradual change)",
+    "usage": {
+     "a": "Verb dictionary form / noun of change + につれて.",
+     "b": "As one thing changes, another changes with it: \"as\", \"with\"."
+    },
+    "examples": [
+     {
+      "jp": "時間がたつにつれて、悲しみも少なくなった。",
+      "hiragana": "じかんがたつにつれて、かなしみもすくなくなった。",
+      "en": "As time passed, the sadness lessened."
+     },
+     {
+      "jp": "日本語が分かるにつれて、日本の生活が楽しくなった。",
+      "hiragana": "にほんごがわかるにつれて、にほんのせいかつがたのしくなった。",
+      "en": "As I understood more Japanese, life in Japan got more fun."
+     },
+     {
+      "jp": "冬になるにつれて、日が短くなる。",
+      "hiragana": "ふゆになるにつれて、ひがみじかくなる。",
+      "en": "As winter comes, the days get shorter."
+     }
+    ],
+    "commonMistakes": "✗ 年をとるにつれて、友だちに会った。 → ✓ 年をとるにつれて、友だちが少なくなった。 (The second half must be a gradual change too.)"
+   },
+   {
+    "id": "n3-g-N3-073",
+    "pattern": "にしたがって",
+    "meaning": "as; in accordance with; following",
+    "usage": {
+     "a": "Verb dictionary form / Noun + にしたがって.",
+     "b": "Two meanings: \"as (A changes), (B changes)\" and \"following (rules, instructions)\"."
+    },
+    "examples": [
+     {
+      "jp": "先生の説明にしたがって、作ってください。",
+      "hiragana": "せんせいのせつめいにしたがって、つくってください。",
+      "en": "Please make it following the teacher's explanation."
+     },
+     {
+      "jp": "年をとるにしたがって、体が弱くなる。",
+      "hiragana": "としをとるにしたがって、からだがよわくなる。",
+      "en": "As we get older, our bodies get weaker."
+     },
+     {
+      "jp": "上に行くにしたがって、空気が冷たくなった。",
+      "hiragana": "うえにいくにしたがって、くうきがつめたくなった。",
+      "en": "As we went higher, the air got colder."
+     }
+    ],
+    "commonMistakes": "✗ 地図につれて、駅まで歩いた。 → ✓ 地図にしたがって、駅まで歩いた。 (Following instructions or a map: にしたがって.)"
+   },
+   {
+    "id": "n3-g-N3-132",
+    "pattern": "とともに",
+    "meaning": "together with; as; at the same time as",
+    "usage": {
+     "a": "Noun / Verb dictionary form + とともに.",
+     "b": "\"Together with (someone)\", \"as (A changes, B changes)\", or \"at the same time as\". It is a little formal."
+    },
+    "examples": [
+     {
+      "jp": "家族とともに、新しい年を迎えた。",
+      "hiragana": "かぞくとともに、あたらしいとしをむかえた。",
+      "en": "I welcomed the new year with my family."
+     },
+     {
+      "jp": "年をとるとともに、記憶力が弱くなる。",
+      "hiragana": "としをとるとともに、きおくりょくがよわくなる。",
+      "en": "As we age, our memory gets weaker."
+     },
+     {
+      "jp": "時代とともに、言葉も変わる。",
+      "hiragana": "じだいとともに、ことばもかわる。",
+      "en": "Language changes with the times."
+     }
+    ],
+    "commonMistakes": "✗ 家族とともに、昨日は遊んだよ。 → ✓ 家族といっしょに、昨日は遊んだよ。 (とともに is formal. Casual talk uses といっしょに.)"
+   },
+   {
+    "id": "n3-g-N3-026",
+    "pattern": "一方だ",
+    "meaning": "keep on (getting); more and more",
+    "usage": {
+     "a": "Verb dictionary form (a change verb) + 一方だ.",
+     "b": "Change keeps going in one direction and doesn't stop, usually a bad direction: \"keeps (rising)\", \"more and more\"."
+    },
+    "examples": [
+     {
+      "jp": "物の値段は上がる一方だ。",
+      "hiragana": "もののねだんはあがるいっぽうだ。",
+      "en": "Prices keep going up."
+     },
+     {
+      "jp": "町の人口は減る一方です。",
+      "hiragana": "まちのじんこうはへるいっぽうです。",
+      "en": "The town's population just keeps falling."
+     },
+     {
+      "jp": "仕事は増える一方だ。",
+      "hiragana": "しごとはふえるいっぽうだ。",
+      "en": "The work just keeps increasing."
+     }
+    ],
+    "commonMistakes": "✗ 物の値段は上がった一方だ。 → ✓ 物の値段は上がる一方だ。 (Dictionary form + 一方だ.)"
+   },
+   {
+    "id": "n3-g-N3-170",
+    "pattern": "ますます",
+    "meaning": "more and more; increasingly",
+    "usage": {
+     "a": "ますます + adjective / change verb.",
+     "b": "\"More and more\", \"even more than before\". The change keeps growing."
+    },
+    "examples": [
+     {
+      "jp": "雨はますます強くなった。",
+      "hiragana": "あめはますますつよくなった。",
+      "en": "The rain got heavier and heavier."
+     },
+     {
+      "jp": "日本語の勉強がますますおもしろくなった。",
+      "hiragana": "にほんごのべんきょうがますますおもしろくなった。",
+      "en": "Studying Japanese has become more and more fun."
+     },
+     {
+      "jp": "外国人の観光客がますます増えている。",
+      "hiragana": "がいこくじんのかんこうきゃくがますますふえている。",
+      "en": "There are more and more foreign tourists."
+     }
+    ],
+    "commonMistakes": "✗ 日本語はますますおもしろい。 → ✓ 日本語はますますおもしろくなった。 (ますます needs a change verb.)"
+   },
+   {
+    "id": "n3-g-N3-071",
+    "pattern": "に慣れる",
+    "meaning": "get used to",
+    "usage": {
+     "a": "Noun + に慣れる. Verb dictionary form + の + に慣れる.",
+     "b": "\"Get used to (something)\". It is the verb 慣れる with に."
+    },
+    "examples": [
+     {
+      "jp": "日本の生活にもう慣れましたか。",
+      "hiragana": "にほんのせいかつにもうなれましたか。",
+      "en": "Have you got used to life in Japan yet?"
+     },
+     {
+      "jp": "朝早く起きるのに慣れた。",
+      "hiragana": "あさはやくおきるのになれた。",
+      "en": "I've got used to getting up early."
+     },
+     {
+      "jp": "新しい仕事にはもう慣れましたか。",
+      "hiragana": "あたらしいしごとにはもうなれましたか。",
+      "en": "Have you got used to your new job yet?"
+     }
+    ],
+    "commonMistakes": "✗ 日本の生活を慣れました。 → ✓ 日本の生活に慣れました。 (慣れる takes に.)\n✗ 朝早く起きるに慣れた。 → ✓ 朝早く起きるのに慣れた。 (A verb needs の before に慣れる.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L05",
+  "title": "N3 Grammar 5: Reasons: good and bad results",
+  "description": "おかげで / せいで・せいだ / ため (reason) / によって・による / ことから",
+  "order": 5,
+  "items": [
+   {
+    "id": "n3-g-N3-088",
+    "pattern": "おかげで",
+    "meaning": "thanks to; because of (good result)",
+    "usage": {
+     "a": "Plain form / Noun の + おかげで / おかげだ.",
+     "b": "Gives the reason for a good result, with thanks: \"thanks to\"."
+    },
+    "examples": [
+     {
+      "jp": "先生のおかげで、試験に合格できました。",
+      "hiragana": "せんせいのおかげで、しけんにごうかくできました。",
+      "en": "Thanks to my teacher, I passed the exam."
+     },
+     {
+      "jp": "薬を飲んだおかげで、熱が下がった。",
+      "hiragana": "くすりをのんだおかげで、ねつがさがった。",
+      "en": "Thanks to the medicine, my fever went down."
+     },
+     {
+      "jp": "友だちが手伝ってくれたおかげで、早く終わった。",
+      "hiragana": "ともだちがてつだってくれたおかげで、はやくおわった。",
+      "en": "Thanks to my friend's help, it finished early."
+     }
+    ],
+    "commonMistakes": "✗ 雨のおかげで、試合が中止になった。 → ✓ 雨のせいで、試合が中止になった。 (A bad result: せいで.)"
+   },
+   {
+    "id": "n3-g-N3-097",
+    "pattern": "せいで・せいだ",
+    "meaning": "because of; due to (bad result, blame)",
+    "usage": {
+     "a": "Plain form / Noun の / な-adjective な + せいで / せいだ / せいか.",
+     "b": "Gives the cause of a bad result, often with blame: \"because of\", \"due to\". せいか means \"maybe because of\"."
+    },
+    "examples": [
+     {
+      "jp": "雨のせいで、試合が中止になった。",
+      "hiragana": "あめのせいで、しあいがちゅうしになった。",
+      "en": "The match was cancelled because of the rain."
+     },
+     {
+      "jp": "寝不足のせいか、頭が痛い。",
+      "hiragana": "ねぶそくのせいか、あたまがいたい。",
+      "en": "Perhaps because of lack of sleep, I have a headache."
+     },
+     {
+      "jp": "私が遅れたせいで、みんなが待つことになった。",
+      "hiragana": "わたしがおくれたせいで、みんながまつことになった。",
+      "en": "Because I was late, everyone ended up waiting."
+     }
+    ],
+    "commonMistakes": "✗ 先生のせいで、合格できた。 → ✓ 先生のおかげで、合格できた。 (A good result: おかげで.)"
+   },
+   {
+    "id": "n3-g-N3-109",
+    "pattern": "ため (reason)",
+    "meaning": "because of; due to",
+    "usage": {
+     "a": "Plain form / Noun の / な-adjective な + ため(に).",
+     "b": "Gives a cause in a formal way: \"because of\", \"due to\". It is common in notices and news."
+    },
+    "examples": [
+     {
+      "jp": "事故のため、電車が遅れています。",
+      "hiragana": "じこのため、でんしゃがおくれています。",
+      "en": "The trains are delayed because of an accident."
+     },
+     {
+      "jp": "雪が降ったために、道が混んでいる。",
+      "hiragana": "ゆきがふったために、みちがこんでいる。",
+      "en": "The roads are busy because it snowed."
+     },
+     {
+      "jp": "熱があるため、今日は休みます。",
+      "hiragana": "ねつがあるため、きょうはやすみます。",
+      "en": "I'm off today because I have a fever."
+     }
+    ],
+    "commonMistakes": "✗ 雨のに、試合が中止になった。 → ✓ 雨のため、試合が中止になった。 (Noun + のため.)"
+   },
+   {
+    "id": "n3-g-N3-082",
+    "pattern": "によって・による",
+    "meaning": "by (means of); because of; depending on; by (agent)",
+    "usage": {
+     "a": "Noun + によって + verb. Noun + による + noun.",
+     "b": "Several uses: the doer in a passive (\"by Picasso\"), a cause (\"because of\"), a means (\"by\"), and \"depending on\"."
+    },
+    "examples": [
+     {
+      "jp": "この絵はピカソによってかかれた。",
+      "hiragana": "このえはピカソによってかかれた。",
+      "en": "This picture was painted by Picasso."
+     },
+     {
+      "jp": "考え方は人によって違う。",
+      "hiragana": "かんがえかたはひとによってちがう。",
+      "en": "Ways of thinking differ from person to person."
+     },
+     {
+      "jp": "台風によって、たくさんの家がこわれた。",
+      "hiragana": "たいふうによって、たくさんのいえがこわれた。",
+      "en": "Many houses were damaged by the typhoon."
+     }
+    ],
+    "commonMistakes": "✗ 考え方は人によると違う。 → ✓ 考え方は人によって違う。 (によると is \"according to\". \"Depending on\" is によって.)"
+   },
+   {
+    "id": "n3-g-N3-042",
+    "pattern": "ことから",
+    "meaning": "from the fact that; because",
+    "usage": {
+     "a": "Plain form + ことから. な-adjective な / である + ことから.",
+     "b": "Gives the fact that a judgment or a name is based on: \"from the fact that\"."
+    },
+    "examples": [
+     {
+      "jp": "富士山が見えることから、この町は「富士見」と呼ばれる。",
+      "hiragana": "ふじさんがみえることから、このまちは「ふじみ」とよばれる。",
+      "en": "Because you can see Mt Fuji, this town is called Fujimi."
+     },
+     {
+      "jp": "窓が開いていたことから、どろぼうが入ったと分かった。",
+      "hiragana": "まどがあいていたことから、どろぼうがはいったとわかった。",
+      "en": "From the fact that the window was open, we knew a burglar had got in."
+     },
+     {
+      "jp": "道がぬれていることから、夜に雨が降ったと分かった。",
+      "hiragana": "みちがぬれていることから、よるにあめがふったとわかった。",
+      "en": "From the fact that the road was wet, I knew it had rained in the night."
+     }
+    ],
+    "commonMistakes": "✗ 雨が降ったことから、かさを持って行ってください。 → ✓ 雨が降っているから、かさを持って行ってください。 (ことから can't be used before a request.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L06",
+  "title": "N3 Grammar 6: Reasons and explanations",
+  "description": "わけだ / そのために / なぜなら / かというと / というのは",
+  "order": 6,
+  "items": [
+   {
+    "id": "n3-g-N3-152",
+    "pattern": "わけだ",
+    "meaning": "no wonder; that's why; so it means",
+    "usage": {
+     "a": "Plain form / Noun の・である / な-adjective な + わけだ.",
+     "b": "Shows that a result makes sense once you know the reason: \"no wonder\", \"that's why\", \"so it means\"."
+    },
+    "examples": [
+     {
+      "jp": "十年も住んでいたのか。日本語が上手なわけだ。",
+      "hiragana": "じゅうねんもすんでいたのか。にほんごがじょうずなわけだ。",
+      "en": "You lived here ten years? No wonder your Japanese is good."
+     },
+     {
+      "jp": "窓が開いている。寒いわけだ。",
+      "hiragana": "まどがあいている。さむいわけだ。",
+      "en": "The window's open. That's why it's cold."
+     },
+     {
+      "jp": "毎日練習しているのか。上手なわけだ。",
+      "hiragana": "まいにちれんしゅうしているのか。じょうずなわけだ。",
+      "en": "You practise every day? No wonder you're good."
+     }
+    ],
+    "commonMistakes": "✗ 十年も住んでいたのか。日本語が上手なわけではない。 → ✓ 十年も住んでいたのか。日本語が上手なわけだ。 (わけではない is \"it's not that\". \"No wonder\" is わけだ.)"
+   },
+   {
+    "id": "n3-g-N3-101",
+    "pattern": "そのために",
+    "meaning": "for that reason; to that end",
+    "usage": {
+     "a": "Sentence。そのために、+ sentence.",
+     "b": "Joins two sentences: \"for that reason\" (cause), or \"to that end\" (purpose)."
+    },
+    "examples": [
+     {
+      "jp": "大雪が降った。そのために、電車が止まった。",
+      "hiragana": "おおゆきがふった。そのために、でんしゃがとまった。",
+      "en": "Heavy snow fell. Because of that, the trains stopped."
+     },
+     {
+      "jp": "留学したい。そのために、お金をためている。",
+      "hiragana": "りゅうがくしたい。そのために、おかねをためている。",
+      "en": "I want to study abroad. That's why I'm saving money."
+     },
+     {
+      "jp": "来年、日本の大学に入りたい。そのために、毎日勉強している。",
+      "hiragana": "らいねん、にほんのだいがくにはいりたい。そのために、まいにちべんきょうしている。",
+      "en": "I want to enter a Japanese university next year. To that end, I study every day."
+     }
+    ],
+    "commonMistakes": "✗ 雨が降った。それとも、試合が中止になった。 → ✓ 雨が降った。そのために、試合が中止になった。 (A cause and its result: そのために.)"
+   },
+   {
+    "id": "n3-g-N3-063",
+    "pattern": "なぜなら",
+    "meaning": "because; the reason is",
+    "usage": {
+     "a": "Sentence。なぜなら、+ reason + からだ.",
+     "b": "Starts a sentence that gives the reason for what was just said: \"because\", \"the reason is\". It often ends with からだ."
+    },
+    "examples": [
+     {
+      "jp": "私は電車で通勤している。なぜなら、車より速いからだ。",
+      "hiragana": "わたしはでんしゃでつうきんしている。なぜなら、くるまよりはやいからだ。",
+      "en": "I commute by train, because it's faster than a car."
+     },
+     {
+      "jp": "その計画には反対だ。なぜなら、お金がかかりすぎるからだ。",
+      "hiragana": "そのけいかくにははんたいだ。なぜなら、おかねがかかりすぎるからだ。",
+      "en": "I'm against that plan, because it costs too much."
+     },
+     {
+      "jp": "今日は出かけない。なぜなら、熱があるからだ。",
+      "hiragana": "きょうはでかけない。なぜなら、ねつがあるからだ。",
+      "en": "I'm not going out today, because I have a fever."
+     }
+    ],
+    "commonMistakes": "✗ 今日は出かけない。なぜなら、熱があるので。 → ✓ 今日は出かけない。なぜなら、熱があるからだ。 (なぜなら goes with からだ.)"
+   },
+   {
+    "id": "n3-g-N3-173",
+    "pattern": "かというと",
+    "meaning": "if you ask why ~; the reason why ~ is",
+    "usage": {
+     "a": "Question word + plain form + かというと、+ reason + からだ.",
+     "b": "Asks a question and then answers it: \"if you ask why…, it's because…\"."
+    },
+    "examples": [
+     {
+      "jp": "なぜ日本語を勉強しているかというと、日本で働きたいからです。",
+      "hiragana": "なぜにほんごをべんきょうしているかというと、にほんではたらきたいからです。",
+      "en": "If you ask why I study Japanese, it's because I want to work in Japan."
+     },
+     {
+      "jp": "どうして遅れたかというと、電車が止まったからだ。",
+      "hiragana": "どうしておくれたかというと、でんしゃがとまったからだ。",
+      "en": "The reason I was late is that the train stopped."
+     },
+     {
+      "jp": "どうしてこの仕事を選んだかというと、人と話すのが好きだからです。",
+      "hiragana": "どうしてこのしごとをえらんだかというと、ひととはなすのがすきだからです。",
+      "en": "The reason I chose this job is that I like talking with people."
+     }
+    ],
+    "commonMistakes": "✗ 日本語を勉強しているかというと、働きたいからです。 → ✓ なぜ日本語を勉強しているかというと、働きたいからです。 (Put a question word in the question part.)"
+   },
+   {
+    "id": "n3-g-N3-128",
+    "pattern": "というのは",
+    "meaning": "what ~ means is; the reason is",
+    "usage": {
+     "a": "Noun + というのは + 〜のことだ / 〜という意味だ. Sentence。というのは、+ reason + からだ / んだ.",
+     "b": "Explains what a word means (\"X means…\"), or gives a reason after a statement (\"The reason is…\")."
+    },
+    "examples": [
+     {
+      "jp": "「JLPT」というのは日本語能力試験のことです。",
+      "hiragana": "「JLPT」というのはにほんごのうりょくしけんのことです。",
+      "en": "\"JLPT\" means the Japanese-Language Proficiency Test."
+     },
+     {
+      "jp": "今日は早く帰ります。というのは、子どもが病気なんです。",
+      "hiragana": "きょうははやくかえります。というのは、こどもがびょうきなんです。",
+      "en": "I'm going home early today. The reason is my child is ill."
+     },
+     {
+      "jp": "「コンビニ」というのは、コンビニエンスストアのことです。",
+      "hiragana": "「コンビニ」というのは、コンビニエンスストアのことです。",
+      "en": "\"Konbini\" means a convenience store."
+     }
+    ],
+    "commonMistakes": "✗ 「JLPT」と言えば、日本語能力試験のことです。 → ✓ 「JLPT」というのは、日本語能力試験のことです。 (To explain a word: というのは.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L07",
+  "title": "N3 Grammar 7: Guessing",
+  "description": "に違いない / わけがない / とみえる・とみえて / もしかしたら・もしかすると / まさか / ような気がする",
+  "order": 7,
+  "items": [
+   {
+    "id": "n3-g-N3-065",
+    "pattern": "に違いない",
+    "meaning": "must be; no doubt",
+    "usage": {
+     "a": "Plain form + に違いない. Noun / な-adjective + に違いない (no だ).",
+     "b": "A strong guess based on evidence: \"must be\", \"no doubt\"."
+    },
+    "examples": [
+     {
+      "jp": "電気がついているから、家にいるに違いない。",
+      "hiragana": "でんきがついているから、いえにいるにちがいない。",
+      "en": "The light's on, so he must be home."
+     },
+     {
+      "jp": "あの人は先生に違いない。",
+      "hiragana": "あのひとはせんせいにちがいない。",
+      "en": "That person must be a teacher."
+     },
+     {
+      "jp": "彼はとても喜んでいたから、試験に合格したに違いない。",
+      "hiragana": "かれはとてもよろこんでいたから、しけんにごうかくしたにちがいない。",
+      "en": "He was so happy, he must have passed the exam."
+     }
+    ],
+    "commonMistakes": "✗ あの人は先生だに違いない。 → ✓ あの人は先生に違いない。 (Noun + に違いない, without だ.)"
+   },
+   {
+    "id": "n3-g-N3-154",
+    "pattern": "わけがない",
+    "meaning": "there's no way; can't possibly",
+    "usage": {
+     "a": "Plain form / Noun の / な-adjective な + わけがない.",
+     "b": "Strongly denies a possibility: \"there's no way\", \"can't possibly\"."
+    },
+    "examples": [
+     {
+      "jp": "こんなに難しい問題、子どもに分かるわけがない。",
+      "hiragana": "こんなにむずかしいもんだい、こどもにわかるわけがない。",
+      "en": "There's no way a child could understand such a hard question."
+     },
+     {
+      "jp": "あの人がうそをつくわけがない。",
+      "hiragana": "あのひとがうそをつくわけがない。",
+      "en": "He couldn't possibly lie."
+     },
+     {
+      "jp": "一度会っただけの人の名前を覚えているわけがない。",
+      "hiragana": "いちどあっただけのひとのなまえをおぼえているわけがない。",
+      "en": "There's no way I'd remember the name of someone I met only once."
+     }
+    ],
+    "commonMistakes": "✗ こんな難しい問題、子どもに分かるわけではない。 → ✓ こんな難しい問題、子どもに分かるわけがない。 (\"No way\" is わけがない. わけではない is \"it's not that\".)"
+   },
+   {
+    "id": "n3-g-N3-130",
+    "pattern": "とみえる・とみえて",
+    "meaning": "it seems; apparently",
+    "usage": {
+     "a": "Plain form + とみえる / とみえて.",
+     "b": "A guess from what you can see: \"it seems\", \"apparently\". とみえて joins it to a result."
+    },
+    "examples": [
+     {
+      "jp": "彼はとても疲れていたとみえて、すぐに寝てしまった。",
+      "hiragana": "かれはとてもつかれていたとみえて、すぐにねてしまった。",
+      "en": "He must have been very tired, as he fell asleep at once."
+     },
+     {
+      "jp": "電気が消えている。もう寝たとみえる。",
+      "hiragana": "でんきがきえている。もうねたとみえる。",
+      "en": "The lights are off. It seems they've gone to bed."
+     },
+     {
+      "jp": "部屋の電気がついている。だれかいるとみえる。",
+      "hiragana": "へやのでんきがついている。だれかいるとみえる。",
+      "en": "The room light is on. It seems someone is there."
+     }
+    ],
+    "commonMistakes": "✗ わたしはおなかがすいているとみえる。 → ✓ 弟はおなかがすいているとみえる。 (とみえる guesses about others from what you see.)"
+   },
+   {
+    "id": "n3-g-N3-052",
+    "pattern": "もしかしたら・もしかすると",
+    "meaning": "perhaps; maybe; possibly",
+    "usage": {
+     "a": "もしかしたら / もしかすると + 〜かもしれない.",
+     "b": "\"Maybe\", \"possibly\": a weak guess. It usually goes with かもしれない."
+    },
+    "examples": [
+     {
+      "jp": "もしかしたら、彼はもう帰ったかもしれない。",
+      "hiragana": "もしかしたら、かれはもうかえったかもしれない。",
+      "en": "Maybe he's already gone home."
+     },
+     {
+      "jp": "もしかすると、明日は雪かもしれません。",
+      "hiragana": "もしかすると、あしたはゆきかもしれません。",
+      "en": "It might possibly snow tomorrow."
+     },
+     {
+      "jp": "もしかしたら、かぎを電車に忘れたのかもしれない。",
+      "hiragana": "もしかしたら、かぎをでんしゃにわすれたのかもしれない。",
+      "en": "Maybe I left my keys on the train."
+     }
+    ],
+    "commonMistakes": "✗ もしかしたら、明日は雨に違いない。 → ✓ もしかしたら、明日は雨かもしれない。 (もしかしたら is a weak guess. It doesn't go with a strong guess.)"
+   },
+   {
+    "id": "n3-g-N3-049",
+    "pattern": "まさか",
+    "meaning": "surely not; no way",
+    "usage": {
+     "a": "まさか + negative guess. まさか〜とは思わなかった. まさか! (no way!)",
+     "b": "\"Surely not\", \"no way\": the speaker can't believe something, or never expected it."
+    },
+    "examples": [
+     {
+      "jp": "まさか彼が犯人だとは思わなかった。",
+      "hiragana": "まさかかれがはんにんだとはおもわなかった。",
+      "en": "I never imagined he would be the culprit."
+     },
+     {
+      "jp": "まさか、そんなことはないでしょう。",
+      "hiragana": "まさか、そんなことはないでしょう。",
+      "en": "Surely not, that can't be."
+     },
+     {
+      "jp": "まさか一回で合格するとは思わなかった。",
+      "hiragana": "まさかいっかいでごうかくするとはおもわなかった。",
+      "en": "I never imagined I'd pass on the first try."
+     }
+    ],
+    "commonMistakes": "✗ まさか合格するに違いない。 → ✓ まさか合格するとは思わなかった。 (まさか shows disbelief, not a strong guess.)"
+   },
+   {
+    "id": "n3-g-N3-160",
+    "pattern": "ような気がする",
+    "meaning": "I have a feeling that; it feels like",
+    "usage": {
+     "a": "Plain form / Noun の + ような気がする.",
+     "b": "A feeling or impression, not a fact: \"I have a feeling that\", \"it feels like\"."
+    },
+    "examples": [
+     {
+      "jp": "どこかで会ったような気がする。",
+      "hiragana": "どこかであったようなきがする。",
+      "en": "I feel like I've met you somewhere."
+     },
+     {
+      "jp": "今日は何かいいことがあるような気がします。",
+      "hiragana": "きょうはなにかいいことがあるようなきがします。",
+      "en": "I have a feeling something good will happen today."
+     },
+     {
+      "jp": "前にもこの道を通ったような気がする。",
+      "hiragana": "まえにもこのみちをとおったようなきがする。",
+      "en": "I feel like I've been along this road before."
+     }
+    ],
+    "commonMistakes": "✗ どこかで会ったように見える。 → ✓ どこかで会ったような気がする。 (A feeling inside you: ような気がする.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L08",
+  "title": "N3 Grammar 8: Hearsay and how things look",
+  "description": "によると・によれば / ということだ / んだって / ように見える / そうもない・そうにない / まるで",
+  "order": 8,
+  "items": [
+   {
+    "id": "n3-g-N3-081",
+    "pattern": "によると・によれば",
+    "meaning": "according to",
+    "usage": {
+     "a": "Noun + によると / によれば + 〜そうだ / らしい / ということだ.",
+     "b": "Gives the source of information: \"according to\". The sentence ends with そうだ, らしい or ということだ."
+    },
+    "examples": [
+     {
+      "jp": "天気予報によると、明日は雨だそうだ。",
+      "hiragana": "てんきよほうによると、あしたはあめだそうだ。",
+      "en": "According to the forecast, it'll rain tomorrow."
+     },
+     {
+      "jp": "ニュースによれば、事故の原因はまだ分からないらしい。",
+      "hiragana": "ニュースによれば、じこのげんいんはまだわからないらしい。",
+      "en": "According to the news, the cause of the accident is still unknown."
+     },
+     {
+      "jp": "友だちの話によると、あの店は安くておいしいそうだ。",
+      "hiragana": "ともだちのはなしによると、あのみせはやすくておいしいそうだ。",
+      "en": "According to my friend, that restaurant is cheap and good."
+     }
+    ],
+    "commonMistakes": "✗ 天気予報によると、明日は雨です。 → ✓ 天気予報によると、明日は雨だそうです。 (End with a hearsay word.)"
+   },
+   {
+    "id": "n3-g-N3-127",
+    "pattern": "ということだ",
+    "meaning": "I hear that; that means; in other words",
+    "usage": {
+     "a": "Plain form + ということだ.",
+     "b": "Reports what you heard (\"I hear that\"), or draws a conclusion (\"that means\")."
+    },
+    "examples": [
+     {
+      "jp": "新聞によると、来年から税金が上がるということだ。",
+      "hiragana": "しんぶんによると、らいねんからぜいきんがあがるということだ。",
+      "en": "According to the paper, taxes will go up from next year."
+     },
+     {
+      "jp": "返事がないということは、来ないということだろう。",
+      "hiragana": "へんじがないということは、こないということだろう。",
+      "en": "No reply probably means he isn't coming."
+     },
+     {
+      "jp": "試験は来週の月曜日だということだ。",
+      "hiragana": "しけんはらいしゅうのげつようびだということだ。",
+      "en": "I hear the exam is next Monday."
+     }
+    ],
+    "commonMistakes": "✗ 試験は来週の月曜日のということだ。 → ✓ 試験は来週の月曜日だということだ。 (Noun + だ + ということだ.)"
+   },
+   {
+    "id": "n3-g-N3-064",
+    "pattern": "んだって",
+    "meaning": "I hear that; they say",
+    "usage": {
+     "a": "Plain form + んだって. Noun / な-adjective + なんだって.",
+     "b": "Casual hearsay among friends: \"I hear that\", \"apparently\"."
+    },
+    "examples": [
+     {
+      "jp": "田中さん、結婚するんだって。",
+      "hiragana": "たなかさん、けっこんするんだって。",
+      "en": "I hear Tanaka's getting married."
+     },
+     {
+      "jp": "あの店、来月閉まるんだって。",
+      "hiragana": "あのみせ、らいげつしまるんだって。",
+      "en": "Apparently that shop is closing next month."
+     },
+     {
+      "jp": "明日の試験、中止なんだって。",
+      "hiragana": "あしたのしけん、ちゅうしなんだって。",
+      "en": "I hear tomorrow's exam is cancelled."
+     }
+    ],
+    "commonMistakes": "✗ 明日の試験、中止んだって。 → ✓ 明日の試験、中止なんだって。 (Noun + なんだって.)"
+   },
+   {
+    "id": "n3-g-N3-161",
+    "pattern": "ように見える",
+    "meaning": "looks like; seems",
+    "usage": {
+     "a": "Plain form / Noun の + ように見える.",
+     "b": "Describes how something or someone looks from the outside: \"looks like\", \"seems\"."
+    },
+    "examples": [
+     {
+      "jp": "彼は怒っているように見える。",
+      "hiragana": "かれはおこっているようにみえる。",
+      "en": "He looks angry."
+     },
+     {
+      "jp": "この絵は写真のように見える。",
+      "hiragana": "このえはしゃしんのようにみえる。",
+      "en": "This painting looks like a photograph."
+     },
+     {
+      "jp": "彼女は少し疲れているように見えた。",
+      "hiragana": "かのじょはすこしつかれているようにみえた。",
+      "en": "She looked a little tired."
+     }
+    ],
+    "commonMistakes": "✗ この絵は写真ように見える。 → ✓ この絵は写真のように見える。 (Noun + のように.)"
+   },
+   {
+    "id": "n3-g-N3-102",
+    "pattern": "そうもない・そうにない",
+    "meaning": "very unlikely to; showing no sign of",
+    "usage": {
+     "a": "Verb ます-stem + そうもない / そうにない.",
+     "b": "Says something is very unlikely to happen from how things look: \"shows no sign of\", \"not likely to\"."
+    },
+    "examples": [
+     {
+      "jp": "この雨はやみそうもない。",
+      "hiragana": "このあめはやみそうもない。",
+      "en": "This rain shows no sign of stopping."
+     },
+     {
+      "jp": "今日中に終わりそうにない。",
+      "hiragana": "きょうじゅうにおわりそうにない。",
+      "en": "It doesn't look like it'll be finished today."
+     },
+     {
+      "jp": "仕事が多くて、今夜は帰れそうにない。",
+      "hiragana": "しごとがおおくて、こんやはかえれそうにない。",
+      "en": "I have so much work I'm unlikely to get home tonight."
+     }
+    ],
+    "commonMistakes": "✗ この仕事は終わるそうもない。 → ✓ この仕事は終わりそうもない。 (ます-stem + そうもない.)"
+   },
+   {
+    "id": "n3-g-N3-048",
+    "pattern": "まるで",
+    "meaning": "just like; as if",
+    "usage": {
+     "a": "まるで + Noun の + ようだ / みたいだ. まるで + plain form + ようだ.",
+     "b": "Compares something to something very different: \"just like\", \"as if\". It goes with ようだ or みたいだ."
+    },
+    "examples": [
+     {
+      "jp": "彼の日本語はまるで日本人のようだ。",
+      "hiragana": "かれのにほんごはまるでにほんじんのようだ。",
+      "en": "His Japanese is just like a native's."
+     },
+     {
+      "jp": "まるで夢を見ているみたいだ。",
+      "hiragana": "まるでゆめをみているみたいだ。",
+      "en": "It's as if I'm dreaming."
+     },
+     {
+      "jp": "今日はまるで夏のような暑さだ。",
+      "hiragana": "きょうはまるでなつのようなあつさだ。",
+      "en": "Today is as hot as summer."
+     }
+    ],
+    "commonMistakes": "✗ 彼の日本語はまるで日本人だ。 → ✓ 彼の日本語はまるで日本人のようだ。 (まるで needs ようだ or みたいだ.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L09",
+  "title": "N3 Grammar 9: If and wishes",
+  "description": "ばいい / といい・たらいい / さえ〜ば / もしも〜たら / とすれば・としたら・とすると / ば〜ほど",
+  "order": 9,
+  "items": [
+   {
+    "id": "n3-g-N3-004",
+    "pattern": "ばいい",
+    "meaning": "should; it would be good if; all you have to do is",
+    "usage": {
+     "a": "Verb ば-form + いい. Question word + ば-form + いい.",
+     "b": "Gives advice or an easy answer: \"you just need to\", \"you should\". どうすればいいですか asks for advice."
+    },
+    "examples": [
+     {
+      "jp": "分からないときは、先生に聞けばいいです。",
+      "hiragana": "わからないときは、せんせいにきけばいいです。",
+      "en": "When you don't understand, you just need to ask the teacher."
+     },
+     {
+      "jp": "この書類は、どこに出せばいいですか。",
+      "hiragana": "このしょるいは、どこにだせばいいですか。",
+      "en": "Where should I hand in this form?"
+     },
+     {
+      "jp": "時間がないなら、明日やればいいよ。",
+      "hiragana": "じかんがないなら、あしたやればいいよ。",
+      "en": "If you don't have time, you can just do it tomorrow."
+     }
+    ],
+    "commonMistakes": "✗ 分からないときは、先生に聞くばいいです。 → ✓ 分からないときは、先生に聞けばいいです。 (Use the ば-form: 聞けば.)"
+   },
+   {
+    "id": "n3-g-N3-125",
+    "pattern": "といい・たらいい",
+    "meaning": "I hope; it would be nice if",
+    "usage": {
+     "a": "Verb plain form + といい (ね / なあ). Verb たら + いい. + のに: a wish that isn't real.",
+     "b": "Wishes and hopes: \"I hope\", \"it would be nice if\". With のに it means \"if only (but it isn't so)\"."
+    },
+    "examples": [
+     {
+      "jp": "明日晴れるといいですね。",
+      "hiragana": "あしたはれるといいですね。",
+      "en": "I hope it's sunny tomorrow."
+     },
+     {
+      "jp": "もっと休みがあったらいいのに。",
+      "hiragana": "もっとやすみがあったらいいのに。",
+      "en": "If only I had more holidays."
+     },
+     {
+      "jp": "早く元気になるといいですね。",
+      "hiragana": "はやくげんきになるといいですね。",
+      "en": "I hope you get well soon."
+     }
+    ],
+    "commonMistakes": "✗ 明日晴れるといいでした。 → ✓ 明日晴れるといいですね。 (A hope for the future: といいですね.)"
+   },
+   {
+    "id": "n3-g-N3-092",
+    "pattern": "さえ〜ば",
+    "meaning": "if only; as long as",
+    "usage": {
+     "a": "Noun + さえ + ば-form. Verb ます-stem + さえ + すれば.",
+     "b": "One condition is enough: \"if only\", \"as long as\"."
+    },
+    "examples": [
+     {
+      "jp": "時間さえあれば、もっと旅行したい。",
+      "hiragana": "じかんさえあれば、もっとりょこうしたい。",
+      "en": "If only I had time, I'd travel more."
+     },
+     {
+      "jp": "この薬を飲みさえすれば、治ります。",
+      "hiragana": "このくすりをのみさえすれば、なおります。",
+      "en": "As long as you take this medicine, you'll get better."
+     },
+     {
+      "jp": "あなたさえよければ、明日会いましょう。",
+      "hiragana": "あなたさえよければ、あしたあいましょう。",
+      "en": "If it's all right with you, let's meet tomorrow."
+     }
+    ],
+    "commonMistakes": "✗ この薬を飲むさえすれば、治ります。 → ✓ この薬を飲みさえすれば、治ります。 (ます-stem + さえすれば.)"
+   },
+   {
+    "id": "n3-g-N3-053",
+    "pattern": "もしも〜たら",
+    "meaning": "if; supposing",
+    "usage": {
+     "a": "もしも (もし) + たら / ば / なら.",
+     "b": "もしも is a stronger もし: \"if\", \"supposing\". It goes with たら, ば or なら."
+    },
+    "examples": [
+     {
+      "jp": "もしも百万円あったら、世界を旅行したい。",
+      "hiragana": "もしもひゃくまんえんあったら、せかいをりょこうしたい。",
+      "en": "If I had a million yen, I'd travel the world."
+     },
+     {
+      "jp": "もし時間があれば、手伝ってください。",
+      "hiragana": "もしじかんがあれば、てつだってください。",
+      "en": "If you have time, please help."
+     },
+     {
+      "jp": "もしも道に迷ったら、この番号に電話してください。",
+      "hiragana": "もしもみちにまよったら、このばんごうにでんわしてください。",
+      "en": "If you get lost, please call this number."
+     }
+    ],
+    "commonMistakes": "✗ もしも道に迷う、電話してください。 → ✓ もしも道に迷ったら、電話してください。 (もしも needs たら / ば / なら.)"
+   },
+   {
+    "id": "n3-g-N3-131",
+    "pattern": "とすれば・としたら・とすると",
+    "meaning": "supposing; if (we assume)",
+    "usage": {
+     "a": "Plain form + としたら / とすれば / とすると.",
+     "b": "Imagines a situation: \"supposing\", \"if we assume\". The second half is a guess or question."
+    },
+    "examples": [
+     {
+      "jp": "百万円もらったとしたら、何をしますか。",
+      "hiragana": "ひゃくまんえんもらったとしたら、なにをしますか。",
+      "en": "If you were given a million yen, what would you do?"
+     },
+     {
+      "jp": "彼の話が本当だとすると、大変なことになる。",
+      "hiragana": "かれのはなしがほんとうだとすると、たいへんなことになる。",
+      "en": "If what he says is true, it'll be a big problem."
+     },
+     {
+      "jp": "明日雨だとすれば、試合は中止だろう。",
+      "hiragana": "あしたあめだとすれば、しあいはちゅうしだろう。",
+      "en": "If it rains tomorrow, the match will probably be called off."
+     }
+    ],
+    "commonMistakes": "✗ 彼の話が本当とすると、大変だ。 → ✓ 彼の話が本当だとすると、大変だ。 (Noun + だ + とすると.)"
+   },
+   {
+    "id": "n3-g-N3-006",
+    "pattern": "ば〜ほど",
+    "meaning": "the more ~, the more ~",
+    "usage": {
+     "a": "Verb ば-form + same verb dictionary form + ほど. い-adjective ければ + い-adjective + ほど. な-adjective なら + な-adjective な + ほど.",
+     "b": "\"The more…, the more…\": one thing grows together with another."
+    },
+    "examples": [
+     {
+      "jp": "練習すればするほど、上手になります。",
+      "hiragana": "れんしゅうすればするほど、じょうずになります。",
+      "en": "The more you practise, the better you get."
+     },
+     {
+      "jp": "野菜は新しければ新しいほどおいしい。",
+      "hiragana": "やさいはあたらしければあたらしいほどおいしい。",
+      "en": "The fresher the vegetables, the tastier they are."
+     },
+     {
+      "jp": "この本は読めば読むほどおもしろくなる。",
+      "hiragana": "このほんはよめばよむほどおもしろくなる。",
+      "en": "The more you read this book, the more interesting it gets."
+     }
+    ],
+    "commonMistakes": "✗ 練習すれば練習ほど、上手になる。 → ✓ 練習すればするほど、上手になる。 (Repeat the verb in dictionary form: するほど.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L10",
+  "title": "N3 Grammar 10: Regret, memories and plans",
+  "description": "ばよかった / ば〜のに / たものだ / つもりだった・つもりで",
+  "order": 10,
+  "items": [
+   {
+    "id": "n3-g-N3-005",
+    "pattern": "ばよかった",
+    "meaning": "should have (done); I wish I had",
+    "usage": {
+     "a": "Verb ば-form + よかった. Verb ない-form: なければよかった.",
+     "b": "Regret about the past: \"I should have\", \"I wish I had\". なければよかった means \"I wish I hadn't\"."
+    },
+    "examples": [
+     {
+      "jp": "もっと早く出発すればよかった。",
+      "hiragana": "もっとはやくしゅっぱつすればよかった。",
+      "en": "I should have left earlier."
+     },
+     {
+      "jp": "あんなことを言わなければよかった。",
+      "hiragana": "あんなことをいわなければよかった。",
+      "en": "I wish I hadn't said that."
+     },
+     {
+      "jp": "傘を持ってくればよかった。",
+      "hiragana": "かさをもってくればよかった。",
+      "en": "I should have brought an umbrella."
+     }
+    ],
+    "commonMistakes": "✗ 雨だ。傘を持ってくるばよかった。 → ✓ 雨だ。傘を持ってくればよかった。 (The ば-form of くる is くれば.)"
+   },
+   {
+    "id": "n3-g-N3-007",
+    "pattern": "ば〜のに",
+    "meaning": "if only ~; it would have been better if (complaint)",
+    "usage": {
+     "a": "Verb ば-form, + result + のに.",
+     "b": "\"If only…\": something good would have happened, but didn't. It often sounds like a complaint."
+    },
+    "examples": [
+     {
+      "jp": "もう少し早く来れば、会えたのに。",
+      "hiragana": "もうすこしはやくくれば、あえたのに。",
+      "en": "If only you'd come a bit earlier, you could have met him."
+     },
+     {
+      "jp": "言ってくれれば、手伝ったのに。",
+      "hiragana": "いってくれれば、てつだったのに。",
+      "en": "If you'd told me, I would have helped."
+     },
+     {
+      "jp": "早く寝ればいいのに、まだゲームをしている。",
+      "hiragana": "はやくねればいいのに、まだゲームをしている。",
+      "en": "He should just go to bed early, but he's still playing games."
+     }
+    ],
+    "commonMistakes": "✗ 言ってくれれば、手伝うので。 → ✓ 言ってくれれば、手伝ったのに。 (A result that didn't happen + のに.)"
+   },
+   {
+    "id": "n3-g-N3-106",
+    "pattern": "たものだ",
+    "meaning": "used to (often do)",
+    "usage": {
+     "a": "Verb た-form + ものだ.",
+     "b": "Remembers something you often did in the past: \"used to (often)\"."
+    },
+    "examples": [
+     {
+      "jp": "子どものころ、よくこの川で泳いだものだ。",
+      "hiragana": "こどものころ、よくこのかわでおよいだものだ。",
+      "en": "As a child, I'd often swim in this river."
+     },
+     {
+      "jp": "学生時代は、朝まで友だちと話したものです。",
+      "hiragana": "がくせいじだいは、あさまでともだちとはなしたものです。",
+      "en": "In my student days, I'd talk with friends until morning."
+     },
+     {
+      "jp": "昔はよくこの公園で遊んだものだ。",
+      "hiragana": "むかしはよくこのこうえんであそんだものだ。",
+      "en": "I used to play in this park a lot."
+     }
+    ],
+    "commonMistakes": "✗ 子どものころ、一度この川で泳いだものだ。 → ✓ 子どものころ、よくこの川で泳いだものだ。 (たものだ is for things done many times.)"
+   },
+   {
+    "id": "n3-g-N3-145",
+    "pattern": "つもりだった・つもりで",
+    "meaning": "I meant to; I thought I had / with the intention of; as if",
+    "usage": {
+     "a": "Verb plain form + つもりだった. Verb た-form + つもりだった (I thought I had). Verb plain / た-form + つもりで.",
+     "b": "つもりだった: \"I meant to (but didn't)\", or \"I thought I had (but hadn't)\". つもりで: \"with the idea that\", \"as if\"."
+    },
+    "examples": [
+     {
+      "jp": "宿題は出したつもりだったが、かばんの中にあった。",
+      "hiragana": "しゅくだいはだしたつもりだったが、かばんのなかにあった。",
+      "en": "I thought I'd handed in my homework, but it was in my bag."
+     },
+     {
+      "jp": "旅行したつもりで、お金を貯金した。",
+      "hiragana": "りょこうしたつもりで、おかねをちょきんした。",
+      "en": "I saved the money as though I'd spent it on a trip."
+     },
+     {
+      "jp": "窓を閉めたつもりだったが、開いていた。",
+      "hiragana": "まどをしめたつもりだったが、あいていた。",
+      "en": "I thought I had closed the window, but it was open."
+     }
+    ],
+    "commonMistakes": "✗ 窓を閉めたつもりだったから、開いていた。 → ✓ 窓を閉めたつもりだったが、開いていた。 (Show the opposite result with が or けど.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L11",
+  "title": "N3 Grammar 11: Even if",
+  "description": "たとえ〜ても / どんなに〜ても・いくら〜ても / たって・だって / にしても / ことは〜が",
+  "order": 11,
+  "items": [
+   {
+    "id": "n3-g-N3-112",
+    "pattern": "たとえ〜ても",
+    "meaning": "even if",
+    "usage": {
+     "a": "たとえ + Verb て-form + も. い-adjective くても. Noun / な-adjective でも.",
+     "b": "\"Even if\": the result won't change in a situation you imagine. たとえ makes it stronger."
+    },
+    "examples": [
+     {
+      "jp": "たとえ雨が降っても、試合は行われる。",
+      "hiragana": "たとえあめがふっても、しあいはおこなわれる。",
+      "en": "Even if it rains, the match will go ahead."
+     },
+     {
+      "jp": "たとえ反対されても、自分の夢をあきらめない。",
+      "hiragana": "たとえはんたいされても、じぶんのゆめをあきらめない。",
+      "en": "Even if people are against it, I won't give up my dream."
+     },
+     {
+      "jp": "たとえ一人になっても、最後までがんばる。",
+      "hiragana": "たとえひとりになっても、さいごまでがんばる。",
+      "en": "Even if I end up on my own, I'll keep going to the end."
+     }
+    ],
+    "commonMistakes": "✗ たとえ雨が降ったら、試合は行われる。 → ✓ たとえ雨が降っても、試合は行われる。 (たとえ goes with ても.)"
+   },
+   {
+    "id": "n3-g-N3-016",
+    "pattern": "どんなに〜ても・いくら〜ても",
+    "meaning": "no matter how (much)",
+    "usage": {
+     "a": "どんなに / いくら + Verb て-form + も. い-adjective くても. な-adjective / Noun でも.",
+     "b": "\"No matter how (much)\": the result stays the same. いくら is about amount or effort, どんなに about degree."
+    },
+    "examples": [
+     {
+      "jp": "どんなに忙しくても、毎日日記を書きます。",
+      "hiragana": "どんなにいそがしくても、まいにちにっきをかきます。",
+      "en": "No matter how busy I am, I write my diary every day."
+     },
+     {
+      "jp": "いくら説明しても、分かってもらえない。",
+      "hiragana": "いくらせつめいしても、わかってもらえない。",
+      "en": "No matter how much I explain, they don't understand."
+     },
+     {
+      "jp": "いくら呼んでも、返事がなかった。",
+      "hiragana": "いくらよんでも、へんじがなかった。",
+      "en": "No matter how many times I called, there was no answer."
+     }
+    ],
+    "commonMistakes": "✗ いくら説明したら、分かってもらえない。 → ✓ いくら説明しても、分かってもらえない。 (いくら goes with ても.)"
+   },
+   {
+    "id": "n3-g-N3-114",
+    "pattern": "たって・だって",
+    "meaning": "even if; even though (casual)",
+    "usage": {
+     "a": "Verb た-form + って (行ったって). い-adjective くたって. Noun / な-adjective だって.",
+     "b": "A casual \"even if\". It is used in speech."
+    },
+    "examples": [
+     {
+      "jp": "今から行ったって、間に合わないよ。",
+      "hiragana": "いまからいったって、まにあわないよ。",
+      "en": "Even if we go now, we won't make it."
+     },
+     {
+      "jp": "高くたって、買うよ。",
+      "hiragana": "たかくたって、かうよ。",
+      "en": "Even if it's expensive, I'll buy it."
+     },
+     {
+      "jp": "今から急いだって、もう遅いよ。",
+      "hiragana": "いまからいそいだって、もうおそいよ。",
+      "en": "Even if you hurry now, it's too late."
+     }
+    ],
+    "commonMistakes": "✗ 今から行くたって、間に合わないよ。 → ✓ 今から行ったって、間に合わないよ。 (Use the た-form: 行ったって.)"
+   },
+   {
+    "id": "n3-g-N3-074",
+    "pattern": "にしても",
+    "meaning": "even if; even though; granted that",
+    "usage": {
+     "a": "Plain form / Noun + にしても.",
+     "b": "Accepts a fact but says something still isn't right: \"even if\", \"even so\". Often critical."
+    },
+    "examples": [
+     {
+      "jp": "忙しいにしても、電話ぐらいできるでしょう。",
+      "hiragana": "いそがしいにしても、でんわぐらいできるでしょう。",
+      "en": "Even if you're busy, you can at least call."
+     },
+     {
+      "jp": "冗談にしても、言いすぎだ。",
+      "hiragana": "じょうだんにしても、いいすぎだ。",
+      "en": "Even as a joke, that's going too far."
+     },
+     {
+      "jp": "行かないにしても、返事はしたほうがいい。",
+      "hiragana": "いかないにしても、へんじはしたほうがいい。",
+      "en": "Even if you don't go, you should reply."
+     }
+    ],
+    "commonMistakes": "✗ 冗談にしては、言いすぎだ。 → ✓ 冗談にしても、言いすぎだ。 (\"Even as a joke\": にしても. にしては is \"for a …\".)"
+   },
+   {
+    "id": "n3-g-N3-045",
+    "pattern": "ことは〜が",
+    "meaning": "it's true that ~, but",
+    "usage": {
+     "a": "Verb / adjective + ことは + same word + が / けど.",
+     "b": "Admits something, then adds a limit: \"I did read it, but…\", \"it is expensive, but…\"."
+    },
+    "examples": [
+     {
+      "jp": "読んだことは読んだが、よく分からなかった。",
+      "hiragana": "よんだことはよんだが、よくわからなかった。",
+      "en": "I did read it, but I didn't understand it well."
+     },
+     {
+      "jp": "高いことは高いけど、質がいい。",
+      "hiragana": "たかいことはたかいけど、しつがいい。",
+      "en": "It is expensive, but the quality is good."
+     },
+     {
+      "jp": "行くことは行くけど、少し遅れるかもしれない。",
+      "hiragana": "いくことはいくけど、すこしおくれるかもしれない。",
+      "en": "I am going, but I may be a little late."
+     }
+    ],
+    "commonMistakes": "✗ 高いことは安いけど、質がいい。 → ✓ 高いことは高いけど、質がいい。 (Repeat the same word.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L12",
+  "title": "N3 Grammar 12: Although and considering",
+  "description": "くせに / ながらも / といっても / 割に / にしては",
+  "order": 12,
+  "items": [
+   {
+    "id": "n3-g-N3-047",
+    "pattern": "くせに",
+    "meaning": "even though; despite (with criticism)",
+    "usage": {
+     "a": "Plain form / Noun の / な-adjective な + くせに.",
+     "b": "\"Even though\", with criticism or annoyance: \"he knows, yet he won't tell me\"."
+    },
+    "examples": [
+     {
+      "jp": "知っているくせに、教えてくれない。",
+      "hiragana": "しっているくせに、おしえてくれない。",
+      "en": "He knows, yet he won't tell me."
+     },
+     {
+      "jp": "大人のくせに、野菜が食べられない。",
+      "hiragana": "おとなのくせに、やさいがたべられない。",
+      "en": "He's an adult, yet he can't eat vegetables."
+     },
+     {
+      "jp": "自分でできるくせに、いつも人に頼む。",
+      "hiragana": "じぶんでできるくせに、いつもひとにたのむ。",
+      "en": "He can do it himself, yet he always asks others."
+     }
+    ],
+    "commonMistakes": "✗ 私は知っているくせに、言わなかった。 → ✓ 彼は知っているくせに、言わなかった。 (くせに criticises someone else.)"
+   },
+   {
+    "id": "n3-g-N3-056",
+    "pattern": "ながらも",
+    "meaning": "although; while; despite",
+    "usage": {
+     "a": "Verb ます-stem / い-adjective / な-adjective / Noun + ながら(も).",
+     "b": "\"Although\", \"while\": two facts that don't seem to fit together."
+    },
+    "examples": [
+     {
+      "jp": "狭いながらも、楽しい家だ。",
+      "hiragana": "せまいながらも、たのしいいえだ。",
+      "en": "It may be small, but it's a happy home."
+     },
+     {
+      "jp": "彼は文句を言いながらも、最後まで手伝ってくれた。",
+      "hiragana": "かれはもんくをいいながらも、さいごまでてつだってくれた。",
+      "en": "Although he grumbled, he helped to the end."
+     },
+     {
+      "jp": "彼は若いながらも、しっかりした考えを持っている。",
+      "hiragana": "かれはわかいながらも、しっかりしたかんがえをもっている。",
+      "en": "Although he's young, he has sound ideas."
+     }
+    ],
+    "commonMistakes": "✗ 彼は文句を言うながらも、手伝った。 → ✓ 彼は文句を言いながらも、手伝った。 (ます-stem + ながらも.)"
+   },
+   {
+    "id": "n3-g-N3-126",
+    "pattern": "といっても",
+    "meaning": "although I say; even though one says",
+    "usage": {
+     "a": "Plain form / Noun + といっても.",
+     "b": "Lowers what the listener might expect: \"I say…, but (not much)\". \"It's a trip, but only to the seaside.\""
+    },
+    "examples": [
+     {
+      "jp": "料理ができるといっても、簡単なものだけです。",
+      "hiragana": "りょうりができるといっても、かんたんなものだけです。",
+      "en": "I say I can cook, but only simple things."
+     },
+     {
+      "jp": "旅行といっても、近くの海に行っただけだ。",
+      "hiragana": "りょこうといっても、ちかくのうみにいっただけだ。",
+      "en": "It was a \"trip\", but I only went to the nearby seaside."
+     },
+     {
+      "jp": "日本に住んでいたといっても、たった三か月です。",
+      "hiragana": "にほんにすんでいたといっても、たったさんかげつです。",
+      "en": "I say I lived in Japan, but it was only three months."
+     }
+    ],
+    "commonMistakes": "✗ 料理ができるといっても、何でも作れる。 → ✓ 料理ができるといっても、簡単なものだけです。 (The second half lowers the expectation.)"
+   },
+   {
+    "id": "n3-g-N3-156",
+    "pattern": "割に",
+    "meaning": "considering; for; despite",
+    "usage": {
+     "a": "Plain form / Noun の / な-adjective な + 割に(は).",
+     "b": "The result is different from what you'd expect from something: \"for (the price)\", \"considering\"."
+    },
+    "examples": [
+     {
+      "jp": "この店は値段の割においしい。",
+      "hiragana": "このみせはねだんのわりにおいしい。",
+      "en": "This shop is tasty for the price."
+     },
+     {
+      "jp": "よく勉強した割に、テストはよくなかった。",
+      "hiragana": "よくべんきょうしたわりに、テストはよくなかった。",
+      "en": "Considering how much I studied, the test didn't go well."
+     },
+     {
+      "jp": "彼は六十歳の割に若く見える。",
+      "hiragana": "かれはろくじゅうさいのわりにわかくみえる。",
+      "en": "He looks young for sixty."
+     }
+    ],
+    "commonMistakes": "✗ この店は値段割においしい。 → ✓ この店は値段の割においしい。 (Noun + の割に.)"
+   },
+   {
+    "id": "n3-g-N3-075",
+    "pattern": "にしては",
+    "meaning": "for (a ~); considering",
+    "usage": {
+     "a": "Plain form / Noun + にしては.",
+     "b": "The result is different from what you'd expect from a fact: \"for a first try\", \"for October\"."
+    },
+    "examples": [
+     {
+      "jp": "初めてにしては、上手ですね。",
+      "hiragana": "はじめてにしては、じょうずですね。",
+      "en": "For a first try, you're good."
+     },
+     {
+      "jp": "十月にしては、暑い日だ。",
+      "hiragana": "じゅうがつにしては、あついひだ。",
+      "en": "It's a hot day for October."
+     },
+     {
+      "jp": "彼は日本に来たばかりにしては、日本語がよく分かる。",
+      "hiragana": "かれはにほんにきたばかりにしては、にほんごがよくわかる。",
+      "en": "For someone who's just come to Japan, he understands Japanese well."
+     }
+    ],
+    "commonMistakes": "✗ 十月のにしては、暑い日だ。 → ✓ 十月にしては、暑い日だ。 (Noun + にしては, no の.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L13",
+  "title": "N3 Grammar 13: Not necessarily",
+  "description": "わけではない / とは限らない / 必ずしも〜ない / ではなくて・じゃなくて / は別として / に反して",
+  "order": 13,
+  "items": [
+   {
+    "id": "n3-g-N3-153",
+    "pattern": "わけではない",
+    "meaning": "it doesn't mean that; it's not that",
+    "usage": {
+     "a": "Plain form + わけではない. な-adjective な + わけではない. Noun の / という + わけではない.",
+     "b": "Corrects part of what the listener might think: \"it's not that\", \"it doesn't mean that\"."
+    },
+    "examples": [
+     {
+      "jp": "肉がきらいなわけではないが、あまり食べない。",
+      "hiragana": "にくがきらいなわけではないが、あまりたべない。",
+      "en": "It's not that I dislike meat, but I don't eat much of it."
+     },
+     {
+      "jp": "毎日料理するわけではありません。",
+      "hiragana": "まいにちりょうりするわけではありません。",
+      "en": "It's not that I cook every day."
+     },
+     {
+      "jp": "料理が嫌いなわけではないが、時間がない。",
+      "hiragana": "りょうりがきらいなわけではないが、じかんがない。",
+      "en": "It's not that I dislike cooking, I just don't have time."
+     }
+    ],
+    "commonMistakes": "✗ 肉がきらいわけではないが、あまり食べない。 → ✓ 肉がきらいなわけではないが、あまり食べない。 (な-adjective + な + わけではない.)"
+   },
+   {
+    "id": "n3-g-N3-140",
+    "pattern": "とは限らない",
+    "meaning": "not necessarily; isn't always",
+    "usage": {
+     "a": "Plain form + とは限らない. Noun (だ) + とは限らない.",
+     "b": "Says a general idea isn't always true: \"not always\", \"not necessarily\"."
+    },
+    "examples": [
+     {
+      "jp": "高いものがいいとは限らない。",
+      "hiragana": "たかいものがいいとはかぎらない。",
+      "en": "Expensive things aren't always good."
+     },
+     {
+      "jp": "日本人がみんなすしが好きだとは限らない。",
+      "hiragana": "にほんじんがみんなすしがすきだとはかぎらない。",
+      "en": "Not all Japanese people like sushi."
+     },
+     {
+      "jp": "先生がいつも正しいとは限らない。",
+      "hiragana": "せんせいがいつもただしいとはかぎらない。",
+      "en": "Teachers aren't always right."
+     }
+    ],
+    "commonMistakes": "✗ 高いものがいいとは限る。 → ✓ 高いものがいいとは限らない。 (The pattern is negative: 限らない.)"
+   },
+   {
+    "id": "n3-g-N3-175",
+    "pattern": "必ずしも〜ない",
+    "meaning": "not necessarily; not always",
+    "usage": {
+     "a": "必ずしも + とは限らない / わけではない / ない.",
+     "b": "Softens a negative: \"not necessarily\", \"not always\". It needs a negative ending."
+    },
+    "examples": [
+     {
+      "jp": "高い物が必ずしもいいとは限らない。",
+      "hiragana": "たかいものがかならずしもいいとはかぎらない。",
+      "en": "Expensive things aren't necessarily good."
+     },
+     {
+      "jp": "毎日練習しても、必ずしも上手になるわけではない。",
+      "hiragana": "まいにちれんしゅうしても、かならずしもじょうずになるわけではない。",
+      "en": "Even if you practise every day, you won't necessarily get good."
+     },
+     {
+      "jp": "有名な店が必ずしもおいしいわけではない。",
+      "hiragana": "ゆうめいなみせがかならずしもおいしいわけではない。",
+      "en": "Famous restaurants aren't necessarily good."
+     }
+    ],
+    "commonMistakes": "✗ 有名な店が必ずしもおいしい。 → ✓ 有名な店が必ずしもおいしいわけではない。 (必ずしも needs a negative ending.)"
+   },
+   {
+    "id": "n3-g-N3-171",
+    "pattern": "ではなくて・じゃなくて",
+    "meaning": "not A but B",
+    "usage": {
+     "a": "Noun + ではなくて / じゃなくて + B. Plain form + んじゃなくて.",
+     "b": "Corrects one thing with another: \"not A but B\"."
+    },
+    "examples": [
+     {
+      "jp": "これは水ではなくて、お酒です。",
+      "hiragana": "これはみずではなくて、おさけです。",
+      "en": "This isn't water, it's sake."
+     },
+     {
+      "jp": "行きたくないんじゃなくて、時間がないんです。",
+      "hiragana": "いきたくないんじゃなくて、じかんがないんです。",
+      "en": "It's not that I don't want to go, I just don't have time."
+     },
+     {
+      "jp": "会議は三時からではなくて、四時からです。",
+      "hiragana": "かいぎはさんじからではなくて、よじからです。",
+      "en": "The meeting is not from three but from four."
+     }
+    ],
+    "commonMistakes": "✗ これは水じゃなくで、お酒です。 → ✓ これは水じゃなくて、お酒です。 (じゃなく + て.)"
+   },
+   {
+    "id": "n3-g-N3-149",
+    "pattern": "は別として",
+    "meaning": "aside from; except for; whether or not",
+    "usage": {
+     "a": "Noun + は別として. Question + かどうか + は別として.",
+     "b": "Puts one thing aside and talks about the rest: \"apart from\", \"whether or not\"."
+    },
+    "examples": [
+     {
+      "jp": "値段は別として、デザインはいい。",
+      "hiragana": "ねだんはべつとして、デザインはいい。",
+      "en": "Price aside, the design is good."
+     },
+     {
+      "jp": "行くかどうかは別として、話だけ聞いてみよう。",
+      "hiragana": "いくかどうかはべつとして、はなしだけきいてみよう。",
+      "en": "Whether or not we go, let's just hear what they have to say."
+     },
+     {
+      "jp": "冗談は別として、本当にありがとう。",
+      "hiragana": "じょうだんはべつとして、ほんとうにありがとう。",
+      "en": "Joking aside, thank you very much."
+     }
+    ],
+    "commonMistakes": "✗ 行くかは別として、話だけ聞いてみよう。 → ✓ 行くかどうかは別として、話だけ聞いてみよう。 (Use かどうか before は別として.)"
+   },
+   {
+    "id": "n3-g-N3-066",
+    "pattern": "に反して",
+    "meaning": "contrary to; against",
+    "usage": {
+     "a": "Noun + に反して. Noun + に反する + Noun.",
+     "b": "The result is the opposite of a hope, plan or rule: \"contrary to\", \"against\"."
+    },
+    "examples": [
+     {
+      "jp": "予想に反して、試験はやさしかった。",
+      "hiragana": "よそうにはんして、しけんはやさしかった。",
+      "en": "Contrary to expectations, the exam was easy."
+     },
+     {
+      "jp": "親の期待に反して、彼は大学をやめた。",
+      "hiragana": "おやのきたいにはんして、かれはだいがくをやめた。",
+      "en": "Against his parents' hopes, he quit university."
+     },
+     {
+      "jp": "天気予報に反して、一日中晴れていた。",
+      "hiragana": "てんきよほうにはんして、いちにちじゅうはれていた。",
+      "en": "Contrary to the forecast, it was sunny all day."
+     }
+    ],
+    "commonMistakes": "✗ 予想を反して、試験はやさしかった。 → ✓ 予想に反して、試験はやさしかった。 (The particle is に: に反して.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L14",
+  "title": "N3 Grammar 14: Comparing and degree",
+  "description": "に比べて / よりも / むしろ / というより / ほど / くらい・ぐらい (degree) / あまり〜て・あまりの〜に",
+  "order": 14,
+  "items": [
+   {
+    "id": "n3-g-N3-070",
+    "pattern": "に比べて",
+    "meaning": "compared to",
+    "usage": {
+     "a": "Noun + に比べて / と比べて.",
+     "b": "Compares two things clearly: \"compared with\"."
+    },
+    "examples": [
+     {
+      "jp": "去年に比べて、今年は雪が多い。",
+      "hiragana": "きょねんにくらべて、ことしはゆきがおおい。",
+      "en": "Compared to last year, there's more snow this year."
+     },
+     {
+      "jp": "兄に比べて、弟はおとなしい。",
+      "hiragana": "あににくらべて、おとうとはおとなしい。",
+      "en": "Compared to his older brother, the younger one is quiet."
+     },
+     {
+      "jp": "都会に比べて、田舎は物が安い。",
+      "hiragana": "とかいにくらべて、いなかはものがやすい。",
+      "en": "Things are cheaper in the country compared to the city."
+     }
+    ],
+    "commonMistakes": "✗ 去年を比べて、今年は雪が多い。 → ✓ 去年に比べて、今年は雪が多い。 (に比べて or と比べて.)"
+   },
+   {
+    "id": "n3-g-N3-158",
+    "pattern": "よりも",
+    "meaning": "than; rather than",
+    "usage": {
+     "a": "Noun + よりも. Verb plain form + よりも.",
+     "b": "A stronger より: \"than\", \"rather than\". 何よりも means \"more than anything\"."
+    },
+    "examples": [
+     {
+      "jp": "何よりも健康が大切だ。",
+      "hiragana": "なによりもけんこうがたいせつだ。",
+      "en": "Health is more important than anything."
+     },
+     {
+      "jp": "話すよりも、聞くほうが難しい。",
+      "hiragana": "はなすよりも、きくほうがむずかしい。",
+      "en": "Listening is harder than speaking."
+     },
+     {
+      "jp": "電車で行くよりも、歩いたほうが早い。",
+      "hiragana": "でんしゃでいくよりも、あるいたほうがはやい。",
+      "en": "Walking is faster than going by train."
+     }
+    ],
+    "commonMistakes": "✗ 電車で行きよりも、歩いたほうが早い。 → ✓ 電車で行くよりも、歩いたほうが早い。 (Verb dictionary form + よりも.)"
+   },
+   {
+    "id": "n3-g-N3-055",
+    "pattern": "むしろ",
+    "meaning": "rather; instead; if anything",
+    "usage": {
+     "a": "A より(も) むしろ B. Also alone at the start of a clause.",
+     "b": "\"Rather\", \"if anything\": B fits better than A, often against what you'd expect."
+    },
+    "examples": [
+     {
+      "jp": "彼は先生というより、むしろ友だちのようだ。",
+      "hiragana": "かれはせんせいというより、むしろともだちのようだ。",
+      "en": "He's more like a friend than a teacher."
+     },
+     {
+      "jp": "夏より、むしろ冬のほうが好きだ。",
+      "hiragana": "なつより、むしろふゆのほうがすきだ。",
+      "en": "If anything, I prefer winter to summer."
+     },
+     {
+      "jp": "薬を飲んだが、むしろ悪くなった。",
+      "hiragana": "くすりをのんだが、むしろわるくなった。",
+      "en": "I took the medicine, but if anything I got worse."
+     }
+    ],
+    "commonMistakes": "✗ 夏より、むしろに冬のほうが好きだ。 → ✓ 夏より、むしろ冬のほうが好きだ。 (むしろ is an adverb: no particle after it.)"
+   },
+   {
+    "id": "n3-g-N3-129",
+    "pattern": "というより",
+    "meaning": "rather than; more ~ than",
+    "usage": {
+     "a": "Noun / plain form + というより (むしろ) + better description.",
+     "b": "Says one description fits better than another: \"rather than\", \"more … than\"."
+    },
+    "examples": [
+     {
+      "jp": "今日は涼しいというより、寒い。",
+      "hiragana": "きょうはすずしいというより、さむい。",
+      "en": "It's cold today, rather than just cool."
+     },
+     {
+      "jp": "彼は友だちというより、家族のような存在だ。",
+      "hiragana": "かれはともだちというより、かぞくのようなそんざいだ。",
+      "en": "He's more like family than a friend."
+     },
+     {
+      "jp": "これは料理というより、もう作品だ。",
+      "hiragana": "これはりょうりというより、もうさくひんだ。",
+      "en": "This is more a work of art than cooking."
+     }
+    ],
+    "commonMistakes": "✗ 今日は涼しいというと、寒い。 → ✓ 今日は涼しいというより、寒い。 (\"Rather than\": というより.)"
+   },
+   {
+    "id": "n3-g-N3-024",
+    "pattern": "ほど",
+    "meaning": "to the extent that; about; so ~ that",
+    "usage": {
+     "a": "Verb plain form / い-adjective / Noun + ほど. Number + ほど.",
+     "b": "Shows a degree by an example: \"so … that\", \"to the point of\". After a number: \"about\"."
+    },
+    "examples": [
+     {
+      "jp": "死ぬほど疲れた。",
+      "hiragana": "しぬほどつかれた。",
+      "en": "I'm dead tired."
+     },
+     {
+      "jp": "駅まで十分ほどかかります。",
+      "hiragana": "えきまでじゅっぷんほどかかります。",
+      "en": "It takes about ten minutes to the station."
+     },
+     {
+      "jp": "声が出ないほど驚いた。",
+      "hiragana": "こえがでないほどおどろいた。",
+      "en": "I was so surprised I couldn't make a sound."
+     }
+    ],
+    "commonMistakes": "✗ 声が出なくほど驚いた。 → ✓ 声が出ないほど驚いた。 (Plain form + ほど.)"
+   },
+   {
+    "id": "n3-g-N3-046",
+    "pattern": "くらい・ぐらい (degree)",
+    "meaning": "to the extent that; so ~ that; at least",
+    "usage": {
+     "a": "Verb plain form / adjective / Noun + くらい・ぐらい.",
+     "b": "Shows a degree by an example: \"so … that\". With ぐらい + command it means \"at least\"."
+    },
+    "examples": [
+     {
+      "jp": "立てないくらい疲れました。",
+      "hiragana": "たてないくらいつかれました。",
+      "en": "I was so tired I couldn't stand."
+     },
+     {
+      "jp": "自分の部屋ぐらい自分で掃除しなさい。",
+      "hiragana": "じぶんのへやぐらいじぶんでそうじしなさい。",
+      "en": "At least clean your own room yourself."
+     },
+     {
+      "jp": "自分の名前ぐらい漢字で書けるようになりたい。",
+      "hiragana": "じぶんのなまえぐらいかんじでかけるようになりたい。",
+      "en": "I want to be able to write at least my own name in kanji."
+     }
+    ],
+    "commonMistakes": "✗ 自分の部屋ほど自分で掃除しなさい。 → ✓ 自分の部屋ぐらい自分で掃除しなさい。 (\"At least\": ぐらい, not ほど.)"
+   },
+   {
+    "id": "n3-g-N3-002",
+    "pattern": "あまり〜て・あまりの〜に",
+    "meaning": "so ~ that; too ~",
+    "usage": {
+     "a": "あまり(にも) + adjective て-form. あまりの + Noun + に.",
+     "b": "The degree is so high that it causes a result, often a bad one: \"so … that\", \"too … to\"."
+    },
+    "examples": [
+     {
+      "jp": "あまりにも高くて、買えませんでした。",
+      "hiragana": "あまりにもたかくて、かえませんでした。",
+      "en": "It was so expensive that I couldn't buy it."
+     },
+     {
+      "jp": "あまりの暑さに、何もしたくなくなった。",
+      "hiragana": "あまりのあつさに、なにもしたくなくなった。",
+      "en": "It was so hot that I didn't want to do anything."
+     },
+     {
+      "jp": "映画があまりにも悲しくて、涙が止まらなかった。",
+      "hiragana": "えいががあまりにもかなしくて、なみだがとまらなかった。",
+      "en": "The film was so sad that I couldn't stop crying."
+     }
+    ],
+    "commonMistakes": "✗ あまりの暑いに、何もしたくなくなった。 → ✓ あまりの暑さに、何もしたくなくなった。 (あまりの + noun (暑さ).)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L15",
+  "title": "N3 Grammar 15: Must and no choice",
+  "description": "しかない / わけにはいかない / ないと / ことはない / て済む / ている場合じゃない / ても始まらない・てもしょうがない",
+  "order": 15,
+  "items": [
+   {
+    "id": "n3-g-N3-100",
+    "pattern": "しかない",
+    "meaning": "have no choice but to; can only",
+    "usage": {
+     "a": "Verb dictionary form + しかない.",
+     "b": "There is only one way left: \"have no choice but to\", \"can only\"."
+    },
+    "examples": [
+     {
+      "jp": "バスがないから、歩くしかない。",
+      "hiragana": "バスがないから、あるくしかない。",
+      "en": "There's no bus, so we'll have to walk."
+     },
+     {
+      "jp": "自分でやるしかありません。",
+      "hiragana": "じぶんでやるしかありません。",
+      "en": "I have no choice but to do it myself."
+     },
+     {
+      "jp": "電車が止まっているので、タクシーで行くしかない。",
+      "hiragana": "でんしゃがとまっているので、タクシーでいくしかない。",
+      "en": "The trains have stopped, so we'll have to take a taxi."
+     }
+    ],
+    "commonMistakes": "✗ バスがないから、歩かないしかない。 → ✓ バスがないから、歩くしかない。 (Dictionary form + しかない.)"
+   },
+   {
+    "id": "n3-g-N3-155",
+    "pattern": "わけにはいかない",
+    "meaning": "can't (because of duty or social reasons) / must",
+    "usage": {
+     "a": "Verb dictionary form + わけにはいかない: can't. Verb ない-form + わけにはいかない: must.",
+     "b": "Can't do something because of duty or what people expect, not because of ability. With ない-form: \"must\"."
+    },
+    "examples": [
+     {
+      "jp": "明日は試験だから、休むわけにはいかない。",
+      "hiragana": "あしたはしけんだから、やすむわけにはいかない。",
+      "en": "There's an exam tomorrow, so I can't take the day off."
+     },
+     {
+      "jp": "先生に頼まれたので、行かないわけにはいかない。",
+      "hiragana": "せんせいにたのまれたので、いかないわけにはいかない。",
+      "en": "The teacher asked me, so I have to go."
+     },
+     {
+      "jp": "大切な会議だから、遅れるわけにはいかない。",
+      "hiragana": "たいせつなかいぎだから、おくれるわけにはいかない。",
+      "en": "It's an important meeting, so I can't be late."
+     }
+    ],
+    "commonMistakes": "✗ 明日は試験だから、休むわけではいかない。 → ✓ 明日は試験だから、休むわけにはいかない。 (The pattern is わけには.)"
+   },
+   {
+    "id": "n3-g-N3-058",
+    "pattern": "ないと",
+    "meaning": "unless; if you don't; (at the end) must",
+    "usage": {
+     "a": "Verb ない-form + と + bad result. Sentence-final ないと: must.",
+     "b": "\"If you don't…, (something bad)\". At the end of a sentence, ないと means \"I have to\"."
+    },
+    "examples": [
+     {
+      "jp": "早く行かないと、遅れるよ。",
+      "hiragana": "はやくいかないと、おくれるよ。",
+      "en": "If you don't go now, you'll be late."
+     },
+     {
+      "jp": "もう帰らないと。",
+      "hiragana": "もうかえらないと。",
+      "en": "I have to go home now."
+     },
+     {
+      "jp": "ちゃんと準備しないと、失敗するよ。",
+      "hiragana": "ちゃんとじゅんびしないと、しっぱいするよ。",
+      "en": "If you don't prepare properly, you'll fail."
+     }
+    ],
+    "commonMistakes": "✗ 早く行くないと、遅れるよ。 → ✓ 早く行かないと、遅れるよ。 (ない-form: 行かない.)"
+   },
+   {
+    "id": "n3-g-N3-044",
+    "pattern": "ことはない",
+    "meaning": "there's no need to",
+    "usage": {
+     "a": "Verb dictionary form + ことはない.",
+     "b": "Tells someone something isn't needed: \"there's no need to\", \"don't have to\"."
+    },
+    "examples": [
+     {
+      "jp": "心配することはないよ。",
+      "hiragana": "しんぱいすることはないよ。",
+      "en": "There's no need to worry."
+     },
+     {
+      "jp": "わざわざ来ることはありません。",
+      "hiragana": "わざわざくることはありません。",
+      "en": "There's no need to come all this way."
+     },
+     {
+      "jp": "まだ時間があるから、急ぐことはない。",
+      "hiragana": "まだじかんがあるから、いそぐことはない。",
+      "en": "There's still time, so there's no need to hurry."
+     }
+    ],
+    "commonMistakes": "✗ まだ時間があるから、急いだことはない。 → ✓ まだ時間があるから、急ぐことはない。 (Dictionary form + ことはない.)"
+   },
+   {
+    "id": "n3-g-N3-120",
+    "pattern": "て済む",
+    "meaning": "be enough; get away with; settle with",
+    "usage": {
+     "a": "Verb て-form + 済む. Noun + で + 済む. ないで / なくて + 済む.",
+     "b": "A small action or cost is enough: \"it's enough to\", \"get away with\", \"only cost\"."
+    },
+    "examples": [
+     {
+      "jp": "電話で済むことなら、会わなくてもいい。",
+      "hiragana": "でんわですむことなら、あわなくてもいい。",
+      "en": "If a phone call will do, we don't need to meet."
+     },
+     {
+      "jp": "雨がやんだので、かさを買わないで済んだ。",
+      "hiragana": "あめがやんだので、かさをかわないですんだ。",
+      "en": "The rain stopped, so I didn't have to buy an umbrella."
+     },
+     {
+      "jp": "早く気がついたので、小さな問題で済んだ。",
+      "hiragana": "はやくきがついたので、ちいさなもんだいですんだ。",
+      "en": "Because I noticed early, it ended up being only a small problem."
+     }
+    ],
+    "commonMistakes": "✗ かさを買わないで済むだ。 → ✓ かさを買わないで済んだ。 (Past: 済んだ.)"
+   },
+   {
+    "id": "n3-g-N3-121",
+    "pattern": "ている場合じゃない",
+    "meaning": "this is no time for ~",
+    "usage": {
+     "a": "Verb て-form + いる + 場合じゃない / 場合ではない.",
+     "b": "Something more urgent is happening: \"this is no time to\", \"you shouldn't be … now\"."
+    },
+    "examples": [
+     {
+      "jp": "寝ている場合じゃない。もう試験は明日だ。",
+      "hiragana": "ねているばあいじゃない。もうしけんはあしただ。",
+      "en": "This is no time to sleep. The exam is tomorrow."
+     },
+     {
+      "jp": "笑っている場合ではありません。",
+      "hiragana": "わらっているばあいではありません。",
+      "en": "This is no time for laughing."
+     },
+     {
+      "jp": "ゲームをしている場合じゃないよ。明日は試験でしょう。",
+      "hiragana": "ゲームをしているばあいじゃないよ。あしたはしけんでしょう。",
+      "en": "This is no time for games. You've got an exam tomorrow."
+     }
+    ],
+    "commonMistakes": "✗ 寝る場合じゃない。明日は試験だ。 → ✓ 寝ている場合じゃない。明日は試験だ。 (Use ている + 場合じゃない.)"
+   },
+   {
+    "id": "n3-g-N3-123",
+    "pattern": "ても始まらない・てもしょうがない",
+    "meaning": "it's no use (doing); there's no point",
+    "usage": {
+     "a": "Verb て-form + も + 始まらない / しょうがない / しかたがない.",
+     "b": "An action won't help: \"there's no point\", \"it's no use\"."
+    },
+    "examples": [
+     {
+      "jp": "もう後悔しても始まらない。",
+      "hiragana": "もうこうかいしてもはじまらない。",
+      "en": "There's no point regretting it now."
+     },
+     {
+      "jp": "一人で悩んでもしょうがないよ。",
+      "hiragana": "ひとりでなやんでもしょうがないよ。",
+      "en": "It's no use worrying about it alone."
+     },
+     {
+      "jp": "終わったことを考えても始まらない。",
+      "hiragana": "おわったことをかんがえてもはじまらない。",
+      "en": "There's no point thinking about what's over."
+     }
+    ],
+    "commonMistakes": "✗ もう後悔して始まらない。 → ✓ もう後悔しても始まらない。 (て-form + も.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L16",
+  "title": "N3 Grammar 16: No use, no time, no way",
+  "description": "ようがない / とても〜ない / ないことはない",
+  "order": 16,
+  "items": [
+   {
+    "id": "n3-g-N3-159",
+    "pattern": "ようがない",
+    "meaning": "there's no way to; impossible to",
+    "usage": {
+     "a": "Verb ます-stem + ようがない. する-verb: Noun の + しようがない.",
+     "b": "There is no way or method to do something: \"there's no way to\", \"can't possibly\"."
+    },
+    "examples": [
+     {
+      "jp": "連絡先が分からないので、連絡のしようがない。",
+      "hiragana": "れんらくさきがわからないので、れんらくのしようがない。",
+      "en": "I don't have his contact details, so there's no way to reach him."
+     },
+     {
+      "jp": "こんなにこわれていたら、直しようがない。",
+      "hiragana": "こんなにこわれていたら、なおしようがない。",
+      "en": "If it's this broken, there's no way to fix it."
+     },
+     {
+      "jp": "住所が分からなければ、手紙の送りようがない。",
+      "hiragana": "じゅうしょがわからなければ、てがみのおくりようがない。",
+      "en": "If I don't know the address, there's no way to send a letter."
+     }
+    ],
+    "commonMistakes": "✗ こんなに壊れていたら、直すようがない。 → ✓ こんなに壊れていたら、直しようがない。 (ます-stem + ようがない.)"
+   },
+   {
+    "id": "n3-g-N3-139",
+    "pattern": "とても〜ない",
+    "meaning": "cannot possibly; no way",
+    "usage": {
+     "a": "とても + potential verb ない-form.",
+     "b": "Something is far beyond what you can do: \"can't possibly\", \"there's no way I can\"."
+    },
+    "examples": [
+     {
+      "jp": "こんなにたくさん、とても一人では食べられない。",
+      "hiragana": "こんなにたくさん、とてもひとりではたべられない。",
+      "en": "I can't possibly eat this much on my own."
+     },
+     {
+      "jp": "その値段では、とても買えません。",
+      "hiragana": "そのねだんでは、とてもかえません。",
+      "en": "There's no way I can buy it at that price."
+     },
+     {
+      "jp": "今のわたしには、とても百メートルは泳げない。",
+      "hiragana": "いまのわたしには、とてもひゃくメートルはおよげない。",
+      "en": "I couldn't possibly swim a hundred metres now."
+     }
+    ],
+    "commonMistakes": "✗ その値段では、とても買います。 → ✓ その値段では、とても買えません。 (とても + potential negative.)"
+   },
+   {
+    "id": "n3-g-N3-057",
+    "pattern": "ないことはない",
+    "meaning": "it's not that ~ not; can (if needed)",
+    "usage": {
+     "a": "Verb ない-form + ことはない. Potential ない-form + ことはない.",
+     "b": "A weak yes: \"it's not that I can't\", \"I could, if I had to\"."
+    },
+    "examples": [
+     {
+      "jp": "辛い料理は食べられないことはないけど、あまり好きじゃない。",
+      "hiragana": "つらいりょうりはたべられないことはないけど、あまりすきじゃない。",
+      "en": "It's not that I can't eat spicy food, but I don't really like it."
+     },
+     {
+      "jp": "急げば、間に合わないことはない。",
+      "hiragana": "いそげば、まにあわないことはない。",
+      "en": "If we hurry, we can still make it."
+     },
+     {
+      "jp": "自転車で行けないことはないが、少し遠い。",
+      "hiragana": "じてんしゃでいけないことはないが、すこしとおい。",
+      "en": "It's not that I can't go by bike, but it's a bit far."
+     }
+    ],
+    "commonMistakes": "✗ 自転車で行けることはないが、少し遠い。 → ✓ 自転車で行けないことはないが、少し遠い。 (ない-form + ことはない.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L17",
+  "title": "N3 Grammar 17: Should, rules and polite requests",
+  "description": "べきだ・べきではない / ことになっている / こと (instruction) / なるべく / させていただく",
+  "order": 17,
+  "items": [
+   {
+    "id": "n3-g-N3-010",
+    "pattern": "べきだ・べきではない",
+    "meaning": "should; ought to / should not",
+    "usage": {
+     "a": "Verb dictionary form + べきだ / べきではない. する → するべき or すべき.",
+     "b": "Says what is right to do: \"should\", \"ought to\". べきではない: \"should not\"."
+    },
+    "examples": [
+     {
+      "jp": "約束は守るべきだ。",
+      "hiragana": "やくそくはまもるべきだ。",
+      "en": "You should keep your promises."
+     },
+     {
+      "jp": "人の悪口を言うべきではない。",
+      "hiragana": "ひとのわるぐちをいうべきではない。",
+      "en": "You shouldn't speak badly of others."
+     },
+     {
+      "jp": "学生はもっと本を読むべきだ。",
+      "hiragana": "がくせいはもっとほんをよむべきだ。",
+      "en": "Students should read more books."
+     }
+    ],
+    "commonMistakes": "✗ 人の悪口を言わないべきだ。 → ✓ 人の悪口を言うべきではない。 (Make べき negative: 言うべきではない.)"
+   },
+   {
+    "id": "n3-g-N3-043",
+    "pattern": "ことになっている",
+    "meaning": "it's arranged that; the rule is that",
+    "usage": {
+     "a": "Verb dictionary form / ない-form + ことになっている.",
+     "b": "Tells a rule or a plan already decided: \"it's arranged that\", \"the rule is\"."
+    },
+    "examples": [
+     {
+      "jp": "会社では、ここでたばこを吸ってはいけないことになっている。",
+      "hiragana": "かいしゃでは、ここでたばこをすってはいけないことになっている。",
+      "en": "At the company, smoking here isn't allowed."
+     },
+     {
+      "jp": "明日は九時に駅で会うことになっています。",
+      "hiragana": "あしたはくじにえきであうことになっています。",
+      "en": "We're due to meet at the station at nine tomorrow."
+     },
+     {
+      "jp": "この学校では、生徒は八時半までに来ることになっている。",
+      "hiragana": "このがっこうでは、せいとははちじはんまでにくることになっている。",
+      "en": "At this school, students are supposed to arrive by 8:30."
+     }
+    ],
+    "commonMistakes": "✗ この学校では、八時半までに来ることになってある。 → ✓ この学校では、八時半までに来ることになっている。 (The pattern uses ている, not てある.)"
+   },
+   {
+    "id": "n3-g-N3-041",
+    "pattern": "こと (instruction)",
+    "meaning": "must; do; don't (rules, notices)",
+    "usage": {
+     "a": "Verb dictionary form + こと. Verb ない-form + こと.",
+     "b": "Gives a rule or an instruction in notices and from teachers: \"do …\", \"don't …\"."
+    },
+    "examples": [
+     {
+      "jp": "授業に遅れないこと。",
+      "hiragana": "じゅぎょうにおくれないこと。",
+      "en": "Do not be late for class."
+     },
+     {
+      "jp": "毎日、日記を書くこと。",
+      "hiragana": "まいにち、にっきをかくこと。",
+      "en": "Write in your diary every day."
+     },
+     {
+      "jp": "図書館では静かにすること。",
+      "hiragana": "としょかんではしずかにすること。",
+      "en": "Be quiet in the library."
+     }
+    ],
+    "commonMistakes": "✗ 授業に遅れなくこと。 → ✓ 授業に遅れないこと。 (ない-form + こと.)"
+   },
+   {
+    "id": "n3-g-N3-062",
+    "pattern": "なるべく",
+    "meaning": "as ~ as possible; if possible",
+    "usage": {
+     "a": "なるべく + verb / adjective.",
+     "b": "\"As … as possible\", \"if you can\"."
+    },
+    "examples": [
+     {
+      "jp": "なるべく早く来てください。",
+      "hiragana": "なるべくはやくきてください。",
+      "en": "Please come as early as you can."
+     },
+     {
+      "jp": "なるべく野菜を食べるようにしている。",
+      "hiragana": "なるべくやさいをたべるようにしている。",
+      "en": "I try to eat vegetables as much as possible."
+     },
+     {
+      "jp": "明日はなるべく早く来てね。",
+      "hiragana": "あしたはなるべくはやくきてね。",
+      "en": "Come as early as you can tomorrow."
+     }
+    ],
+    "commonMistakes": "✗ なるべく早く来ました。 → ✓ なるべく早く来てください。 (なるべく is for requests and efforts, not past facts.)"
+   },
+   {
+    "id": "n3-g-N3-166",
+    "pattern": "させていただく",
+    "meaning": "(humbly) do; allow me to",
+    "usage": {
+     "a": "Verb causative て-form + いただく. 休む → 休ませていただく. する → させていただく.",
+     "b": "A humble way to say what you will do, asking for permission politely: \"allow me to\", \"I'll (humbly)\"."
+    },
+    "examples": [
+     {
+      "jp": "今日は休ませていただきます。",
+      "hiragana": "きょうはやすませていただきます。",
+      "en": "I'll be taking the day off today."
+     },
+     {
+      "jp": "では、説明させていただきます。",
+      "hiragana": "では、せつめいさせていただきます。",
+      "en": "Then allow me to explain."
+     },
+     {
+      "jp": "少し考えさせていただけませんか。",
+      "hiragana": "すこしかんがえさせていただけませんか。",
+      "en": "Could you allow me to think about it a little?"
+     }
+    ],
+    "commonMistakes": "✗ では、説明していただきます。 → ✓ では、説明させていただきます。 (I do it: させていただく. していただく means \"you do it for me\".)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L18",
+  "title": "N3 Grammar 18: Time clauses: while, when, every time",
+  "description": "うちに / 最中に / 際に / たとたん / たびに / ごとに",
+  "order": 18,
+  "items": [
+   {
+    "id": "n3-g-N3-146",
+    "pattern": "うちに",
+    "meaning": "while (still); before (a change)",
+    "usage": {
+     "a": "Verb dictionary form / ている / ない-form + うちに. い-adjective + うちに. Noun の + うちに.",
+     "b": "Do something while a state lasts, or before it changes: \"while (still)\", \"before\"."
+    },
+    "examples": [
+     {
+      "jp": "若いうちに、いろいろな国へ行きたい。",
+      "hiragana": "わかいうちに、いろいろなくにへいきたい。",
+      "en": "I want to visit many countries while I'm young."
+     },
+     {
+      "jp": "暗くならないうちに、帰りましょう。",
+      "hiragana": "くらくならないうちに、かえりましょう。",
+      "en": "Let's go home before it gets dark."
+     },
+     {
+      "jp": "温かいうちに、どうぞ食べてください。",
+      "hiragana": "あたたかいうちに、どうぞたべてください。",
+      "en": "Please eat it while it's warm."
+     }
+    ],
+    "commonMistakes": "✗ 暗くなるうちに、帰りましょう。 → ✓ 暗くならないうちに、帰りましょう。 (\"Before it gets dark\": ないうちに.)"
+   },
+   {
+    "id": "n3-g-N3-094",
+    "pattern": "最中に",
+    "meaning": "in the middle of; right while",
+    "usage": {
+     "a": "Verb ている + 最中に. Noun の + 最中に / 最中だ.",
+     "b": "Right in the middle of something, often when something else breaks in: \"right in the middle of\"."
+    },
+    "examples": [
+     {
+      "jp": "食事の最中に、電話が鳴った。",
+      "hiragana": "しょくじのさいちゅうに、でんわがなった。",
+      "en": "The phone rang right in the middle of the meal."
+     },
+     {
+      "jp": "今、会議の最中だから、あとで電話するね。",
+      "hiragana": "いま、かいぎのさいちゅうだから、あとででんわするね。",
+      "en": "I'm in the middle of a meeting, so I'll call you later."
+     },
+     {
+      "jp": "料理している最中に、お客さんが来た。",
+      "hiragana": "りょうりしているさいちゅうに、おきゃくさんがきた。",
+      "en": "A visitor came right in the middle of my cooking."
+     }
+    ],
+    "commonMistakes": "✗ 料理する最中に、お客さんが来た。 → ✓ 料理している最中に、お客さんが来た。 (ている + 最中に.)"
+   },
+   {
+    "id": "n3-g-N3-093",
+    "pattern": "際に",
+    "meaning": "when; at the time of; on the occasion of",
+    "usage": {
+     "a": "Verb plain form / Noun の + 際(に) / 際は.",
+     "b": "A formal \"when\": on notices, in shops, at stations."
+    },
+    "examples": [
+     {
+      "jp": "お帰りの際は、忘れ物にご注意ください。",
+      "hiragana": "おかえりのさいは、わすれものにごちゅういください。",
+      "en": "When leaving, please make sure you have all your belongings."
+     },
+     {
+      "jp": "入国の際に、パスポートを見せてください。",
+      "hiragana": "にゅうこくのさいに、パスポートをみせてください。",
+      "en": "Please show your passport on entry."
+     },
+     {
+      "jp": "会社を休む際は、必ず連絡してください。",
+      "hiragana": "かいしゃをやすむさいは、かならずれんらくしてください。",
+      "en": "When you take a day off work, be sure to let us know."
+     }
+    ],
+    "commonMistakes": "✗ お帰りの際には、忘れ物をしますか。 → ✓ お帰りの際は、忘れ物にご注意ください。 (際 is used for requests and notices.)"
+   },
+   {
+    "id": "n3-g-N3-107",
+    "pattern": "たとたん",
+    "meaning": "just as; the moment (something unexpected happened)",
+    "usage": {
+     "a": "Verb た-form + とたん(に).",
+     "b": "\"The moment\", \"just as\": something unexpected happens right after."
+    },
+    "examples": [
+     {
+      "jp": "窓を開けたとたん、強い風が入ってきた。",
+      "hiragana": "まどをあけたとたん、つよいかぜがはいってきた。",
+      "en": "The moment I opened the window, a strong wind blew in."
+     },
+     {
+      "jp": "家を出たとたん、雨が降り出した。",
+      "hiragana": "いえをでたとたん、あめがふりだした。",
+      "en": "Just as I left home, it started to rain."
+     },
+     {
+      "jp": "立ち上がったとたん、頭が痛くなった。",
+      "hiragana": "たちあがったとたん、あたまがいたくなった。",
+      "en": "The moment I stood up, I got a headache."
+     }
+    ],
+    "commonMistakes": "✗ 家を出るとたん、雨が降り出した。 → ✓ 家を出たとたん、雨が降り出した。 (た-form + とたん.)"
+   },
+   {
+    "id": "n3-g-N3-108",
+    "pattern": "たびに",
+    "meaning": "every time; whenever",
+    "usage": {
+     "a": "Verb dictionary form + たびに. Noun の + たびに.",
+     "b": "\"Every time\", \"whenever\": each time A happens, B happens."
+    },
+    "examples": [
+     {
+      "jp": "この写真を見るたびに、昔を思い出す。",
+      "hiragana": "このしゃしんをみるたびに、むかしをおもいだす。",
+      "en": "Every time I see this photo, I remember the old days."
+     },
+     {
+      "jp": "旅行のたびに、お土産を買います。",
+      "hiragana": "りょこうのたびに、おみやげをかいます。",
+      "en": "I buy souvenirs every time I travel."
+     },
+     {
+      "jp": "この町に来るたびに、新しい店ができている。",
+      "hiragana": "このまちにくるたびに、あたらしいみせができている。",
+      "en": "Every time I come to this town, there's a new shop."
+     }
+    ],
+    "commonMistakes": "✗ この写真を見たたびに、昔を思い出す。 → ✓ この写真を見るたびに、昔を思い出す。 (Dictionary form + たびに.)"
+   },
+   {
+    "id": "n3-g-N3-023",
+    "pattern": "ごとに",
+    "meaning": "every; each; at intervals of",
+    "usage": {
+     "a": "Noun + ごとに. Verb dictionary form + ごとに.",
+     "b": "\"Every\", \"at each\": a regular interval of time, number or place."
+    },
+    "examples": [
+     {
+      "jp": "このバスは十五分ごとに来ます。",
+      "hiragana": "このバスはじゅうごふんごとにきます。",
+      "en": "This bus comes every fifteen minutes."
+     },
+     {
+      "jp": "会うごとに、彼女はきれいになる。",
+      "hiragana": "あうごとに、かのじょはきれいになる。",
+      "en": "Every time I see her, she's prettier."
+     },
+     {
+      "jp": "一週間ごとに部屋の掃除をします。",
+      "hiragana": "いっしゅうかんごとにへやのそうじをします。",
+      "en": "I clean my room every week."
+     }
+    ],
+    "commonMistakes": "✗ このバスは十五分ずつに来ます。 → ✓ このバスは十五分ごとに来ます。 (\"Every 15 minutes\": ごとに.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L19",
+  "title": "N3 Grammar 19: Order of actions, time and place",
+  "description": "てはじめて / てからでないと・てからでなければ / 上で / 途中で・途中に / ぶりに / から〜にかけて",
+  "order": 19,
+  "items": [
+   {
+    "id": "n3-g-N3-117",
+    "pattern": "てはじめて",
+    "meaning": "not until; only after",
+    "usage": {
+     "a": "Verb て-form + はじめて.",
+     "b": "\"Not until\", \"only after\": you only understand or notice something after an experience."
+    },
+    "examples": [
+     {
+      "jp": "病気になってはじめて、健康の大切さが分かった。",
+      "hiragana": "びょうきになってはじめて、けんこうのたいせつさがわかった。",
+      "en": "Only after falling ill did I understand the value of health."
+     },
+     {
+      "jp": "日本に来てはじめて、すしのおいしさを知った。",
+      "hiragana": "にほんにきてはじめて、すしのおいしさをしった。",
+      "en": "It wasn't until I came to Japan that I learned how good sushi is."
+     },
+     {
+      "jp": "自分で料理してはじめて、母の大変さが分かった。",
+      "hiragana": "じぶんでりょうりしてはじめて、ははのたいへんさがわかった。",
+      "en": "It wasn't until I cooked for myself that I understood how hard my mother worked."
+     }
+    ],
+    "commonMistakes": "✗ 病気になるはじめて、健康の大切さが分かった。 → ✓ 病気になってはじめて、健康の大切さが分かった。 (て-form + はじめて.)"
+   },
+   {
+    "id": "n3-g-N3-118",
+    "pattern": "てからでないと・てからでなければ",
+    "meaning": "not until (after) ~; unless ~ first",
+    "usage": {
+     "a": "Verb て-form + からでないと / からでなければ + negative or \"can't\".",
+     "b": "\"Not until … first\", \"unless … first\": B can't happen before A."
+    },
+    "examples": [
+     {
+      "jp": "先生に聞いてからでないと、決められない。",
+      "hiragana": "せんせいにきいてからでないと、きめられない。",
+      "en": "I can't decide until I've asked the teacher."
+     },
+     {
+      "jp": "手を洗ってからでなければ、食べてはいけません。",
+      "hiragana": "てをあらってからでなければ、たべてはいけません。",
+      "en": "You mustn't eat until you've washed your hands."
+     },
+     {
+      "jp": "お金をもらってからでないと、品物は送れません。",
+      "hiragana": "おかねをもらってからでないと、しなものはおくれません。",
+      "en": "We can't send the goods until we've received payment."
+     }
+    ],
+    "commonMistakes": "✗ 先生に聞いてからでないと、決めます。 → ✓ 先生に聞いてからでないと、決められない。 (The second half must be negative.)"
+   },
+   {
+    "id": "n3-g-N3-147",
+    "pattern": "上で",
+    "meaning": "after (doing), on the basis of / in (doing), for",
+    "usage": {
+     "a": "Verb た-form / Noun の + 上で: after. Verb dictionary form + 上で: for, in doing.",
+     "b": "After doing something carefully (た上で): \"after\", \"on the basis of\". With dictionary form: \"for\", \"in doing\"."
+    },
+    "examples": [
+     {
+      "jp": "よく考えた上で、決めてください。",
+      "hiragana": "よくかんがえたうえで、きめてください。",
+      "en": "Please decide after thinking it over carefully."
+     },
+     {
+      "jp": "日本で生活する上で、日本語は大切だ。",
+      "hiragana": "にほんでせいかつするうえで、にほんごはたいせつだ。",
+      "en": "Japanese is important for living in Japan."
+     },
+     {
+      "jp": "家族と相談した上で、返事をします。",
+      "hiragana": "かぞくとそうだんしたうえで、へんじをします。",
+      "en": "I'll give you my answer after talking it over with my family."
+     }
+    ],
+    "commonMistakes": "✗ よく考える上で、決めてください。 → ✓ よく考えた上で、決めてください。 (\"After thinking\": た-form + 上で.)"
+   },
+   {
+    "id": "n3-g-N3-133",
+    "pattern": "途中で・途中に",
+    "meaning": "on the way; in the middle of",
+    "usage": {
+     "a": "Verb dictionary form / Noun の + 途中で / 途中に.",
+     "b": "\"On the way\", \"halfway through\": in the middle of going somewhere or doing something."
+    },
+    "examples": [
+     {
+      "jp": "学校へ行く途中で、先生に会った。",
+      "hiragana": "がっこうへいくとちゅうで、せんせいにあった。",
+      "en": "I met my teacher on the way to school."
+     },
+     {
+      "jp": "映画を途中で見るのをやめた。",
+      "hiragana": "えいがをとちゅうでみるのをやめた。",
+      "en": "I stopped watching the film halfway through."
+     },
+     {
+      "jp": "帰る途中で、雨が降ってきた。",
+      "hiragana": "かえるとちゅうで、あめがふってきた。",
+      "en": "It started raining on my way home."
+     }
+    ],
+    "commonMistakes": "✗ 学校へ行った途中で、先生に会った。 → ✓ 学校へ行く途中で、先生に会った。 (Dictionary form + 途中で.)"
+   },
+   {
+    "id": "n3-g-N3-012",
+    "pattern": "ぶりに",
+    "meaning": "for the first time in (a period)",
+    "usage": {
+     "a": "Time length + ぶりに. Time length + ぶりの + Noun.",
+     "b": "\"For the first time in (a period)\", \"after (a long time)\"."
+    },
+    "examples": [
+     {
+      "jp": "五年ぶりに国へ帰りました。",
+      "hiragana": "ごねんぶりにくにへかえりました。",
+      "en": "I went back to my country for the first time in five years."
+     },
+     {
+      "jp": "十年ぶりの大雪だった。",
+      "hiragana": "じゅうねんぶりのおおゆきだった。",
+      "en": "It was the heaviest snow in ten years."
+     },
+     {
+      "jp": "三年ぶりに高校の友だちに会った。",
+      "hiragana": "さんねんぶりにこうこうのともだちにあった。",
+      "en": "I met a friend from high school for the first time in three years."
+     }
+    ],
+    "commonMistakes": "✗ 五年ぶりを国へ帰りました。 → ✓ 五年ぶりに国へ帰りました。 (The particle is に: ぶりに.)"
+   },
+   {
+    "id": "n3-g-N3-031",
+    "pattern": "から〜にかけて",
+    "meaning": "from ~ through ~ (a general span)",
+    "usage": {
+     "a": "Noun + から + Noun + にかけて.",
+     "b": "A general span of time or place: \"from … through …\", \"between … and …\"."
+    },
+    "examples": [
+     {
+      "jp": "夜から朝にかけて、雪が降るでしょう。",
+      "hiragana": "よるからあさにかけて、ゆきがふるでしょう。",
+      "en": "It will snow from night through to morning."
+     },
+     {
+      "jp": "東京から大阪にかけて大雨になった。",
+      "hiragana": "とうきょうからおおさかにかけておおあめになった。",
+      "en": "There was heavy rain from Tokyo to Osaka."
+     },
+     {
+      "jp": "九月から十月にかけて、台風が多い。",
+      "hiragana": "くがつからじゅうがつにかけて、たいふうがおおい。",
+      "en": "There are many typhoons from September through October."
+     }
+    ],
+    "commonMistakes": "✗ 夜から朝にかかって、雪が降るでしょう。 → ✓ 夜から朝にかけて、雪が降るでしょう。 (から … にかけて.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L20",
+  "title": "N3 Grammar 20: Time words and results",
+  "description": "しばらく / すでに / 中・じゅう (during, throughout) / ついに / 結局 / 結果",
+  "order": 20,
+  "items": [
+   {
+    "id": "n3-g-N3-099",
+    "pattern": "しばらく",
+    "meaning": "for a while; for some time; for the moment",
+    "usage": {
+     "a": "しばらく + verb.",
+     "b": "\"For a while\", \"for some time\". しばらくお待ちください: \"please wait a moment\"."
+    },
+    "examples": [
+     {
+      "jp": "しばらくお待ちください。",
+      "hiragana": "しばらくおまちください。",
+      "en": "Please wait a moment."
+     },
+     {
+      "jp": "しばらく会わないうちに、大きくなったね。",
+      "hiragana": "しばらくあわないうちに、おおきくなったね。",
+      "en": "You've grown since I last saw you."
+     },
+     {
+      "jp": "彼からはしばらく連絡がない。",
+      "hiragana": "かれからはしばらくれんらくがない。",
+      "en": "I haven't heard from him for a while."
+     }
+    ],
+    "commonMistakes": "✗ しばらくお待ちくださいました。 → ✓ しばらくお待ちください。 (お待ちください is a request.)"
+   },
+   {
+    "id": "n3-g-N3-103",
+    "pattern": "すでに",
+    "meaning": "already",
+    "usage": {
+     "a": "すでに + sentence.",
+     "b": "\"Already\": a formal もう. Often with ていた or た."
+    },
+    "examples": [
+     {
+      "jp": "会議はすでに始まっていた。",
+      "hiragana": "かいぎはすでにはじまっていた。",
+      "en": "The meeting had already started."
+     },
+     {
+      "jp": "その問題はすでに解決した。",
+      "hiragana": "そのもんだいはすでにかいけつした。",
+      "en": "That problem has already been solved."
+     },
+     {
+      "jp": "駅に着いた時、電車はすでに出ていた。",
+      "hiragana": "えきについたとき、でんしゃはすでにでていた。",
+      "en": "When I got to the station, the train had already left."
+     }
+    ],
+    "commonMistakes": "✗ 電車はすでに出ない。 → ✓ 電車はすでに出ていた。 (すでに goes with a finished state.)"
+   },
+   {
+    "id": "n3-g-N3-013",
+    "pattern": "中・じゅう (during, throughout)",
+    "meaning": "during; in the middle of; throughout; by the end of",
+    "usage": {
+     "a": "Noun + 中(ちゅう): during. Noun + 中(じゅう): all through / all over. 今日中に / 今週中に: by the end of.",
+     "b": "中 after a noun. ちゅう: \"in the middle of\" (会議中). じゅう: \"all through\", \"all over\" (世界中). 今日中に: \"by the end of today\"."
+    },
+    "examples": [
+     {
+      "jp": "このレポートは今日中に出してください。",
+      "hiragana": "このレポートはきょうじゅうにだしてください。",
+      "en": "Please hand in this report by the end of today."
+     },
+     {
+      "jp": "その歌は世界中で歌われている。",
+      "hiragana": "そのうたはせかいじゅうでうたわれている。",
+      "en": "That song is sung all over the world."
+     },
+     {
+      "jp": "田中さんは今、会議中です。",
+      "hiragana": "たなかさんはいま、かいぎちゅうです。",
+      "en": "Tanaka is in a meeting right now."
+     }
+    ],
+    "commonMistakes": "✗ このレポートは今日中で出してください。 → ✓ このレポートは今日中に出してください。 (\"By the end of today\": 今日中に.)"
+   },
+   {
+    "id": "n3-g-N3-142",
+    "pattern": "ついに",
+    "meaning": "finally; at last",
+    "usage": {
+     "a": "ついに + verb (past).",
+     "b": "\"Finally\", \"at last\": after a long time, something happens."
+    },
+    "examples": [
+     {
+      "jp": "ついに新しい駅ができた。",
+      "hiragana": "ついにあたらしいえきができた。",
+      "en": "The new station has finally been built."
+     },
+     {
+      "jp": "長い戦争がついに終わった。",
+      "hiragana": "ながいせんそうがついにおわった。",
+      "en": "The long war finally ended."
+     },
+     {
+      "jp": "長い冬が終わって、ついに春が来た。",
+      "hiragana": "ながいふゆがおわって、ついにはるがきた。",
+      "en": "The long winter ended, and spring finally came."
+     }
+    ],
+    "commonMistakes": "✗ ついに春が来るだろう。 → ✓ ついに春が来た。 (ついに is for something that happened.)"
+   },
+   {
+    "id": "n3-g-N3-034",
+    "pattern": "結局",
+    "meaning": "in the end; after all",
+    "usage": {
+     "a": "結局 + sentence.",
+     "b": "\"In the end\", \"after all\": the final result after many changes or thoughts."
+    },
+    "examples": [
+     {
+      "jp": "結局、旅行には行かなかった。",
+      "hiragana": "けっきょく、りょこうにはいかなかった。",
+      "en": "In the end, I didn't go on the trip."
+     },
+     {
+      "jp": "いろいろ考えたが、結局同じ店にした。",
+      "hiragana": "いろいろかんがえたが、けっきょくおなじみせにした。",
+      "en": "I thought about it a lot, but in the end chose the same shop."
+     },
+     {
+      "jp": "結局、だれも来なかった。",
+      "hiragana": "けっきょく、だれもこなかった。",
+      "en": "In the end, nobody came."
+     }
+    ],
+    "commonMistakes": "✗ 結局、旅行に行くつもりです。 → ✓ 結局、旅行には行かなかった。 (結局 gives a final result.)"
+   },
+   {
+    "id": "n3-g-N3-033",
+    "pattern": "結果",
+    "meaning": "as a result of; after (doing)",
+    "usage": {
+     "a": "Verb た-form + 結果. Noun の + 結果.",
+     "b": "\"As a result of\", \"after (doing)\": the result after an action like talking or checking."
+    },
+    "examples": [
+     {
+      "jp": "話し合った結果、計画を変えることにした。",
+      "hiragana": "はなしあったけっか、けいかくをかえることにした。",
+      "en": "As a result of the discussion, we decided to change the plan."
+     },
+     {
+      "jp": "調査の結果、原因が分かった。",
+      "hiragana": "ちょうさのけっか、げんいんがわかった。",
+      "en": "As a result of the survey, the cause was found."
+     },
+     {
+      "jp": "医者に相談した結果、手術をすることになった。",
+      "hiragana": "いしゃにそうだんしたけっか、しゅじゅつをすることになった。",
+      "en": "After talking to the doctor, it was decided that I'll have an operation."
+     }
+    ],
+    "commonMistakes": "✗ 医者に相談する結果、手術をすることになった。 → ✓ 医者に相談した結果、手術をすることになった。 (た-form + 結果.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L21",
+  "title": "N3 Grammar 21: Compound verbs: finishing and redoing",
+  "description": "〜上げる / 切る・切れない / 〜通す / 〜直す / 〜合う",
+  "order": 21,
+  "items": [
+   {
+    "id": "n3-g-N3-001",
+    "pattern": "〜上げる",
+    "meaning": "finish (doing) completely",
+    "usage": {
+     "a": "Verb ます-stem + 上げる.",
+     "b": "Finish making something completely, often with effort: \"finish (writing, building)\"."
+    },
+    "examples": [
+     {
+      "jp": "一晩でレポートを書き上げました。",
+      "hiragana": "いちばんでレポートをかきあげました。",
+      "en": "I finished writing the report in one night."
+     },
+     {
+      "jp": "三年かけてこの家を作り上げた。",
+      "hiragana": "さんねんかけてこのいえをつくりあげた。",
+      "en": "It took three years to finish building this house."
+     },
+     {
+      "jp": "一週間で絵をかき上げた。",
+      "hiragana": "いっしゅうかんでえをかきあげた。",
+      "en": "I finished painting the picture in a week."
+     }
+    ],
+    "commonMistakes": "✗ 一晩でレポートを書く上げました。 → ✓ 一晩でレポートを書き上げました。 (ます-stem + 上げる.)"
+   },
+   {
+    "id": "n3-g-N3-036",
+    "pattern": "切る・切れない",
+    "meaning": "do completely; to the end / too many to finish",
+    "usage": {
+     "a": "Verb ます-stem + 切る: do it all. ます-stem + 切れる / 切れない: can / can't do it all.",
+     "b": "Do something completely, to the end. 切れない: \"too much to finish\", \"can't (all)\"."
+    },
+    "examples": [
+     {
+      "jp": "一日でその本を読み切った。",
+      "hiragana": "いちにちでそのほんをよみきった。",
+      "en": "I read the whole book in one day."
+     },
+     {
+      "jp": "料理が多すぎて、食べ切れない。",
+      "hiragana": "りょうりがおおすぎて、たべきれない。",
+      "en": "There's too much food, I can't finish it."
+     },
+     {
+      "jp": "ここは人が多すぎて、入り切れない。",
+      "hiragana": "ここはひとがおおすぎて、はいりきれない。",
+      "en": "There are too many people to fit in here."
+     }
+    ],
+    "commonMistakes": "✗ 料理が多すぎて、食べ切らない。 → ✓ 料理が多すぎて、食べ切れない。 (\"Can't finish\": 切れない.)"
+   },
+   {
+    "id": "n3-g-N3-137",
+    "pattern": "〜通す",
+    "meaning": "do to the end; keep doing all the way",
+    "usage": {
+     "a": "Verb ます-stem + 通す.",
+     "b": "Keep doing something to the very end, without stopping or giving up."
+    },
+    "examples": [
+     {
+      "jp": "彼は最後まで走り通した。",
+      "hiragana": "かれはさいごまではしりとおした。",
+      "en": "He ran all the way to the end."
+     },
+     {
+      "jp": "一晩でその本を読み通した。",
+      "hiragana": "いちばんでそのほんをよみとおした。",
+      "en": "I read the whole book in one night."
+     },
+     {
+      "jp": "彼は自分の考えを最後まで言い通した。",
+      "hiragana": "かれはじぶんのかんがえをさいごまでいいとおした。",
+      "en": "He kept stating his opinion right to the end."
+     }
+    ],
+    "commonMistakes": "✗ 彼は最後まで走る通した。 → ✓ 彼は最後まで走り通した。 (ます-stem + 通す.)"
+   },
+   {
+    "id": "n3-g-N3-061",
+    "pattern": "〜直す",
+    "meaning": "do (something) again; redo",
+    "usage": {
+     "a": "Verb ます-stem + 直す.",
+     "b": "Do something again to make it better: \"redo\", \"re-\"."
+    },
+    "examples": [
+     {
+      "jp": "字がきたないので、書き直してください。",
+      "hiragana": "じがきたないので、かきなおしてください。",
+      "en": "Your writing is messy, so please write it again."
+     },
+     {
+      "jp": "もう一度考え直します。",
+      "hiragana": "もういちどかんがえなおします。",
+      "en": "I'll think it over again."
+     },
+     {
+      "jp": "間違えたところを、もう一度やり直した。",
+      "hiragana": "まちがえたところを、もういちどやりなおした。",
+      "en": "I redid the parts I got wrong."
+     }
+    ],
+    "commonMistakes": "✗ もう一度考える直します。 → ✓ もう一度考え直します。 (ます-stem + 直す.)"
+   },
+   {
+    "id": "n3-g-N3-003",
+    "pattern": "〜合う",
+    "meaning": "do (something) to each other; do together",
+    "usage": {
+     "a": "Verb ます-stem + 合う.",
+     "b": "Do something to each other or together."
+    },
+    "examples": [
+     {
+      "jp": "困ったときは、助け合いましょう。",
+      "hiragana": "こまったときは、たすけあいましょう。",
+      "en": "When we're in trouble, let's help each other."
+     },
+     {
+      "jp": "二人は長い時間話し合った。",
+      "hiragana": "ふたりはながいじかんはなしあった。",
+      "en": "The two talked it over for a long time."
+     },
+     {
+      "jp": "友だちと意見を出し合って、計画を決めた。",
+      "hiragana": "ともだちといけんをだしあって、けいかくをきめた。",
+      "en": "My friends and I shared ideas and decided on the plan."
+     }
+    ],
+    "commonMistakes": "✗ 困ったときは、助かり合いましょう。 → ✓ 困ったときは、助け合いましょう。 (助ける → 助け + 合う.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L22",
+  "title": "N3 Grammar 22: Compound verbs and states",
+  "description": "込む / かける / っぱなし / たて / てばかりいる / ばかりで",
+  "order": 22,
+  "items": [
+   {
+    "id": "n3-g-N3-039",
+    "pattern": "込む",
+    "meaning": "go into; do deeply; keep doing",
+    "usage": {
+     "a": "Verb ます-stem + 込む.",
+     "b": "Go into something (乗り込む), fill in (書き込む), or do something deeply (考え込む)."
+    },
+    "examples": [
+     {
+      "jp": "彼は何か考え込んでいる。",
+      "hiragana": "かれはなにかかんがえこんでいる。",
+      "en": "He's deep in thought about something."
+     },
+     {
+      "jp": "この紙に名前と住所を書き込んでください。",
+      "hiragana": "このかみになまえとじゅうしょをかきこんでください。",
+      "en": "Please fill in your name and address on this paper."
+     },
+     {
+      "jp": "電車に乗り込むと、すぐにドアが閉まった。",
+      "hiragana": "でんしゃにのりこむと、すぐにドアがしまった。",
+      "en": "As soon as I got on the train, the doors closed."
+     }
+    ],
+    "commonMistakes": "✗ この紙に名前を書く込んでください。 → ✓ この紙に名前を書き込んでください。 (ます-stem + 込む.)"
+   },
+   {
+    "id": "n3-g-N3-030",
+    "pattern": "かける",
+    "meaning": "half-done; start to (and stop); in the middle of",
+    "usage": {
+     "a": "Verb ます-stem + かける. ます-stem + かけの + Noun.",
+     "b": "Half-done, started but not finished: \"half-read\", \"started to say\"."
+    },
+    "examples": [
+     {
+      "jp": "読みかけの本が机の上にある。",
+      "hiragana": "よみかけのほんがつくえのうえにある。",
+      "en": "There's a half-read book on the desk."
+     },
+     {
+      "jp": "何か言いかけて、やめた。",
+      "hiragana": "なにかいいかけて、やめた。",
+      "en": "He started to say something, then stopped."
+     },
+     {
+      "jp": "机の上に飲みかけのコーヒーが置いてある。",
+      "hiragana": "つくえのうえにのみかけのコーヒーがおいてある。",
+      "en": "There's a half-drunk coffee on the desk."
+     }
+    ],
+    "commonMistakes": "✗ 読みかけな本が机の上にある。 → ✓ 読みかけの本が机の上にある。 (かけの + noun.)"
+   },
+   {
+    "id": "n3-g-N3-089",
+    "pattern": "っぱなし",
+    "meaning": "leave (something) on; keep doing (without stopping)",
+    "usage": {
+     "a": "Verb ます-stem + っぱなし.",
+     "b": "Leave something as it is (often bad), or keep doing it without a break."
+    },
+    "examples": [
+     {
+      "jp": "窓を開けっぱなしにしないで。",
+      "hiragana": "まどをあけっぱなしにしないで。",
+      "en": "Don't leave the window open."
+     },
+     {
+      "jp": "朝から立ちっぱなしで、足が痛い。",
+      "hiragana": "あさからたちっぱなしで、あしがいたい。",
+      "en": "I've been standing since morning and my feet hurt."
+     },
+     {
+      "jp": "テレビをつけっぱなしで寝てしまった。",
+      "hiragana": "テレビをつけっぱなしでねてしまった。",
+      "en": "I fell asleep with the TV left on."
+     }
+    ],
+    "commonMistakes": "✗ テレビをつけるっぱなしで寝てしまった。 → ✓ テレビをつけっぱなしで寝てしまった。 (ます-stem + っぱなし.)"
+   },
+   {
+    "id": "n3-g-N3-111",
+    "pattern": "たて",
+    "meaning": "freshly; just (made, done)",
+    "usage": {
+     "a": "Verb ます-stem + たて. Before a noun: たての + Noun.",
+     "b": "Just done, fresh: \"freshly baked\", \"just made\"."
+    },
+    "examples": [
+     {
+      "jp": "焼きたてのパンはおいしい。",
+      "hiragana": "やきたてのパンはおいしい。",
+      "en": "Freshly baked bread is delicious."
+     },
+     {
+      "jp": "ペンキぬりたてなので、さわらないでください。",
+      "hiragana": "ペンキぬりたてなので、さわらないでください。",
+      "en": "The paint is wet, so please don't touch."
+     },
+     {
+      "jp": "できたてのケーキをどうぞ。",
+      "hiragana": "できたてのケーキをどうぞ。",
+      "en": "Please have some freshly made cake."
+     }
+    ],
+    "commonMistakes": "✗ 焼くたてのパンはおいしい。 → ✓ 焼きたてのパンはおいしい。 (ます-stem + たて.)"
+   },
+   {
+    "id": "n3-g-N3-115",
+    "pattern": "てばかりいる",
+    "meaning": "do nothing but; always (doing)",
+    "usage": {
+     "a": "Verb て-form + ばかりいる.",
+     "b": "Does only one thing, all the time (a complaint): \"do nothing but\"."
+    },
+    "examples": [
+     {
+      "jp": "弟は毎日遊んでばかりいる。",
+      "hiragana": "おとうとはまいにちあそんでばかりいる。",
+      "en": "My little brother does nothing but play every day."
+     },
+     {
+      "jp": "泣いてばかりいないで、何か言って。",
+      "hiragana": "ないてばかりいないで、なにかいって。",
+      "en": "Stop just crying and say something."
+     },
+     {
+      "jp": "彼は文句を言ってばかりいる。",
+      "hiragana": "かれはもんくをいってばかりいる。",
+      "en": "He does nothing but complain."
+     }
+    ],
+    "commonMistakes": "✗ 弟は毎日遊ぶばかりいる。 → ✓ 弟は毎日遊んでばかりいる。 (て-form + ばかりいる.)"
+   },
+   {
+    "id": "n3-g-N3-008",
+    "pattern": "ばかりで",
+    "meaning": "only; just (and nothing else, with criticism)",
+    "usage": {
+     "a": "Verb dictionary form / い-adjective + ばかりで + negative.",
+     "b": "\"Only … (and nothing good)\": the person or thing only does one (bad) thing."
+    },
+    "examples": [
+     {
+      "jp": "彼は文句を言うばかりで、何もしない。",
+      "hiragana": "かれはもんくをいうばかりで、なにもしない。",
+      "en": "He only complains and does nothing."
+     },
+     {
+      "jp": "この店は高いばかりで、おいしくない。",
+      "hiragana": "このみせはたかいばかりで、おいしくない。",
+      "en": "This restaurant is just expensive, not tasty."
+     },
+     {
+      "jp": "彼女は毎日泣くばかりで、何も食べない。",
+      "hiragana": "かのじょはまいにちなくばかりで、なにもたべない。",
+      "en": "She just cries every day and eats nothing."
+     }
+    ],
+    "commonMistakes": "✗ この店は高いばかりで、おいしい。 → ✓ この店は高いばかりで、おいしくない。 (The second half is negative.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L23",
+  "title": "N3 Grammar 23: Tendencies and making words",
+  "description": "がち / 気味 / っぽい / らしい (typical of) / 的 / み (nominalizer)",
+  "order": 23,
+  "items": [
+   {
+    "id": "n3-g-N3-020",
+    "pattern": "がち",
+    "meaning": "tend to; often; be prone to (bad)",
+    "usage": {
+     "a": "Verb ます-stem + がち. Noun + がち.",
+     "b": "Something tends to happen, usually something bad: \"tend to\", \"often\"."
+    },
+    "examples": [
+     {
+      "jp": "冬は風邪をひきがちだ。",
+      "hiragana": "ふゆはかぜをひきがちだ。",
+      "en": "I tend to catch colds in winter."
+     },
+     {
+      "jp": "最近、彼は学校を休みがちです。",
+      "hiragana": "さいきん、かれはがっこうをやすみがちです。",
+      "en": "Recently he's often absent from school."
+     },
+     {
+      "jp": "雨の日は電車が遅れがちだ。",
+      "hiragana": "あめのひはでんしゃがおくれがちだ。",
+      "en": "Trains tend to be late on rainy days."
+     }
+    ],
+    "commonMistakes": "✗ 冬は風邪をひくがちだ。 → ✓ 冬は風邪をひきがちだ。 (ます-stem + がち.)"
+   },
+   {
+    "id": "n3-g-N3-022",
+    "pattern": "気味",
+    "meaning": "a little; slightly; touch of (usually bad)",
+    "usage": {
+     "a": "Noun + 気味. Verb ます-stem + 気味.",
+     "b": "A slight feeling, usually bad: \"a bit\", \"a touch of\"."
+    },
+    "examples": [
+     {
+      "jp": "今日は少し風邪気味です。",
+      "hiragana": "きょうはすこしかぜきみです。",
+      "en": "I've got a touch of a cold today."
+     },
+     {
+      "jp": "最近、疲れ気味だ。",
+      "hiragana": "さいきん、つかれきみだ。",
+      "en": "I'm a bit tired lately."
+     },
+     {
+      "jp": "最近、少し太り気味だ。",
+      "hiragana": "さいきん、すこしふとりきみだ。",
+      "en": "Lately I've been putting on a bit of weight."
+     }
+    ],
+    "commonMistakes": "✗ 最近、疲れる気味だ。 → ✓ 最近、疲れ気味だ。 (ます-stem + 気味.)"
+   },
+   {
+    "id": "n3-g-N3-090",
+    "pattern": "っぽい",
+    "meaning": "-ish; -like; tends to",
+    "usage": {
+     "a": "Noun + っぽい. Verb ます-stem + っぽい. い-adjective stem + っぽい.",
+     "b": "\"-ish\", \"like\": seems like something, or tends to do something."
+    },
+    "examples": [
+     {
+      "jp": "彼は忘れっぽい。",
+      "hiragana": "かれはわすれっぽい。",
+      "en": "He's forgetful."
+     },
+     {
+      "jp": "この服は子どもっぽい。",
+      "hiragana": "このふくはこどもっぽい。",
+      "en": "These clothes look childish."
+     },
+     {
+      "jp": "この部屋は、ほこりっぽい。",
+      "hiragana": "このへやは、ほこりっぽい。",
+      "en": "This room is dusty."
+     }
+    ],
+    "commonMistakes": "✗ この服は子どもっぽいだ。 → ✓ この服は子どもっぽい。 (っぽい is an い-adjective: no だ.)"
+   },
+   {
+    "id": "n3-g-N3-165",
+    "pattern": "らしい (typical of)",
+    "meaning": "typical of; like a true ~",
+    "usage": {
+     "a": "Noun + らしい (an い-adjective).",
+     "b": "Has the typical good qualities of something: \"typical of\", \"like a real\"."
+    },
+    "examples": [
+     {
+      "jp": "今日は春らしい暖かい日だ。",
+      "hiragana": "きょうははるらしいあたたかいひだ。",
+      "en": "Today is a warm day, typical of spring."
+     },
+     {
+      "jp": "泣くなんて、彼らしくない。",
+      "hiragana": "なくなんて、かれらしくない。",
+      "en": "Crying isn't like him."
+     },
+     {
+      "jp": "もっと学生らしい服を着なさい。",
+      "hiragana": "もっとがくせいらしいふくをきなさい。",
+      "en": "Wear clothes more fitting for a student."
+     }
+    ],
+    "commonMistakes": "✗ 泣くなんて、彼らしいじゃない。 → ✓ 泣くなんて、彼らしくない。 (らしい is an い-adjective: らしくない.)"
+   },
+   {
+    "id": "n3-g-N3-122",
+    "pattern": "的",
+    "meaning": "-ic; -al; -like",
+    "usage": {
+     "a": "Noun + 的. 的な + Noun. 的に + verb.",
+     "b": "Makes a な-adjective from a noun: \"-al\", \"-ic\". 経済的: economical."
+    },
+    "examples": [
+     {
+      "jp": "これは個人的な意見です。",
+      "hiragana": "これはこじんてきないけんです。",
+      "en": "This is my personal opinion."
+     },
+     {
+      "jp": "電車で行くほうが経済的だ。",
+      "hiragana": "でんしゃでいくほうがけいざいてきだ。",
+      "en": "Going by train is more economical."
+     },
+     {
+      "jp": "日本の伝統的な料理を習いたい。",
+      "hiragana": "にほんのでんとうてきなりょうりをならいたい。",
+      "en": "I want to learn traditional Japanese cooking."
+     }
+    ],
+    "commonMistakes": "✗ これは個人的の意見です。 → ✓ これは個人的な意見です。 (的 is a な-adjective: 的な.)"
+   },
+   {
+    "id": "n3-g-N3-174",
+    "pattern": "み (nominalizer)",
+    "meaning": "-ness (a feeling or quality)",
+    "usage": {
+     "a": "い-adjective stem + み.",
+     "b": "Makes a noun about a feeling from an い-adjective: 楽しみ, 悲しみ, 痛み."
+    },
+    "examples": [
+     {
+      "jp": "夏休みが楽しみです。",
+      "hiragana": "なつやすみがたのしみです。",
+      "en": "I'm looking forward to the summer holidays."
+     },
+     {
+      "jp": "彼の悲しみがよく分かる。",
+      "hiragana": "かれのかなしみがよくわかる。",
+      "en": "I understand his sadness well."
+     },
+     {
+      "jp": "足の痛みがなかなか消えない。",
+      "hiragana": "あしのいたみがなかなかきえない。",
+      "en": "The pain in my leg just won't go away."
+     }
+    ],
+    "commonMistakes": "✗ 夏休みが楽しいみです。 → ✓ 夏休みが楽しみです。 (Stem + み.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L24",
+  "title": "N3 Grammar 24: Amounts",
+  "description": "だけ (as much as) / だらけ / きり / 一度に / せいぜい / 数量 + は",
+  "order": 24,
+  "items": [
+   {
+    "id": "n3-g-N3-014",
+    "pattern": "だけ (as much as)",
+    "meaning": "as much as; to the extent that",
+    "usage": {
+     "a": "Verb / potential verb + だけ. な-adjective な + だけ. できるだけ.",
+     "b": "\"As much as (you like, you can)\". できるだけ: \"as … as possible\"."
+    },
+    "examples": [
+     {
+      "jp": "好きなだけ食べてください。",
+      "hiragana": "すきなだけたべてください。",
+      "en": "Eat as much as you like."
+     },
+     {
+      "jp": "できるだけ早く返事をください。",
+      "hiragana": "できるだけはやくへんじをください。",
+      "en": "Please reply as soon as possible."
+     },
+     {
+      "jp": "言いたいことがあるなら、言いたいだけ言ってください。",
+      "hiragana": "いいたいことがあるなら、いいたいだけいってください。",
+      "en": "If you have something to say, say as much as you want."
+     }
+    ],
+    "commonMistakes": "✗ 好きだけ食べてください。 → ✓ 好きなだけ食べてください。 (な-adjective + な + だけ.)"
+   },
+   {
+    "id": "n3-g-N3-015",
+    "pattern": "だらけ",
+    "meaning": "full of; covered with (something unpleasant)",
+    "usage": {
+     "a": "Noun + だらけ.",
+     "b": "Full of something, covered with something (usually bad or dirty)."
+    },
+    "examples": [
+     {
+      "jp": "この作文はまちがいだらけだ。",
+      "hiragana": "このさくぶんはまちがいだらけだ。",
+      "en": "This essay is full of mistakes."
+     },
+     {
+      "jp": "子どもは泥だらけになって帰ってきた。",
+      "hiragana": "こどもはどろだらけになってかえってきた。",
+      "en": "The child came home covered in mud."
+     },
+     {
+      "jp": "彼の部屋はごみだらけだ。",
+      "hiragana": "かれのへやはごみだらけだ。",
+      "en": "His room is full of rubbish."
+     }
+    ],
+    "commonMistakes": "✗ この作文はまちがいでいっぱいだらけだ。 → ✓ この作文はまちがいだらけだ。 (Noun + だらけ.)"
+   },
+   {
+    "id": "n3-g-N3-037",
+    "pattern": "きり",
+    "meaning": "only; just / since; and no more",
+    "usage": {
+     "a": "Noun + きり: only. Verb た-form + きり: since, and no more.",
+     "b": "Noun + きり: \"only, just\". た-form + きり: \"since then (nothing more)\"."
+    },
+    "examples": [
+     {
+      "jp": "二人きりで話したい。",
+      "hiragana": "ふたりきりではなしたい。",
+      "en": "I want to talk just the two of us."
+     },
+     {
+      "jp": "彼は朝出かけたきり、帰ってこない。",
+      "hiragana": "かれはあさでかけたきり、かえってこない。",
+      "en": "He went out this morning and hasn't come back since."
+     },
+     {
+      "jp": "彼女とは一度会ったきりです。",
+      "hiragana": "かのじょとはいちどあったきりです。",
+      "en": "I've only met her once."
+     }
+    ],
+    "commonMistakes": "✗ 彼は朝出かけるきり、帰ってこない。 → ✓ 彼は朝出かけたきり、帰ってこない。 (た-form + きり.)"
+   },
+   {
+    "id": "n3-g-N3-025",
+    "pattern": "一度に",
+    "meaning": "all at once",
+    "usage": {
+     "a": "一度に + verb.",
+     "b": "\"All at once\", \"at the same time\"."
+    },
+    "examples": [
+     {
+      "jp": "そんなにたくさん一度に覚えられません。",
+      "hiragana": "そんなにたくさんいちどにおぼえられません。",
+      "en": "I can't memorise that much all at once."
+     },
+     {
+      "jp": "一度に三つの仕事を頼まれた。",
+      "hiragana": "いちどにみっつのしごとをたのまれた。",
+      "en": "I was asked to do three jobs at once."
+     },
+     {
+      "jp": "一度に二つのことはできません。",
+      "hiragana": "いちどにふたつのことはできません。",
+      "en": "I can't do two things at once."
+     }
+    ],
+    "commonMistakes": "✗ そんなにたくさん一度で覚えられません。 → ✓ そんなにたくさん一度に覚えられません。 (\"At once\": 一度に.)"
+   },
+   {
+    "id": "n3-g-N3-098",
+    "pattern": "せいぜい",
+    "meaning": "at most; at best",
+    "usage": {
+     "a": "せいぜい + amount.",
+     "b": "\"At most\", \"at best\": the amount is not large."
+    },
+    "examples": [
+     {
+      "jp": "この仕事はせいぜい一時間で終わるでしょう。",
+      "hiragana": "このしごとはせいぜいいちじかんでおわるでしょう。",
+      "en": "This job will take an hour at most."
+     },
+     {
+      "jp": "来るのはせいぜい十人ぐらいだと思う。",
+      "hiragana": "くるのはせいぜいじゅうにんぐらいだとおもう。",
+      "en": "I think at most about ten people will come."
+     },
+     {
+      "jp": "休みといっても、せいぜい三日ぐらいだ。",
+      "hiragana": "やすみといっても、せいぜいみっかぐらいだ。",
+      "en": "It's a holiday, but three days at most."
+     }
+    ],
+    "commonMistakes": "✗ せいぜい百人以上来る。 → ✓ せいぜい十人ぐらいだと思う。 (せいぜい goes with a small amount, not 以上.)"
+   },
+   {
+    "id": "n3-g-N3-105",
+    "pattern": "数量 + は",
+    "meaning": "at least",
+    "usage": {
+     "a": "Number + counter + は.",
+     "b": "Number + は: \"at least\"."
+    },
+    "examples": [
+     {
+      "jp": "この仕事は三日はかかる。",
+      "hiragana": "このしごとはみっかはかかる。",
+      "en": "This work will take at least three days."
+     },
+     {
+      "jp": "毎日一時間は勉強しています。",
+      "hiragana": "まいにちいちじかんはべんきょうしています。",
+      "en": "I study at least an hour every day."
+     },
+     {
+      "jp": "駅まで歩いて三十分はかかる。",
+      "hiragana": "えきまであるいてさんじゅっぷんはかかる。",
+      "en": "It takes at least thirty minutes to walk to the station."
+     }
+    ],
+    "commonMistakes": "✗ この仕事は三日しかかかる。 → ✓ この仕事は三日はかかる。 (\"At least three days\": 三日は.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L25",
+  "title": "N3 Grammar 25: Emphasis",
+  "description": "こそ / さえ / なんか・なんて・など / 決して〜ない / 一体 / 言うまでもない",
+  "order": 25,
+  "items": [
+   {
+    "id": "n3-g-N3-040",
+    "pattern": "こそ",
+    "meaning": "precisely; this (very); it's ~ that",
+    "usage": {
+     "a": "Noun + こそ. Plain form + からこそ.",
+     "b": "Puts strong focus on one thing: \"this very\", \"it's … that\". からこそ: \"precisely because\"."
+    },
+    "examples": [
+     {
+      "jp": "今年こそ日本語能力試験に合格したい。",
+      "hiragana": "ことしこそにほんごのうりょくしけんにごうかくしたい。",
+      "en": "This year for sure I want to pass the JLPT."
+     },
+     {
+      "jp": "こちらこそ、よろしくお願いします。",
+      "hiragana": "こちらこそ、よろしくおねがいします。",
+      "en": "The pleasure is mine."
+     },
+     {
+      "jp": "失敗したからこそ、学んだことがある。",
+      "hiragana": "しっぱいしたからこそ、まなんだことがある。",
+      "en": "There are things I learned precisely because I failed."
+     }
+    ],
+    "commonMistakes": "✗ 今年がこそ合格したい。 → ✓ 今年こそ合格したい。 (No が before こそ: it takes the place of が / を.)"
+   },
+   {
+    "id": "n3-g-N3-091",
+    "pattern": "さえ",
+    "meaning": "even",
+    "usage": {
+     "a": "Noun (+ particle) + さえ. Noun で + さえ.",
+     "b": "\"Even\": gives an extreme example, so other things are true too."
+    },
+    "examples": [
+     {
+      "jp": "そんなことは子どもでさえ知っている。",
+      "hiragana": "そんなことはこどもでさえしっている。",
+      "en": "Even a child knows that."
+     },
+     {
+      "jp": "忙しくて、昼ご飯を食べる時間さえない。",
+      "hiragana": "いそがしくて、ひるごはんをたべるじかんさえない。",
+      "en": "I'm so busy I don't even have time for lunch."
+     },
+     {
+      "jp": "疲れて、話すことさえできなかった。",
+      "hiragana": "つかれて、はなすことさえできなかった。",
+      "en": "I was so tired I couldn't even talk."
+     }
+    ],
+    "commonMistakes": "✗ 昼ご飯を食べる時間がさえない。 → ✓ 昼ご飯を食べる時間さえない。 (さえ takes the place of が / を.)"
+   },
+   {
+    "id": "n3-g-N3-060",
+    "pattern": "なんか・なんて・など",
+    "meaning": "things like; such as; (makes light of, shows surprise or modesty)",
+    "usage": {
+     "a": "Noun + なんか / なんて. Plain form + なんて.",
+     "b": "Makes light of something (なんか), or shows surprise (なんて)."
+    },
+    "examples": [
+     {
+      "jp": "わたしなんか、まだまだです。",
+      "hiragana": "わたしなんか、まだまだです。",
+      "en": "Someone like me still has a long way to go."
+     },
+     {
+      "jp": "彼がそんなことを言うなんて、信じられない。",
+      "hiragana": "かれがそんなことをいうなんて、しんじられない。",
+      "en": "I can't believe he'd say such a thing."
+     },
+     {
+      "jp": "宿題を忘れるなんて、だめじゃないか。",
+      "hiragana": "しゅくだいをわすれるなんて、だめじゃないか。",
+      "en": "Forgetting your homework? That's no good."
+     }
+    ],
+    "commonMistakes": "✗ 彼がそんなことを言ってなんて、信じられない。 → ✓ 彼がそんなことを言うなんて、信じられない。 (Plain form + なんて.)"
+   },
+   {
+    "id": "n3-g-N3-035",
+    "pattern": "決して〜ない",
+    "meaning": "never; by no means",
+    "usage": {
+     "a": "決して + negative.",
+     "b": "A strong \"never\", \"by no means\". It needs a negative."
+    },
+    "examples": [
+     {
+      "jp": "このことは決して忘れません。",
+      "hiragana": "このことはけっしてわすれません。",
+      "en": "I will never forget this."
+     },
+     {
+      "jp": "彼は決して悪い人ではない。",
+      "hiragana": "かれはけっしてわるいひとではない。",
+      "en": "He is by no means a bad person."
+     },
+     {
+      "jp": "決して危ない場所に行ってはいけません。",
+      "hiragana": "けっしてあぶないばしょにいってはいけません。",
+      "en": "You must never go to dangerous places."
+     }
+    ],
+    "commonMistakes": "✗ このことは決して忘れます。 → ✓ このことは決して忘れません。 (決して needs a negative.)"
+   },
+   {
+    "id": "n3-g-N3-027",
+    "pattern": "一体",
+    "meaning": "what on earth; who in the world",
+    "usage": {
+     "a": "一体 + question word.",
+     "b": "Strong surprise in a question: \"what on earth\", \"who in the world\"."
+    },
+    "examples": [
+     {
+      "jp": "一体何があったんですか。",
+      "hiragana": "いったいなにがあったんですか。",
+      "en": "What on earth happened?"
+     },
+     {
+      "jp": "一体だれがこんなことをしたんだ。",
+      "hiragana": "いったいだれがこんなことをしたんだ。",
+      "en": "Who in the world did this?"
+     },
+     {
+      "jp": "一体いつになったら、雨がやむのだろう。",
+      "hiragana": "いったいいつになったら、あめがやむのだろう。",
+      "en": "When on earth is the rain going to stop?"
+     }
+    ],
+    "commonMistakes": "✗ 一体何がありました。 → ✓ 一体何があったんですか。 (一体 needs a question.)"
+   },
+   {
+    "id": "n3-g-N3-172",
+    "pattern": "言うまでもない",
+    "meaning": "needless to say; it goes without saying",
+    "usage": {
+     "a": "Plain form + のは言うまでもない. 言うまでもなく、+ sentence.",
+     "b": "\"Needless to say\", \"it goes without saying\"."
+    },
+    "examples": [
+     {
+      "jp": "健康が大切なのは言うまでもない。",
+      "hiragana": "けんこうがたいせつなのはいうまでもない。",
+      "en": "It goes without saying that health is important."
+     },
+     {
+      "jp": "言うまでもなく、ルールは守らなければならない。",
+      "hiragana": "いうまでもなく、ルールはまもらなければならない。",
+      "en": "Needless to say, the rules must be followed."
+     },
+     {
+      "jp": "試験の前に復習が必要なのは言うまでもない。",
+      "hiragana": "しけんのまえにふくしゅうがひつようなのはいうまでもない。",
+      "en": "It goes without saying that you need to review before an exam."
+     }
+    ],
+    "commonMistakes": "✗ 言うまでもない、ルールは守らなければならない。 → ✓ 言うまでもなく、ルールは守らなければならない。 (At the start: 言うまでもなく.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L26",
+  "title": "N3 Grammar 26: Adverbs",
+  "description": "つい / ふと / わざと・わざわざ / 別に〜ない / めったに〜ない / どうしても / なかなか (quite)",
+  "order": 26,
+  "items": [
+   {
+    "id": "n3-g-N3-141",
+    "pattern": "つい",
+    "meaning": "without meaning to; by accident; just",
+    "usage": {
+     "a": "つい + verb (often てしまう).",
+     "b": "Do something without meaning to: \"without thinking\", \"by mistake\". Often with てしまう."
+    },
+    "examples": [
+     {
+      "jp": "おいしくて、つい食べすぎてしまった。",
+      "hiragana": "おいしくて、ついたべすぎてしまった。",
+      "en": "It was so good I ate too much without meaning to."
+     },
+     {
+      "jp": "つい本当のことを言ってしまった。",
+      "hiragana": "ついほんとうのことをいってしまった。",
+      "en": "I let the truth slip."
+     },
+     {
+      "jp": "眠くて、授業中につい寝てしまった。",
+      "hiragana": "ねむくて、じゅぎょうちゅうについねてしまった。",
+      "en": "I was so sleepy I dozed off in class without meaning to."
+     }
+    ],
+    "commonMistakes": "✗ つい明日も行こうと思う。 → ✓ つい本当のことを言ってしまった。 (つい is for an action that just happened, not a plan.)"
+   },
+   {
+    "id": "n3-g-N3-019",
+    "pattern": "ふと",
+    "meaning": "suddenly; by chance; without thinking",
+    "usage": {
+     "a": "ふと + verb (思い出す, 気がつく, 見る).",
+     "b": "Something comes to mind or you notice it suddenly, without any reason: \"suddenly\", \"happen to\"."
+    },
+    "examples": [
+     {
+      "jp": "ふと昔の友だちのことを思い出した。",
+      "hiragana": "ふとむかしのともだちのことをおもいだした。",
+      "en": "Out of the blue I remembered an old friend."
+     },
+     {
+      "jp": "ふと窓の外を見ると、雪が降っていた。",
+      "hiragana": "ふとまどのそとをみると、ゆきがふっていた。",
+      "en": "When I happened to look out of the window, it was snowing."
+     },
+     {
+      "jp": "ふと時計を見ると、もう十二時だった。",
+      "hiragana": "ふととけいをみると、もうじゅうにじだった。",
+      "en": "When I happened to look at the clock, it was already twelve."
+     }
+    ],
+    "commonMistakes": "✗ ふと時計を見れば、もう十二時だった。 → ✓ ふと時計を見ると、もう十二時だった。 (ふと〜と: when I happened to.)"
+   },
+   {
+    "id": "n3-g-N3-157",
+    "pattern": "わざと・わざわざ",
+    "meaning": "on purpose / go out of one's way to",
+    "usage": {
+     "a": "わざと + verb. わざわざ + verb.",
+     "b": "わざと: on purpose (often bad). わざわざ: go to the trouble of (often kind)."
+    },
+    "examples": [
+     {
+      "jp": "彼はわざと負けたらしい。",
+      "hiragana": "かれはわざとまけたらしい。",
+      "en": "It seems he lost on purpose."
+     },
+     {
+      "jp": "わざわざ駅まで迎えに来てくれて、ありがとう。",
+      "hiragana": "わざわざえきまでむかえにきてくれて、ありがとう。",
+      "en": "Thank you for going to the trouble of meeting me at the station."
+     },
+     {
+      "jp": "わざと聞こえないふりをしているんでしょう。",
+      "hiragana": "わざときこえないふりをしているんでしょう。",
+      "en": "You're pretending not to hear on purpose, aren't you?"
+     }
+    ],
+    "commonMistakes": "✗ わざと駅まで迎えに来てくれて、ありがとう。 → ✓ わざわざ駅まで迎えに来てくれて、ありがとう。 (Kind effort: わざわざ.)"
+   },
+   {
+    "id": "n3-g-N3-011",
+    "pattern": "別に〜ない",
+    "meaning": "not particularly; not really",
+    "usage": {
+     "a": "別に + negative.",
+     "b": "\"Not particularly\", \"not really\". It needs a negative."
+    },
+    "examples": [
+     {
+      "jp": "別に困っていません。",
+      "hiragana": "べつにこまっていません。",
+      "en": "I'm not particularly bothered."
+     },
+     {
+      "jp": "別に行きたくないけど、行くよ。",
+      "hiragana": "べつにいきたくないけど、いくよ。",
+      "en": "I don't especially want to go, but I'll go."
+     },
+     {
+      "jp": "別に急いでいないから、ゆっくりでいいよ。",
+      "hiragana": "べつにいそいでいないから、ゆっくりでいいよ。",
+      "en": "I'm not in a particular hurry, so take your time."
+     }
+    ],
+    "commonMistakes": "✗ 別に行きたいけど、行くよ。 → ✓ 別に行きたくないけど、行くよ。 (別に needs a negative.)"
+   },
+   {
+    "id": "n3-g-N3-050",
+    "pattern": "めったに〜ない",
+    "meaning": "rarely; seldom",
+    "usage": {
+     "a": "めったに + negative.",
+     "b": "\"Rarely\", \"seldom\". It needs a negative."
+    },
+    "examples": [
+     {
+      "jp": "この町ではめったに雪が降らない。",
+      "hiragana": "このまちではめったにゆきがふらない。",
+      "en": "It rarely snows in this town."
+     },
+     {
+      "jp": "父はめったに怒りません。",
+      "hiragana": "ちちはめったにおこりません。",
+      "en": "My father rarely gets angry."
+     },
+     {
+      "jp": "兄はめったに電話をくれない。",
+      "hiragana": "あにはめったにでんわをくれない。",
+      "en": "My older brother rarely calls me."
+     }
+    ],
+    "commonMistakes": "✗ 父はめったに怒ります。 → ✓ 父はめったに怒りません。 (めったに needs a negative.)"
+   },
+   {
+    "id": "n3-g-N3-017",
+    "pattern": "どうしても",
+    "meaning": "no matter what; at any cost; just can't",
+    "usage": {
+     "a": "どうしても + wish (たい). どうしても + negative / potential negative.",
+     "b": "With a wish: \"no matter what\". With a negative: \"just can't (however hard I try)\"."
+    },
+    "examples": [
+     {
+      "jp": "どうしてもこの大学に入りたい。",
+      "hiragana": "どうしてもこのだいがくにはいりたい。",
+      "en": "I want to get into this university no matter what."
+     },
+     {
+      "jp": "どうしても名前が思い出せません。",
+      "hiragana": "どうしてもなまえがおもいだせません。",
+      "en": "I just can't remember the name."
+     },
+     {
+      "jp": "どうしても今日中にこの仕事を終わらせたい。",
+      "hiragana": "どうしてもきょうじゅうにこのしごとをおわらせたい。",
+      "en": "I want to finish this work by the end of today no matter what."
+     }
+    ],
+    "commonMistakes": "✗ どうしても名前を思い出します。 → ✓ どうしても名前が思い出せません。 (With a negative: just can't.)"
+   },
+   {
+    "id": "n3-g-N3-059",
+    "pattern": "なかなか (quite)",
+    "meaning": "quite; rather; pretty (better than expected)",
+    "usage": {
+     "a": "なかなか + positive adjective / verb.",
+     "b": "With a positive word: \"quite\", \"pretty\", better than expected."
+    },
+    "examples": [
+     {
+      "jp": "この映画はなかなかおもしろい。",
+      "hiragana": "このえいがはなかなかおもしろい。",
+      "en": "This film is quite interesting."
+     },
+     {
+      "jp": "彼の日本語はなかなか上手だ。",
+      "hiragana": "かれのにほんごはなかなかじょうずだ。",
+      "en": "His Japanese is pretty good."
+     },
+     {
+      "jp": "この問題はなかなか難しいね。",
+      "hiragana": "このもんだいはなかなかむずかしいね。",
+      "en": "This question is pretty difficult, isn't it?"
+     }
+    ],
+    "commonMistakes": "✗ 彼の日本語はなかなかとても上手だ。 → ✓ 彼の日本語はなかなか上手だ。 (Don't use なかなか with とても.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L27",
+  "title": "N3 Grammar 27: Feelings and trying",
+  "description": "てしょうがない・てしかたがない / ずにはいられない / を込めて / ようとする・ようとしない / ふりをする / がたい",
+  "order": 27,
+  "items": [
+   {
+    "id": "n3-g-N3-119",
+    "pattern": "てしょうがない・てしかたがない",
+    "meaning": "very; can't help (feeling); extremely",
+    "usage": {
+     "a": "Verb て-form / い-adjective くて / な-adjective で + しょうがない / しかたがない.",
+     "b": "A very strong feeling you can't control: \"so … I can't stand it\", \"dying to\"."
+    },
+    "examples": [
+     {
+      "jp": "試験の結果が気になってしょうがない。",
+      "hiragana": "しけんのけっかがきになってしょうがない。",
+      "en": "I can't stop worrying about the exam results."
+     },
+     {
+      "jp": "今日は暑くてしかたがない。",
+      "hiragana": "きょうはあつくてしかたがない。",
+      "en": "It's unbearably hot today."
+     },
+     {
+      "jp": "彼女に会いたくてしょうがない。",
+      "hiragana": "かのじょにあいたくてしょうがない。",
+      "en": "I'm dying to see her."
+     }
+    ],
+    "commonMistakes": "✗ 今日は暑いしかたがない。 → ✓ 今日は暑くてしかたがない。 (い-adjective + くて.)"
+   },
+   {
+    "id": "n3-g-N3-164",
+    "pattern": "ずにはいられない",
+    "meaning": "can't help (doing)",
+    "usage": {
+     "a": "Verb ない-stem + ずにはいられない. する → せずにはいられない.",
+     "b": "You can't stop yourself from doing something: \"can't help (doing)\"."
+    },
+    "examples": [
+     {
+      "jp": "その話を聞いて、泣かずにはいられなかった。",
+      "hiragana": "そのはなしをきいて、なかずにはいられなかった。",
+      "en": "I couldn't help crying when I heard that story."
+     },
+     {
+      "jp": "彼女のことを心配せずにはいられない。",
+      "hiragana": "かのじょのことをしんぱいせずにはいられない。",
+      "en": "I can't help worrying about her."
+     },
+     {
+      "jp": "おいしそうなケーキを見ると、買わずにはいられない。",
+      "hiragana": "おいしそうなケーキをみると、かわずにはいられない。",
+      "en": "When I see a delicious-looking cake, I can't help buying it."
+     }
+    ],
+    "commonMistakes": "✗ 彼女のことを心配しずにはいられない。 → ✓ 彼女のことを心配せずにはいられない。 (する → せずに.)"
+   },
+   {
+    "id": "n3-g-N3-086",
+    "pattern": "を込めて",
+    "meaning": "with (feeling); full of",
+    "usage": {
+     "a": "Noun (心, 気持ち, 愛) + を込めて.",
+     "b": "Do something with a strong feeling in it: \"with (love, thanks)\", \"from the heart\"."
+    },
+    "examples": [
+     {
+      "jp": "心を込めて手紙を書いた。",
+      "hiragana": "こころをこめててがみをかいた。",
+      "en": "I wrote the letter from the heart."
+     },
+     {
+      "jp": "感謝の気持ちを込めて、花を贈ります。",
+      "hiragana": "かんしゃのきもちをこめて、はなをおくります。",
+      "en": "I'm sending flowers with gratitude."
+     },
+     {
+      "jp": "母のために、心を込めてケーキを作った。",
+      "hiragana": "ははのために、こころをこめてケーキをつくった。",
+      "en": "I made a cake for my mother with all my heart."
+     }
+    ],
+    "commonMistakes": "✗ 心に込めて手紙を書いた。 → ✓ 心を込めて手紙を書いた。 (The particle is を.)"
+   },
+   {
+    "id": "n3-g-N3-162",
+    "pattern": "ようとする・ようとしない",
+    "meaning": "try to; be about to / not even try to",
+    "usage": {
+     "a": "Verb volitional form + とする / とした時 / としない.",
+     "b": "ようとする: try to, be about to. ようとした時: just as. ようとしない: won't even try."
+    },
+    "examples": [
+     {
+      "jp": "家を出ようとした時、電話が鳴った。",
+      "hiragana": "いえをでようとしたとき、でんわがなった。",
+      "en": "Just as I was about to leave home, the phone rang."
+     },
+     {
+      "jp": "息子は野菜を食べようとしない。",
+      "hiragana": "むすこはやさいをたべようとしない。",
+      "en": "My son won't even try to eat vegetables."
+     },
+     {
+      "jp": "寝ようとした時、友だちから電話が来た。",
+      "hiragana": "ねようとしたとき、ともだちからでんわがきた。",
+      "en": "Just as I was about to go to bed, a friend called."
+     }
+    ],
+    "commonMistakes": "✗ 家を出るとした時、電話が鳴った。 → ✓ 家を出ようとした時、電話が鳴った。 (Volitional + とする.)"
+   },
+   {
+    "id": "n3-g-N3-018",
+    "pattern": "ふりをする",
+    "meaning": "pretend to; act as if",
+    "usage": {
+     "a": "Verb plain form / ている + ふりをする. Noun の + ふりをする.",
+     "b": "Pretend to do or be something: \"pretend\", \"act as if\"."
+    },
+    "examples": [
+     {
+      "jp": "彼は聞こえないふりをした。",
+      "hiragana": "かれはきこえないふりをした。",
+      "en": "He pretended not to hear."
+     },
+     {
+      "jp": "知っているふりをしないで、聞いてください。",
+      "hiragana": "しっているふりをしないで、きいてください。",
+      "en": "Don't pretend to know, just ask."
+     },
+     {
+      "jp": "弟は寝ているふりをしていた。",
+      "hiragana": "おとうとはねているふりをしていた。",
+      "en": "My little brother was pretending to be asleep."
+     }
+    ],
+    "commonMistakes": "✗ 弟は寝るふりをしていた。 → ✓ 弟は寝ているふりをしていた。 (A state: ている + ふり.)"
+   },
+   {
+    "id": "n3-g-N3-021",
+    "pattern": "がたい",
+    "meaning": "very hard to (do) (emotionally); can hardly",
+    "usage": {
+     "a": "Verb ます-stem + がたい.",
+     "b": "Very hard to do, usually because of feelings: \"hard to believe\", \"can hardly\"."
+    },
+    "examples": [
+     {
+      "jp": "その話は信じがたい。",
+      "hiragana": "そのはなしはしんじがたい。",
+      "en": "That story is hard to believe."
+     },
+     {
+      "jp": "彼の行動は理解しがたい。",
+      "hiragana": "かれのこうどうはりかいしがたい。",
+      "en": "His behaviour is hard to understand."
+     },
+     {
+      "jp": "彼がうそをついたとは信じがたい。",
+      "hiragana": "かれがうそをついたとはしんじがたい。",
+      "en": "It's hard to believe that he lied."
+     }
+    ],
+    "commonMistakes": "✗ このペンは書きがたい。 → ✓ このペンは書きにくい。 (Physical difficulty: にくい. がたい is for feelings.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L28",
+  "title": "N3 Grammar 28: Without, instead and purpose",
+  "description": "ずに / 代わりに / に代わって・に代わり / ついでに / 向け・向き / には (purpose, judgment)",
+  "order": 28,
+  "items": [
+   {
+    "id": "n3-g-N3-163",
+    "pattern": "ずに",
+    "meaning": "without (doing)",
+    "usage": {
+     "a": "Verb ない-stem + ずに. する → せずに.",
+     "b": "\"Without (doing)\". It is a written form of ないで."
+    },
+    "examples": [
+     {
+      "jp": "朝ご飯を食べずに、家を出た。",
+      "hiragana": "あさごはんをたべずに、いえをでた。",
+      "en": "I left home without eating breakfast."
+     },
+     {
+      "jp": "何も言わずに、彼は帰った。",
+      "hiragana": "なにもいわずに、かれはかえった。",
+      "en": "He went home without saying a word."
+     },
+     {
+      "jp": "辞書を使わずに、この本を読んだ。",
+      "hiragana": "じしょをつかわずに、このほんをよんだ。",
+      "en": "I read this book without using a dictionary."
+     }
+    ],
+    "commonMistakes": "✗ 何も言わないずに、彼は帰った。 → ✓ 何も言わずに、彼は帰った。 (ない-stem + ずに.)"
+   },
+   {
+    "id": "n3-g-N3-032",
+    "pattern": "代わりに",
+    "meaning": "instead of; in place of; in return for",
+    "usage": {
+     "a": "Noun の + 代わりに. Verb plain form + 代わりに.",
+     "b": "\"Instead of\", \"in place of\". It can also mean \"in return for\"."
+    },
+    "examples": [
+     {
+      "jp": "父の代わりに、わたしが会議に出ました。",
+      "hiragana": "ちちのかわりに、わたしがかいぎにでました。",
+      "en": "I attended the meeting in place of my father."
+     },
+     {
+      "jp": "料理を作る代わりに、掃除をしてね。",
+      "hiragana": "りょうりをつくるかわりに、そうじをしてね。",
+      "en": "I'll cook, so you clean in return, OK?"
+     },
+     {
+      "jp": "今日は休む代わりに、明日たくさん働きます。",
+      "hiragana": "きょうはやすむかわりに、あしたたくさんはたらきます。",
+      "en": "I'll take today off, and work hard tomorrow in return."
+     }
+    ],
+    "commonMistakes": "✗ 父代わりに、わたしが会議に出ました。 → ✓ 父の代わりに、わたしが会議に出ました。 (Noun + の + 代わりに.)"
+   },
+   {
+    "id": "n3-g-N3-069",
+    "pattern": "に代わって・に代わり",
+    "meaning": "on behalf of; instead of; replacing",
+    "usage": {
+     "a": "Noun + に代わって / に代わり.",
+     "b": "\"On behalf of\", \"replacing\": formal. It is also used for new things replacing old ones."
+    },
+    "examples": [
+     {
+      "jp": "社長に代わって、私がごあいさつします。",
+      "hiragana": "しゃちょうにかわって、わたしがごあいさつします。",
+      "en": "I'll give the greeting on behalf of the president."
+     },
+     {
+      "jp": "最近は手紙に代わって、メールを使う人が多い。",
+      "hiragana": "さいきんはてがみにかわって、メールをつかうひとがおおい。",
+      "en": "These days many people use e-mail instead of letters."
+     },
+     {
+      "jp": "病気の母に代わって、私が料理を作った。",
+      "hiragana": "びょうきのははにかわって、わたしがりょうりをつくった。",
+      "en": "I cooked in place of my sick mother."
+     }
+    ],
+    "commonMistakes": "✗ 社長の代わって、私がごあいさつします。 → ✓ 社長に代わって、私がごあいさつします。 (Noun + に代わって.)"
+   },
+   {
+    "id": "n3-g-N3-143",
+    "pattern": "ついでに",
+    "meaning": "while (you're at it); on the way",
+    "usage": {
+     "a": "Verb plain form / Noun の + ついでに.",
+     "b": "Do something extra while doing something else: \"while you're at it\", \"on the way\"."
+    },
+    "examples": [
+     {
+      "jp": "買い物に行くついでに、手紙を出してきてくれる?",
+      "hiragana": "かいものにいくついでに、てがみをだしてきてくれる?",
+      "en": "While you're out shopping, could you post the letter?"
+     },
+     {
+      "jp": "散歩のついでに、パンを買った。",
+      "hiragana": "さんぽのついでに、パンをかった。",
+      "en": "I bought some bread while out for a walk."
+     },
+     {
+      "jp": "駅に行ったついでに、銀行に寄った。",
+      "hiragana": "えきにいったついでに、ぎんこうによった。",
+      "en": "While I was at the station, I dropped by the bank."
+     }
+    ],
+    "commonMistakes": "✗ 散歩ついでに、パンを買った。 → ✓ 散歩のついでに、パンを買った。 (Noun + の + ついでに.)"
+   },
+   {
+    "id": "n3-g-N3-054",
+    "pattern": "向け・向き",
+    "meaning": "aimed at; for / suitable for",
+    "usage": {
+     "a": "Noun + 向け(の). Noun + 向き(の / だ).",
+     "b": "向け: made for a group of people. 向き: suitable for."
+    },
+    "examples": [
+     {
+      "jp": "これは子ども向けの本です。",
+      "hiragana": "これはこどもむけのほんです。",
+      "en": "This is a book for children."
+     },
+     {
+      "jp": "この料理は暑い季節向きだ。",
+      "hiragana": "このりょうりはあついきせつむきだ。",
+      "en": "This dish suits the hot season."
+     },
+     {
+      "jp": "この服は若い人向けのデザインだ。",
+      "hiragana": "このふくはわかいひとむけのデザインだ。",
+      "en": "These clothes are designed for young people."
+     }
+    ],
+    "commonMistakes": "✗ これは子ども向けな本です。 → ✓ これは子ども向けの本です。 (向けの + noun.)"
+   },
+   {
+    "id": "n3-g-N3-080",
+    "pattern": "には (purpose, judgment)",
+    "meaning": "in order to; for (doing) ~ (judgment follows)",
+    "usage": {
+     "a": "Verb dictionary form + には + judgment (便利, 大切, かかる).",
+     "b": "\"To (do)\", \"for (doing)\": the second half says what is needed or how it is."
+    },
+    "examples": [
+     {
+      "jp": "駅に行くには、このバスが便利です。",
+      "hiragana": "えきにいくには、このバスがべんりです。",
+      "en": "To get to the station, this bus is convenient."
+     },
+     {
+      "jp": "日本語が上手になるには、毎日話すことが大切だ。",
+      "hiragana": "にほんごがじょうずになるには、まいにちはなすことがたいせつだ。",
+      "en": "To get better at Japanese, speaking every day is important."
+     },
+     {
+      "jp": "この料理を作るには、三時間かかる。",
+      "hiragana": "このりょうりをつくるには、さんじかんかかる。",
+      "en": "It takes three hours to make this dish."
+     }
+    ],
+    "commonMistakes": "✗ 駅に行くために、このバスが便利です。 → ✓ 駅に行くには、このバスが便利です。 (Judgment (便利) after には, not ために.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L29",
+  "title": "N3 Grammar 29: Conversation",
+  "description": "っけ / じゃない (guess, surprise) / か何か / てごらん / のでしょうか / 確かに",
+  "order": 29,
+  "items": [
+   {
+    "id": "n3-g-N3-038",
+    "pattern": "っけ",
+    "meaning": "what was it again?; did I ~? (trying to remember)",
+    "usage": {
+     "a": "Plain past form + っけ. Noun + だった + っけ.",
+     "b": "Checks something you forgot, or asks someone to remind you: \"what was it again?\", \"did I…?\"."
+    },
+    "examples": [
+     {
+      "jp": "会議は何時からだっけ?",
+      "hiragana": "かいぎはなんじからだっけ?",
+      "en": "What time was the meeting again?"
+     },
+     {
+      "jp": "鍵、どこに置いたっけ。",
+      "hiragana": "かぎ、どこにおいたっけ。",
+      "en": "Where did I put my keys?"
+     },
+     {
+      "jp": "あの人の名前、何だったっけ。",
+      "hiragana": "あのひとのなまえ、なんだったっけ。",
+      "en": "What was that person's name again?"
+     }
+    ],
+    "commonMistakes": "✗ 会議は何時からだっけですか? → ✓ 会議は何時からでしたっけ? (Polite past: でしたっけ.)"
+   },
+   {
+    "id": "n3-g-N3-028",
+    "pattern": "じゃない (guess, surprise)",
+    "meaning": "isn't it?; I think ~; (surprise)",
+    "usage": {
+     "a": "Plain form + んじゃない? Noun / adjective + じゃない (rising tone for a guess).",
+     "b": "With rising tone: \"isn't it?\" (a guess). As a reaction: surprise (\"Oh, it's …!\")."
+    },
+    "examples": [
+     {
+      "jp": "そのかばん、高いんじゃない?",
+      "hiragana": "そのかばん、たかいんじゃない?",
+      "en": "Isn't that bag expensive?"
+     },
+     {
+      "jp": "あれ、田中さんじゃない。",
+      "hiragana": "あれ、たなかさんじゃない。",
+      "en": "Oh, it's Tanaka!"
+     },
+     {
+      "jp": "この問題、ちょっと難しいんじゃない?",
+      "hiragana": "このもんだい、ちょっとむずかしいんじゃない?",
+      "en": "Isn't this question a bit difficult?"
+     }
+    ],
+    "commonMistakes": "✗ そのかばん、高いじゃないんの? → ✓ そのかばん、高いんじゃない? (Plain form + んじゃない.)"
+   },
+   {
+    "id": "n3-g-N3-029",
+    "pattern": "か何か",
+    "meaning": "or something",
+    "usage": {
+     "a": "Noun + か何か.",
+     "b": "\"Or something\": gives an example without being exact."
+    },
+    "examples": [
+     {
+      "jp": "飲み物か何か買ってきましょうか。",
+      "hiragana": "のみものかなにかかってきましょうか。",
+      "en": "Shall I buy a drink or something?"
+     },
+     {
+      "jp": "熱か何かで休んでいるらしい。",
+      "hiragana": "ねつかなにかでやすんでいるらしい。",
+      "en": "It seems he's off with a fever or something."
+     },
+     {
+      "jp": "電話か何かで連絡してください。",
+      "hiragana": "でんわかなにかでれんらくしてください。",
+      "en": "Please contact me by phone or something."
+     }
+    ],
+    "commonMistakes": "✗ 飲み物何か買ってきましょうか。 → ✓ 飲み物か何か買ってきましょうか。 (Noun + か何か.)"
+   },
+   {
+    "id": "n3-g-N3-116",
+    "pattern": "てごらん",
+    "meaning": "try (doing); have a look",
+    "usage": {
+     "a": "Verb て-form + ごらん (なさい).",
+     "b": "Encourages someone (often younger) to try: \"have a try\", \"have a look\"."
+    },
+    "examples": [
+     {
+      "jp": "この絵をよく見てごらん。",
+      "hiragana": "このえをよくみてごらん。",
+      "en": "Have a good look at this picture."
+     },
+     {
+      "jp": "自分でやってごらん。",
+      "hiragana": "じぶんでやってごらん。",
+      "en": "Try doing it yourself."
+     },
+     {
+      "jp": "ちょっとこれを食べてごらん。おいしいよ。",
+      "hiragana": "ちょっとこれをたべてごらん。おいしいよ。",
+      "en": "Try eating this. It's good."
+     }
+    ],
+    "commonMistakes": "✗ 先生、この絵を見てごらん。 → ✓ 先生、この絵を見てください。 (ごらん is for younger people. To a teacher use てください.)"
+   },
+   {
+    "id": "n3-g-N3-083",
+    "pattern": "のでしょうか",
+    "meaning": "(polite question asking for an explanation)",
+    "usage": {
+     "a": "Plain form + のでしょうか. Noun / な-adjective + なのでしょうか.",
+     "b": "A polite question that asks for an explanation or checks something softly."
+    },
+    "examples": [
+     {
+      "jp": "どうして遅れたのでしょうか。",
+      "hiragana": "どうしておくれたのでしょうか。",
+      "en": "Why might it have been delayed?"
+     },
+     {
+      "jp": "この席に座ってもいいのでしょうか。",
+      "hiragana": "このせきにすわってもいいのでしょうか。",
+      "en": "Would it be all right to sit here?"
+     },
+     {
+      "jp": "すみません、駅はこちらでいいのでしょうか。",
+      "hiragana": "すみません、えきはこちらでいいのでしょうか。",
+      "en": "Excuse me, is this the right way to the station?"
+     }
+    ],
+    "commonMistakes": "✗ ここは静かのでしょうか。 → ✓ ここは静かなのでしょうか。 (な-adjective + な + のでしょうか.)"
+   },
+   {
+    "id": "n3-g-N3-110",
+    "pattern": "確かに",
+    "meaning": "certainly; surely; it's true that",
+    "usage": {
+     "a": "確かに + sentence (often + けど / が).",
+     "b": "Agrees that something is true, often before \"but\": \"certainly\", \"it's true that\"."
+    },
+    "examples": [
+     {
+      "jp": "確かに彼の言うことは正しい。",
+      "hiragana": "たしかにかれのいうことはただしい。",
+      "en": "Certainly what he says is right."
+     },
+     {
+      "jp": "確かに安いけど、質はよくない。",
+      "hiragana": "たしかにやすいけど、しつはよくない。",
+      "en": "It's true it's cheap, but the quality isn't good."
+     },
+     {
+      "jp": "確かに難しいが、できないことはない。",
+      "hiragana": "たしかにむずかしいが、できないことはない。",
+      "en": "It's certainly difficult, but not impossible."
+     }
+    ],
+    "commonMistakes": "✗ 確かに安いから、質はよくない。 → ✓ 確かに安いけど、質はよくない。 (確かに … けど: it's true, but.)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L30",
+  "title": "N3 Grammar 30: Joining sentences",
+  "description": "さて / ところで / ところが / すると・そこで / つまり / すなわち / 例えば",
+  "order": 30,
+  "items": [
+   {
+    "id": "n3-g-N3-096",
+    "pattern": "さて",
+    "meaning": "well then; now (changing topic)",
+    "usage": {
+     "a": "さて、+ new topic / next action.",
+     "b": "Changes to a new topic or the next step: \"well then\", \"now\"."
+    },
+    "examples": [
+     {
+      "jp": "さて、次の話題に移りましょう。",
+      "hiragana": "さて、つぎのわだいにうつりましょう。",
+      "en": "Well then, let's move on to the next topic."
+     },
+     {
+      "jp": "さて、そろそろ帰ろうか。",
+      "hiragana": "さて、そろそろかえろうか。",
+      "en": "Right, shall we head home soon?"
+     },
+     {
+      "jp": "さて、そろそろ始めましょうか。",
+      "hiragana": "さて、そろそろはじめましょうか。",
+      "en": "Well then, shall we get started?"
+     }
+    ],
+    "commonMistakes": "✗ 雨が降った。さて、試合は中止になった。 → ✓ 雨が降った。それで、試合は中止になった。 (さて changes topic; it doesn't show a result.)"
+   },
+   {
+    "id": "n3-g-N3-134",
+    "pattern": "ところで",
+    "meaning": "by the way",
+    "usage": {
+     "a": "ところで、+ new topic (often a question).",
+     "b": "Changes to a different topic: \"by the way\"."
+    },
+    "examples": [
+     {
+      "jp": "ところで、明日のパーティーに行きますか。",
+      "hiragana": "ところで、あしたのパーティーにいきますか。",
+      "en": "By the way, are you going to tomorrow's party?"
+     },
+     {
+      "jp": "ところで、あの本はもう読んだ?",
+      "hiragana": "ところで、あのほんはもうよんだ?",
+      "en": "By the way, have you read that book yet?"
+     },
+     {
+      "jp": "ところで、最近仕事はどうですか。",
+      "hiragana": "ところで、さいきんしごとはどうですか。",
+      "en": "By the way, how's work these days?"
+     }
+    ],
+    "commonMistakes": "✗ 晴れると思った。ところで、雨が降った。 → ✓ 晴れると思った。ところが、雨が降った。 (Unexpected result: ところが. ところで changes topic.)"
+   },
+   {
+    "id": "n3-g-N3-135",
+    "pattern": "ところが",
+    "meaning": "however; but (unexpectedly)",
+    "usage": {
+     "a": "Sentence. ところが、+ unexpected result.",
+     "b": "Something unexpected happened: \"but\", \"however (to my surprise)\"."
+    },
+    "examples": [
+     {
+      "jp": "晴れると思っていた。ところが、急に雨が降り出した。",
+      "hiragana": "はれるとおもっていた。ところが、きゅうにあめがふりだした。",
+      "en": "I thought it would be sunny. But it suddenly started raining."
+     },
+     {
+      "jp": "すぐ終わると思った。ところが、三時間もかかった。",
+      "hiragana": "すぐおわるとおもった。ところが、さんじかんもかかった。",
+      "en": "I thought it would end soon. In fact it took three hours."
+     },
+     {
+      "jp": "急いで駅へ行った。ところが、電車はもう出た後だった。",
+      "hiragana": "いそいでえきへいった。ところが、でんしゃはもうでたあとだった。",
+      "en": "I hurried to the station. But the train had already left."
+     }
+    ],
+    "commonMistakes": "✗ 晴れると思っていた。ところが、傘を持って行きなさい。 → ✓ 晴れると思っていた。ところが、急に雨が降り出した。 (ところが is followed by a fact, not an order.)"
+   },
+   {
+    "id": "n3-g-N3-169",
+    "pattern": "すると・そこで",
+    "meaning": "then; thereupon / so; therefore (taking action)",
+    "usage": {
+     "a": "Sentence. すると、+ what happened next. Sentence. そこで、+ action taken.",
+     "b": "すると: \"then\" (what happened next). そこで: \"so\" (the action someone took)."
+    },
+    "examples": [
+     {
+      "jp": "ドアを開けた。すると、ねこが飛び出してきた。",
+      "hiragana": "ドアをあけた。すると、ねこがとびだしてきた。",
+      "en": "I opened the door. Then a cat jumped out."
+     },
+     {
+      "jp": "道が分からなかった。そこで、近くの人に聞いた。",
+      "hiragana": "みちがわからなかった。そこで、ちかくのひとにきいた。",
+      "en": "I didn't know the way. So I asked someone nearby."
+     },
+     {
+      "jp": "何度もベルを鳴らした。すると、中から人が出てきた。",
+      "hiragana": "なんどもベルをならした。すると、なかからひとがでてきた。",
+      "en": "I rang the bell many times. Then someone came out from inside."
+     }
+    ],
+    "commonMistakes": "✗ 道が分からなかった。すると、近くの人に聞いた。 → ✓ 道が分からなかった。そこで、近くの人に聞いた。 (An action to solve a problem: そこで.)"
+   },
+   {
+    "id": "n3-g-N3-144",
+    "pattern": "つまり",
+    "meaning": "in other words; in short",
+    "usage": {
+     "a": "つまり + summary. A、つまり B.",
+     "b": "Sums up or says it another way: \"in other words\", \"in short\"."
+    },
+    "examples": [
+     {
+      "jp": "父の父、つまり私の祖父は九十歳です。",
+      "hiragana": "ちちのちち、つまりわたしのそふはきゅうじゅうさいです。",
+      "en": "My father's father, that is, my grandfather, is ninety."
+     },
+     {
+      "jp": "つまり、時間が足りないということですね。",
+      "hiragana": "つまり、じかんがたりないということですね。",
+      "en": "So, in short, there's not enough time."
+     },
+     {
+      "jp": "彼は毎日十時間働いている。つまり、休む時間がほとんどない。",
+      "hiragana": "かれはまいにちじゅうじかんはたらいている。つまり、やすむじかんがほとんどない。",
+      "en": "He works ten hours every day. In other words, he has almost no time to rest."
+     }
+    ],
+    "commonMistakes": "✗ 彼は毎日十時間働いている。ところが、休む時間がほとんどない。 → ✓ 彼は毎日十時間働いている。つまり、休む時間がほとんどない。 (Summing up: つまり.)"
+   },
+   {
+    "id": "n3-g-N3-104",
+    "pattern": "すなわち",
+    "meaning": "namely; that is to say",
+    "usage": {
+     "a": "A、すなわち B.",
+     "b": "A formal \"namely\", \"that is\": says the same thing in exact words."
+    },
+    "examples": [
+     {
+      "jp": "日本の首都、すなわち東京は人口が多い。",
+      "hiragana": "にほんのしゅと、すなわちとうきょうはじんこうがおおい。",
+      "en": "Japan's capital, namely Tokyo, has a large population."
+     },
+     {
+      "jp": "私の両親、すなわち父と母は東京に住んでいる。",
+      "hiragana": "わたしのりょうしん、すなわちちちとはははとうきょうにすんでいる。",
+      "en": "My parents, that is, my father and mother, live in Tokyo."
+     },
+     {
+      "jp": "一年で一番寒い月、すなわち一月に北海道へ行く。",
+      "hiragana": "いちねんでいちばんさむいつき、すなわちいちがつにほっかいどうへいく。",
+      "en": "I'm going to Hokkaido in the coldest month of the year, that is, January."
+     }
+    ],
+    "commonMistakes": "✗ 私の両親、すなわち父と兄は東京に住んでいる。 → ✓ 私の両親、すなわち父と母は東京に住んでいる。 (B must mean exactly A.)"
+   },
+   {
+    "id": "n3-g-N3-113",
+    "pattern": "例えば",
+    "meaning": "for example",
+    "usage": {
+     "a": "例えば + example.",
+     "b": "Gives an example: \"for example\"."
+    },
+    "examples": [
+     {
+      "jp": "果物、例えばりんごやみかんが好きです。",
+      "hiragana": "くだもの、たとえばりんごやみかんがすきです。",
+      "en": "I like fruit, for example apples and mandarins."
+     },
+     {
+      "jp": "例えば、毎日十分だけ勉強してみてはどうですか。",
+      "hiragana": "たとえば、まいにちじゅっぷんだけべんきょうしてみてはどうですか。",
+      "en": "For example, why not try studying just ten minutes a day?"
+     },
+     {
+      "jp": "例えば、この言葉はどんな時に使いますか。",
+      "hiragana": "たとえば、このことばはどんなときにつかいますか。",
+      "en": "For example, when do you use this word?"
+     }
+    ],
+    "commonMistakes": "✗ 果物、例えばりんごとみかんだけが好きです。 → ✓ 果物、例えばりんごやみかんが好きです。 (Examples: や (not a full list).)"
+   }
+  ]
+ },
+ {
+  "id": "n3-grammar-L31",
+  "title": "N3 Grammar 31: Formal writing and describing",
+  "description": "である / 連用中止形 (formal linking) / は〜で有名 / とおりに・どおりに",
+  "order": 31,
+  "items": [
+   {
+    "id": "n3-g-N3-167",
+    "pattern": "である",
+    "meaning": "is (formal, written)",
+    "usage": {
+     "a": "Noun / な-adjective + である. Past: であった. Negative: ではない.",
+     "b": "A written form of だ: \"is\". Used in reports, books and articles."
+    },
+    "examples": [
+     {
+      "jp": "東京は日本の首都である。",
+      "hiragana": "とうきょうはにほんのしゅとである。",
+      "en": "Tokyo is the capital of Japan."
+     },
+     {
+      "jp": "この問題は大変重要である。",
+      "hiragana": "このもんだいはたいへんじゅうようである。",
+      "en": "This issue is extremely important."
+     },
+     {
+      "jp": "言葉は文化の大切な部分である。",
+      "hiragana": "ことばはぶんかのたいせつなぶぶんである。",
+      "en": "Language is an important part of culture."
+     }
+    ],
+    "commonMistakes": "✗ この問題は大変重要なである。 → ✓ この問題は大変重要である。 (な-adjective + である, no な.)"
+   },
+   {
+    "id": "n3-g-N3-168",
+    "pattern": "連用中止形 (formal linking)",
+    "meaning": "and (formal linking)",
+    "usage": {
+     "a": "Verb ます-stem + 、. い-adjective く + 、. な-adjective / Noun + であり + 、.",
+     "b": "Joins sentences in writing without て: ます-stem + 、. い-adjective く、. Noun / な-adjective であり、."
+    },
+    "examples": [
+     {
+      "jp": "朝六時に起き、七時に家を出た。",
+      "hiragana": "あさろくじにおき、しちじにいえをでた。",
+      "en": "I got up at six and left home at seven."
+     },
+     {
+      "jp": "部屋は広く、とても明るい。",
+      "hiragana": "へやはひろく、とてもあかるい。",
+      "en": "The room is spacious and very bright."
+     },
+     {
+      "jp": "兄は医者になり、弟は先生になった。",
+      "hiragana": "あにはいしゃになり、おとうとはせんせいになった。",
+      "en": "My older brother became a doctor, and my younger brother became a teacher."
+     }
+    ],
+    "commonMistakes": "✗ 部屋は広いく、とても明るい。 → ✓ 部屋は広く、とても明るい。 (い-adjective: く、.)"
+   },
+   {
+    "id": "n3-g-N3-151",
+    "pattern": "は〜で有名",
+    "meaning": "famous for",
+    "usage": {
+     "a": "Noun + は + Noun + で有名だ.",
+     "b": "Says what a place or thing is famous for."
+    },
+    "examples": [
+     {
+      "jp": "京都は古いお寺で有名です。",
+      "hiragana": "きょうとはふるいおてらでゆうめいです。",
+      "en": "Kyoto is famous for its old temples."
+     },
+     {
+      "jp": "この町は古いお城で有名だ。",
+      "hiragana": "このまちはふるいおしろでゆうめいだ。",
+      "en": "This town is famous for its old castle."
+     },
+     {
+      "jp": "この地方はおいしいお米で有名だ。",
+      "hiragana": "このちほうはおいしいおこめでゆうめいだ。",
+      "en": "This region is famous for its rice."
+     }
+    ],
+    "commonMistakes": "✗ 京都は古いお寺に有名です。 → ✓ 京都は古いお寺で有名です。 (The particle is で.)"
+   },
+   {
+    "id": "n3-g-N3-136",
+    "pattern": "とおりに・どおりに",
+    "meaning": "as; in the way that; exactly as",
+    "usage": {
+     "a": "Verb dictionary / た-form + とおりに. Noun の + とおりに. Noun + どおりに.",
+     "b": "\"As\", \"the way that\": do something the same as something else."
+    },
+    "examples": [
+     {
+      "jp": "説明書のとおりに組み立ててください。",
+      "hiragana": "せつめいしょのとおりにくみたててください。",
+      "en": "Please assemble it as the manual says."
+     },
+     {
+      "jp": "計画どおりに進んでいる。",
+      "hiragana": "けいかくどおりにすすんでいる。",
+      "en": "It's going according to plan."
+     },
+     {
+      "jp": "先生に言われたとおりに書いてください。",
+      "hiragana": "せんせいにいわれたとおりにかいてください。",
+      "en": "Please write it just as the teacher told you."
+     }
+    ],
+    "commonMistakes": "✗ 計画のどおりに進んでいる。 → ✓ 計画どおりに進んでいる。 (Noun + どおり (no の).)"
+   }
+  ]
+ }
+]
