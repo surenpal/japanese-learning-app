@@ -154,8 +154,9 @@ export async function seedN3N2(prisma: PrismaClient) {
 
     // ─── Vocabulary ─────────────────────────────────────────────────────────
     const vocabRows = vocabLessons.flatMap((l) =>
-      l.items.map((v) => ({
+      l.items.map((v, i) => ({
         id: v.id,
+        sortOrder: i + 1,
         word: v.word,
         reading: v.reading,
         meaning: v.meaning,
@@ -176,8 +177,9 @@ export async function seedN3N2(prisma: PrismaClient) {
 
     // ─── Kanji ──────────────────────────────────────────────────────────────
     const kanjiRows = kanjiLessons.flatMap((l) =>
-      l.items.map((k) => ({
+      l.items.map((k, i) => ({
         id: k.id,
+        sortOrder: i + 1,
         character: k.character,
         onyomi: k.onyomi ?? null,
         kunyomi: k.kunyomi ?? null,
@@ -201,8 +203,9 @@ export async function seedN3N2(prisma: PrismaClient) {
 
     // ─── Grammar ────────────────────────────────────────────────────────────
     const grammarRows = grammarLessons.flatMap((l) =>
-      l.items.map((g) => ({
+      l.items.map((g, i) => ({
         id: g.id,
+        sortOrder: i + 1,
         pattern: g.pattern,
         meaning: g.meaning,
         usage: g.usage as Prisma.InputJsonValue,
@@ -222,8 +225,10 @@ export async function seedN3N2(prisma: PrismaClient) {
 
     // ─── Grammar quiz (book quick checks) ───────────────────────────────────
     const lessonNo = new Map(grammarLessons.map((l) => [l.id, l.order]));
-    const quizRows = quiz.map((q) => ({
+    const quizRows = quiz.map((q, i) => ({
       id: q.id,
+      lessonId: q.lessonId,
+      sortOrder: i + 1,
       question: q.question,
       optionA: q.optionA,
       optionB: q.optionB,

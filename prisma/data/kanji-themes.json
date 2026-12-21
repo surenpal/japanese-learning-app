@@ -1,0 +1,9716 @@
+{
+ "N5": [
+  {
+   "theme": "Numbers 1 to 10",
+   "kanji": [
+    {
+     "character": "一",
+     "meaning": "one",
+     "onyomi": "イチ",
+     "kunyomi": "ひと(つ)",
+     "strokeCount": 1,
+     "commonWords": [
+      [
+       "一つ",
+       "ひとつ",
+       "one (thing)"
+      ],
+      [
+       "一人",
+       "ひとり",
+       "one person; alone"
+      ],
+      [
+       "一月",
+       "いちがつ",
+       "January"
+      ],
+      [
+       "一日",
+       "いちにち",
+       "one day"
+      ],
+      [
+       "一番",
+       "いちばん",
+       "number one; first; best"
+      ]
+     ]
+    },
+    {
+     "character": "二",
+     "meaning": "two",
+     "onyomi": "ニ",
+     "kunyomi": "ふた(つ)",
+     "strokeCount": 2,
+     "commonWords": [
+      [
+       "二つ",
+       "ふたつ",
+       "two (things)"
+      ],
+      [
+       "二人",
+       "ふたり",
+       "two people"
+      ],
+      [
+       "二月",
+       "にがつ",
+       "February"
+      ],
+      [
+       "二十",
+       "にじゅう",
+       "twenty"
+      ],
+      [
+       "十二",
+       "じゅうに",
+       "twelve"
+      ]
+     ]
+    },
+    {
+     "character": "三",
+     "meaning": "three",
+     "onyomi": "サン",
+     "kunyomi": "み(っつ)",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "三つ",
+       "みっつ",
+       "three (things)"
+      ],
+      [
+       "三月",
+       "さんがつ",
+       "March"
+      ],
+      [
+       "三人",
+       "さんにん",
+       "three people"
+      ],
+      [
+       "三日",
+       "みっか",
+       "the 3rd (day); three days"
+      ],
+      [
+       "三百",
+       "さんびゃく",
+       "three hundred"
+      ]
+     ]
+    },
+    {
+     "character": "四",
+     "meaning": "four",
+     "onyomi": "シ",
+     "kunyomi": "よ",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "四つ",
+       "よっつ",
+       "four (things)"
+      ],
+      [
+       "四月",
+       "しがつ",
+       "April"
+      ],
+      [
+       "四日",
+       "よっか",
+       "the 4th (day); four days"
+      ],
+      [
+       "四人",
+       "よにん",
+       "four people"
+      ],
+      [
+       "四時",
+       "よじ",
+       "four o'clock"
+      ]
+     ]
+    },
+    {
+     "character": "五",
+     "meaning": "five",
+     "onyomi": "ゴ",
+     "kunyomi": "いつ(つ)",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "五つ",
+       "いつつ",
+       "five (things)"
+      ],
+      [
+       "五月",
+       "ごがつ",
+       "May"
+      ],
+      [
+       "五日",
+       "いつか",
+       "the 5th (day); five days"
+      ],
+      [
+       "五十",
+       "ごじゅう",
+       "fifty"
+      ],
+      [
+       "十五",
+       "じゅうご",
+       "fifteen"
+      ]
+     ]
+    },
+    {
+     "character": "六",
+     "meaning": "six",
+     "onyomi": "ロク",
+     "kunyomi": "む(っつ)・むい",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "六つ",
+       "むっつ",
+       "six (things)"
+      ],
+      [
+       "六月",
+       "ろくがつ",
+       "June"
+      ],
+      [
+       "六日",
+       "むいか",
+       "the 6th (day); six days"
+      ],
+      [
+       "六時",
+       "ろくじ",
+       "six o'clock"
+      ],
+      [
+       "六百",
+       "ろっぴゃく",
+       "six hundred"
+      ]
+     ]
+    },
+    {
+     "character": "七",
+     "meaning": "seven",
+     "onyomi": "シチ",
+     "kunyomi": "なな(つ)・なの",
+     "strokeCount": 2,
+     "commonWords": [
+      [
+       "七つ",
+       "ななつ",
+       "seven (things)"
+      ],
+      [
+       "七月",
+       "しちがつ",
+       "July"
+      ],
+      [
+       "七日",
+       "なのか",
+       "the 7th (day); seven days"
+      ],
+      [
+       "七時",
+       "しちじ",
+       "seven o'clock"
+      ],
+      [
+       "十七",
+       "じゅうしち",
+       "seventeen"
+      ]
+     ]
+    },
+    {
+     "character": "八",
+     "meaning": "eight",
+     "onyomi": "ハチ",
+     "kunyomi": "や(っつ)・よう",
+     "strokeCount": 2,
+     "commonWords": [
+      [
+       "八つ",
+       "やっつ",
+       "eight (things)"
+      ],
+      [
+       "八月",
+       "はちがつ",
+       "August"
+      ],
+      [
+       "八日",
+       "ようか",
+       "the 8th (day); eight days"
+      ],
+      [
+       "八百屋",
+       "やおや",
+       "greengrocer"
+      ],
+      [
+       "八時",
+       "はちじ",
+       "eight o'clock"
+      ]
+     ]
+    },
+    {
+     "character": "九",
+     "meaning": "nine",
+     "onyomi": "キュウ・ク",
+     "kunyomi": "ここの(つ)",
+     "strokeCount": 2,
+     "commonWords": [
+      [
+       "九つ",
+       "ここのつ",
+       "nine (things)"
+      ],
+      [
+       "九月",
+       "くがつ",
+       "September"
+      ],
+      [
+       "九日",
+       "ここのか",
+       "the 9th (day); nine days"
+      ],
+      [
+       "九時",
+       "くじ",
+       "nine o'clock"
+      ],
+      [
+       "九十",
+       "きゅうじゅう",
+       "ninety"
+      ]
+     ]
+    },
+    {
+     "character": "十",
+     "meaning": "ten",
+     "onyomi": "ジュウ・ジュッ",
+     "kunyomi": "とお",
+     "strokeCount": 2,
+     "commonWords": [
+      [
+       "十",
+       "じゅう",
+       "ten"
+      ],
+      [
+       "十分",
+       "じゅっぷん",
+       "ten minutes"
+      ],
+      [
+       "十日",
+       "とおか",
+       "the 10th (day); ten days"
+      ],
+      [
+       "十月",
+       "じゅうがつ",
+       "October"
+      ],
+      [
+       "二十日",
+       "はつか",
+       "the 20th (day); twenty days"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Days of the week",
+   "kanji": [
+    {
+     "character": "日",
+     "meaning": "day, sun, Japan",
+     "onyomi": "ニチ",
+     "kunyomi": "ひ",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "毎日",
+       "まいにち",
+       "every day"
+      ],
+      [
+       "今日",
+       "きょう",
+       "today"
+      ],
+      [
+       "日曜日",
+       "にちようび",
+       "Sunday"
+      ],
+      [
+       "日本",
+       "にほん",
+       "Japan"
+      ],
+      [
+       "日",
+       "ひ",
+       "day; sun"
+      ]
+     ]
+    },
+    {
+     "character": "月",
+     "meaning": "moon, month",
+     "onyomi": "ゲツ・ガツ",
+     "kunyomi": "つき",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "月",
+       "つき",
+       "moon; month"
+      ],
+      [
+       "今月",
+       "こんげつ",
+       "this month"
+      ],
+      [
+       "月曜日",
+       "げつようび",
+       "Monday"
+      ],
+      [
+       "来月",
+       "らいげつ",
+       "next month"
+      ],
+      [
+       "何月",
+       "なんがつ",
+       "which month"
+      ]
+     ]
+    },
+    {
+     "character": "火",
+     "meaning": "fire",
+     "onyomi": "カ",
+     "kunyomi": "ひ",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "火",
+       "ひ",
+       "fire"
+      ],
+      [
+       "火曜日",
+       "かようび",
+       "Tuesday"
+      ],
+      [
+       "花火",
+       "はなび",
+       "fireworks"
+      ],
+      [
+       "火山",
+       "かざん",
+       "volcano"
+      ],
+      [
+       "火事",
+       "かじ",
+       "fire (a building on fire)"
+      ]
+     ]
+    },
+    {
+     "character": "水",
+     "meaning": "water",
+     "onyomi": "スイ",
+     "kunyomi": "みず",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "水",
+       "みず",
+       "water"
+      ],
+      [
+       "水曜日",
+       "すいようび",
+       "Wednesday"
+      ],
+      [
+       "水道",
+       "すいどう",
+       "water supply; tap water"
+      ],
+      [
+       "水着",
+       "みずぎ",
+       "swimsuit"
+      ],
+      [
+       "水中",
+       "すいちゅう",
+       "underwater"
+      ]
+     ]
+    },
+    {
+     "character": "木",
+     "meaning": "tree, wood",
+     "onyomi": "ボク・モク",
+     "kunyomi": "き・こ",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "木",
+       "き",
+       "tree; wood"
+      ],
+      [
+       "木曜日",
+       "もくようび",
+       "Thursday"
+      ],
+      [
+       "大木",
+       "たいぼく",
+       "big tree"
+      ],
+      [
+       "木の葉",
+       "このは",
+       "tree leaves"
+      ],
+      [
+       "並木",
+       "なみき",
+       "row of trees"
+      ]
+     ]
+    },
+    {
+     "character": "金",
+     "meaning": "gold, money, metal",
+     "onyomi": "キン",
+     "kunyomi": "かね",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "お金",
+       "おかね",
+       "money"
+      ],
+      [
+       "金曜日",
+       "きんようび",
+       "Friday"
+      ],
+      [
+       "金魚",
+       "きんぎょ",
+       "goldfish"
+      ],
+      [
+       "金色",
+       "きんいろ",
+       "gold (colour)"
+      ],
+      [
+       "料金",
+       "りょうきん",
+       "fee; charge; fare"
+      ]
+     ]
+    },
+    {
+     "character": "土",
+     "meaning": "earth, soil",
+     "onyomi": "ド・ト",
+     "kunyomi": "つち",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "土",
+       "つち",
+       "soil; earth; ground"
+      ],
+      [
+       "土曜日",
+       "どようび",
+       "Saturday"
+      ],
+      [
+       "土地",
+       "とち",
+       "land; plot of land"
+      ],
+      [
+       "土日",
+       "どにち",
+       "Saturday and Sunday; weekend"
+      ],
+      [
+       "お土産",
+       "おみやげ",
+       "souvenir; present"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "People and the body",
+   "kanji": [
+    {
+     "character": "人",
+     "meaning": "person",
+     "onyomi": "ジン・ニン",
+     "kunyomi": "ひと",
+     "strokeCount": 2,
+     "commonWords": [
+      [
+       "人",
+       "ひと",
+       "person; people"
+      ],
+      [
+       "日本人",
+       "にほんじん",
+       "Japanese person"
+      ],
+      [
+       "三人",
+       "さんにん",
+       "three people"
+      ],
+      [
+       "大人",
+       "おとな",
+       "adult"
+      ],
+      [
+       "外国人",
+       "がいこくじん",
+       "foreigner"
+      ]
+     ]
+    },
+    {
+     "character": "口",
+     "meaning": "mouth",
+     "onyomi": "コウ",
+     "kunyomi": "くち",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "口",
+       "くち",
+       "mouth"
+      ],
+      [
+       "出口",
+       "でぐち",
+       "exit"
+      ],
+      [
+       "入り口",
+       "いりぐち",
+       "entrance"
+      ],
+      [
+       "人口",
+       "じんこう",
+       "population"
+      ],
+      [
+       "一口",
+       "ひとくち",
+       "a mouthful; a bite"
+      ]
+     ]
+    },
+    {
+     "character": "目",
+     "meaning": "eye, item, -th (order)",
+     "onyomi": "モク",
+     "kunyomi": "め",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "目",
+       "め",
+       "eye"
+      ],
+      [
+       "目的",
+       "もくてき",
+       "purpose; goal"
+      ],
+      [
+       "目上",
+       "めうえ",
+       "one's senior; superior"
+      ],
+      [
+       "目覚まし",
+       "めざまし",
+       "alarm clock"
+      ],
+      [
+       "二つ目",
+       "ふたつめ",
+       "the second (one)"
+      ]
+     ]
+    },
+    {
+     "character": "耳",
+     "meaning": "ear",
+     "onyomi": "",
+     "kunyomi": "みみ",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "耳",
+       "みみ",
+       "ear; hearing"
+      ],
+      [
+       "耳たぶ",
+       "みみたぶ",
+       "earlobe"
+      ],
+      [
+       "初耳",
+       "はつみみ",
+       "news to me; first time hearing it"
+      ],
+      [
+       "空耳",
+       "そらみみ",
+       "mishearing; hearing things"
+      ],
+      [
+       "両耳",
+       "りょうみみ",
+       "both ears"
+      ]
+     ]
+    },
+    {
+     "character": "手",
+     "meaning": "hand",
+     "onyomi": "シュ・ズ",
+     "kunyomi": "て",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "手",
+       "て",
+       "hand"
+      ],
+      [
+       "上手",
+       "じょうず",
+       "good at; skilful"
+      ],
+      [
+       "切手",
+       "きって",
+       "postage stamp"
+      ],
+      [
+       "手紙",
+       "てがみ",
+       "letter"
+      ],
+      [
+       "歌手",
+       "かしゅ",
+       "singer"
+      ]
+     ]
+    },
+    {
+     "character": "足",
+     "meaning": "foot, leg, be enough",
+     "onyomi": "ソク",
+     "kunyomi": "あし・た(りる)",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "足",
+       "あし",
+       "foot; leg"
+      ],
+      [
+       "足りる",
+       "たりる",
+       "to be enough"
+      ],
+      [
+       "一足",
+       "いっそく",
+       "one pair (of shoes or socks)"
+      ],
+      [
+       "足す",
+       "たす",
+       "to add"
+      ],
+      [
+       "手足",
+       "てあし",
+       "hands and feet"
+      ]
+     ]
+    },
+    {
+     "character": "子",
+     "meaning": "child",
+     "onyomi": "シ",
+     "kunyomi": "こ",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "子供",
+       "こども",
+       "child; children"
+      ],
+      [
+       "女の子",
+       "おんなのこ",
+       "girl"
+      ],
+      [
+       "男の子",
+       "おとこのこ",
+       "boy"
+      ],
+      [
+       "子",
+       "こ",
+       "kid; child"
+      ],
+      [
+       "帽子",
+       "ぼうし",
+       "hat; cap"
+      ]
+     ]
+    },
+    {
+     "character": "女",
+     "meaning": "woman, female",
+     "onyomi": "ジョ",
+     "kunyomi": "おんな",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "女",
+       "おんな",
+       "woman"
+      ],
+      [
+       "女の子",
+       "おんなのこ",
+       "girl"
+      ],
+      [
+       "女性",
+       "じょせい",
+       "woman (polite); female"
+      ],
+      [
+       "女子",
+       "じょし",
+       "female student; women's"
+      ],
+      [
+       "彼女",
+       "かのじょ",
+       "she; girlfriend"
+      ]
+     ]
+    },
+    {
+     "character": "男",
+     "meaning": "man, male",
+     "onyomi": "ダン・ナン",
+     "kunyomi": "おとこ",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "男",
+       "おとこ",
+       "man"
+      ],
+      [
+       "男の子",
+       "おとこのこ",
+       "boy"
+      ],
+      [
+       "男性",
+       "だんせい",
+       "man (polite); male"
+      ],
+      [
+       "男子",
+       "だんし",
+       "male student; men's"
+      ],
+      [
+       "長男",
+       "ちょうなん",
+       "eldest son"
+      ]
+     ]
+    },
+    {
+     "character": "父",
+     "meaning": "father",
+     "onyomi": "フ",
+     "kunyomi": "ちち",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "父",
+       "ちち",
+       "(my) father"
+      ],
+      [
+       "お父さん",
+       "おとうさん",
+       "father; dad"
+      ],
+      [
+       "祖父",
+       "そふ",
+       "grandfather"
+      ],
+      [
+       "父母",
+       "ふぼ",
+       "father and mother; parents"
+      ],
+      [
+       "父親",
+       "ちちおや",
+       "father (parent)"
+      ]
+     ]
+    },
+    {
+     "character": "母",
+     "meaning": "mother",
+     "onyomi": "ボ",
+     "kunyomi": "はは",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "母",
+       "はは",
+       "(my) mother"
+      ],
+      [
+       "お母さん",
+       "おかあさん",
+       "mother; mum"
+      ],
+      [
+       "祖母",
+       "そぼ",
+       "grandmother"
+      ],
+      [
+       "母国",
+       "ぼこく",
+       "home country"
+      ],
+      [
+       "母語",
+       "ぼご",
+       "mother tongue"
+      ]
+     ]
+    },
+    {
+     "character": "友",
+     "meaning": "friend",
+     "onyomi": "ユウ",
+     "kunyomi": "とも",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "友達",
+       "ともだち",
+       "friend; friends"
+      ],
+      [
+       "友人",
+       "ゆうじん",
+       "friend (formal)"
+      ],
+      [
+       "親友",
+       "しんゆう",
+       "best friend"
+      ],
+      [
+       "友情",
+       "ゆうじょう",
+       "friendship"
+      ],
+      [
+       "友好",
+       "ゆうこう",
+       "friendship (between groups)"
+      ]
+     ]
+    },
+    {
+     "character": "立",
+     "meaning": "stand",
+     "onyomi": "リツ",
+     "kunyomi": "た(つ)",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "立つ",
+       "たつ",
+       "to stand; to stand up"
+      ],
+      [
+       "立てる",
+       "たてる",
+       "to stand (something) up; to make (a plan)"
+      ],
+      [
+       "国立",
+       "こくりつ",
+       "national (run by the state)"
+      ],
+      [
+       "役に立つ",
+       "やくにたつ",
+       "to be useful"
+      ],
+      [
+       "私立",
+       "しりつ",
+       "private (school, etc.)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Size and description",
+   "kanji": [
+    {
+     "character": "長",
+     "meaning": "long, chief",
+     "onyomi": "チョウ",
+     "kunyomi": "なが(い)",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "長い",
+       "ながい",
+       "long"
+      ],
+      [
+       "社長",
+       "しゃちょう",
+       "company president"
+      ],
+      [
+       "校長",
+       "こうちょう",
+       "school principal"
+      ],
+      [
+       "長さ",
+       "ながさ",
+       "length"
+      ],
+      [
+       "部長",
+       "ぶちょう",
+       "department manager"
+      ]
+     ]
+    },
+    {
+     "character": "高",
+     "meaning": "high, tall, expensive",
+     "onyomi": "コウ",
+     "kunyomi": "たか(い)",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "高い",
+       "たかい",
+       "high; tall; expensive"
+      ],
+      [
+       "高校",
+       "こうこう",
+       "high school"
+      ],
+      [
+       "高校生",
+       "こうこうせい",
+       "high school student"
+      ],
+      [
+       "高さ",
+       "たかさ",
+       "height"
+      ],
+      [
+       "最高",
+       "さいこう",
+       "the best; highest"
+      ]
+     ]
+    },
+    {
+     "character": "多",
+     "meaning": "many, frequent, much",
+     "onyomi": "タ",
+     "kunyomi": "おお(い)",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "多い",
+       "おおい",
+       "many; a lot"
+      ],
+      [
+       "多分",
+       "たぶん",
+       "probably; maybe"
+      ],
+      [
+       "多少",
+       "たしょう",
+       "a little; somewhat"
+      ],
+      [
+       "多く",
+       "おおく",
+       "much; a lot of; mostly"
+      ],
+      [
+       "多数",
+       "たすう",
+       "a large number"
+      ]
+     ]
+    },
+    {
+     "character": "白",
+     "meaning": "white",
+     "onyomi": "ハク",
+     "kunyomi": "しろ(い)",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "白い",
+       "しろい",
+       "white (adjective)"
+      ],
+      [
+       "白",
+       "しろ",
+       "white (the colour)"
+      ],
+      [
+       "面白い",
+       "おもしろい",
+       "interesting; funny"
+      ],
+      [
+       "真っ白",
+       "まっしろ",
+       "pure white"
+      ],
+      [
+       "白紙",
+       "はくし",
+       "blank paper"
+      ]
+     ]
+    },
+    {
+     "character": "大",
+     "meaning": "large, big",
+     "onyomi": "ダイ・タイ",
+     "kunyomi": "おお(きい)",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "大きい",
+       "おおきい",
+       "big; large"
+      ],
+      [
+       "大学",
+       "だいがく",
+       "university"
+      ],
+      [
+       "大人",
+       "おとな",
+       "adult"
+      ],
+      [
+       "大切",
+       "たいせつ",
+       "important; precious"
+      ],
+      [
+       "大好き",
+       "だいすき",
+       "to love; like very much"
+      ]
+     ]
+    },
+    {
+     "character": "新",
+     "meaning": "new",
+     "onyomi": "シン",
+     "kunyomi": "あたら(しい)",
+     "strokeCount": 13,
+     "commonWords": [
+      [
+       "新しい",
+       "あたらしい",
+       "new"
+      ],
+      [
+       "新聞",
+       "しんぶん",
+       "newspaper"
+      ],
+      [
+       "新年",
+       "しんねん",
+       "New Year"
+      ],
+      [
+       "新人",
+       "しんじん",
+       "newcomer"
+      ],
+      [
+       "新車",
+       "しんしゃ",
+       "new car"
+      ]
+     ]
+    },
+    {
+     "character": "安",
+     "meaning": "cheap, peaceful, safe",
+     "onyomi": "アン",
+     "kunyomi": "やす(い)",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "安い",
+       "やすい",
+       "cheap"
+      ],
+      [
+       "安心",
+       "あんしん",
+       "relief; peace of mind"
+      ],
+      [
+       "円安",
+       "えんやす",
+       "weak yen"
+      ],
+      [
+       "不安",
+       "ふあん",
+       "worry; anxiety"
+      ],
+      [
+       "安全",
+       "あんぜん",
+       "safety"
+      ]
+     ]
+    },
+    {
+     "character": "小",
+     "meaning": "little, small",
+     "onyomi": "ショウ",
+     "kunyomi": "ちい(さい)・こ・お",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "小さい",
+       "ちいさい",
+       "small; little"
+      ],
+      [
+       "小学校",
+       "しょうがっこう",
+       "elementary school"
+      ],
+      [
+       "小川",
+       "おがわ",
+       "stream; brook"
+      ],
+      [
+       "小学生",
+       "しょうがくせい",
+       "elementary school student"
+      ],
+      [
+       "小鳥",
+       "ことり",
+       "little bird"
+      ]
+     ]
+    },
+    {
+     "character": "少",
+     "meaning": "few, a little",
+     "onyomi": "ショウ",
+     "kunyomi": "すく(ない)・すこ(し)",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "少し",
+       "すこし",
+       "a little; a few"
+      ],
+      [
+       "少ない",
+       "すくない",
+       "few; not many"
+      ],
+      [
+       "少年",
+       "しょうねん",
+       "boy; youth"
+      ],
+      [
+       "少々",
+       "しょうしょう",
+       "just a moment; a little (polite)"
+      ],
+      [
+       "少女",
+       "しょうじょ",
+       "young girl"
+      ]
+     ]
+    },
+    {
+     "character": "古",
+     "meaning": "old",
+     "onyomi": "コ",
+     "kunyomi": "ふる(い)",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "古い",
+       "ふるい",
+       "old (not new)"
+      ],
+      [
+       "中古",
+       "ちゅうこ",
+       "used; second-hand"
+      ],
+      [
+       "古本",
+       "ふるほん",
+       "second-hand book"
+      ],
+      [
+       "古代",
+       "こだい",
+       "ancient times"
+      ],
+      [
+       "中古車",
+       "ちゅうこしゃ",
+       "used car"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Big numbers and money",
+   "kanji": [
+    {
+     "character": "百",
+     "meaning": "hundred",
+     "onyomi": "ヒャク",
+     "kunyomi": "",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "百",
+       "ひゃく",
+       "hundred"
+      ],
+      [
+       "三百",
+       "さんびゃく",
+       "three hundred"
+      ],
+      [
+       "八百屋",
+       "やおや",
+       "greengrocer"
+      ],
+      [
+       "二百",
+       "にひゃく",
+       "two hundred"
+      ],
+      [
+       "六百",
+       "ろっぴゃく",
+       "six hundred"
+      ]
+     ]
+    },
+    {
+     "character": "千",
+     "meaning": "thousand",
+     "onyomi": "セン",
+     "kunyomi": "",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "千",
+       "せん",
+       "thousand"
+      ],
+      [
+       "三千",
+       "さんぜん",
+       "three thousand"
+      ],
+      [
+       "千円",
+       "せんえん",
+       "1,000 yen"
+      ],
+      [
+       "何千",
+       "なんぜん",
+       "thousands"
+      ],
+      [
+       "千年",
+       "せんねん",
+       "a thousand years"
+      ]
+     ]
+    },
+    {
+     "character": "万",
+     "meaning": "ten thousand, 10,000",
+     "onyomi": "マン",
+     "kunyomi": "",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "一万",
+       "いちまん",
+       "ten thousand"
+      ],
+      [
+       "万年筆",
+       "まんねんひつ",
+       "fountain pen"
+      ],
+      [
+       "万一",
+       "まんいち",
+       "just in case; if by chance"
+      ],
+      [
+       "一万円",
+       "いちまんえん",
+       "10,000 yen"
+      ],
+      [
+       "百万",
+       "ひゃくまん",
+       "one million"
+      ]
+     ]
+    },
+    {
+     "character": "円",
+     "meaning": "yen, circle, round",
+     "onyomi": "エン",
+     "kunyomi": "まる(い)",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "円",
+       "えん",
+       "yen; circle"
+      ],
+      [
+       "百円",
+       "ひゃくえん",
+       "100 yen"
+      ],
+      [
+       "円い",
+       "まるい",
+       "round"
+      ],
+      [
+       "千円",
+       "せんえん",
+       "1,000 yen"
+      ],
+      [
+       "円安",
+       "えんやす",
+       "weak yen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Nature and weather",
+   "kanji": [
+    {
+     "character": "山",
+     "meaning": "mountain",
+     "onyomi": "サン",
+     "kunyomi": "やま",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "山",
+       "やま",
+       "mountain"
+      ],
+      [
+       "富士山",
+       "ふじさん",
+       "Mount Fuji"
+      ],
+      [
+       "火山",
+       "かざん",
+       "volcano"
+      ],
+      [
+       "山登り",
+       "やまのぼり",
+       "mountain climbing; hill walking"
+      ],
+      [
+       "登山",
+       "とざん",
+       "mountain climbing (formal)"
+      ]
+     ]
+    },
+    {
+     "character": "空",
+     "meaning": "sky, empty",
+     "onyomi": "クウ",
+     "kunyomi": "そら・あ(く)・から",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "空",
+       "そら",
+       "sky"
+      ],
+      [
+       "空気",
+       "くうき",
+       "air"
+      ],
+      [
+       "空港",
+       "くうこう",
+       "airport"
+      ],
+      [
+       "空く",
+       "あく",
+       "to become empty; to be free"
+      ],
+      [
+       "空手",
+       "からて",
+       "karate"
+      ]
+     ]
+    },
+    {
+     "character": "雨",
+     "meaning": "rain",
+     "onyomi": "ウ",
+     "kunyomi": "あめ・あま",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "雨",
+       "あめ",
+       "rain"
+      ],
+      [
+       "大雨",
+       "おおあめ",
+       "heavy rain"
+      ],
+      [
+       "雨天",
+       "うてん",
+       "rainy weather"
+      ],
+      [
+       "雨具",
+       "あまぐ",
+       "rain gear"
+      ],
+      [
+       "雨水",
+       "あまみず",
+       "rainwater"
+      ]
+     ]
+    },
+    {
+     "character": "川",
+     "meaning": "river",
+     "onyomi": "",
+     "kunyomi": "かわ",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "川",
+       "かわ",
+       "river"
+      ],
+      [
+       "小川",
+       "おがわ",
+       "stream; brook"
+      ],
+      [
+       "川上",
+       "かわかみ",
+       "upstream"
+      ],
+      [
+       "川口",
+       "かわぐち",
+       "river mouth"
+      ],
+      [
+       "川下",
+       "かわしも",
+       "downstream"
+      ]
+     ]
+    },
+    {
+     "character": "花",
+     "meaning": "flower",
+     "onyomi": "カ",
+     "kunyomi": "はな",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "花",
+       "はな",
+       "flower"
+      ],
+      [
+       "花見",
+       "はなみ",
+       "cherry-blossom viewing"
+      ],
+      [
+       "花火",
+       "はなび",
+       "fireworks"
+      ],
+      [
+       "花びん",
+       "かびん",
+       "vase"
+      ],
+      [
+       "生け花",
+       "いけばな",
+       "ikebana (flower arranging)"
+      ]
+     ]
+    },
+    {
+     "character": "天",
+     "meaning": "heaven, sky",
+     "onyomi": "テン",
+     "kunyomi": "",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "天気",
+       "てんき",
+       "weather"
+      ],
+      [
+       "天",
+       "てん",
+       "sky; heaven"
+      ],
+      [
+       "天国",
+       "てんごく",
+       "heaven; paradise"
+      ],
+      [
+       "天気予報",
+       "てんきよほう",
+       "weather forecast"
+      ],
+      [
+       "天才",
+       "てんさい",
+       "genius"
+      ]
+     ]
+    },
+    {
+     "character": "気",
+     "meaning": "spirit, air, mood",
+     "onyomi": "キ",
+     "kunyomi": "",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "天気",
+       "てんき",
+       "weather"
+      ],
+      [
+       "元気",
+       "げんき",
+       "healthy; energetic; lively"
+      ],
+      [
+       "電気",
+       "でんき",
+       "electricity; light"
+      ],
+      [
+       "気持ち",
+       "きもち",
+       "feeling"
+      ],
+      [
+       "気分",
+       "きぶん",
+       "mood; feeling"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Position and direction",
+   "kanji": [
+    {
+     "character": "上",
+     "meaning": "above, up",
+     "onyomi": "ジョウ",
+     "kunyomi": "うえ・あ(げる)",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "上",
+       "うえ",
+       "up; above; on top"
+      ],
+      [
+       "上手",
+       "じょうず",
+       "good at; skilful"
+      ],
+      [
+       "上げる",
+       "あげる",
+       "to raise; to give"
+      ],
+      [
+       "上がる",
+       "あがる",
+       "to go up; to rise"
+      ],
+      [
+       "年上",
+       "としうえ",
+       "older (person)"
+      ]
+     ]
+    },
+    {
+     "character": "下",
+     "meaning": "below, down, lower",
+     "onyomi": "カ",
+     "kunyomi": "した・くだ(さい)・お(りる)",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "下",
+       "した",
+       "down; below; under"
+      ],
+      [
+       "地下鉄",
+       "ちかてつ",
+       "subway; underground"
+      ],
+      [
+       "下手",
+       "へた",
+       "bad at; unskilful"
+      ],
+      [
+       "下りる",
+       "おりる",
+       "to go down; to get off"
+      ],
+      [
+       "下さい",
+       "ください",
+       "please (give me)"
+      ]
+     ]
+    },
+    {
+     "character": "中",
+     "meaning": "middle, inside",
+     "onyomi": "チュウ",
+     "kunyomi": "なか",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "中",
+       "なか",
+       "inside; middle"
+      ],
+      [
+       "中国",
+       "ちゅうごく",
+       "China"
+      ],
+      [
+       "午前中",
+       "ごぜんちゅう",
+       "during the morning"
+      ],
+      [
+       "中学校",
+       "ちゅうがっこう",
+       "junior high school"
+      ],
+      [
+       "一日中",
+       "いちにちじゅう",
+       "all day long"
+      ]
+     ]
+    },
+    {
+     "character": "左",
+     "meaning": "left",
+     "onyomi": "サ",
+     "kunyomi": "ひだり",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "左",
+       "ひだり",
+       "left"
+      ],
+      [
+       "左手",
+       "ひだりて",
+       "left hand"
+      ],
+      [
+       "左右",
+       "さゆう",
+       "left and right"
+      ],
+      [
+       "左折",
+       "させつ",
+       "left turn"
+      ],
+      [
+       "左側",
+       "ひだりがわ",
+       "left side"
+      ]
+     ]
+    },
+    {
+     "character": "右",
+     "meaning": "right",
+     "onyomi": "ウ・ユウ",
+     "kunyomi": "みぎ",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "右",
+       "みぎ",
+       "right"
+      ],
+      [
+       "右手",
+       "みぎて",
+       "right hand"
+      ],
+      [
+       "左右",
+       "さゆう",
+       "left and right"
+      ],
+      [
+       "右側",
+       "みぎがわ",
+       "right side"
+      ],
+      [
+       "右折",
+       "うせつ",
+       "right turn"
+      ]
+     ]
+    },
+    {
+     "character": "外",
+     "meaning": "outside",
+     "onyomi": "ガイ",
+     "kunyomi": "そと",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "外",
+       "そと",
+       "outside"
+      ],
+      [
+       "外国",
+       "がいこく",
+       "foreign country"
+      ],
+      [
+       "外国人",
+       "がいこくじん",
+       "foreigner"
+      ],
+      [
+       "外出",
+       "がいしゅつ",
+       "going out"
+      ],
+      [
+       "外国語",
+       "がいこくご",
+       "foreign language"
+      ]
+     ]
+    },
+    {
+     "character": "東",
+     "meaning": "east",
+     "onyomi": "トウ",
+     "kunyomi": "ひがし",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "東",
+       "ひがし",
+       "east"
+      ],
+      [
+       "東京",
+       "とうきょう",
+       "Tokyo"
+      ],
+      [
+       "東口",
+       "ひがしぐち",
+       "east exit"
+      ],
+      [
+       "東西",
+       "とうざい",
+       "east and west"
+      ],
+      [
+       "関東",
+       "かんとう",
+       "Kanto (the Tokyo area)"
+      ]
+     ]
+    },
+    {
+     "character": "西",
+     "meaning": "west",
+     "onyomi": "サイ",
+     "kunyomi": "にし",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "西",
+       "にし",
+       "west"
+      ],
+      [
+       "東西",
+       "とうざい",
+       "east and west"
+      ],
+      [
+       "関西",
+       "かんさい",
+       "Kansai (the Osaka–Kyoto area)"
+      ],
+      [
+       "西口",
+       "にしぐち",
+       "west exit"
+      ],
+      [
+       "西日本",
+       "にしにほん",
+       "western Japan"
+      ]
+     ]
+    },
+    {
+     "character": "南",
+     "meaning": "south",
+     "onyomi": "ナン",
+     "kunyomi": "みなみ",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "南",
+       "みなみ",
+       "south"
+      ],
+      [
+       "南口",
+       "みなみぐち",
+       "south exit"
+      ],
+      [
+       "東南",
+       "とうなん",
+       "south-east"
+      ],
+      [
+       "南西",
+       "なんせい",
+       "south-west"
+      ],
+      [
+       "南米",
+       "なんべい",
+       "South America"
+      ]
+     ]
+    },
+    {
+     "character": "北",
+     "meaning": "north",
+     "onyomi": "ホク",
+     "kunyomi": "きた",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "北",
+       "きた",
+       "north"
+      ],
+      [
+       "東北",
+       "とうほく",
+       "Tohoku; north-east"
+      ],
+      [
+       "南北",
+       "なんぼく",
+       "north and south"
+      ],
+      [
+       "北口",
+       "きたぐち",
+       "north exit"
+      ],
+      [
+       "北海道",
+       "ほっかいどう",
+       "Hokkaido"
+      ]
+     ]
+    },
+    {
+     "character": "前",
+     "meaning": "in front, before",
+     "onyomi": "ゼン",
+     "kunyomi": "まえ",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "前",
+       "まえ",
+       "front; before"
+      ],
+      [
+       "名前",
+       "なまえ",
+       "name"
+      ],
+      [
+       "午前",
+       "ごぜん",
+       "morning; a.m."
+      ],
+      [
+       "前半",
+       "ぜんはん",
+       "first half"
+      ],
+      [
+       "駅前",
+       "えきまえ",
+       "in front of the station"
+      ]
+     ]
+    },
+    {
+     "character": "後",
+     "meaning": "behind, back, later",
+     "onyomi": "ゴ",
+     "kunyomi": "うし(ろ)・あと",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "後ろ",
+       "うしろ",
+       "back; behind"
+      ],
+      [
+       "午後",
+       "ごご",
+       "afternoon; p.m."
+      ],
+      [
+       "後",
+       "あと",
+       "after; later"
+      ],
+      [
+       "後で",
+       "あとで",
+       "later; afterwards"
+      ],
+      [
+       "最後",
+       "さいご",
+       "the last; the end"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Time",
+   "kanji": [
+    {
+     "character": "今",
+     "meaning": "now",
+     "onyomi": "コン",
+     "kunyomi": "いま",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "今",
+       "いま",
+       "now"
+      ],
+      [
+       "今日",
+       "きょう",
+       "today"
+      ],
+      [
+       "今週",
+       "こんしゅう",
+       "this week"
+      ],
+      [
+       "今月",
+       "こんげつ",
+       "this month"
+      ],
+      [
+       "今晩",
+       "こんばん",
+       "tonight; this evening"
+      ]
+     ]
+    },
+    {
+     "character": "時",
+     "meaning": "time, hour",
+     "onyomi": "ジ",
+     "kunyomi": "とき",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "時間",
+       "じかん",
+       "time; hours"
+      ],
+      [
+       "時",
+       "とき",
+       "hour; when; time"
+      ],
+      [
+       "時計",
+       "とけい",
+       "clock; watch"
+      ],
+      [
+       "時々",
+       "ときどき",
+       "sometimes"
+      ],
+      [
+       "一時",
+       "いちじ",
+       "one o'clock"
+      ]
+     ]
+    },
+    {
+     "character": "何",
+     "meaning": "what",
+     "onyomi": "",
+     "kunyomi": "なに・なん",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "何",
+       "なに",
+       "what"
+      ],
+      [
+       "何時",
+       "なんじ",
+       "what time"
+      ],
+      [
+       "何人",
+       "なんにん",
+       "how many people"
+      ],
+      [
+       "何か",
+       "なにか",
+       "something"
+      ],
+      [
+       "何回",
+       "なんかい",
+       "how many times"
+      ]
+     ]
+    },
+    {
+     "character": "分",
+     "meaning": "part, minute, understand",
+     "onyomi": "ブン・フン",
+     "kunyomi": "わ(ける)",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "分かる",
+       "わかる",
+       "to understand"
+      ],
+      [
+       "五分",
+       "ごふん",
+       "five minutes"
+      ],
+      [
+       "自分",
+       "じぶん",
+       "oneself; myself"
+      ],
+      [
+       "半分",
+       "はんぶん",
+       "half"
+      ],
+      [
+       "分ける",
+       "わける",
+       "to divide; to share"
+      ]
+     ]
+    },
+    {
+     "character": "半",
+     "meaning": "half",
+     "onyomi": "ハン",
+     "kunyomi": "なか(ば)",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "半分",
+       "はんぶん",
+       "half"
+      ],
+      [
+       "半年",
+       "はんとし",
+       "half a year"
+      ],
+      [
+       "半ば",
+       "なかば",
+       "middle; halfway"
+      ],
+      [
+       "前半",
+       "ぜんはん",
+       "first half"
+      ],
+      [
+       "後半",
+       "こうはん",
+       "second half"
+      ]
+     ]
+    },
+    {
+     "character": "間",
+     "meaning": "interval, between, space",
+     "onyomi": "カン・ケン",
+     "kunyomi": "あいだ・ま",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "時間",
+       "じかん",
+       "time; hours"
+      ],
+      [
+       "間",
+       "あいだ",
+       "between; space; during"
+      ],
+      [
+       "人間",
+       "にんげん",
+       "human being"
+      ],
+      [
+       "一週間",
+       "いっしゅうかん",
+       "one week"
+      ],
+      [
+       "間に合う",
+       "まにあう",
+       "to be in time"
+      ]
+     ]
+    },
+    {
+     "character": "午",
+     "meaning": "noon",
+     "onyomi": "ゴ",
+     "kunyomi": "うま",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "午前",
+       "ごぜん",
+       "morning; a.m."
+      ],
+      [
+       "午後",
+       "ごご",
+       "afternoon; p.m."
+      ],
+      [
+       "正午",
+       "しょうご",
+       "noon"
+      ],
+      [
+       "午年",
+       "うまどし",
+       "year of the Horse"
+      ],
+      [
+       "午前中",
+       "ごぜんちゅう",
+       "during the morning"
+      ]
+     ]
+    },
+    {
+     "character": "先",
+     "meaning": "ahead, previous, tip",
+     "onyomi": "セン",
+     "kunyomi": "さき",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "先生",
+       "せんせい",
+       "teacher"
+      ],
+      [
+       "先週",
+       "せんしゅう",
+       "last week"
+      ],
+      [
+       "先",
+       "さき",
+       "ahead; the tip; first"
+      ],
+      [
+       "先月",
+       "せんげつ",
+       "last month"
+      ],
+      [
+       "先に",
+       "さきに",
+       "first; ahead"
+      ]
+     ]
+    },
+    {
+     "character": "週",
+     "meaning": "week",
+     "onyomi": "シュウ",
+     "kunyomi": "",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "今週",
+       "こんしゅう",
+       "this week"
+      ],
+      [
+       "来週",
+       "らいしゅう",
+       "next week"
+      ],
+      [
+       "週末",
+       "しゅうまつ",
+       "weekend"
+      ],
+      [
+       "毎週",
+       "まいしゅう",
+       "every week"
+      ],
+      [
+       "先週",
+       "せんしゅう",
+       "last week"
+      ]
+     ]
+    },
+    {
+     "character": "毎",
+     "meaning": "every",
+     "onyomi": "マイ",
+     "kunyomi": "",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "毎日",
+       "まいにち",
+       "every day"
+      ],
+      [
+       "毎朝",
+       "まいあさ",
+       "every morning"
+      ],
+      [
+       "毎週",
+       "まいしゅう",
+       "every week"
+      ],
+      [
+       "毎月",
+       "まいつき",
+       "every month"
+      ],
+      [
+       "毎年",
+       "まいとし",
+       "every year"
+      ]
+     ]
+    },
+    {
+     "character": "年",
+     "meaning": "year",
+     "onyomi": "ネン",
+     "kunyomi": "とし",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "今年",
+       "ことし",
+       "this year"
+      ],
+      [
+       "来年",
+       "らいねん",
+       "next year"
+      ],
+      [
+       "毎年",
+       "まいとし",
+       "every year"
+      ],
+      [
+       "去年",
+       "きょねん",
+       "last year"
+      ],
+      [
+       "年",
+       "とし",
+       "year; age"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "School and language",
+   "kanji": [
+    {
+     "character": "本",
+     "meaning": "book, origin, main",
+     "onyomi": "ホン",
+     "kunyomi": "",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "本",
+       "ほん",
+       "book"
+      ],
+      [
+       "日本",
+       "にほん",
+       "Japan"
+      ],
+      [
+       "本当",
+       "ほんとう",
+       "true; really"
+      ],
+      [
+       "本屋",
+       "ほんや",
+       "bookshop"
+      ],
+      [
+       "一本",
+       "いっぽん",
+       "one (long, thin thing)"
+      ]
+     ]
+    },
+    {
+     "character": "見",
+     "meaning": "see, look, opinion",
+     "onyomi": "ケン",
+     "kunyomi": "み(る)",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "見る",
+       "みる",
+       "to see; to look; to watch"
+      ],
+      [
+       "見せる",
+       "みせる",
+       "to show"
+      ],
+      [
+       "花見",
+       "はなみ",
+       "cherry-blossom viewing"
+      ],
+      [
+       "見える",
+       "みえる",
+       "can be seen"
+      ],
+      [
+       "意見",
+       "いけん",
+       "opinion"
+      ]
+     ]
+    },
+    {
+     "character": "生",
+     "meaning": "life, birth, raw",
+     "onyomi": "セイ・ショウ",
+     "kunyomi": "う(まれる)",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "先生",
+       "せんせい",
+       "teacher"
+      ],
+      [
+       "学生",
+       "がくせい",
+       "student"
+      ],
+      [
+       "生まれる",
+       "うまれる",
+       "to be born"
+      ],
+      [
+       "生活",
+       "せいかつ",
+       "daily life; living"
+      ],
+      [
+       "一生",
+       "いっしょう",
+       "whole life"
+      ]
+     ]
+    },
+    {
+     "character": "学",
+     "meaning": "study, learning, science",
+     "onyomi": "ガク",
+     "kunyomi": "まな(ぶ)",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "学校",
+       "がっこう",
+       "school"
+      ],
+      [
+       "学生",
+       "がくせい",
+       "student"
+      ],
+      [
+       "大学",
+       "だいがく",
+       "university"
+      ],
+      [
+       "学ぶ",
+       "まなぶ",
+       "to learn; to study"
+      ],
+      [
+       "留学生",
+       "りゅうがくせい",
+       "international student"
+      ]
+     ]
+    },
+    {
+     "character": "校",
+     "meaning": "school",
+     "onyomi": "コウ",
+     "kunyomi": "",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "学校",
+       "がっこう",
+       "school"
+      ],
+      [
+       "高校",
+       "こうこう",
+       "high school"
+      ],
+      [
+       "校長",
+       "こうちょう",
+       "school principal"
+      ],
+      [
+       "校門",
+       "こうもん",
+       "school gate"
+      ],
+      [
+       "中学校",
+       "ちゅうがっこう",
+       "junior high school"
+      ]
+     ]
+    },
+    {
+     "character": "聞",
+     "meaning": "hear, ask, listen",
+     "onyomi": "ブン",
+     "kunyomi": "き(く)",
+     "strokeCount": 14,
+     "commonWords": [
+      [
+       "聞く",
+       "きく",
+       "to hear; to listen; to ask"
+      ],
+      [
+       "新聞",
+       "しんぶん",
+       "newspaper"
+      ],
+      [
+       "聞こえる",
+       "きこえる",
+       "can be heard"
+      ],
+      [
+       "見聞",
+       "けんぶん",
+       "knowledge; experience"
+      ],
+      [
+       "新聞社",
+       "しんぶんしゃ",
+       "newspaper company"
+      ]
+     ]
+    },
+    {
+     "character": "言",
+     "meaning": "say, word",
+     "onyomi": "ゲン",
+     "kunyomi": "い(う)・こと",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "言う",
+       "いう",
+       "to say"
+      ],
+      [
+       "言葉",
+       "ことば",
+       "word; language"
+      ],
+      [
+       "一言",
+       "ひとこと",
+       "a word; a few words"
+      ],
+      [
+       "方言",
+       "ほうげん",
+       "dialect"
+      ],
+      [
+       "言語",
+       "げんご",
+       "language"
+      ]
+     ]
+    },
+    {
+     "character": "話",
+     "meaning": "talk, story",
+     "onyomi": "ワ",
+     "kunyomi": "はな(す)",
+     "strokeCount": 13,
+     "commonWords": [
+      [
+       "話す",
+       "はなす",
+       "to speak; to talk"
+      ],
+      [
+       "電話",
+       "でんわ",
+       "telephone; phone call"
+      ],
+      [
+       "話",
+       "はなし",
+       "talk; story"
+      ],
+      [
+       "会話",
+       "かいわ",
+       "conversation"
+      ],
+      [
+       "電話番号",
+       "でんわばんごう",
+       "telephone number"
+      ]
+     ]
+    },
+    {
+     "character": "書",
+     "meaning": "write",
+     "onyomi": "ショ",
+     "kunyomi": "か(く)",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "書く",
+       "かく",
+       "to write"
+      ],
+      [
+       "辞書",
+       "じしょ",
+       "dictionary"
+      ],
+      [
+       "図書館",
+       "としょかん",
+       "library"
+      ],
+      [
+       "読書",
+       "どくしょ",
+       "reading (books)"
+      ],
+      [
+       "書店",
+       "しょてん",
+       "bookshop"
+      ]
+     ]
+    },
+    {
+     "character": "名",
+     "meaning": "name, famous",
+     "onyomi": "メイ・ミョウ",
+     "kunyomi": "な",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "名前",
+       "なまえ",
+       "name"
+      ],
+      [
+       "有名",
+       "ゆうめい",
+       "famous"
+      ],
+      [
+       "名人",
+       "めいじん",
+       "master; expert"
+      ],
+      [
+       "名字",
+       "みょうじ",
+       "family name"
+      ],
+      [
+       "地名",
+       "ちめい",
+       "place name"
+      ]
+     ]
+    },
+    {
+     "character": "語",
+     "meaning": "word, speech, language",
+     "onyomi": "ゴ",
+     "kunyomi": "",
+     "strokeCount": 14,
+     "commonWords": [
+      [
+       "日本語",
+       "にほんご",
+       "Japanese (language)"
+      ],
+      [
+       "英語",
+       "えいご",
+       "English (language)"
+      ],
+      [
+       "物語",
+       "ものがたり",
+       "story; tale"
+      ],
+      [
+       "国語",
+       "こくご",
+       "Japanese (school subject)"
+      ],
+      [
+       "語学",
+       "ごがく",
+       "language study"
+      ]
+     ]
+    },
+    {
+     "character": "読",
+     "meaning": "read",
+     "onyomi": "ドク",
+     "kunyomi": "よ(む)",
+     "strokeCount": 14,
+     "commonWords": [
+      [
+       "読む",
+       "よむ",
+       "to read"
+      ],
+      [
+       "読書",
+       "どくしょ",
+       "reading (books)"
+      ],
+      [
+       "読み方",
+       "よみかた",
+       "way of reading"
+      ],
+      [
+       "読者",
+       "どくしゃ",
+       "reader"
+      ],
+      [
+       "音読",
+       "おんどく",
+       "reading aloud"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Places and things",
+   "kanji": [
+    {
+     "character": "国",
+     "meaning": "country",
+     "onyomi": "コク",
+     "kunyomi": "くに",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "外国",
+       "がいこく",
+       "foreign country"
+      ],
+      [
+       "国",
+       "くに",
+       "country"
+      ],
+      [
+       "中国",
+       "ちゅうごく",
+       "China"
+      ],
+      [
+       "国語",
+       "こくご",
+       "Japanese (school subject)"
+      ],
+      [
+       "外国人",
+       "がいこくじん",
+       "foreigner"
+      ]
+     ]
+    },
+    {
+     "character": "駅",
+     "meaning": "station",
+     "onyomi": "エキ",
+     "kunyomi": "",
+     "strokeCount": 14,
+     "commonWords": [
+      [
+       "駅",
+       "えき",
+       "station"
+      ],
+      [
+       "駅前",
+       "えきまえ",
+       "in front of the station"
+      ],
+      [
+       "駅員",
+       "えきいん",
+       "station staff"
+      ],
+      [
+       "駅長",
+       "えきちょう",
+       "station master"
+      ],
+      [
+       "各駅",
+       "かくえき",
+       "every station"
+      ]
+     ]
+    },
+    {
+     "character": "会",
+     "meaning": "meet, meeting, society",
+     "onyomi": "カイ",
+     "kunyomi": "あ(う)",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "会社",
+       "かいしゃ",
+       "company"
+      ],
+      [
+       "会う",
+       "あう",
+       "to meet"
+      ],
+      [
+       "会話",
+       "かいわ",
+       "conversation"
+      ],
+      [
+       "会場",
+       "かいじょう",
+       "venue; hall"
+      ],
+      [
+       "大会",
+       "たいかい",
+       "tournament; convention"
+      ]
+     ]
+    },
+    {
+     "character": "社",
+     "meaning": "company, shrine",
+     "onyomi": "シャ",
+     "kunyomi": "",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "会社",
+       "かいしゃ",
+       "company"
+      ],
+      [
+       "社長",
+       "しゃちょう",
+       "company president"
+      ],
+      [
+       "神社",
+       "じんじゃ",
+       "shrine"
+      ],
+      [
+       "社会",
+       "しゃかい",
+       "society"
+      ],
+      [
+       "本社",
+       "ほんしゃ",
+       "head office"
+      ]
+     ]
+    },
+    {
+     "character": "道",
+     "meaning": "road, way",
+     "onyomi": "ドウ",
+     "kunyomi": "みち",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "道",
+       "みち",
+       "road; way"
+      ],
+      [
+       "水道",
+       "すいどう",
+       "water supply; tap water"
+      ],
+      [
+       "北海道",
+       "ほっかいどう",
+       "Hokkaido"
+      ],
+      [
+       "書道",
+       "しょどう",
+       "calligraphy"
+      ],
+      [
+       "歩道",
+       "ほどう",
+       "sidewalk; pavement"
+      ]
+     ]
+    },
+    {
+     "character": "電",
+     "meaning": "electricity",
+     "onyomi": "デン",
+     "kunyomi": "",
+     "strokeCount": 13,
+     "commonWords": [
+      [
+       "電車",
+       "でんしゃ",
+       "train"
+      ],
+      [
+       "電話",
+       "でんわ",
+       "telephone; phone call"
+      ],
+      [
+       "電気",
+       "でんき",
+       "electricity; light"
+      ],
+      [
+       "電話番号",
+       "でんわばんごう",
+       "telephone number"
+      ],
+      [
+       "電池",
+       "でんち",
+       "battery"
+      ]
+     ]
+    },
+    {
+     "character": "車",
+     "meaning": "car",
+     "onyomi": "シャ",
+     "kunyomi": "くるま",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "車",
+       "くるま",
+       "car"
+      ],
+      [
+       "電車",
+       "でんしゃ",
+       "train"
+      ],
+      [
+       "自転車",
+       "じてんしゃ",
+       "bicycle"
+      ],
+      [
+       "車道",
+       "しゃどう",
+       "roadway"
+      ],
+      [
+       "新車",
+       "しんしゃ",
+       "new car"
+      ]
+     ]
+    },
+    {
+     "character": "店",
+     "meaning": "store, shop",
+     "onyomi": "テン",
+     "kunyomi": "みせ",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "店",
+       "みせ",
+       "shop; store"
+      ],
+      [
+       "喫茶店",
+       "きっさてん",
+       "café"
+      ],
+      [
+       "書店",
+       "しょてん",
+       "bookshop"
+      ],
+      [
+       "店員",
+       "てんいん",
+       "shop assistant"
+      ],
+      [
+       "本店",
+       "ほんてん",
+       "main store; head office"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Everyday actions",
+   "kanji": [
+    {
+     "character": "行",
+     "meaning": "go, do, line",
+     "onyomi": "コウ・ギョウ",
+     "kunyomi": "い(く)・おこな(う)",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "行く",
+       "いく",
+       "to go"
+      ],
+      [
+       "銀行",
+       "ぎんこう",
+       "bank"
+      ],
+      [
+       "旅行",
+       "りょこう",
+       "trip; travel"
+      ],
+      [
+       "行う",
+       "おこなう",
+       "to do; to hold (an event)"
+      ],
+      [
+       "一行",
+       "いちぎょう",
+       "one line"
+      ]
+     ]
+    },
+    {
+     "character": "来",
+     "meaning": "come, next",
+     "onyomi": "ライ",
+     "kunyomi": "く(る)",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "来る",
+       "くる",
+       "to come"
+      ],
+      [
+       "来年",
+       "らいねん",
+       "next year"
+      ],
+      [
+       "来週",
+       "らいしゅう",
+       "next week"
+      ],
+      [
+       "来月",
+       "らいげつ",
+       "next month"
+      ],
+      [
+       "来日",
+       "らいにち",
+       "coming to Japan"
+      ]
+     ]
+    },
+    {
+     "character": "出",
+     "meaning": "go out, leave",
+     "onyomi": "シュツ",
+     "kunyomi": "で(る)・だ(す)",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "出る",
+       "でる",
+       "to leave; to go out; to appear"
+      ],
+      [
+       "出す",
+       "だす",
+       "to take out; to send"
+      ],
+      [
+       "出口",
+       "でぐち",
+       "exit"
+      ],
+      [
+       "出かける",
+       "でかける",
+       "to go out (somewhere)"
+      ],
+      [
+       "出発",
+       "しゅっぱつ",
+       "departure"
+      ]
+     ]
+    },
+    {
+     "character": "入",
+     "meaning": "enter, put in",
+     "onyomi": "ニュウ",
+     "kunyomi": "い(れる)・はい(る)",
+     "strokeCount": 2,
+     "commonWords": [
+      [
+       "入る",
+       "はいる",
+       "to enter; to go in"
+      ],
+      [
+       "入れる",
+       "いれる",
+       "to put in"
+      ],
+      [
+       "入り口",
+       "いりぐち",
+       "entrance"
+      ],
+      [
+       "入学",
+       "にゅうがく",
+       "entering a school"
+      ],
+      [
+       "入院",
+       "にゅういん",
+       "going into hospital"
+      ]
+     ]
+    },
+    {
+     "character": "休",
+     "meaning": "rest, day off",
+     "onyomi": "キュウ",
+     "kunyomi": "やす(む)",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "休む",
+       "やすむ",
+       "to rest; to take a day off"
+      ],
+      [
+       "休み",
+       "やすみ",
+       "rest; holiday"
+      ],
+      [
+       "休日",
+       "きゅうじつ",
+       "day off; holiday"
+      ],
+      [
+       "休憩",
+       "きゅうけい",
+       "break; rest"
+      ],
+      [
+       "夏休み",
+       "なつやすみ",
+       "summer holiday"
+      ]
+     ]
+    },
+    {
+     "character": "食",
+     "meaning": "eat, food",
+     "onyomi": "ショク",
+     "kunyomi": "た(べる)",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "食べる",
+       "たべる",
+       "to eat"
+      ],
+      [
+       "食べ物",
+       "たべもの",
+       "food"
+      ],
+      [
+       "食堂",
+       "しょくどう",
+       "dining hall; canteen"
+      ],
+      [
+       "食事",
+       "しょくじ",
+       "meal"
+      ],
+      [
+       "夕食",
+       "ゆうしょく",
+       "dinner; evening meal"
+      ]
+     ]
+    },
+    {
+     "character": "飲",
+     "meaning": "drink",
+     "onyomi": "イン",
+     "kunyomi": "の(む)",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "飲む",
+       "のむ",
+       "to drink"
+      ],
+      [
+       "飲み物",
+       "のみもの",
+       "drink"
+      ],
+      [
+       "飲食",
+       "いんしょく",
+       "eating and drinking"
+      ],
+      [
+       "飲み会",
+       "のみかい",
+       "drinking party"
+      ],
+      [
+       "飲食店",
+       "いんしょくてん",
+       "restaurant; eatery"
+      ]
+     ]
+    },
+    {
+     "character": "買",
+     "meaning": "buy",
+     "onyomi": "バイ",
+     "kunyomi": "か(う)",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "買う",
+       "かう",
+       "to buy"
+      ],
+      [
+       "買い物",
+       "かいもの",
+       "shopping"
+      ],
+      [
+       "売買",
+       "ばいばい",
+       "buying and selling"
+      ],
+      [
+       "買い手",
+       "かいて",
+       "buyer"
+      ]
+     ]
+    },
+    {
+     "character": "魚",
+     "meaning": "fish",
+     "onyomi": "ギョ",
+     "kunyomi": "さかな",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "魚",
+       "さかな",
+       "fish"
+      ],
+      [
+       "金魚",
+       "きんぎょ",
+       "goldfish"
+      ],
+      [
+       "人魚",
+       "にんぎょ",
+       "mermaid"
+      ],
+      [
+       "魚屋",
+       "さかなや",
+       "fish shop"
+      ],
+      [
+       "小魚",
+       "こざかな",
+       "small fish"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "N4": [
+  {
+   "theme": "Common parts",
+   "kanji": [
+    {
+     "character": "田",
+     "meaning": "rice field, rice paddy",
+     "onyomi": "デン",
+     "kunyomi": "た",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "田んぼ",
+       "たんぼ",
+       "rice paddy"
+      ],
+      [
+       "田舎",
+       "いなか",
+       "the countryside; home town"
+      ],
+      [
+       "田",
+       "た",
+       "rice field"
+      ],
+      [
+       "水田",
+       "すいでん",
+       "flooded rice field"
+      ],
+      [
+       "田植え",
+       "たうえ",
+       "rice planting"
+      ]
+     ]
+    },
+    {
+     "character": "心",
+     "meaning": "heart, mind",
+     "onyomi": "シン",
+     "kunyomi": "こころ",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "心",
+       "こころ",
+       "heart; mind"
+      ],
+      [
+       "安心",
+       "あんしん",
+       "relief; peace of mind"
+      ],
+      [
+       "心配",
+       "しんぱい",
+       "worry; concern"
+      ],
+      [
+       "中心",
+       "ちゅうしん",
+       "centre; middle"
+      ],
+      [
+       "熱心",
+       "ねっしん",
+       "keen; eager"
+      ]
+     ]
+    },
+    {
+     "character": "止",
+     "meaning": "stop",
+     "onyomi": "シ",
+     "kunyomi": "と(まる)・や(む)",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "止まる",
+       "とまる",
+       "to stop; to come to a stop"
+      ],
+      [
+       "止める",
+       "とめる",
+       "to stop (something); to turn off"
+      ],
+      [
+       "止む",
+       "やむ",
+       "to stop (rain, wind)"
+      ],
+      [
+       "中止",
+       "ちゅうし",
+       "cancellation; calling off"
+      ],
+      [
+       "禁止",
+       "きんし",
+       "ban; not allowed"
+      ]
+     ]
+    },
+    {
+     "character": "正",
+     "meaning": "correct, right, just",
+     "onyomi": "ショウ",
+     "kunyomi": "ただ(しい)",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "正しい",
+       "ただしい",
+       "right; correct"
+      ],
+      [
+       "正月",
+       "しょうがつ",
+       "New Year"
+      ],
+      [
+       "正午",
+       "しょうご",
+       "noon"
+      ],
+      [
+       "正直",
+       "しょうじき",
+       "honest"
+      ],
+      [
+       "正面",
+       "しょうめん",
+       "front; facing"
+      ]
+     ]
+    },
+    {
+     "character": "文",
+     "meaning": "sentence, writing, culture",
+     "onyomi": "ブン",
+     "kunyomi": "",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "文",
+       "ぶん",
+       "sentence"
+      ],
+      [
+       "作文",
+       "さくぶん",
+       "composition (school essay)"
+      ],
+      [
+       "文学",
+       "ぶんがく",
+       "literature"
+      ],
+      [
+       "文化",
+       "ぶんか",
+       "culture"
+      ],
+      [
+       "文章",
+       "ぶんしょう",
+       "piece of writing; text"
+      ]
+     ]
+    },
+    {
+     "character": "元",
+     "meaning": "origin, source, former",
+     "onyomi": "ゲン・ガン",
+     "kunyomi": "もと",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "元気",
+       "げんき",
+       "healthy; energetic"
+      ],
+      [
+       "元",
+       "もと",
+       "origin; former"
+      ],
+      [
+       "地元",
+       "じもと",
+       "local area; home town"
+      ],
+      [
+       "足元",
+       "あしもと",
+       "at one's feet"
+      ],
+      [
+       "元日",
+       "がんじつ",
+       "New Year's Day"
+      ]
+     ]
+    },
+    {
+     "character": "牛",
+     "meaning": "cow",
+     "onyomi": "ギュウ",
+     "kunyomi": "うし",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "牛",
+       "うし",
+       "cow; cattle"
+      ],
+      [
+       "牛肉",
+       "ぎゅうにく",
+       "beef"
+      ],
+      [
+       "牛乳",
+       "ぎゅうにゅう",
+       "milk"
+      ],
+      [
+       "水牛",
+       "すいぎゅう",
+       "water buffalo"
+      ],
+      [
+       "子牛",
+       "こうし",
+       "calf"
+      ]
+     ]
+    },
+    {
+     "character": "方",
+     "meaning": "direction, way, person (polite)",
+     "onyomi": "ホウ",
+     "kunyomi": "かた",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "方",
+       "ほう",
+       "direction; side"
+      ],
+      [
+       "夕方",
+       "ゆうがた",
+       "evening; dusk"
+      ],
+      [
+       "仕方",
+       "しかた",
+       "way (of doing); method"
+      ],
+      [
+       "両方",
+       "りょうほう",
+       "both"
+      ],
+      [
+       "読み方",
+       "よみかた",
+       "way of reading"
+      ]
+     ]
+    },
+    {
+     "character": "夕",
+     "meaning": "evening",
+     "onyomi": "",
+     "kunyomi": "ゆう",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "夕べ",
+       "ゆうべ",
+       "last night; evening"
+      ],
+      [
+       "夕方",
+       "ゆうがた",
+       "evening; dusk"
+      ],
+      [
+       "夕飯",
+       "ゆうはん",
+       "dinner; evening meal"
+      ],
+      [
+       "夕日",
+       "ゆうひ",
+       "setting sun"
+      ],
+      [
+       "七夕",
+       "たなばた",
+       "Tanabata (Star Festival)"
+      ]
+     ]
+    },
+    {
+     "character": "台",
+     "meaning": "stand, platform",
+     "onyomi": "ダイ・タイ",
+     "kunyomi": "",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "台",
+       "だい",
+       "stand; counter for machines"
+      ],
+      [
+       "台所",
+       "だいどころ",
+       "kitchen"
+      ],
+      [
+       "台風",
+       "たいふう",
+       "typhoon"
+      ],
+      [
+       "一台",
+       "いちだい",
+       "one (car, machine)"
+      ],
+      [
+       "土台",
+       "どだい",
+       "foundation; base"
+      ]
+     ]
+    },
+    {
+     "character": "音",
+     "meaning": "sound, noise",
+     "onyomi": "オン",
+     "kunyomi": "おと・ね",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "音",
+       "おと",
+       "sound; noise"
+      ],
+      [
+       "音楽",
+       "おんがく",
+       "music"
+      ],
+      [
+       "発音",
+       "はつおん",
+       "pronunciation"
+      ],
+      [
+       "本音",
+       "ほんね",
+       "true feelings"
+      ],
+      [
+       "足音",
+       "あしおと",
+       "footsteps"
+      ]
+     ]
+    },
+    {
+     "character": "者",
+     "meaning": "person, someone",
+     "onyomi": "シャ",
+     "kunyomi": "もの",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "医者",
+       "いしゃ",
+       "doctor"
+      ],
+      [
+       "学者",
+       "がくしゃ",
+       "scholar"
+      ],
+      [
+       "読者",
+       "どくしゃ",
+       "reader"
+      ],
+      [
+       "作者",
+       "さくしゃ",
+       "author; creator"
+      ],
+      [
+       "働き者",
+       "はたらきもの",
+       "hard worker"
+      ]
+     ]
+    },
+    {
+     "character": "合",
+     "meaning": "fit, match, join",
+     "onyomi": "ゴウ",
+     "kunyomi": "あ(う)",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "合う",
+       "あう",
+       "to fit; to match"
+      ],
+      [
+       "間に合う",
+       "まにあう",
+       "to be in time"
+      ],
+      [
+       "試合",
+       "しあい",
+       "match; game"
+      ],
+      [
+       "都合",
+       "つごう",
+       "convenience; circumstances"
+      ],
+      [
+       "場合",
+       "ばあい",
+       "case; situation"
+      ]
+     ]
+    },
+    {
+     "character": "力",
+     "meaning": "power, strength",
+     "onyomi": "リョク",
+     "kunyomi": "ちから",
+     "strokeCount": 2,
+     "commonWords": [
+      [
+       "力",
+       "ちから",
+       "power; strength"
+      ],
+      [
+       "体力",
+       "たいりょく",
+       "stamina; physical strength"
+      ],
+      [
+       "電力",
+       "でんりょく",
+       "electric power"
+      ],
+      [
+       "強力",
+       "きょうりょく",
+       "powerful"
+      ],
+      [
+       "力持ち",
+       "ちからもち",
+       "strong person"
+      ]
+     ]
+    },
+    {
+     "character": "用",
+     "meaning": "use, business, errand",
+     "onyomi": "ヨウ",
+     "kunyomi": "もち(いる)",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "用事",
+       "ようじ",
+       "errand; things to do"
+      ],
+      [
+       "用意",
+       "ようい",
+       "preparation; getting ready"
+      ],
+      [
+       "用",
+       "よう",
+       "business; something to do"
+      ],
+      [
+       "用いる",
+       "もちいる",
+       "to use (formal)"
+      ],
+      [
+       "使用",
+       "しよう",
+       "use (formal)"
+      ]
+     ]
+    },
+    {
+     "character": "工",
+     "meaning": "craft, construction",
+     "onyomi": "コウ・ク",
+     "kunyomi": "",
+     "strokeCount": 3,
+     "commonWords": [
+      [
+       "工場",
+       "こうじょう",
+       "factory"
+      ],
+      [
+       "工業",
+       "こうぎょう",
+       "manufacturing industry"
+      ],
+      [
+       "工事",
+       "こうじ",
+       "construction work"
+      ],
+      [
+       "人工",
+       "じんこう",
+       "artificial; man-made"
+      ],
+      [
+       "工夫",
+       "くふう",
+       "clever idea; device"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Town and places",
+   "kanji": [
+    {
+     "character": "町",
+     "meaning": "town, block",
+     "onyomi": "チョウ",
+     "kunyomi": "まち",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "町",
+       "まち",
+       "town"
+      ],
+      [
+       "下町",
+       "したまち",
+       "old town (downtown)"
+      ],
+      [
+       "町長",
+       "ちょうちょう",
+       "town mayor"
+      ],
+      [
+       "町中",
+       "まちなか",
+       "in town; town centre"
+      ],
+      [
+       "町並み",
+       "まちなみ",
+       "street of houses and shops"
+      ]
+     ]
+    },
+    {
+     "character": "村",
+     "meaning": "village, town",
+     "onyomi": "ソン",
+     "kunyomi": "むら",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "村",
+       "むら",
+       "village"
+      ],
+      [
+       "村長",
+       "そんちょう",
+       "village head"
+      ],
+      [
+       "村人",
+       "むらびと",
+       "villager"
+      ],
+      [
+       "山村",
+       "さんそん",
+       "mountain village"
+      ],
+      [
+       "町村",
+       "ちょうそん",
+       "towns and villages"
+      ]
+     ]
+    },
+    {
+     "character": "門",
+     "meaning": "gate",
+     "onyomi": "モン",
+     "kunyomi": "",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "門",
+       "もん",
+       "gate"
+      ],
+      [
+       "専門",
+       "せんもん",
+       "speciality; major"
+      ],
+      [
+       "入門",
+       "にゅうもん",
+       "introduction; for beginners"
+      ],
+      [
+       "正門",
+       "せいもん",
+       "main gate"
+      ],
+      [
+       "校門",
+       "こうもん",
+       "school gate"
+      ]
+     ]
+    },
+    {
+     "character": "屋",
+     "meaning": "roof, house, shop",
+     "onyomi": "オク",
+     "kunyomi": "や",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "部屋",
+       "へや",
+       "room"
+      ],
+      [
+       "屋根",
+       "やね",
+       "roof"
+      ],
+      [
+       "八百屋",
+       "やおや",
+       "greengrocer"
+      ],
+      [
+       "本屋",
+       "ほんや",
+       "bookshop"
+      ],
+      [
+       "屋上",
+       "おくじょう",
+       "rooftop"
+      ]
+     ]
+    },
+    {
+     "character": "県",
+     "meaning": "prefecture",
+     "onyomi": "ケン",
+     "kunyomi": "",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "県",
+       "けん",
+       "prefecture"
+      ],
+      [
+       "県立",
+       "けんりつ",
+       "prefectural (run by the prefecture)"
+      ],
+      [
+       "県民",
+       "けんみん",
+       "people of the prefecture"
+      ],
+      [
+       "県外",
+       "けんがい",
+       "outside the prefecture"
+      ],
+      [
+       "県庁",
+       "けんちょう",
+       "prefectural office"
+      ]
+     ]
+    },
+    {
+     "character": "銀",
+     "meaning": "silver",
+     "onyomi": "ギン",
+     "kunyomi": "",
+     "strokeCount": 14,
+     "commonWords": [
+      [
+       "銀行",
+       "ぎんこう",
+       "bank"
+      ],
+      [
+       "銀",
+       "ぎん",
+       "silver"
+      ],
+      [
+       "銀色",
+       "ぎんいろ",
+       "silver (colour)"
+      ],
+      [
+       "水銀",
+       "すいぎん",
+       "mercury"
+      ],
+      [
+       "銀河",
+       "ぎんが",
+       "galaxy; Milky Way"
+      ]
+     ]
+    },
+    {
+     "character": "堂",
+     "meaning": "public chamber, hall",
+     "onyomi": "ドウ",
+     "kunyomi": "",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "食堂",
+       "しょくどう",
+       "dining hall; canteen"
+      ],
+      [
+       "講堂",
+       "こうどう",
+       "auditorium; assembly hall"
+      ],
+      [
+       "堂々",
+       "どうどう",
+       "grand; confident"
+      ],
+      [
+       "本堂",
+       "ほんどう",
+       "main hall (of a temple)"
+      ]
+     ]
+    },
+    {
+     "character": "場",
+     "meaning": "location, place",
+     "onyomi": "ジョウ",
+     "kunyomi": "ば",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "場所",
+       "ばしょ",
+       "place"
+      ],
+      [
+       "工場",
+       "こうじょう",
+       "factory"
+      ],
+      [
+       "会場",
+       "かいじょう",
+       "venue; hall"
+      ],
+      [
+       "場合",
+       "ばあい",
+       "case; situation"
+      ],
+      [
+       "売り場",
+       "うりば",
+       "sales floor; counter"
+      ]
+     ]
+    },
+    {
+     "character": "市",
+     "meaning": "city, market",
+     "onyomi": "シ",
+     "kunyomi": "いち",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "市民",
+       "しみん",
+       "citizen"
+      ],
+      [
+       "市",
+       "し",
+       "city"
+      ],
+      [
+       "市場",
+       "いちば",
+       "market"
+      ],
+      [
+       "都市",
+       "とし",
+       "urban area; city"
+      ],
+      [
+       "市長",
+       "しちょう",
+       "mayor"
+      ]
+     ]
+    },
+    {
+     "character": "都",
+     "meaning": "metropolis, capital, all",
+     "onyomi": "ト・ツ",
+     "kunyomi": "みやこ",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "都",
+       "みやこ",
+       "capital"
+      ],
+      [
+       "都合",
+       "つごう",
+       "convenience; circumstances"
+      ],
+      [
+       "都市",
+       "とし",
+       "urban area; city"
+      ],
+      [
+       "首都",
+       "しゅと",
+       "capital city"
+      ],
+      [
+       "京都",
+       "きょうと",
+       "Kyoto"
+      ]
+     ]
+    },
+    {
+     "character": "京",
+     "meaning": "capital",
+     "onyomi": "キョウ",
+     "kunyomi": "",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "東京",
+       "とうきょう",
+       "Tokyo"
+      ],
+      [
+       "京都",
+       "きょうと",
+       "Kyoto"
+      ],
+      [
+       "上京",
+       "じょうきょう",
+       "moving to Tokyo"
+      ],
+      [
+       "東京都",
+       "とうきょうと",
+       "Tokyo Metropolis"
+      ]
+     ]
+    },
+    {
+     "character": "院",
+     "meaning": "institution, hall",
+     "onyomi": "イン",
+     "kunyomi": "",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "病院",
+       "びょういん",
+       "hospital"
+      ],
+      [
+       "入院",
+       "にゅういん",
+       "going into hospital"
+      ],
+      [
+       "退院",
+       "たいいん",
+       "leaving hospital"
+      ],
+      [
+       "大学院",
+       "だいがくいん",
+       "graduate school"
+      ],
+      [
+       "医院",
+       "いいん",
+       "clinic; doctor's surgery"
+      ]
+     ]
+    },
+    {
+     "character": "所",
+     "meaning": "place",
+     "onyomi": "ショ",
+     "kunyomi": "ところ",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "場所",
+       "ばしょ",
+       "place"
+      ],
+      [
+       "住所",
+       "じゅうしょ",
+       "address"
+      ],
+      [
+       "台所",
+       "だいどころ",
+       "kitchen"
+      ],
+      [
+       "所",
+       "ところ",
+       "spot; place"
+      ],
+      [
+       "近所",
+       "きんじょ",
+       "neighbourhood"
+      ]
+     ]
+    },
+    {
+     "character": "区",
+     "meaning": "ward, district",
+     "onyomi": "ク",
+     "kunyomi": "",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "区",
+       "く",
+       "ward (of a city)"
+      ],
+      [
+       "区別",
+       "くべつ",
+       "distinction; telling apart"
+      ],
+      [
+       "地区",
+       "ちく",
+       "district; area"
+      ],
+      [
+       "区間",
+       "くかん",
+       "section (of a route)"
+      ],
+      [
+       "区役所",
+       "くやくしょ",
+       "ward office"
+      ]
+     ]
+    },
+    {
+     "character": "公",
+     "meaning": "public, official",
+     "onyomi": "コウ",
+     "kunyomi": "",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "公園",
+       "こうえん",
+       "park"
+      ],
+      [
+       "公共",
+       "こうきょう",
+       "public; for everyone"
+      ],
+      [
+       "公立",
+       "こうりつ",
+       "state-run (school etc.)"
+      ],
+      [
+       "公務員",
+       "こうむいん",
+       "civil servant; government worker"
+      ],
+      [
+       "主人公",
+       "しゅじんこう",
+       "main character (of a story)"
+      ]
+     ]
+    },
+    {
+     "character": "室",
+     "meaning": "room",
+     "onyomi": "シツ",
+     "kunyomi": "",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "教室",
+       "きょうしつ",
+       "classroom"
+      ],
+      [
+       "研究室",
+       "けんきゅうしつ",
+       "laboratory; professor's office"
+      ],
+      [
+       "病室",
+       "びょうしつ",
+       "hospital room"
+      ],
+      [
+       "和室",
+       "わしつ",
+       "Japanese-style room"
+      ],
+      [
+       "茶室",
+       "ちゃしつ",
+       "tea-ceremony room"
+      ]
+     ]
+    },
+    {
+     "character": "館",
+     "meaning": "hall, large building",
+     "onyomi": "カン",
+     "kunyomi": "",
+     "strokeCount": 16,
+     "commonWords": [
+      [
+       "大使館",
+       "たいしかん",
+       "embassy"
+      ],
+      [
+       "図書館",
+       "としょかん",
+       "library"
+      ],
+      [
+       "映画館",
+       "えいがかん",
+       "cinema"
+      ],
+      [
+       "旅館",
+       "りょかん",
+       "traditional Japanese inn"
+      ],
+      [
+       "水族館",
+       "すいぞくかん",
+       "aquarium"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Family and people",
+   "kanji": [
+    {
+     "character": "主",
+     "meaning": "master, main",
+     "onyomi": "シュ",
+     "kunyomi": "おも",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "主人",
+       "しゅじん",
+       "(my) husband; owner"
+      ],
+      [
+       "ご主人",
+       "ごしゅじん",
+       "(your) husband"
+      ],
+      [
+       "主に",
+       "おもに",
+       "mainly"
+      ],
+      [
+       "主語",
+       "しゅご",
+       "subject (grammar)"
+      ],
+      [
+       "主婦",
+       "しゅふ",
+       "housewife; homemaker"
+      ]
+     ]
+    },
+    {
+     "character": "私",
+     "meaning": "I, private",
+     "onyomi": "シ",
+     "kunyomi": "わたし",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "私",
+       "わたし",
+       "I; me"
+      ],
+      [
+       "私たち",
+       "わたしたち",
+       "we; us"
+      ],
+      [
+       "私立",
+       "しりつ",
+       "private (school, etc.)"
+      ],
+      [
+       "私物",
+       "しぶつ",
+       "personal belongings"
+      ],
+      [
+       "私鉄",
+       "してつ",
+       "private railway"
+      ]
+     ]
+    },
+    {
+     "character": "親",
+     "meaning": "parent, intimate",
+     "onyomi": "シン",
+     "kunyomi": "おや・した(しい)",
+     "strokeCount": 16,
+     "commonWords": [
+      [
+       "親",
+       "おや",
+       "parent"
+      ],
+      [
+       "両親",
+       "りょうしん",
+       "parents; both parents"
+      ],
+      [
+       "親切",
+       "しんせつ",
+       "kind; kindness"
+      ],
+      [
+       "親しい",
+       "したしい",
+       "close; friendly"
+      ],
+      [
+       "親友",
+       "しんゆう",
+       "best friend"
+      ]
+     ]
+    },
+    {
+     "character": "自",
+     "meaning": "self",
+     "onyomi": "ジ",
+     "kunyomi": "みずか(ら)",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "自分",
+       "じぶん",
+       "oneself; myself"
+      ],
+      [
+       "自動車",
+       "じどうしゃ",
+       "car"
+      ],
+      [
+       "自転車",
+       "じてんしゃ",
+       "bicycle"
+      ],
+      [
+       "自由",
+       "じゆう",
+       "freedom; free"
+      ],
+      [
+       "自ら",
+       "みずから",
+       "personally; by oneself"
+      ]
+     ]
+    },
+    {
+     "character": "弟",
+     "meaning": "younger brother",
+     "onyomi": "ダイ・デ",
+     "kunyomi": "おとうと",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "弟",
+       "おとうと",
+       "(my) younger brother"
+      ],
+      [
+       "兄弟",
+       "きょうだい",
+       "brothers; siblings"
+      ],
+      [
+       "弟子",
+       "でし",
+       "pupil; apprentice"
+      ],
+      [
+       "弟さん",
+       "おとうとさん",
+       "(someone's) younger brother"
+      ]
+     ]
+    },
+    {
+     "character": "兄",
+     "meaning": "elder brother, big brother",
+     "onyomi": "キョウ",
+     "kunyomi": "あに",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "兄",
+       "あに",
+       "(my) older brother"
+      ],
+      [
+       "お兄さん",
+       "おにいさん",
+       "older brother (polite)"
+      ],
+      [
+       "兄弟",
+       "きょうだい",
+       "brothers; siblings"
+      ],
+      [
+       "兄さん",
+       "にいさん",
+       "big brother (familiar)"
+      ]
+     ]
+    },
+    {
+     "character": "姉",
+     "meaning": "elder sister",
+     "onyomi": "シ",
+     "kunyomi": "あね",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "姉",
+       "あね",
+       "(my) older sister"
+      ],
+      [
+       "お姉さん",
+       "おねえさん",
+       "older sister (polite)"
+      ],
+      [
+       "姉さん",
+       "ねえさん",
+       "big sister (familiar)"
+      ],
+      [
+       "姉妹",
+       "しまい",
+       "sisters"
+      ],
+      [
+       "姉妹校",
+       "しまいこう",
+       "sister school"
+      ]
+     ]
+    },
+    {
+     "character": "妹",
+     "meaning": "younger sister",
+     "onyomi": "マイ",
+     "kunyomi": "いもうと",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "妹",
+       "いもうと",
+       "(my) younger sister"
+      ],
+      [
+       "姉妹",
+       "しまい",
+       "sisters"
+      ],
+      [
+       "妹さん",
+       "いもうとさん",
+       "(someone's) younger sister"
+      ],
+      [
+       "姉妹都市",
+       "しまいとし",
+       "sister city"
+      ]
+     ]
+    },
+    {
+     "character": "家",
+     "meaning": "house, home, specialist",
+     "onyomi": "カ",
+     "kunyomi": "いえ",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "家族",
+       "かぞく",
+       "family"
+      ],
+      [
+       "家",
+       "いえ",
+       "house; home"
+      ],
+      [
+       "家庭",
+       "かてい",
+       "home; household"
+      ],
+      [
+       "家事",
+       "かじ",
+       "housework"
+      ],
+      [
+       "作家",
+       "さっか",
+       "writer; novelist"
+      ]
+     ]
+    },
+    {
+     "character": "族",
+     "meaning": "family, tribe",
+     "onyomi": "ゾク",
+     "kunyomi": "",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "家族",
+       "かぞく",
+       "family"
+      ],
+      [
+       "民族",
+       "みんぞく",
+       "ethnic group; people"
+      ],
+      [
+       "水族館",
+       "すいぞくかん",
+       "aquarium"
+      ],
+      [
+       "親族",
+       "しんぞく",
+       "relatives"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Thinking and feeling",
+   "kanji": [
+    {
+     "character": "楽",
+     "meaning": "fun, music, ease",
+     "onyomi": "ガク・ラク",
+     "kunyomi": "たの(しい)",
+     "strokeCount": 13,
+     "commonWords": [
+      [
+       "楽しい",
+       "たのしい",
+       "fun; enjoyable"
+      ],
+      [
+       "楽しみ",
+       "たのしみ",
+       "something to look forward to"
+      ],
+      [
+       "楽しむ",
+       "たのしむ",
+       "to enjoy"
+      ],
+      [
+       "音楽",
+       "おんがく",
+       "music"
+      ],
+      [
+       "楽",
+       "らく",
+       "easy; comfortable"
+      ]
+     ]
+    },
+    {
+     "character": "思",
+     "meaning": "think",
+     "onyomi": "シ",
+     "kunyomi": "おも(う)",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "思う",
+       "おもう",
+       "to think"
+      ],
+      [
+       "思い出す",
+       "おもいだす",
+       "to remember; to recall"
+      ],
+      [
+       "思い出",
+       "おもいで",
+       "memories"
+      ],
+      [
+       "不思議",
+       "ふしぎ",
+       "strange; mysterious"
+      ],
+      [
+       "思わず",
+       "おもわず",
+       "without thinking"
+      ]
+     ]
+    },
+    {
+     "character": "考",
+     "meaning": "consider, think over",
+     "onyomi": "コウ",
+     "kunyomi": "かんが(える)",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "考える",
+       "かんがえる",
+       "to think about; to consider"
+      ],
+      [
+       "考え",
+       "かんがえ",
+       "idea; thought"
+      ],
+      [
+       "考え方",
+       "かんがえかた",
+       "way of thinking"
+      ],
+      [
+       "参考",
+       "さんこう",
+       "reference"
+      ],
+      [
+       "思考",
+       "しこう",
+       "thinking (formal)"
+      ]
+     ]
+    },
+    {
+     "character": "別",
+     "meaning": "separate, another",
+     "onyomi": "ベツ",
+     "kunyomi": "わか(れる)",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "特別",
+       "とくべつ",
+       "special"
+      ],
+      [
+       "別れる",
+       "わかれる",
+       "to part; to say goodbye"
+      ],
+      [
+       "別",
+       "べつ",
+       "separate; different"
+      ],
+      [
+       "別に",
+       "べつに",
+       "not particularly"
+      ],
+      [
+       "区別",
+       "くべつ",
+       "distinction; telling apart"
+      ]
+     ]
+    },
+    {
+     "character": "好",
+     "meaning": "like, fond of",
+     "onyomi": "コウ",
+     "kunyomi": "この(む)・す(き)",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "好き",
+       "すき",
+       "to like; favourite"
+      ],
+      [
+       "大好き",
+       "だいすき",
+       "to love; like very much"
+      ],
+      [
+       "好む",
+       "このむ",
+       "to prefer"
+      ],
+      [
+       "好み",
+       "このみ",
+       "taste; preference"
+      ],
+      [
+       "好物",
+       "こうぶつ",
+       "favourite food"
+      ]
+     ]
+    },
+    {
+     "character": "悪",
+     "meaning": "bad, evil",
+     "onyomi": "アク",
+     "kunyomi": "わる(い)",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "悪い",
+       "わるい",
+       "bad"
+      ],
+      [
+       "悪口",
+       "わるぐち",
+       "saying bad things (about someone)"
+      ],
+      [
+       "最悪",
+       "さいあく",
+       "the worst"
+      ],
+      [
+       "悪人",
+       "あくにん",
+       "bad person; villain"
+      ],
+      [
+       "意地悪",
+       "いじわる",
+       "mean; unkind"
+      ]
+     ]
+    },
+    {
+     "character": "同",
+     "meaning": "same, agree, equal",
+     "onyomi": "ドウ",
+     "kunyomi": "おな(じ)",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "同じ",
+       "おなじ",
+       "same"
+      ],
+      [
+       "同時",
+       "どうじ",
+       "at the same time"
+      ],
+      [
+       "同意",
+       "どうい",
+       "agreement"
+      ],
+      [
+       "同級生",
+       "どうきゅうせい",
+       "classmate"
+      ]
+     ]
+    },
+    {
+     "character": "意",
+     "meaning": "mind, meaning, idea",
+     "onyomi": "イ",
+     "kunyomi": "",
+     "strokeCount": 13,
+     "commonWords": [
+      [
+       "意見",
+       "いけん",
+       "opinion"
+      ],
+      [
+       "意味",
+       "いみ",
+       "meaning"
+      ],
+      [
+       "注意",
+       "ちゅうい",
+       "care; attention; warning"
+      ],
+      [
+       "用意",
+       "ようい",
+       "preparation; getting ready"
+      ],
+      [
+       "合意",
+       "ごうい",
+       "mutual agreement"
+      ]
+     ]
+    },
+    {
+     "character": "不",
+     "meaning": "not, un-",
+     "onyomi": "フ",
+     "kunyomi": "",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "不便",
+       "ふべん",
+       "inconvenient"
+      ],
+      [
+       "不思議",
+       "ふしぎ",
+       "strange; mysterious"
+      ],
+      [
+       "不安",
+       "ふあん",
+       "worry; anxiety"
+      ],
+      [
+       "不足",
+       "ふそく",
+       "shortage; lack"
+      ],
+      [
+       "不明",
+       "ふめい",
+       "unknown; unclear"
+      ]
+     ]
+    },
+    {
+     "character": "知",
+     "meaning": "know, wisdom",
+     "onyomi": "チ",
+     "kunyomi": "し(る)",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "知る",
+       "しる",
+       "to know; to get to know"
+      ],
+      [
+       "知らせる",
+       "しらせる",
+       "to let (someone) know"
+      ],
+      [
+       "知人",
+       "ちじん",
+       "acquaintance"
+      ],
+      [
+       "通知",
+       "つうち",
+       "notice; notification"
+      ],
+      [
+       "知事",
+       "ちじ",
+       "prefectural governor"
+      ]
+     ]
+    },
+    {
+     "character": "真",
+     "meaning": "true, real, exact",
+     "onyomi": "シン",
+     "kunyomi": "ま",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "写真",
+       "しゃしん",
+       "photograph"
+      ],
+      [
+       "真ん中",
+       "まんなか",
+       "right in the middle"
+      ],
+      [
+       "真っ白",
+       "まっしろ",
+       "pure white"
+      ],
+      [
+       "真面目",
+       "まじめ",
+       "serious; hard-working"
+      ],
+      [
+       "真夜中",
+       "まよなか",
+       "midnight; dead of night"
+      ]
+     ]
+    },
+    {
+     "character": "特",
+     "meaning": "special",
+     "onyomi": "トク",
+     "kunyomi": "",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "特に",
+       "とくに",
+       "especially"
+      ],
+      [
+       "特別",
+       "とくべつ",
+       "special"
+      ],
+      [
+       "特急",
+       "とっきゅう",
+       "limited express (train)"
+      ],
+      [
+       "特集",
+       "とくしゅう",
+       "special feature"
+      ],
+      [
+       "特色",
+       "とくしょく",
+       "characteristic"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Body and health",
+   "kanji": [
+    {
+     "character": "首",
+     "meaning": "neck",
+     "onyomi": "シュ",
+     "kunyomi": "くび",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "首",
+       "くび",
+       "neck"
+      ],
+      [
+       "首都",
+       "しゅと",
+       "capital city"
+      ],
+      [
+       "足首",
+       "あしくび",
+       "ankle"
+      ],
+      [
+       "手首",
+       "てくび",
+       "wrist"
+      ],
+      [
+       "首相",
+       "しゅしょう",
+       "prime minister"
+      ]
+     ]
+    },
+    {
+     "character": "死",
+     "meaning": "death, die",
+     "onyomi": "シ",
+     "kunyomi": "し(ぬ)",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "死ぬ",
+       "しぬ",
+       "to die"
+      ],
+      [
+       "死",
+       "し",
+       "death"
+      ],
+      [
+       "必死",
+       "ひっし",
+       "desperate; with all one's might"
+      ],
+      [
+       "生死",
+       "せいし",
+       "life and death"
+      ],
+      [
+       "死者",
+       "ししゃ",
+       "the dead"
+      ]
+     ]
+    },
+    {
+     "character": "頭",
+     "meaning": "head",
+     "onyomi": "トウ・ズ",
+     "kunyomi": "あたま",
+     "strokeCount": 16,
+     "commonWords": [
+      [
+       "頭",
+       "あたま",
+       "head"
+      ],
+      [
+       "先頭",
+       "せんとう",
+       "the front (of a line)"
+      ],
+      [
+       "頭痛",
+       "ずつう",
+       "headache"
+      ],
+      [
+       "頭上",
+       "ずじょう",
+       "overhead"
+      ],
+      [
+       "口頭",
+       "こうとう",
+       "spoken; oral"
+      ]
+     ]
+    },
+    {
+     "character": "医",
+     "meaning": "doctor, medicine",
+     "onyomi": "イ",
+     "kunyomi": "",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "医者",
+       "いしゃ",
+       "doctor"
+      ],
+      [
+       "医学",
+       "いがく",
+       "medicine (the science)"
+      ],
+      [
+       "医院",
+       "いいん",
+       "clinic; doctor's surgery"
+      ],
+      [
+       "医師",
+       "いし",
+       "physician (formal)"
+      ],
+      [
+       "歯医者",
+       "はいしゃ",
+       "dentist"
+      ]
+     ]
+    },
+    {
+     "character": "体",
+     "meaning": "body",
+     "onyomi": "タイ",
+     "kunyomi": "からだ",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "体",
+       "からだ",
+       "body"
+      ],
+      [
+       "大体",
+       "だいたい",
+       "about; mostly"
+      ],
+      [
+       "体力",
+       "たいりょく",
+       "stamina; physical strength"
+      ],
+      [
+       "全体",
+       "ぜんたい",
+       "the whole"
+      ],
+      [
+       "体験",
+       "たいけん",
+       "hands-on experience"
+      ]
+     ]
+    },
+    {
+     "character": "病",
+     "meaning": "illness, sick",
+     "onyomi": "ビョウ",
+     "kunyomi": "",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "病気",
+       "びょうき",
+       "illness; sick"
+      ],
+      [
+       "病院",
+       "びょういん",
+       "hospital"
+      ],
+      [
+       "病人",
+       "びょうにん",
+       "sick person; patient"
+      ],
+      [
+       "病室",
+       "びょうしつ",
+       "hospital room"
+      ],
+      [
+       "重病",
+       "じゅうびょう",
+       "serious illness"
+      ]
+     ]
+    },
+    {
+     "character": "声",
+     "meaning": "voice",
+     "onyomi": "セイ",
+     "kunyomi": "こえ",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "声",
+       "こえ",
+       "voice"
+      ],
+      [
+       "大声",
+       "おおごえ",
+       "loud voice"
+      ],
+      [
+       "小声",
+       "こごえ",
+       "quiet voice; whisper"
+      ],
+      [
+       "歌声",
+       "うたごえ",
+       "singing voice"
+      ],
+      [
+       "音声",
+       "おんせい",
+       "audio; sound"
+      ]
+     ]
+    },
+    {
+     "character": "薬",
+     "meaning": "medicine, chemical",
+     "onyomi": "ヤク",
+     "kunyomi": "くすり",
+     "strokeCount": 16,
+     "commonWords": [
+      [
+       "薬",
+       "くすり",
+       "medicine"
+      ],
+      [
+       "薬局",
+       "やっきょく",
+       "pharmacy; chemist's"
+      ],
+      [
+       "目薬",
+       "めぐすり",
+       "eye drops"
+      ],
+      [
+       "薬品",
+       "やくひん",
+       "chemicals; medicines"
+      ],
+      [
+       "飲み薬",
+       "のみぐすり",
+       "medicine taken by mouth"
+      ]
+     ]
+    },
+    {
+     "character": "顔",
+     "meaning": "face, expression",
+     "onyomi": "",
+     "kunyomi": "かお",
+     "strokeCount": 18,
+     "commonWords": [
+      [
+       "顔",
+       "かお",
+       "face"
+      ],
+      [
+       "顔色",
+       "かおいろ",
+       "complexion; how someone looks"
+      ],
+      [
+       "笑顔",
+       "えがお",
+       "smile; smiling face"
+      ],
+      [
+       "新顔",
+       "しんがお",
+       "newcomer; new face"
+      ],
+      [
+       "朝顔",
+       "あさがお",
+       "morning glory (flower)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Times of day and seasons",
+   "kanji": [
+    {
+     "character": "明",
+     "meaning": "bright, light",
+     "onyomi": "メイ",
+     "kunyomi": "あか(るい)・あき(らか)",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "明るい",
+       "あかるい",
+       "bright; cheerful"
+      ],
+      [
+       "説明",
+       "せつめい",
+       "explanation"
+      ],
+      [
+       "明日",
+       "あした",
+       "tomorrow"
+      ],
+      [
+       "明後日",
+       "あさって",
+       "the day after tomorrow"
+      ],
+      [
+       "明らか",
+       "あきらか",
+       "clear; obvious"
+      ]
+     ]
+    },
+    {
+     "character": "早",
+     "meaning": "early, fast",
+     "onyomi": "ソウ",
+     "kunyomi": "はや(い)",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "早い",
+       "はやい",
+       "early; fast"
+      ],
+      [
+       "早く",
+       "はやく",
+       "soon; quickly; early"
+      ],
+      [
+       "早起き",
+       "はやおき",
+       "getting up early"
+      ],
+      [
+       "早口",
+       "はやくち",
+       "talking fast"
+      ],
+      [
+       "早朝",
+       "そうちょう",
+       "early morning"
+      ]
+     ]
+    },
+    {
+     "character": "朝",
+     "meaning": "morning",
+     "onyomi": "チョウ",
+     "kunyomi": "あさ",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "朝",
+       "あさ",
+       "morning"
+      ],
+      [
+       "毎朝",
+       "まいあさ",
+       "every morning"
+      ],
+      [
+       "今朝",
+       "けさ",
+       "this morning"
+      ],
+      [
+       "朝ご飯",
+       "あさごはん",
+       "breakfast"
+      ],
+      [
+       "早朝",
+       "そうちょう",
+       "early morning"
+      ]
+     ]
+    },
+    {
+     "character": "昼",
+     "meaning": "daytime, noon",
+     "onyomi": "チュウ",
+     "kunyomi": "ひる",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "昼",
+       "ひる",
+       "noon; daytime"
+      ],
+      [
+       "昼間",
+       "ひるま",
+       "daytime"
+      ],
+      [
+       "昼ご飯",
+       "ひるごはん",
+       "lunch"
+      ],
+      [
+       "昼休み",
+       "ひるやすみ",
+       "lunch break"
+      ],
+      [
+       "昼食",
+       "ちゅうしょく",
+       "lunch (formal)"
+      ]
+     ]
+    },
+    {
+     "character": "夜",
+     "meaning": "night, evening",
+     "onyomi": "ヤ",
+     "kunyomi": "よ・よる",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "夜",
+       "よる",
+       "night"
+      ],
+      [
+       "今夜",
+       "こんや",
+       "tonight"
+      ],
+      [
+       "昨夜",
+       "ゆうべ",
+       "last night"
+      ],
+      [
+       "夜中",
+       "よなか",
+       "middle of the night"
+      ],
+      [
+       "夜間",
+       "やかん",
+       "night-time"
+      ]
+     ]
+    },
+    {
+     "character": "春",
+     "meaning": "spring",
+     "onyomi": "シュン",
+     "kunyomi": "はる",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "春",
+       "はる",
+       "spring"
+      ],
+      [
+       "春休み",
+       "はるやすみ",
+       "spring holidays"
+      ],
+      [
+       "青春",
+       "せいしゅん",
+       "youth (one's young days)"
+      ],
+      [
+       "春分",
+       "しゅんぶん",
+       "spring equinox"
+      ],
+      [
+       "早春",
+       "そうしゅん",
+       "early spring"
+      ]
+     ]
+    },
+    {
+     "character": "夏",
+     "meaning": "summer",
+     "onyomi": "カ",
+     "kunyomi": "なつ",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "夏",
+       "なつ",
+       "summer"
+      ],
+      [
+       "夏休み",
+       "なつやすみ",
+       "summer holidays"
+      ],
+      [
+       "真夏",
+       "まなつ",
+       "midsummer"
+      ],
+      [
+       "夏物",
+       "なつもの",
+       "summer clothes"
+      ],
+      [
+       "初夏",
+       "しょか",
+       "early summer"
+      ]
+     ]
+    },
+    {
+     "character": "秋",
+     "meaning": "autumn",
+     "onyomi": "シュウ",
+     "kunyomi": "あき",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "秋",
+       "あき",
+       "autumn"
+      ],
+      [
+       "秋風",
+       "あきかぜ",
+       "autumn wind"
+      ],
+      [
+       "秋分",
+       "しゅうぶん",
+       "autumn equinox"
+      ],
+      [
+       "春夏秋冬",
+       "しゅんかしゅうとう",
+       "the four seasons"
+      ],
+      [
+       "今秋",
+       "こんしゅう",
+       "this autumn"
+      ]
+     ]
+    },
+    {
+     "character": "冬",
+     "meaning": "winter",
+     "onyomi": "トウ",
+     "kunyomi": "ふゆ",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "冬",
+       "ふゆ",
+       "winter"
+      ],
+      [
+       "冬物",
+       "ふゆもの",
+       "winter clothes"
+      ],
+      [
+       "真冬",
+       "まふゆ",
+       "midwinter"
+      ],
+      [
+       "冬休み",
+       "ふゆやすみ",
+       "winter holidays"
+      ],
+      [
+       "春夏秋冬",
+       "しゅんかしゅうとう",
+       "the four seasons"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Nature",
+   "kanji": [
+    {
+     "character": "海",
+     "meaning": "sea, ocean",
+     "onyomi": "カイ",
+     "kunyomi": "うみ",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "海",
+       "うみ",
+       "sea"
+      ],
+      [
+       "海外",
+       "かいがい",
+       "overseas; abroad"
+      ],
+      [
+       "北海道",
+       "ほっかいどう",
+       "Hokkaido"
+      ],
+      [
+       "海上",
+       "かいじょう",
+       "at sea"
+      ],
+      [
+       "海水",
+       "かいすい",
+       "seawater"
+      ]
+     ]
+    },
+    {
+     "character": "光",
+     "meaning": "light, shine",
+     "onyomi": "コウ",
+     "kunyomi": "ひか(る)",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "光",
+       "ひかり",
+       "light"
+      ],
+      [
+       "光る",
+       "ひかる",
+       "to shine"
+      ],
+      [
+       "日光",
+       "にっこう",
+       "sunlight"
+      ],
+      [
+       "月光",
+       "げっこう",
+       "moonlight"
+      ],
+      [
+       "光年",
+       "こうねん",
+       "light year"
+      ]
+     ]
+    },
+    {
+     "character": "野",
+     "meaning": "field, plain, wild",
+     "onyomi": "ヤ",
+     "kunyomi": "の",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "野菜",
+       "やさい",
+       "vegetable"
+      ],
+      [
+       "野球",
+       "やきゅう",
+       "baseball"
+      ],
+      [
+       "分野",
+       "ぶんや",
+       "field (of study); area"
+      ],
+      [
+       "野原",
+       "のはら",
+       "field; meadow"
+      ],
+      [
+       "野外",
+       "やがい",
+       "outdoors; open-air"
+      ]
+     ]
+    },
+    {
+     "character": "風",
+     "meaning": "wind, air, style",
+     "onyomi": "フウ・フ",
+     "kunyomi": "かぜ",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "風",
+       "かぜ",
+       "wind"
+      ],
+      [
+       "台風",
+       "たいふう",
+       "typhoon"
+      ],
+      [
+       "風邪",
+       "かぜ",
+       "a cold"
+      ],
+      [
+       "風呂",
+       "ふろ",
+       "bath"
+      ],
+      [
+       "強風",
+       "きょうふう",
+       "strong wind"
+      ]
+     ]
+    },
+    {
+     "character": "地",
+     "meaning": "ground, earth",
+     "onyomi": "チ",
+     "kunyomi": "",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "地図",
+       "ちず",
+       "map"
+      ],
+      [
+       "地下鉄",
+       "ちかてつ",
+       "underground; subway"
+      ],
+      [
+       "地震",
+       "じしん",
+       "earthquake"
+      ],
+      [
+       "地理",
+       "ちり",
+       "geography"
+      ],
+      [
+       "地下",
+       "ちか",
+       "basement; underground"
+      ]
+     ]
+    },
+    {
+     "character": "池",
+     "meaning": "pond, cistern, pool",
+     "onyomi": "チ",
+     "kunyomi": "いけ",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "池",
+       "いけ",
+       "pond"
+      ],
+      [
+       "電池",
+       "でんち",
+       "battery"
+      ],
+      [
+       "電池切れ",
+       "でんちぎれ",
+       "flat battery"
+      ],
+      [
+       "乾電池",
+       "かんでんち",
+       "dry battery"
+      ]
+     ]
+    },
+    {
+     "character": "林",
+     "meaning": "grove, forest",
+     "onyomi": "リン",
+     "kunyomi": "はやし",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "林",
+       "はやし",
+       "woods; grove"
+      ],
+      [
+       "森林",
+       "しんりん",
+       "woodland; forest"
+      ],
+      [
+       "山林",
+       "さんりん",
+       "mountain forest"
+      ],
+      [
+       "林業",
+       "りんぎょう",
+       "forestry"
+      ]
+     ]
+    },
+    {
+     "character": "森",
+     "meaning": "forest, woods",
+     "onyomi": "シン",
+     "kunyomi": "もり",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "森",
+       "もり",
+       "forest"
+      ],
+      [
+       "森林",
+       "しんりん",
+       "woodland; forest"
+      ],
+      [
+       "青森",
+       "あおもり",
+       "Aomori (place name)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Colours",
+   "kanji": [
+    {
+     "character": "色",
+     "meaning": "colour",
+     "onyomi": "",
+     "kunyomi": "いろ",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "色",
+       "いろ",
+       "colour"
+      ],
+      [
+       "色々",
+       "いろいろ",
+       "various"
+      ],
+      [
+       "茶色",
+       "ちゃいろ",
+       "brown"
+      ],
+      [
+       "黄色",
+       "きいろ",
+       "yellow"
+      ],
+      [
+       "景色",
+       "けしき",
+       "scenery; view"
+      ]
+     ]
+    },
+    {
+     "character": "赤",
+     "meaning": "red",
+     "onyomi": "セキ",
+     "kunyomi": "あか(い)",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "赤い",
+       "あかい",
+       "red"
+      ],
+      [
+       "赤ちゃん",
+       "あかちゃん",
+       "baby"
+      ],
+      [
+       "赤",
+       "あか",
+       "red (the colour)"
+      ],
+      [
+       "赤字",
+       "あかじ",
+       "in the red; deficit"
+      ],
+      [
+       "赤道",
+       "せきどう",
+       "equator"
+      ]
+     ]
+    },
+    {
+     "character": "青",
+     "meaning": "blue, green",
+     "onyomi": "セイ",
+     "kunyomi": "あお(い)",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "青",
+       "あお",
+       "blue (the colour)"
+      ],
+      [
+       "青い",
+       "あおい",
+       "blue; green (of plants, lights)"
+      ],
+      [
+       "青年",
+       "せいねん",
+       "young man; youth"
+      ],
+      [
+       "青春",
+       "せいしゅん",
+       "youth (one's young days)"
+      ],
+      [
+       "青空",
+       "あおぞら",
+       "blue sky"
+      ]
+     ]
+    },
+    {
+     "character": "黒",
+     "meaning": "black",
+     "onyomi": "コク",
+     "kunyomi": "くろ(い)",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "黒",
+       "くろ",
+       "black (the colour)"
+      ],
+      [
+       "黒い",
+       "くろい",
+       "black; dark"
+      ],
+      [
+       "黒板",
+       "こくばん",
+       "blackboard"
+      ],
+      [
+       "真っ黒",
+       "まっくろ",
+       "pitch black"
+      ],
+      [
+       "黒字",
+       "くろじ",
+       "in the black; profit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Animals and food",
+   "kanji": [
+    {
+     "character": "味",
+     "meaning": "taste, flavour",
+     "onyomi": "ミ",
+     "kunyomi": "あじ(わう)",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "味",
+       "あじ",
+       "taste; flavour"
+      ],
+      [
+       "意味",
+       "いみ",
+       "meaning"
+      ],
+      [
+       "趣味",
+       "しゅみ",
+       "hobby"
+      ],
+      [
+       "味わう",
+       "あじわう",
+       "to taste; to enjoy"
+      ],
+      [
+       "味方",
+       "みかた",
+       "friend; ally"
+      ]
+     ]
+    },
+    {
+     "character": "肉",
+     "meaning": "meat",
+     "onyomi": "ニク",
+     "kunyomi": "",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "肉",
+       "にく",
+       "meat"
+      ],
+      [
+       "牛肉",
+       "ぎゅうにく",
+       "beef"
+      ],
+      [
+       "豚肉",
+       "ぶたにく",
+       "pork"
+      ],
+      [
+       "鶏肉",
+       "とりにく",
+       "chicken (meat)"
+      ],
+      [
+       "肉屋",
+       "にくや",
+       "butcher's"
+      ]
+     ]
+    },
+    {
+     "character": "鳥",
+     "meaning": "bird",
+     "onyomi": "チョウ",
+     "kunyomi": "とり",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "鳥",
+       "とり",
+       "bird"
+      ],
+      [
+       "小鳥",
+       "ことり",
+       "little bird"
+      ],
+      [
+       "白鳥",
+       "はくちょう",
+       "swan"
+      ],
+      [
+       "野鳥",
+       "やちょう",
+       "wild bird"
+      ],
+      [
+       "焼き鳥",
+       "やきとり",
+       "yakitori (grilled chicken)"
+      ]
+     ]
+    },
+    {
+     "character": "飯",
+     "meaning": "meal, cooked rice",
+     "onyomi": "ハン",
+     "kunyomi": "めし",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "夕飯",
+       "ゆうはん",
+       "dinner; evening meal"
+      ],
+      [
+       "ご飯",
+       "ごはん",
+       "cooked rice; meal"
+      ],
+      [
+       "朝ご飯",
+       "あさごはん",
+       "breakfast"
+      ],
+      [
+       "昼ご飯",
+       "ひるごはん",
+       "lunch"
+      ],
+      [
+       "飯",
+       "めし",
+       "meal (casual)"
+      ]
+     ]
+    },
+    {
+     "character": "茶",
+     "meaning": "tea",
+     "onyomi": "チャ・サ",
+     "kunyomi": "",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "お茶",
+       "おちゃ",
+       "tea; green tea"
+      ],
+      [
+       "紅茶",
+       "こうちゃ",
+       "black tea"
+      ],
+      [
+       "茶色",
+       "ちゃいろ",
+       "brown"
+      ],
+      [
+       "茶",
+       "ちゃ",
+       "tea (plant, drink)"
+      ],
+      [
+       "喫茶店",
+       "きっさてん",
+       "café"
+      ]
+     ]
+    },
+    {
+     "character": "犬",
+     "meaning": "dog",
+     "onyomi": "ケン",
+     "kunyomi": "いぬ",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "犬",
+       "いぬ",
+       "dog"
+      ],
+      [
+       "子犬",
+       "こいぬ",
+       "puppy"
+      ],
+      [
+       "番犬",
+       "ばんけん",
+       "guard dog"
+      ],
+      [
+       "犬小屋",
+       "いぬごや",
+       "kennel"
+      ],
+      [
+       "野犬",
+       "やけん",
+       "stray dog"
+      ]
+     ]
+    },
+    {
+     "character": "菜",
+     "meaning": "vegetable, side dish, greens",
+     "onyomi": "サイ",
+     "kunyomi": "な",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "野菜",
+       "やさい",
+       "vegetable"
+      ],
+      [
+       "菜",
+       "な",
+       "greens"
+      ],
+      [
+       "白菜",
+       "はくさい",
+       "Chinese cabbage"
+      ],
+      [
+       "菜食",
+       "さいしょく",
+       "vegetarian diet"
+      ],
+      [
+       "山菜",
+       "さんさい",
+       "wild mountain vegetables"
+      ]
+     ]
+    },
+    {
+     "character": "理",
+     "meaning": "reason, logic",
+     "onyomi": "リ",
+     "kunyomi": "",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "料理",
+       "りょうり",
+       "cooking; dish"
+      ],
+      [
+       "理由",
+       "りゆう",
+       "reason"
+      ],
+      [
+       "地理",
+       "ちり",
+       "geography"
+      ],
+      [
+       "無理",
+       "むり",
+       "impossible; too much"
+      ],
+      [
+       "心理",
+       "しんり",
+       "psychology; state of mind"
+      ]
+     ]
+    },
+    {
+     "character": "料",
+     "meaning": "fee, materials",
+     "onyomi": "リョウ",
+     "kunyomi": "",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "料理",
+       "りょうり",
+       "cooking; dish"
+      ],
+      [
+       "給料",
+       "きゅうりょう",
+       "salary; pay"
+      ],
+      [
+       "料金",
+       "りょうきん",
+       "fee; charge; fare"
+      ],
+      [
+       "食料品",
+       "しょくりょうひん",
+       "groceries"
+      ],
+      [
+       "無料",
+       "むりょう",
+       "free (of charge)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Going and coming",
+   "kanji": [
+    {
+     "character": "通",
+     "meaning": "pass through, commute, street",
+     "onyomi": "ツウ",
+     "kunyomi": "とお(る)・かよ(う)",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "通る",
+       "とおる",
+       "to pass through; to go along"
+      ],
+      [
+       "通う",
+       "かよう",
+       "to go to (regularly); to commute"
+      ],
+      [
+       "普通",
+       "ふつう",
+       "normal; usual"
+      ],
+      [
+       "通り",
+       "とおり",
+       "street; road"
+      ],
+      [
+       "交通",
+       "こうつう",
+       "traffic; transport"
+      ]
+     ]
+    },
+    {
+     "character": "急",
+     "meaning": "hurry, sudden",
+     "onyomi": "キュウ",
+     "kunyomi": "いそ(ぐ)",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "急ぐ",
+       "いそぐ",
+       "to hurry"
+      ],
+      [
+       "急",
+       "きゅう",
+       "sudden; urgent"
+      ],
+      [
+       "特急",
+       "とっきゅう",
+       "limited express (train)"
+      ],
+      [
+       "急行",
+       "きゅうこう",
+       "express (train)"
+      ],
+      [
+       "急に",
+       "きゅうに",
+       "suddenly"
+      ]
+     ]
+    },
+    {
+     "character": "帰",
+     "meaning": "return, go home",
+     "onyomi": "キ",
+     "kunyomi": "かえ(る)",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "帰る",
+       "かえる",
+       "to go home; to return"
+      ],
+      [
+       "帰り",
+       "かえり",
+       "the way back; return"
+      ],
+      [
+       "帰国",
+       "きこく",
+       "returning to one's country"
+      ],
+      [
+       "帰す",
+       "かえす",
+       "to send home"
+      ],
+      [
+       "日帰り",
+       "ひがえり",
+       "day trip"
+      ]
+     ]
+    },
+    {
+     "character": "旅",
+     "meaning": "trip, travel",
+     "onyomi": "リョ",
+     "kunyomi": "たび",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "旅行",
+       "りょこう",
+       "trip; travel"
+      ],
+      [
+       "旅館",
+       "りょかん",
+       "traditional Japanese inn"
+      ],
+      [
+       "旅",
+       "たび",
+       "journey"
+      ],
+      [
+       "旅人",
+       "たびびと",
+       "traveller"
+      ],
+      [
+       "旅立つ",
+       "たびだつ",
+       "to set off on a journey"
+      ]
+     ]
+    },
+    {
+     "character": "遠",
+     "meaning": "distant, far",
+     "onyomi": "エン",
+     "kunyomi": "とお(い)",
+     "strokeCount": 13,
+     "commonWords": [
+      [
+       "遠い",
+       "とおい",
+       "far"
+      ],
+      [
+       "遠く",
+       "とおく",
+       "far away; in the distance"
+      ],
+      [
+       "遠ざかる",
+       "とおざかる",
+       "to move away"
+      ],
+      [
+       "遠足",
+       "えんそく",
+       "school trip; outing"
+      ],
+      [
+       "遠方",
+       "えんぽう",
+       "distant place"
+      ]
+     ]
+    },
+    {
+     "character": "進",
+     "meaning": "advance, proceed, progress",
+     "onyomi": "シン",
+     "kunyomi": "すす(む)",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "進む",
+       "すすむ",
+       "to go forward; to advance"
+      ],
+      [
+       "進める",
+       "すすめる",
+       "to move forward; to proceed with"
+      ],
+      [
+       "進歩",
+       "しんぽ",
+       "progress"
+      ],
+      [
+       "前進",
+       "ぜんしん",
+       "moving forward"
+      ],
+      [
+       "進行",
+       "しんこう",
+       "progress (of an event)"
+      ]
+     ]
+    },
+    {
+     "character": "歩",
+     "meaning": "walk, step",
+     "onyomi": "ホ",
+     "kunyomi": "ある(く)・あゆ(む)",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "歩く",
+       "あるく",
+       "to walk"
+      ],
+      [
+       "散歩",
+       "さんぽ",
+       "walk; stroll"
+      ],
+      [
+       "歩道",
+       "ほどう",
+       "pavement; sidewalk"
+      ],
+      [
+       "進歩",
+       "しんぽ",
+       "progress"
+      ],
+      [
+       "歩む",
+       "あゆむ",
+       "to walk (one's path)"
+      ]
+     ]
+    },
+    {
+     "character": "近",
+     "meaning": "near",
+     "onyomi": "キン",
+     "kunyomi": "ちか(い)",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "近い",
+       "ちかい",
+       "near; close"
+      ],
+      [
+       "近く",
+       "ちかく",
+       "nearby; the area near"
+      ],
+      [
+       "近所",
+       "きんじょ",
+       "neighbourhood"
+      ],
+      [
+       "最近",
+       "さいきん",
+       "recently"
+      ],
+      [
+       "近代",
+       "きんだい",
+       "modern times"
+      ]
+     ]
+    },
+    {
+     "character": "送",
+     "meaning": "send",
+     "onyomi": "ソウ",
+     "kunyomi": "おく(る)",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "送る",
+       "おくる",
+       "to send; to see off"
+      ],
+      [
+       "見送る",
+       "みおくる",
+       "to see (someone) off"
+      ],
+      [
+       "放送",
+       "ほうそう",
+       "broadcast"
+      ],
+      [
+       "送金",
+       "そうきん",
+       "sending money"
+      ],
+      [
+       "運送",
+       "うんそう",
+       "transport; delivery"
+      ]
+     ]
+    },
+    {
+     "character": "乗",
+     "meaning": "ride, board",
+     "onyomi": "ジョウ",
+     "kunyomi": "の(る)",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "乗る",
+       "のる",
+       "to get on; to ride"
+      ],
+      [
+       "乗り物",
+       "のりもの",
+       "vehicle"
+      ],
+      [
+       "乗せる",
+       "のせる",
+       "to give a ride; to put on"
+      ],
+      [
+       "乗車",
+       "じょうしゃ",
+       "getting on (a train, bus)"
+      ],
+      [
+       "乗客",
+       "じょうきゃく",
+       "passenger"
+      ]
+     ]
+    },
+    {
+     "character": "走",
+     "meaning": "run",
+     "onyomi": "ソウ",
+     "kunyomi": "はし(る)",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "走る",
+       "はしる",
+       "to run"
+      ],
+      [
+       "走り",
+       "はしり",
+       "running"
+      ],
+      [
+       "走り回る",
+       "はしりまわる",
+       "to run around"
+      ],
+      [
+       "走者",
+       "そうしゃ",
+       "runner"
+      ],
+      [
+       "競走",
+       "きょうそう",
+       "race"
+      ]
+     ]
+    },
+    {
+     "character": "転",
+     "meaning": "turn, roll",
+     "onyomi": "テン",
+     "kunyomi": "ころ(ぶ)",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "転ぶ",
+       "ころぶ",
+       "to fall over"
+      ],
+      [
+       "自転車",
+       "じてんしゃ",
+       "bicycle"
+      ],
+      [
+       "運転",
+       "うんてん",
+       "driving"
+      ],
+      [
+       "運転手",
+       "うんてんしゅ",
+       "driver"
+      ],
+      [
+       "転校",
+       "てんこう",
+       "changing schools"
+      ]
+     ]
+    },
+    {
+     "character": "運",
+     "meaning": "carry, luck",
+     "onyomi": "ウン",
+     "kunyomi": "はこ(ぶ)",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "運ぶ",
+       "はこぶ",
+       "to carry"
+      ],
+      [
+       "運動",
+       "うんどう",
+       "exercise; sport"
+      ],
+      [
+       "運転",
+       "うんてん",
+       "driving"
+      ],
+      [
+       "運転手",
+       "うんてんしゅ",
+       "driver"
+      ],
+      [
+       "運",
+       "うん",
+       "luck"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Study",
+   "kanji": [
+    {
+     "character": "教",
+     "meaning": "teach, faith, doctrine",
+     "onyomi": "キョウ",
+     "kunyomi": "おし(える)",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "教室",
+       "きょうしつ",
+       "classroom"
+      ],
+      [
+       "教える",
+       "おしえる",
+       "to teach; to tell"
+      ],
+      [
+       "教会",
+       "きょうかい",
+       "church"
+      ],
+      [
+       "教え",
+       "おしえ",
+       "teaching; lesson"
+      ],
+      [
+       "教科書",
+       "きょうかしょ",
+       "textbook"
+      ]
+     ]
+    },
+    {
+     "character": "説",
+     "meaning": "explain, theory",
+     "onyomi": "セツ",
+     "kunyomi": "と(く)",
+     "strokeCount": 14,
+     "commonWords": [
+      [
+       "説明",
+       "せつめい",
+       "explanation"
+      ],
+      [
+       "小説",
+       "しょうせつ",
+       "novel"
+      ],
+      [
+       "説明書",
+       "せつめいしょ",
+       "instruction manual"
+      ],
+      [
+       "学説",
+       "がくせつ",
+       "theory"
+      ],
+      [
+       "説く",
+       "とく",
+       "to explain; to preach"
+      ]
+     ]
+    },
+    {
+     "character": "英",
+     "meaning": "England, excellent",
+     "onyomi": "エイ",
+     "kunyomi": "",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "英語",
+       "えいご",
+       "English (language)"
+      ],
+      [
+       "英会話",
+       "えいかいわ",
+       "English conversation"
+      ],
+      [
+       "英国",
+       "えいこく",
+       "Britain; the UK"
+      ],
+      [
+       "英文",
+       "えいぶん",
+       "English text"
+      ],
+      [
+       "英和",
+       "えいわ",
+       "English-Japanese (dictionary)"
+      ]
+     ]
+    },
+    {
+     "character": "写",
+     "meaning": "copy, photograph",
+     "onyomi": "シャ",
+     "kunyomi": "うつ(す)",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "写真",
+       "しゃしん",
+       "photograph"
+      ],
+      [
+       "写す",
+       "うつす",
+       "to copy; to take (a photo)"
+      ],
+      [
+       "写る",
+       "うつる",
+       "to appear in a photo"
+      ],
+      [
+       "写生",
+       "しゃせい",
+       "sketching from life"
+      ],
+      [
+       "写真家",
+       "しゃしんか",
+       "photographer"
+      ]
+     ]
+    },
+    {
+     "character": "図",
+     "meaning": "map, drawing, plan",
+     "onyomi": "ズ・ト",
+     "kunyomi": "",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "地図",
+       "ちず",
+       "map"
+      ],
+      [
+       "図書館",
+       "としょかん",
+       "library"
+      ],
+      [
+       "図",
+       "ず",
+       "diagram; drawing"
+      ],
+      [
+       "合図",
+       "あいず",
+       "signal; sign"
+      ],
+      [
+       "図書室",
+       "としょしつ",
+       "school library; reading room"
+      ]
+     ]
+    },
+    {
+     "character": "題",
+     "meaning": "topic, subject",
+     "onyomi": "ダイ",
+     "kunyomi": "",
+     "strokeCount": 18,
+     "commonWords": [
+      [
+       "問題",
+       "もんだい",
+       "problem; question (on a test)"
+      ],
+      [
+       "宿題",
+       "しゅくだい",
+       "homework"
+      ],
+      [
+       "話題",
+       "わだい",
+       "topic"
+      ],
+      [
+       "題",
+       "だい",
+       "title"
+      ],
+      [
+       "主題",
+       "しゅだい",
+       "theme"
+      ]
+     ]
+    },
+    {
+     "character": "問",
+     "meaning": "question, ask, problem",
+     "onyomi": "モン",
+     "kunyomi": "と(う)",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "質問",
+       "しつもん",
+       "question"
+      ],
+      [
+       "問題",
+       "もんだい",
+       "problem; question (on a test)"
+      ],
+      [
+       "問う",
+       "とう",
+       "to ask (formal)"
+      ],
+      [
+       "問い",
+       "とい",
+       "question (formal)"
+      ],
+      [
+       "学問",
+       "がくもん",
+       "learning; scholarship"
+      ]
+     ]
+    },
+    {
+     "character": "強",
+     "meaning": "strong",
+     "onyomi": "キョウ",
+     "kunyomi": "つよ(い)",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "強い",
+       "つよい",
+       "strong"
+      ],
+      [
+       "勉強",
+       "べんきょう",
+       "study"
+      ],
+      [
+       "強さ",
+       "つよさ",
+       "strength"
+      ],
+      [
+       "強力",
+       "きょうりょく",
+       "powerful"
+      ],
+      [
+       "強める",
+       "つよめる",
+       "to make stronger"
+      ]
+     ]
+    },
+    {
+     "character": "試",
+     "meaning": "try, test",
+     "onyomi": "シ",
+     "kunyomi": "こころ(み)・ため(す)",
+     "strokeCount": 13,
+     "commonWords": [
+      [
+       "試験",
+       "しけん",
+       "exam; test"
+      ],
+      [
+       "試合",
+       "しあい",
+       "match; game"
+      ],
+      [
+       "試す",
+       "ためす",
+       "to try out; to test"
+      ],
+      [
+       "試み",
+       "こころみ",
+       "attempt; trial"
+      ],
+      [
+       "入試",
+       "にゅうし",
+       "entrance exam"
+      ]
+     ]
+    },
+    {
+     "character": "験",
+     "meaning": "test, effect",
+     "onyomi": "ケン",
+     "kunyomi": "",
+     "strokeCount": 18,
+     "commonWords": [
+      [
+       "試験",
+       "しけん",
+       "exam; test"
+      ],
+      [
+       "経験",
+       "けいけん",
+       "experience"
+      ],
+      [
+       "体験",
+       "たいけん",
+       "hands-on experience"
+      ],
+      [
+       "実験",
+       "じっけん",
+       "experiment"
+      ],
+      [
+       "受験",
+       "じゅけん",
+       "taking an exam"
+      ]
+     ]
+    },
+    {
+     "character": "答",
+     "meaning": "solution, answer",
+     "onyomi": "トウ",
+     "kunyomi": "こた(える)",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "答え",
+       "こたえ",
+       "answer"
+      ],
+      [
+       "答える",
+       "こたえる",
+       "to answer"
+      ],
+      [
+       "回答",
+       "かいとう",
+       "reply (to a survey, etc.)"
+      ],
+      [
+       "問答",
+       "もんどう",
+       "questions and answers"
+      ],
+      [
+       "返答",
+       "へんとう",
+       "response"
+      ]
+     ]
+    },
+    {
+     "character": "習",
+     "meaning": "learn",
+     "onyomi": "シュウ",
+     "kunyomi": "なら(う)",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "習う",
+       "ならう",
+       "to learn (from someone)"
+      ],
+      [
+       "練習",
+       "れんしゅう",
+       "practice"
+      ],
+      [
+       "学習",
+       "がくしゅう",
+       "study; learning"
+      ],
+      [
+       "習字",
+       "しゅうじ",
+       "calligraphy (handwriting practice)"
+      ],
+      [
+       "習慣",
+       "しゅうかん",
+       "habit; custom"
+      ]
+     ]
+    },
+    {
+     "character": "勉",
+     "meaning": "effort, strive",
+     "onyomi": "ベン",
+     "kunyomi": "",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "勉強",
+       "べんきょう",
+       "study"
+      ],
+      [
+       "勉学",
+       "べんがく",
+       "studies (formal)"
+      ],
+      [
+       "勉強中",
+       "べんきょうちゅう",
+       "studying now"
+      ],
+      [
+       "勤勉",
+       "きんべん",
+       "hard-working; diligent"
+      ]
+     ]
+    },
+    {
+     "character": "映",
+     "meaning": "reflect, project",
+     "onyomi": "エイ",
+     "kunyomi": "うつ(る)",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "映画",
+       "えいが",
+       "film; movie"
+      ],
+      [
+       "映画館",
+       "えいがかん",
+       "cinema"
+      ],
+      [
+       "映る",
+       "うつる",
+       "to be reflected; to appear (on screen)"
+      ],
+      [
+       "映す",
+       "うつす",
+       "to reflect; to project"
+      ],
+      [
+       "上映",
+       "じょうえい",
+       "screening (of a film)"
+      ]
+     ]
+    },
+    {
+     "character": "画",
+     "meaning": "picture, plan, stroke",
+     "onyomi": "ガ・カク",
+     "kunyomi": "",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "映画",
+       "えいが",
+       "film; movie"
+      ],
+      [
+       "映画館",
+       "えいがかん",
+       "cinema"
+      ],
+      [
+       "計画",
+       "けいかく",
+       "plan"
+      ],
+      [
+       "漫画",
+       "まんが",
+       "manga; comic"
+      ],
+      [
+       "画家",
+       "がか",
+       "painter; artist"
+      ]
+     ]
+    },
+    {
+     "character": "字",
+     "meaning": "character, letter, word",
+     "onyomi": "ジ",
+     "kunyomi": "",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "字",
+       "じ",
+       "character; handwriting"
+      ],
+      [
+       "漢字",
+       "かんじ",
+       "kanji"
+      ],
+      [
+       "字引",
+       "じびき",
+       "dictionary (old word)"
+      ],
+      [
+       "赤字",
+       "あかじ",
+       "in the red; deficit"
+      ],
+      [
+       "黒字",
+       "くろじ",
+       "in the black; profit"
+      ]
+     ]
+    },
+    {
+     "character": "漢",
+     "meaning": "China, kanji",
+     "onyomi": "カン",
+     "kunyomi": "",
+     "strokeCount": 13,
+     "commonWords": [
+      [
+       "漢字",
+       "かんじ",
+       "kanji"
+      ],
+      [
+       "漢文",
+       "かんぶん",
+       "classical Chinese writing"
+      ],
+      [
+       "漢語",
+       "かんご",
+       "Chinese-origin word"
+      ],
+      [
+       "漢方薬",
+       "かんぽうやく",
+       "Chinese herbal medicine"
+      ]
+     ]
+    },
+    {
+     "character": "究",
+     "meaning": "research, study",
+     "onyomi": "キュウ",
+     "kunyomi": "",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "研究",
+       "けんきゅう",
+       "research; study"
+      ],
+      [
+       "研究室",
+       "けんきゅうしつ",
+       "laboratory; professor's office"
+      ],
+      [
+       "究明",
+       "きゅうめい",
+       "investigation; finding out"
+      ],
+      [
+       "学究",
+       "がっきゅう",
+       "scholar"
+      ],
+      [
+       "研究所",
+       "けんきゅうしょ",
+       "research institute"
+      ]
+     ]
+    },
+    {
+     "character": "研",
+     "meaning": "sharpen, research",
+     "onyomi": "ケン",
+     "kunyomi": "",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "研究",
+       "けんきゅう",
+       "research; study"
+      ],
+      [
+       "研究室",
+       "けんきゅうしつ",
+       "laboratory; professor's office"
+      ],
+      [
+       "研究所",
+       "けんきゅうしょ",
+       "research institute"
+      ],
+      [
+       "研修",
+       "けんしゅう",
+       "training"
+      ],
+      [
+       "研究者",
+       "けんきゅうしゃ",
+       "researcher"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Describing things",
+   "kanji": [
+    {
+     "character": "重",
+     "meaning": "heavy, important, pile up",
+     "onyomi": "ジュウ",
+     "kunyomi": "おも(い)・かさ(ねる)",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "重い",
+       "おもい",
+       "heavy"
+      ],
+      [
+       "重さ",
+       "おもさ",
+       "weight"
+      ],
+      [
+       "重ねる",
+       "かさねる",
+       "to pile up; to repeat"
+      ],
+      [
+       "体重",
+       "たいじゅう",
+       "body weight"
+      ],
+      [
+       "重大",
+       "じゅうだい",
+       "serious; important"
+      ]
+     ]
+    },
+    {
+     "character": "広",
+     "meaning": "wide, broad",
+     "onyomi": "",
+     "kunyomi": "ひろ(い)",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "広い",
+       "ひろい",
+       "wide; spacious"
+      ],
+      [
+       "背広",
+       "せびろ",
+       "business suit"
+      ],
+      [
+       "広さ",
+       "ひろさ",
+       "size; area"
+      ],
+      [
+       "広げる",
+       "ひろげる",
+       "to spread; to open out"
+      ],
+      [
+       "広場",
+       "ひろば",
+       "square; plaza"
+      ]
+     ]
+    },
+    {
+     "character": "低",
+     "meaning": "low",
+     "onyomi": "テイ",
+     "kunyomi": "ひく(い)",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "低い",
+       "ひくい",
+       "low; short"
+      ],
+      [
+       "低下",
+       "ていか",
+       "fall; decline"
+      ],
+      [
+       "高低",
+       "こうてい",
+       "high and low"
+      ],
+      [
+       "低音",
+       "ていおん",
+       "low sound; bass"
+      ],
+      [
+       "低地",
+       "ていち",
+       "lowland"
+      ]
+     ]
+    },
+    {
+     "character": "太",
+     "meaning": "fat, thick",
+     "onyomi": "タイ",
+     "kunyomi": "ふと(い)",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "太い",
+       "ふとい",
+       "thick; fat"
+      ],
+      [
+       "太る",
+       "ふとる",
+       "to put on weight"
+      ],
+      [
+       "太陽",
+       "たいよう",
+       "the sun"
+      ],
+      [
+       "太古",
+       "たいこ",
+       "ancient times"
+      ],
+      [
+       "太字",
+       "ふとじ",
+       "bold type"
+      ]
+     ]
+    },
+    {
+     "character": "便",
+     "meaning": "convenient, mail",
+     "onyomi": "ベン・ビン",
+     "kunyomi": "たよ(り)",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "便利",
+       "べんり",
+       "convenient"
+      ],
+      [
+       "不便",
+       "ふべん",
+       "inconvenient"
+      ],
+      [
+       "郵便",
+       "ゆうびん",
+       "post; mail"
+      ],
+      [
+       "便り",
+       "たより",
+       "news; letter"
+      ],
+      [
+       "船便",
+       "ふなびん",
+       "sea mail"
+      ]
+     ]
+    },
+    {
+     "character": "弱",
+     "meaning": "weak, frail",
+     "onyomi": "ジャク",
+     "kunyomi": "よわ(い)",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "弱い",
+       "よわい",
+       "weak"
+      ],
+      [
+       "弱る",
+       "よわる",
+       "to grow weak; to be in trouble"
+      ],
+      [
+       "弱める",
+       "よわめる",
+       "to weaken"
+      ],
+      [
+       "弱点",
+       "じゃくてん",
+       "weak point"
+      ],
+      [
+       "弱虫",
+       "よわむし",
+       "coward; wimp"
+      ]
+     ]
+    },
+    {
+     "character": "短",
+     "meaning": "short, brevity, fault",
+     "onyomi": "タン",
+     "kunyomi": "みじか(い)",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "短い",
+       "みじかい",
+       "short"
+      ],
+      [
+       "短所",
+       "たんしょ",
+       "fault; weak point"
+      ],
+      [
+       "短大",
+       "たんだい",
+       "junior college"
+      ],
+      [
+       "短期",
+       "たんき",
+       "short-term"
+      ],
+      [
+       "短歌",
+       "たんか",
+       "tanka (31-syllable poem)"
+      ]
+     ]
+    },
+    {
+     "character": "洋",
+     "meaning": "ocean, Western",
+     "onyomi": "ヨウ",
+     "kunyomi": "",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "洋服",
+       "ようふく",
+       "clothes (Western-style)"
+      ],
+      [
+       "西洋",
+       "せいよう",
+       "the West"
+      ],
+      [
+       "東洋",
+       "とうよう",
+       "the East; Asia"
+      ],
+      [
+       "海洋",
+       "かいよう",
+       "ocean"
+      ],
+      [
+       "洋画",
+       "ようが",
+       "Western film"
+      ]
+     ]
+    },
+    {
+     "character": "軽",
+     "meaning": "light (weight), easy",
+     "onyomi": "ケイ",
+     "kunyomi": "かる(い)",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "軽い",
+       "かるい",
+       "light (not heavy)"
+      ],
+      [
+       "手軽",
+       "てがる",
+       "easy; handy"
+      ],
+      [
+       "気軽",
+       "きがる",
+       "casual; relaxed"
+      ],
+      [
+       "軽食",
+       "けいしょく",
+       "snack; light meal"
+      ],
+      [
+       "軽自動車",
+       "けいじどうしゃ",
+       "kei car (small car)"
+      ]
+     ]
+    },
+    {
+     "character": "暗",
+     "meaning": "dark",
+     "onyomi": "アン",
+     "kunyomi": "くら(い)",
+     "strokeCount": 13,
+     "commonWords": [
+      [
+       "暗い",
+       "くらい",
+       "dark"
+      ],
+      [
+       "真っ暗",
+       "まっくら",
+       "pitch dark"
+      ],
+      [
+       "暗記",
+       "あんき",
+       "memorising; learning by heart"
+      ],
+      [
+       "明暗",
+       "めいあん",
+       "light and dark"
+      ]
+     ]
+    },
+    {
+     "character": "暑",
+     "meaning": "hot (weather)",
+     "onyomi": "ショ",
+     "kunyomi": "あつ(い)",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "暑い",
+       "あつい",
+       "hot (weather)"
+      ],
+      [
+       "暑さ",
+       "あつさ",
+       "the heat"
+      ],
+      [
+       "残暑",
+       "ざんしょ",
+       "late-summer heat"
+      ],
+      [
+       "暑中",
+       "しょちゅう",
+       "midsummer"
+      ]
+     ]
+    },
+    {
+     "character": "寒",
+     "meaning": "cold",
+     "onyomi": "カン",
+     "kunyomi": "さむ(い)",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "寒い",
+       "さむい",
+       "cold (weather)"
+      ],
+      [
+       "寒さ",
+       "さむさ",
+       "the cold"
+      ],
+      [
+       "寒気",
+       "さむけ",
+       "a chill; shivers"
+      ],
+      [
+       "寒中",
+       "かんちゅう",
+       "midwinter"
+      ]
+     ]
+    },
+    {
+     "character": "質",
+     "meaning": "quality, matter",
+     "onyomi": "シツ",
+     "kunyomi": "",
+     "strokeCount": 15,
+     "commonWords": [
+      [
+       "質問",
+       "しつもん",
+       "question"
+      ],
+      [
+       "質",
+       "しつ",
+       "quality"
+      ],
+      [
+       "品質",
+       "ひんしつ",
+       "quality (of products)"
+      ],
+      [
+       "物質",
+       "ぶっしつ",
+       "substance; matter"
+      ],
+      [
+       "体質",
+       "たいしつ",
+       "constitution; physical make-up"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Actions",
+   "kanji": [
+    {
+     "character": "代",
+     "meaning": "replace, era, fee",
+     "onyomi": "ダイ",
+     "kunyomi": "か(わる)",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "時代",
+       "じだい",
+       "era; period"
+      ],
+      [
+       "代わり",
+       "かわり",
+       "substitute; instead"
+      ],
+      [
+       "代わる",
+       "かわる",
+       "to take the place of"
+      ],
+      [
+       "代える",
+       "かえる",
+       "to replace; to exchange"
+      ],
+      [
+       "電気代",
+       "でんきだい",
+       "electricity bill"
+      ]
+     ]
+    },
+    {
+     "character": "集",
+     "meaning": "gather, meet, congregate",
+     "onyomi": "シュウ",
+     "kunyomi": "あつ(まる)",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "集める",
+       "あつめる",
+       "to collect; to gather"
+      ],
+      [
+       "集まる",
+       "あつまる",
+       "to gather; to get together"
+      ],
+      [
+       "集まり",
+       "あつまり",
+       "meeting; get-together"
+      ],
+      [
+       "集中",
+       "しゅうちゅう",
+       "concentration"
+      ],
+      [
+       "集会",
+       "しゅうかい",
+       "assembly; meeting"
+      ]
+     ]
+    },
+    {
+     "character": "引",
+     "meaning": "pull",
+     "onyomi": "",
+     "kunyomi": "ひ(く)",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "引く",
+       "ひく",
+       "to pull; to look up (a word)"
+      ],
+      [
+       "引き出し",
+       "ひきだし",
+       "drawer"
+      ],
+      [
+       "字引",
+       "じびき",
+       "dictionary (old word)"
+      ],
+      [
+       "引っ越す",
+       "ひっこす",
+       "to move house"
+      ],
+      [
+       "引き出す",
+       "ひきだす",
+       "to pull out; to withdraw (money)"
+      ]
+     ]
+    },
+    {
+     "character": "使",
+     "meaning": "use, messenger",
+     "onyomi": "シ",
+     "kunyomi": "つか(う)",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "使う",
+       "つかう",
+       "to use"
+      ],
+      [
+       "大使館",
+       "たいしかん",
+       "embassy"
+      ],
+      [
+       "使い",
+       "つかい",
+       "errand"
+      ],
+      [
+       "使用",
+       "しよう",
+       "use (formal)"
+      ],
+      [
+       "大使",
+       "たいし",
+       "ambassador"
+      ]
+     ]
+    },
+    {
+     "character": "終",
+     "meaning": "end, finish",
+     "onyomi": "シュウ",
+     "kunyomi": "お(わる)",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "終わる",
+       "おわる",
+       "to end; to finish"
+      ],
+      [
+       "終わり",
+       "おわり",
+       "the end"
+      ],
+      [
+       "終える",
+       "おえる",
+       "to finish (something)"
+      ],
+      [
+       "終点",
+       "しゅうてん",
+       "last stop; terminus"
+      ],
+      [
+       "終電",
+       "しゅうでん",
+       "last train"
+      ]
+     ]
+    },
+    {
+     "character": "有",
+     "meaning": "have, exist",
+     "onyomi": "ユウ",
+     "kunyomi": "",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "有名",
+       "ゆうめい",
+       "famous"
+      ],
+      [
+       "有名人",
+       "ゆうめいじん",
+       "celebrity"
+      ],
+      [
+       "有料",
+       "ゆうりょう",
+       "paid; not free"
+      ],
+      [
+       "有力",
+       "ゆうりょく",
+       "influential; strong"
+      ],
+      [
+       "所有",
+       "しょゆう",
+       "ownership"
+      ]
+     ]
+    },
+    {
+     "character": "切",
+     "meaning": "cut, eager",
+     "onyomi": "セツ",
+     "kunyomi": "き(る)",
+     "strokeCount": 4,
+     "commonWords": [
+      [
+       "切る",
+       "きる",
+       "to cut"
+      ],
+      [
+       "大切",
+       "たいせつ",
+       "important; precious"
+      ],
+      [
+       "切手",
+       "きって",
+       "postage stamp"
+      ],
+      [
+       "親切",
+       "しんせつ",
+       "kind; kindness"
+      ],
+      [
+       "切符",
+       "きっぷ",
+       "ticket"
+      ]
+     ]
+    },
+    {
+     "character": "起",
+     "meaning": "get up, wake up, cause",
+     "onyomi": "キ",
+     "kunyomi": "お(きる)",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "起きる",
+       "おきる",
+       "to get up; to wake up"
+      ],
+      [
+       "起こす",
+       "おこす",
+       "to wake (someone) up"
+      ],
+      [
+       "起こる",
+       "おこる",
+       "to happen"
+      ],
+      [
+       "早起き",
+       "はやおき",
+       "getting up early"
+      ],
+      [
+       "起立",
+       "きりつ",
+       "standing up"
+      ]
+     ]
+    },
+    {
+     "character": "待",
+     "meaning": "wait",
+     "onyomi": "タイ",
+     "kunyomi": "ま(つ)",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "待つ",
+       "まつ",
+       "to wait"
+      ],
+      [
+       "招待",
+       "しょうたい",
+       "invitation"
+      ],
+      [
+       "期待",
+       "きたい",
+       "expectation; hope"
+      ],
+      [
+       "待合室",
+       "まちあいしつ",
+       "waiting room"
+      ],
+      [
+       "待ち合わせ",
+       "まちあわせ",
+       "meeting up"
+      ]
+     ]
+    },
+    {
+     "character": "注",
+     "meaning": "pour, note, attention",
+     "onyomi": "チュウ",
+     "kunyomi": "そそ(ぐ)",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "注意",
+       "ちゅうい",
+       "care; attention; warning"
+      ],
+      [
+       "注文",
+       "ちゅうもん",
+       "order (in a shop, café)"
+      ],
+      [
+       "注ぐ",
+       "そそぐ",
+       "to pour"
+      ],
+      [
+       "注目",
+       "ちゅうもく",
+       "attention; notice"
+      ],
+      [
+       "注射",
+       "ちゅうしゃ",
+       "injection"
+      ]
+     ]
+    },
+    {
+     "character": "借",
+     "meaning": "borrow, rent",
+     "onyomi": "シャク",
+     "kunyomi": "か(りる)",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "借りる",
+       "かりる",
+       "to borrow; to rent"
+      ],
+      [
+       "借り",
+       "かり",
+       "something owed; a favour"
+      ],
+      [
+       "借金",
+       "しゃっきん",
+       "debt; loan"
+      ],
+      [
+       "借家",
+       "しゃくや",
+       "rented house"
+      ],
+      [
+       "間借り",
+       "まがり",
+       "renting a room"
+      ]
+     ]
+    },
+    {
+     "character": "貸",
+     "meaning": "lend",
+     "onyomi": "",
+     "kunyomi": "か(す)",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "貸す",
+       "かす",
+       "to lend"
+      ],
+      [
+       "貸し",
+       "かし",
+       "loan; lending"
+      ],
+      [
+       "貸し出し",
+       "かしだし",
+       "lending service"
+      ],
+      [
+       "貸し出す",
+       "かしだす",
+       "to lend out"
+      ],
+      [
+       "貸し切り",
+       "かしきり",
+       "reserved for one group; charter"
+      ]
+     ]
+    },
+    {
+     "character": "洗",
+     "meaning": "wash",
+     "onyomi": "セン",
+     "kunyomi": "あら(う)",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "洗う",
+       "あらう",
+       "to wash"
+      ],
+      [
+       "お手洗い",
+       "おてあらい",
+       "toilet"
+      ],
+      [
+       "洗濯",
+       "せんたく",
+       "laundry; washing"
+      ],
+      [
+       "水洗",
+       "すいせん",
+       "flushing (toilet)"
+      ],
+      [
+       "手洗い",
+       "てあらい",
+       "hand-washing; toilet"
+      ]
+     ]
+    },
+    {
+     "character": "発",
+     "meaning": "depart, emit, announce",
+     "onyomi": "ハツ",
+     "kunyomi": "",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "発音",
+       "はつおん",
+       "pronunciation"
+      ],
+      [
+       "出発",
+       "しゅっぱつ",
+       "departure"
+      ],
+      [
+       "発見",
+       "はっけん",
+       "discovery"
+      ],
+      [
+       "発表",
+       "はっぴょう",
+       "announcement; presentation"
+      ],
+      [
+       "開発",
+       "かいはつ",
+       "development"
+      ]
+     ]
+    },
+    {
+     "character": "売",
+     "meaning": "sell",
+     "onyomi": "バイ",
+     "kunyomi": "う(る)",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "売る",
+       "うる",
+       "to sell"
+      ],
+      [
+       "売り場",
+       "うりば",
+       "sales floor; counter"
+      ],
+      [
+       "売店",
+       "ばいてん",
+       "kiosk; stall"
+      ],
+      [
+       "売り切れ",
+       "うりきれ",
+       "sold out"
+      ],
+      [
+       "発売",
+       "はつばい",
+       "release; going on sale"
+      ]
+     ]
+    },
+    {
+     "character": "開",
+     "meaning": "open",
+     "onyomi": "カイ",
+     "kunyomi": "あ(く)",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "開く",
+       "あく",
+       "to open (by itself)"
+      ],
+      [
+       "開ける",
+       "あける",
+       "to open (something)"
+      ],
+      [
+       "開始",
+       "かいし",
+       "starting (formal)"
+      ],
+      [
+       "開店",
+       "かいてん",
+       "shop opening"
+      ],
+      [
+       "開発",
+       "かいはつ",
+       "development"
+      ]
+     ]
+    },
+    {
+     "character": "始",
+     "meaning": "commence, begin",
+     "onyomi": "シ",
+     "kunyomi": "はじ(める)",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "始め",
+       "はじめ",
+       "beginning"
+      ],
+      [
+       "始まる",
+       "はじまる",
+       "to begin (by itself)"
+      ],
+      [
+       "始める",
+       "はじめる",
+       "to begin (something)"
+      ],
+      [
+       "始まり",
+       "はじまり",
+       "start; origin"
+      ],
+      [
+       "開始",
+       "かいし",
+       "starting (formal)"
+      ]
+     ]
+    },
+    {
+     "character": "持",
+     "meaning": "hold, have",
+     "onyomi": "",
+     "kunyomi": "も(つ)",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "持つ",
+       "もつ",
+       "to hold; to have"
+      ],
+      [
+       "気持ち",
+       "きもち",
+       "feeling"
+      ],
+      [
+       "金持ち",
+       "かねもち",
+       "rich person"
+      ],
+      [
+       "持ち物",
+       "もちもの",
+       "belongings"
+      ],
+      [
+       "持ち主",
+       "もちぬし",
+       "owner"
+      ]
+     ]
+    },
+    {
+     "character": "住",
+     "meaning": "live, reside",
+     "onyomi": "ジュウ",
+     "kunyomi": "す(む)",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "住む",
+       "すむ",
+       "to live (somewhere)"
+      ],
+      [
+       "住所",
+       "じゅうしょ",
+       "address"
+      ],
+      [
+       "住民",
+       "じゅうみん",
+       "resident"
+      ],
+      [
+       "住まい",
+       "すまい",
+       "home; place to live"
+      ],
+      [
+       "住宅",
+       "じゅうたく",
+       "housing; house"
+      ]
+     ]
+    },
+    {
+     "character": "着",
+     "meaning": "wear, arrive",
+     "onyomi": "",
+     "kunyomi": "き(る)・つ(く)",
+     "strokeCount": 12,
+     "commonWords": [
+      [
+       "着る",
+       "きる",
+       "to wear; to put on"
+      ],
+      [
+       "上着",
+       "うわぎ",
+       "jacket; coat"
+      ],
+      [
+       "着く",
+       "つく",
+       "to arrive"
+      ],
+      [
+       "着物",
+       "きもの",
+       "kimono"
+      ],
+      [
+       "下着",
+       "したぎ",
+       "underwear"
+      ]
+     ]
+    },
+    {
+     "character": "去",
+     "meaning": "leave, past",
+     "onyomi": "キョ・コ",
+     "kunyomi": "さ(る)",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "去年",
+       "きょねん",
+       "last year"
+      ],
+      [
+       "去る",
+       "さる",
+       "to leave; to go away"
+      ],
+      [
+       "過去",
+       "かこ",
+       "the past"
+      ],
+      [
+       "立ち去る",
+       "たちさる",
+       "to walk away"
+      ]
+     ]
+    },
+    {
+     "character": "作",
+     "meaning": "make, production, prepare",
+     "onyomi": "サク・サ",
+     "kunyomi": "つく(る)",
+     "strokeCount": 7,
+     "commonWords": [
+      [
+       "作る",
+       "つくる",
+       "to make"
+      ],
+      [
+       "作文",
+       "さくぶん",
+       "composition (school essay)"
+      ],
+      [
+       "作品",
+       "さくひん",
+       "work (of art)"
+      ],
+      [
+       "作業",
+       "さぎょう",
+       "work; task"
+      ],
+      [
+       "作家",
+       "さっか",
+       "writer; novelist"
+      ]
+     ]
+    },
+    {
+     "character": "建",
+     "meaning": "build",
+     "onyomi": "ケン",
+     "kunyomi": "た(てる)",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "建物",
+       "たてもの",
+       "building"
+      ],
+      [
+       "建てる",
+       "たてる",
+       "to build"
+      ],
+      [
+       "建つ",
+       "たつ",
+       "to be built"
+      ],
+      [
+       "建設",
+       "けんせつ",
+       "construction"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Work and society",
+   "kanji": [
+    {
+     "character": "民",
+     "meaning": "people, nation",
+     "onyomi": "ミン",
+     "kunyomi": "",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "市民",
+       "しみん",
+       "citizen"
+      ],
+      [
+       "国民",
+       "こくみん",
+       "the people; citizen (of a country)"
+      ],
+      [
+       "住民",
+       "じゅうみん",
+       "resident"
+      ],
+      [
+       "民間",
+       "みんかん",
+       "private (not government)"
+      ],
+      [
+       "民話",
+       "みんわ",
+       "folk tale"
+      ]
+     ]
+    },
+    {
+     "character": "員",
+     "meaning": "member, employee",
+     "onyomi": "イン",
+     "kunyomi": "",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "店員",
+       "てんいん",
+       "shop assistant"
+      ],
+      [
+       "会社員",
+       "かいしゃいん",
+       "office worker"
+      ],
+      [
+       "社員",
+       "しゃいん",
+       "employee"
+      ],
+      [
+       "会員",
+       "かいいん",
+       "member"
+      ],
+      [
+       "銀行員",
+       "ぎんこういん",
+       "bank clerk"
+      ]
+     ]
+    },
+    {
+     "character": "事",
+     "meaning": "thing, matter",
+     "onyomi": "ジ",
+     "kunyomi": "こと",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "仕事",
+       "しごと",
+       "work; job"
+      ],
+      [
+       "火事",
+       "かじ",
+       "fire (a building on fire)"
+      ],
+      [
+       "用事",
+       "ようじ",
+       "errand; things to do"
+      ],
+      [
+       "事",
+       "こと",
+       "thing; matter"
+      ],
+      [
+       "食事",
+       "しょくじ",
+       "meal"
+      ]
+     ]
+    },
+    {
+     "character": "仕",
+     "meaning": "serve, do",
+     "onyomi": "シ",
+     "kunyomi": "つか(える)",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "仕事",
+       "しごと",
+       "work; job"
+      ],
+      [
+       "仕方",
+       "しかた",
+       "way (of doing); method"
+      ],
+      [
+       "仕える",
+       "つかえる",
+       "to serve (someone)"
+      ],
+      [
+       "仕上げ",
+       "しあげ",
+       "finishing touches"
+      ],
+      [
+       "仕組み",
+       "しくみ",
+       "how it works; system"
+      ]
+     ]
+    },
+    {
+     "character": "業",
+     "meaning": "business, industry, work",
+     "onyomi": "ギョウ",
+     "kunyomi": "",
+     "strokeCount": 13,
+     "commonWords": [
+      [
+       "授業",
+       "じゅぎょう",
+       "lesson; class"
+      ],
+      [
+       "産業",
+       "さんぎょう",
+       "industry"
+      ],
+      [
+       "工業",
+       "こうぎょう",
+       "manufacturing industry"
+      ],
+      [
+       "作業",
+       "さぎょう",
+       "work; task"
+      ],
+      [
+       "事業",
+       "じぎょう",
+       "business; project"
+      ]
+     ]
+    },
+    {
+     "character": "産",
+     "meaning": "give birth, produce",
+     "onyomi": "サン",
+     "kunyomi": "う(む)",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "お土産",
+       "おみやげ",
+       "souvenir; present"
+      ],
+      [
+       "生産",
+       "せいさん",
+       "production"
+      ],
+      [
+       "産業",
+       "さんぎょう",
+       "industry"
+      ],
+      [
+       "産む",
+       "うむ",
+       "to give birth"
+      ],
+      [
+       "国産",
+       "こくさん",
+       "made in Japan; home-produced"
+      ]
+     ]
+    },
+    {
+     "character": "動",
+     "meaning": "move, motion, change",
+     "onyomi": "ドウ",
+     "kunyomi": "うご(く)",
+     "strokeCount": 11,
+     "commonWords": [
+      [
+       "動物",
+       "どうぶつ",
+       "animal"
+      ],
+      [
+       "自動車",
+       "じどうしゃ",
+       "car"
+      ],
+      [
+       "運動",
+       "うんどう",
+       "exercise; sport"
+      ],
+      [
+       "動く",
+       "うごく",
+       "to move; to work (machines)"
+      ],
+      [
+       "動き",
+       "うごき",
+       "movement"
+      ]
+     ]
+    },
+    {
+     "character": "世",
+     "meaning": "world, generation",
+     "onyomi": "セ",
+     "kunyomi": "よ",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "世界",
+       "せかい",
+       "the world"
+      ],
+      [
+       "世話",
+       "せわ",
+       "looking after; care"
+      ],
+      [
+       "世の中",
+       "よのなか",
+       "society; the way things are"
+      ],
+      [
+       "世代",
+       "せだい",
+       "generation"
+      ],
+      [
+       "世間",
+       "せけん",
+       "people; the public"
+      ]
+     ]
+    },
+    {
+     "character": "働",
+     "meaning": "work",
+     "onyomi": "",
+     "kunyomi": "はたら(く)",
+     "strokeCount": 13,
+     "commonWords": [
+      [
+       "働く",
+       "はたらく",
+       "to work"
+      ],
+      [
+       "働き",
+       "はたらき",
+       "work; function"
+      ],
+      [
+       "働き者",
+       "はたらきもの",
+       "hard worker"
+      ],
+      [
+       "働き口",
+       "はたらきぐち",
+       "job opening"
+      ]
+     ]
+    },
+    {
+     "character": "界",
+     "meaning": "world, boundary",
+     "onyomi": "カイ",
+     "kunyomi": "",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "世界",
+       "せかい",
+       "the world"
+      ],
+      [
+       "世界中",
+       "せかいじゅう",
+       "all over the world"
+      ],
+      [
+       "業界",
+       "ぎょうかい",
+       "industry; business world"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "Useful words and counters",
+   "kanji": [
+    {
+     "character": "回",
+     "meaning": "times, go round",
+     "onyomi": "カイ",
+     "kunyomi": "まわ(る)",
+     "strokeCount": 6,
+     "commonWords": [
+      [
+       "回",
+       "かい",
+       "time (counter); round"
+      ],
+      [
+       "回る",
+       "まわる",
+       "to turn; to go round"
+      ],
+      [
+       "回す",
+       "まわす",
+       "to turn (something)"
+      ],
+      [
+       "今回",
+       "こんかい",
+       "this time"
+      ],
+      [
+       "前回",
+       "ぜんかい",
+       "last time"
+      ]
+     ]
+    },
+    {
+     "character": "度",
+     "meaning": "degree, times",
+     "onyomi": "ド",
+     "kunyomi": "",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "今度",
+       "こんど",
+       "next time; this time"
+      ],
+      [
+       "一度",
+       "いちど",
+       "once"
+      ],
+      [
+       "何度",
+       "なんど",
+       "how many times"
+      ],
+      [
+       "毎度",
+       "まいど",
+       "every time; thank you (shops)"
+      ],
+      [
+       "速度",
+       "そくど",
+       "speed"
+      ]
+     ]
+    },
+    {
+     "character": "以",
+     "meaning": "by means of, from (a point)",
+     "onyomi": "イ",
+     "kunyomi": "",
+     "strokeCount": 5,
+     "commonWords": [
+      [
+       "以下",
+       "いか",
+       "below; under"
+      ],
+      [
+       "以上",
+       "いじょう",
+       "over; more than"
+      ],
+      [
+       "以外",
+       "いがい",
+       "except; other than"
+      ],
+      [
+       "以来",
+       "いらい",
+       "since"
+      ],
+      [
+       "以前",
+       "いぜん",
+       "before; previously"
+      ]
+     ]
+    },
+    {
+     "character": "物",
+     "meaning": "thing, object, matter",
+     "onyomi": "ブツ",
+     "kunyomi": "もの",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "動物",
+       "どうぶつ",
+       "animal"
+      ],
+      [
+       "建物",
+       "たてもの",
+       "building"
+      ],
+      [
+       "買い物",
+       "かいもの",
+       "shopping"
+      ],
+      [
+       "食べ物",
+       "たべもの",
+       "food"
+      ],
+      [
+       "物",
+       "もの",
+       "thing"
+      ]
+     ]
+    },
+    {
+     "character": "品",
+     "meaning": "goods, item, elegance",
+     "onyomi": "ヒン",
+     "kunyomi": "しな",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "品物",
+       "しなもの",
+       "goods; item"
+      ],
+      [
+       "食料品",
+       "しょくりょうひん",
+       "groceries"
+      ],
+      [
+       "作品",
+       "さくひん",
+       "work (of art)"
+      ],
+      [
+       "食品",
+       "しょくひん",
+       "food products"
+      ],
+      [
+       "商品",
+       "しょうひん",
+       "product; goods for sale"
+      ]
+     ]
+    },
+    {
+     "character": "計",
+     "meaning": "measure, plan, total",
+     "onyomi": "ケイ",
+     "kunyomi": "はか(る)",
+     "strokeCount": 9,
+     "commonWords": [
+      [
+       "時計",
+       "とけい",
+       "clock; watch"
+      ],
+      [
+       "計画",
+       "けいかく",
+       "plan"
+      ],
+      [
+       "合計",
+       "ごうけい",
+       "total"
+      ],
+      [
+       "会計",
+       "かいけい",
+       "bill; paying"
+      ],
+      [
+       "計る",
+       "はかる",
+       "to measure; to time"
+      ]
+     ]
+    },
+    {
+     "character": "歌",
+     "meaning": "song, sing",
+     "onyomi": "カ",
+     "kunyomi": "うた(う)",
+     "strokeCount": 14,
+     "commonWords": [
+      [
+       "歌",
+       "うた",
+       "song"
+      ],
+      [
+       "歌う",
+       "うたう",
+       "to sing"
+      ],
+      [
+       "歌手",
+       "かしゅ",
+       "singer"
+      ],
+      [
+       "短歌",
+       "たんか",
+       "tanka (31-syllable poem)"
+      ],
+      [
+       "歌声",
+       "うたごえ",
+       "singing voice"
+      ]
+     ]
+    },
+    {
+     "character": "紙",
+     "meaning": "paper",
+     "onyomi": "シ",
+     "kunyomi": "かみ",
+     "strokeCount": 10,
+     "commonWords": [
+      [
+       "紙",
+       "かみ",
+       "paper"
+      ],
+      [
+       "手紙",
+       "てがみ",
+       "letter"
+      ],
+      [
+       "用紙",
+       "ようし",
+       "form; sheet of paper"
+      ],
+      [
+       "白紙",
+       "はくし",
+       "blank paper"
+      ],
+      [
+       "画用紙",
+       "がようし",
+       "drawing paper"
+      ]
+     ]
+    },
+    {
+     "character": "服",
+     "meaning": "clothes",
+     "onyomi": "フク",
+     "kunyomi": "",
+     "strokeCount": 8,
+     "commonWords": [
+      [
+       "服",
+       "ふく",
+       "clothes"
+      ],
+      [
+       "洋服",
+       "ようふく",
+       "clothes (Western-style)"
+      ],
+      [
+       "和服",
+       "わふく",
+       "Japanese clothes"
+      ],
+      [
+       "制服",
+       "せいふく",
+       "uniform"
+      ],
+      [
+       "服用",
+       "ふくよう",
+       "taking medicine"
+      ]
+     ]
+    },
+    {
+     "character": "曜",
+     "meaning": "weekday",
+     "onyomi": "ヨウ",
+     "kunyomi": "",
+     "strokeCount": 18,
+     "commonWords": [
+      [
+       "曜日",
+       "ようび",
+       "day of the week"
+      ],
+      [
+       "日曜日",
+       "にちようび",
+       "Sunday"
+      ],
+      [
+       "月曜日",
+       "げつようび",
+       "Monday"
+      ],
+      [
+       "火曜日",
+       "かようび",
+       "Tuesday"
+      ],
+      [
+       "金曜日",
+       "きんようび",
+       "Friday"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

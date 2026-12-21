@@ -1,0 +1,2604 @@
+{
+ "tests": [
+  {
+   "no": 1,
+   "questions": [
+    {
+     "id": "T1-vocab-M1-01",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "あしたは 【水よう日】です。",
+     "passage": null,
+     "options": [
+      "もくようび",
+      "すいようひ",
+      "みずようび",
+      "すいようび"
+     ],
+     "answer": 4,
+     "explanation": "水 is すい in 水よう日 (Wednesday)."
+    },
+    {
+     "id": "T1-vocab-M1-02",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "この 【店】は やすいです。",
+     "passage": null,
+     "options": [
+      "いえ",
+      "えき",
+      "みせ",
+      "まち"
+     ],
+     "answer": 3,
+     "explanation": "店 (みせ) = shop."
+    },
+    {
+     "id": "T1-vocab-M1-03",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【左】の ほうに ポストが あります。",
+     "passage": null,
+     "options": [
+      "ひたり",
+      "ひだり",
+      "みぎ",
+      "ひだし"
+     ],
+     "answer": 2,
+     "explanation": "左 (ひだり) = left; 右 is みぎ."
+    },
+    {
+     "id": "T1-vocab-M1-04",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "毎日 【学校】へ 行きます。",
+     "passage": null,
+     "options": [
+      "がっこう",
+      "がこう",
+      "がっこ",
+      "かっこう"
+     ],
+     "answer": 1,
+     "explanation": "がっこう has small っ and a long こう."
+    },
+    {
+     "id": "T1-vocab-M1-05",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "その かばんは 【高い】です。",
+     "passage": null,
+     "options": [
+      "ひろい",
+      "ながい",
+      "たがい",
+      "たかい"
+     ],
+     "answer": 4,
+     "explanation": "高い (たかい) = expensive / tall."
+    },
+    {
+     "id": "T1-vocab-M1-06",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【父】は 会社で はたらいて います。",
+     "passage": null,
+     "options": [
+      "あに",
+      "そふ",
+      "ちち",
+      "はは"
+     ],
+     "answer": 3,
+     "explanation": "父 (ちち) = (my) father."
+    },
+    {
+     "id": "T1-vocab-M1-07",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "けさ 【六時】に おきました。",
+     "passage": null,
+     "options": [
+      "ろくじ",
+      "ろっじ",
+      "りくじ",
+      "むじ"
+     ],
+     "answer": 1,
+     "explanation": "六 is ろく; 時 is じ."
+    },
+    {
+     "id": "T1-vocab-M2-01",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【やま】に のぼりました。",
+     "passage": null,
+     "options": [
+      "川",
+      "田",
+      "出",
+      "山"
+     ],
+     "answer": 4,
+     "explanation": "山 = mountain."
+    },
+    {
+     "id": "T1-vocab-M2-02",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【みみ】が いたいです。",
+     "passage": null,
+     "options": [
+      "手",
+      "耳",
+      "口",
+      "目"
+     ],
+     "answer": 2,
+     "explanation": "耳 = ear."
+    },
+    {
+     "id": "T1-vocab-M2-03",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【テスト】は あしたです。",
+     "passage": null,
+     "options": [
+      "テヌト",
+      "チスト",
+      "テスト",
+      "ラスト"
+     ],
+     "answer": 3,
+     "explanation": "テスト = test."
+    },
+    {
+     "id": "T1-vocab-M2-04",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "先生の 【はなし】を 聞きました。",
+     "passage": null,
+     "options": [
+      "話",
+      "語",
+      "言",
+      "読"
+     ],
+     "answer": 1,
+     "explanation": "話 (はなし) = talk; story."
+    },
+    {
+     "id": "T1-vocab-M2-05",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【なんにん】 来ますか。",
+     "passage": null,
+     "options": [
+      "何八",
+      "何人",
+      "何入",
+      "可人"
+     ],
+     "answer": 2,
+     "explanation": "何人 (なんにん) = how many people."
+    },
+    {
+     "id": "T1-vocab-M3-01",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "さむいですから、まどを （　） ください。",
+     "passage": null,
+     "options": [
+      "あけて",
+      "つけて",
+      "しめて",
+      "けして"
+     ],
+     "answer": 3,
+     "explanation": "It is cold, so close (しめて) the window."
+    },
+    {
+     "id": "T1-vocab-M3-02",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "としょかんで 本を 三（　） かりました。",
+     "passage": null,
+     "options": [
+      "こ",
+      "さつ",
+      "まい",
+      "ほん"
+     ],
+     "answer": 2,
+     "explanation": "Counter for books: さつ."
+    },
+    {
+     "id": "T1-vocab-M3-03",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "この コーヒーは （　）ですね。さとうを 入れましょう。",
+     "passage": null,
+     "options": [
+      "にがい",
+      "ひろい",
+      "あまい",
+      "からい"
+     ],
+     "answer": 1,
+     "explanation": "Bitter (にがい), so add sugar."
+    },
+    {
+     "id": "T1-vocab-M3-04",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "毎あさ シャワーを （　）。",
+     "passage": null,
+     "options": [
+      "ふきます",
+      "あらいます",
+      "はいります",
+      "あびます"
+     ],
+     "answer": 4,
+     "explanation": "シャワーを あびる = take a shower."
+    },
+    {
+     "id": "T1-vocab-M3-05",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "「（　）。」「いいえ、どういたしまして。」",
+     "passage": null,
+     "options": [
+      "おはよう ございます",
+      "ありがとう ございました",
+      "いただきます",
+      "おやすみなさい"
+     ],
+     "answer": 2,
+     "explanation": "どういたしまして answers a thank-you."
+    },
+    {
+     "id": "T1-vocab-M3-06",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "駅の まえで タクシーを （　）。",
+     "passage": null,
+     "options": [
+      "ひきました",
+      "かけました",
+      "よびました",
+      "おしました"
+     ],
+     "answer": 3,
+     "explanation": "タクシーを よぶ = call a taxi."
+    },
+    {
+     "id": "T1-vocab-M4-01",
+     "section": "vocab",
+     "type": "Paraphrases 言い換え類義",
+     "question": "この へやは くらいです。",
+     "passage": null,
+     "options": [
+      "この へやは あかるくないです。",
+      "この へやは しずかでは ありません。",
+      "この へやは ひろくないです。",
+      "この へやは きれいでは ありません。"
+     ],
+     "answer": 1,
+     "explanation": "くらい = not bright."
+    },
+    {
+     "id": "T1-vocab-M4-02",
+     "section": "vocab",
+     "type": "Paraphrases 言い換え類義",
+     "question": "あさって 学校へ 行きます。",
+     "passage": null,
+     "options": [
+      "きのうの つぎの 日に 学校へ 行きます。",
+      "あしたの まえの 日に 学校へ 行きます。",
+      "あしたの つぎの 日に 学校へ 行きます。",
+      "きのうの まえの 日に 学校へ 行きます。"
+     ],
+     "answer": 3,
+     "explanation": "あさって = the day after tomorrow."
+    },
+    {
+     "id": "T1-vocab-M4-03",
+     "section": "vocab",
+     "type": "Paraphrases 言い換え類義",
+     "question": "わたしは りょうりが じょうずでは ありません。",
+     "passage": null,
+     "options": [
+      "わたしは りょうりが きらいです。",
+      "わたしは りょうりが じょうずです。",
+      "わたしは りょうりが すきです。",
+      "わたしは りょうりが へたです。"
+     ],
+     "answer": 4,
+     "explanation": "not good at = へた."
+    },
+    {
+     "id": "T1-grammar-M1-01",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "わたしは 毎あさ 七時（　） おきます。",
+     "passage": null,
+     "options": [
+      "を",
+      "に",
+      "で",
+      "が"
+     ],
+     "answer": 2,
+     "explanation": "A clock time takes に."
+    },
+    {
+     "id": "T1-grammar-M1-02",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "駅（　） 学校まで あるきます。",
+     "passage": null,
+     "options": [
+      "まで",
+      "へ",
+      "に",
+      "から"
+     ],
+     "answer": 4,
+     "explanation": "From A to B: AからBまで."
+    },
+    {
+     "id": "T1-grammar-M1-03",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "わたしは くだもの（　） すきです。",
+     "passage": null,
+     "options": [
+      "で",
+      "を",
+      "が",
+      "に"
+     ],
+     "answer": 3,
+     "explanation": "すき takes が."
+    },
+    {
+     "id": "T1-grammar-M1-04",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "きのうは 雨（　）が、きょうは いい 天気です。",
+     "passage": null,
+     "options": [
+      "でした",
+      "に",
+      "で",
+      "です"
+     ],
+     "answer": 1,
+     "explanation": "きのう needs the past: でした."
+    },
+    {
+     "id": "T1-grammar-M1-05",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "この ケーキは あまり おいしく （　）。",
+     "passage": null,
+     "options": [
+      "です",
+      "ありました",
+      "ありません",
+      "ないでした"
+     ],
+     "answer": 3,
+     "explanation": "あまり goes with a negative."
+    },
+    {
+     "id": "T1-grammar-M1-06",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "「いっしょに えいがを 見（　）。」「ええ、見ましょう。」",
+     "passage": null,
+     "options": [
+      "ませんでしたか",
+      "ませんか",
+      "でしたか",
+      "ましたか"
+     ],
+     "answer": 2,
+     "explanation": "Invitation: ～ませんか."
+    },
+    {
+     "id": "T1-grammar-M1-07",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "へやの 中に ねこ（　） います。",
+     "passage": null,
+     "options": [
+      "が",
+      "で",
+      "を",
+      "へ"
+     ],
+     "answer": 1,
+     "explanation": "Existence: (place)に (thing)が いる."
+    },
+    {
+     "id": "T1-grammar-M1-08",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "しゅくだいを して（　）、あそびに 行きます。",
+     "passage": null,
+     "options": [
+      "まで",
+      "が",
+      "ので",
+      "から"
+     ],
+     "answer": 4,
+     "explanation": "After doing: ～てから."
+    },
+    {
+     "id": "T1-grammar-M1-09",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "この 本は おもしろい（　）、たかいです。",
+     "passage": null,
+     "options": [
+      "ですから",
+      "ので",
+      "と",
+      "ですが"
+     ],
+     "answer": 4,
+     "explanation": "Contrast: interesting, but expensive."
+    },
+    {
+     "id": "T1-grammar-M2-01",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "わたしは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ が いちばん すきです。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "の",
+      "中で",
+      "くだもの",
+      "りんご"
+     ],
+     "answer": 2,
+     "explanation": "Correct order: くだもの → の → 中で → りんご"
+    },
+    {
+     "id": "T1-grammar-M2-02",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "きのう ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ を 見ました。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "いっしょに",
+      "えいが",
+      "友だち",
+      "と"
+     ],
+     "answer": 1,
+     "explanation": "Correct order: 友だち → と → いっしょに → えいが"
+    },
+    {
+     "id": "T1-grammar-M2-03",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "この ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ ありません。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "は",
+      "たかく",
+      "あまり",
+      "かばん"
+     ],
+     "answer": 3,
+     "explanation": "Correct order: かばん → は → あまり → たかく"
+    },
+    {
+     "id": "T1-grammar-M2-04",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "つくえの ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ は わたしのです。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "に",
+      "本",
+      "上",
+      "ある"
+     ],
+     "answer": 4,
+     "explanation": "Correct order: 上 → に → ある → 本"
+    },
+    {
+     "id": "T1-grammar-M3-01",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （1）?",
+     "passage": "【わたしの すきな ところ】\n　わたしは 毎週 日よう日に こうえんへ 行きます。こうえんには 大きい いけが あります。いけの まわりを （1）、ベンチで 本を 読みます。こうえんには 子どもが たくさん います。みんな げんきに あそんで います。（2）、とても にぎやかです。\n　こうえんの ちかくに 小さい きっさてんが あります。わたしは いつも （3） で コーヒーを 飲みます。きっさてんの コーヒーは とても おいしいです。来週は 友だちと いっしょに （4）。",
+     "options": [
+      "あるきに",
+      "あるいたり",
+      "あるいてから",
+      "あるくから"
+     ],
+     "answer": 3,
+     "explanation": "After walking: ～てから."
+    },
+    {
+     "id": "T1-grammar-M3-02",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （2）?",
+     "passage": "【わたしの すきな ところ】\n　わたしは 毎週 日よう日に こうえんへ 行きます。こうえんには 大きい いけが あります。いけの まわりを （1）、ベンチで 本を 読みます。こうえんには 子どもが たくさん います。みんな げんきに あそんで います。（2）、とても にぎやかです。\n　こうえんの ちかくに 小さい きっさてんが あります。わたしは いつも （3） で コーヒーを 飲みます。きっさてんの コーヒーは とても おいしいです。来週は 友だちと いっしょに （4）。",
+     "options": [
+      "だから",
+      "では",
+      "それから",
+      "でも"
+     ],
+     "answer": 1,
+     "explanation": "Many children, so (だから) it is lively."
+    },
+    {
+     "id": "T1-grammar-M3-03",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （3）?",
+     "passage": "【わたしの すきな ところ】\n　わたしは 毎週 日よう日に こうえんへ 行きます。こうえんには 大きい いけが あります。いけの まわりを （1）、ベンチで 本を 読みます。こうえんには 子どもが たくさん います。みんな げんきに あそんで います。（2）、とても にぎやかです。\n　こうえんの ちかくに 小さい きっさてんが あります。わたしは いつも （3） で コーヒーを 飲みます。きっさてんの コーヒーは とても おいしいです。来週は 友だちと いっしょに （4）。",
+     "options": [
+      "ここ",
+      "あそこ",
+      "どこ",
+      "そこ"
+     ],
+     "answer": 4,
+     "explanation": "そこ points back to the café just mentioned."
+    },
+    {
+     "id": "T1-grammar-M3-04",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （4）?",
+     "passage": "【わたしの すきな ところ】\n　わたしは 毎週 日よう日に こうえんへ 行きます。こうえんには 大きい いけが あります。いけの まわりを （1）、ベンチで 本を 読みます。こうえんには 子どもが たくさん います。みんな げんきに あそんで います。（2）、とても にぎやかです。\n　こうえんの ちかくに 小さい きっさてんが あります。わたしは いつも （3） で コーヒーを 飲みます。きっさてんの コーヒーは とても おいしいです。来週は 友だちと いっしょに （4）。",
+     "options": [
+      "行きました",
+      "行きたいです",
+      "行きませんでした",
+      "行って いました"
+     ],
+     "answer": 2,
+     "explanation": "来週 needs a future meaning: 行きたいです."
+    },
+    {
+     "id": "T1-reading-M4-01",
+     "section": "reading",
+     "type": "Short passage 内容理解（短文）",
+     "question": "マリアさんは あした、会ぎの まえに 何を しますか。",
+     "passage": "（会社で）マリアさんの つくえの 上に、この メモが あります。\n\nマリアさん\nあしたの 会ぎは 十時からでしたが、十一時からに なりました。会ぎの まえに、この かみを 五まい コピーして ください。\n山下",
+     "options": [
+      "かみを 五まい コピーします。",
+      "十時に 会ぎに 出ます。",
+      "山下さんに 電話を かけます。",
+      "かみを 十一まい コピーします。"
+     ],
+     "answer": 1,
+     "explanation": null
+    },
+    {
+     "id": "T1-reading-M4-02",
+     "section": "reading",
+     "type": "Short passage 内容理解（短文）",
+     "question": "「わたし」は きのうの 午後 何を しましたか。",
+     "passage": "きのうは 雨でしたから、どこへも 行きませんでした。午前中は へやの そうじを しました。午後は 友だちが あそびに 来ましたから、いっしょに ケーキを 食べて、ゲームを しました。",
+     "options": [
+      "雨の 中、かいものに 行きました。",
+      "友だちと ケーキを 食べて、ゲームを しました。",
+      "友だちの うちへ 行きました。",
+      "へやの そうじを しました。"
+     ],
+     "answer": 2,
+     "explanation": null
+    },
+    {
+     "id": "T1-reading-M5-01",
+     "section": "reading",
+     "type": "Mid-size passage 内容理解（中文）",
+     "question": "ジョンさんは 日本へ 来る まえ、さかなが どうでしたか。",
+     "passage": "【日本の たべもの】\n\n　わたしは 日本へ 来て、六か月に なりました。日本へ 来る まえは、さかなが あまり すきでは ありませんでした。わたしの 国では、さかなを あまり 食べません。でも、日本の さかなは とても おいしいです。いまは 毎週 すしを 食べに 行きます。\n　日本の たべもので いちばん たいへんなのは なっとうです。においが つよくて、はじめて 食べた とき、ぜんぶ 食べる ことが できませんでした。友だちが 「なっとうは からだに いいよ。」と 言いました。だから、毎あさ 少しずつ 食べました。いまは 一パック ぜんぶ 食べる ことが できます。でも、まだ あまり すきでは ありません。",
+     "options": [
+      "あまり すきでは ありませんでした。",
+      "国で よく 食べて いました。",
+      "とても すきでした。",
+      "毎週 食べて いました。"
+     ],
+     "answer": 1,
+     "explanation": null
+    },
+    {
+     "id": "T1-reading-M5-02",
+     "section": "reading",
+     "type": "Mid-size passage 内容理解（中文）",
+     "question": "いま、ジョンさんは なっとうが どうですか。",
+     "passage": "【日本の たべもの】\n\n　わたしは 日本へ 来て、六か月に なりました。日本へ 来る まえは、さかなが あまり すきでは ありませんでした。わたしの 国では、さかなを あまり 食べません。でも、日本の さかなは とても おいしいです。いまは 毎週 すしを 食べに 行きます。\n　日本の たべもので いちばん たいへんなのは なっとうです。においが つよくて、はじめて 食べた とき、ぜんぶ 食べる ことが できませんでした。友だちが 「なっとうは からだに いいよ。」と 言いました。だから、毎あさ 少しずつ 食べました。いまは 一パック ぜんぶ 食べる ことが できます。でも、まだ あまり すきでは ありません。",
+     "options": [
+      "ぜんぶ 食べる ことが できて、とても すきです。",
+      "ぜんぜん 食べません。",
+      "少ししか 食べる ことが できません。",
+      "ぜんぶ 食べる ことが できますが、まだ あまり すきでは ありません。"
+     ],
+     "answer": 4,
+     "explanation": null
+    },
+    {
+     "id": "T1-reading-M6-01",
+     "section": "reading",
+     "type": "Information retrieval 情報検索",
+     "question": "リーさんたちは ぜんぶで いくら はらいますか。",
+     "passage": "リーさんは 土よう日に 子ども 二人と プールへ 行きます。リーさんは おとなです。子どもは 八さいと 四さいです。\n\nみなみ プール\n【りょうきん】おとな 400円 ／ 子ども（6さい～15さい）200円 ／ 5さいまで 0円\n【時間】月よう日～金よう日 9:00～20:00 ／ 土よう日・日よう日 9:00～17:00\n【休み】水よう日",
+     "options": [
+      "1,000円",
+      "600円",
+      "400円",
+      "800円"
+     ],
+     "answer": 2,
+     "explanation": "400 (adult) + 200 (8 years) + 0 (4 years) = 600円."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "questions": [
+    {
+     "id": "T2-vocab-M1-01",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【電車】で 行きます。",
+     "passage": null,
+     "options": [
+      "でんじゃ",
+      "でんしゃ",
+      "てんしゃ",
+      "でんしや"
+     ],
+     "answer": 2,
+     "explanation": "でんしゃ: small ゃ, no dakuten on しゃ."
+    },
+    {
+     "id": "T2-vocab-M1-02",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "へやに 【女の人】が います。",
+     "passage": null,
+     "options": [
+      "じょのひと",
+      "おんなのひと",
+      "おとこのひと",
+      "おんなのにん"
+     ],
+     "answer": 2,
+     "explanation": "女の人 (おんなのひと) = woman."
+    },
+    {
+     "id": "T2-vocab-M1-03",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【雨】が ふって います。",
+     "passage": null,
+     "options": [
+      "かぜ",
+      "ゆき",
+      "あめ",
+      "くも"
+     ],
+     "answer": 3,
+     "explanation": "雨 (あめ) = rain."
+    },
+    {
+     "id": "T2-vocab-M1-04",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【先週】 えいがを 見ました。",
+     "passage": null,
+     "options": [
+      "らいしゅう",
+      "ぜんしゅう",
+      "せんしゅ",
+      "せんしゅう"
+     ],
+     "answer": 4,
+     "explanation": "先週 (せんしゅう) = last week; long しゅう."
+    },
+    {
+     "id": "T2-vocab-M1-05",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "この 道は 【長い】です。",
+     "passage": null,
+     "options": [
+      "ながい",
+      "たかい",
+      "なかい",
+      "ちょうい"
+     ],
+     "answer": 1,
+     "explanation": "長い (ながい) = long."
+    },
+    {
+     "id": "T2-vocab-M1-06",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【北】へ あるきます。",
+     "passage": null,
+     "options": [
+      "にし",
+      "きた",
+      "ひがし",
+      "みなみ"
+     ],
+     "answer": 2,
+     "explanation": "北 (きた) = north."
+    },
+    {
+     "id": "T2-vocab-M1-07",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "ケーキを 【半分】 食べました。",
+     "passage": null,
+     "options": [
+      "はんぶん",
+      "はんぷん",
+      "ほんぶん",
+      "はんふん"
+     ],
+     "answer": 1,
+     "explanation": "半分 (はんぶん) = half; ぶ has dakuten."
+    },
+    {
+     "id": "T2-vocab-M2-01",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【みなみ】の 国へ 行きたいです。",
+     "passage": null,
+     "options": [
+      "東",
+      "北",
+      "西",
+      "南"
+     ],
+     "answer": 4,
+     "explanation": "南 (みなみ) = south."
+    },
+    {
+     "id": "T2-vocab-M2-02",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【ノート】を 買いました。",
+     "passage": null,
+     "options": [
+      "ノート",
+      "ヌート",
+      "ノーメ",
+      "ソート"
+     ],
+     "answer": 1,
+     "explanation": "ノート = notebook."
+    },
+    {
+     "id": "T2-vocab-M2-03",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "ともだちに 【でんわ】を かけます。",
+     "passage": null,
+     "options": [
+      "雪話",
+      "電語",
+      "電話",
+      "雷話"
+     ],
+     "answer": 3,
+     "explanation": "電話 (でんわ) = telephone."
+    },
+    {
+     "id": "T2-vocab-M2-04",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【らいねん】 日本へ 行きます。",
+     "passage": null,
+     "options": [
+      "末年",
+      "未年",
+      "来年",
+      "来牛"
+     ],
+     "answer": 3,
+     "explanation": "来年 (らいねん) = next year."
+    },
+    {
+     "id": "T2-vocab-M2-05",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【しろい】 シャツを 買いました。",
+     "passage": null,
+     "options": [
+      "百い",
+      "白い",
+      "日い",
+      "自い"
+     ],
+     "answer": 2,
+     "explanation": "白い (しろい) = white."
+    },
+    {
+     "id": "T2-vocab-M3-01",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "わたしは 毎ばん 十一時に （　）。",
+     "passage": null,
+     "options": [
+      "ねます",
+      "たちます",
+      "おきます",
+      "でかけます"
+     ],
+     "answer": 1,
+     "explanation": "Every night at 11 I go to bed (ねます)."
+    },
+    {
+     "id": "T2-vocab-M3-02",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "この へやは （　）ですから、よく 見えません。",
+     "passage": null,
+     "options": [
+      "あかるい",
+      "しずか",
+      "ひろい",
+      "くらい"
+     ],
+     "answer": 4,
+     "explanation": "Dark (くらい), so you cannot see well."
+    },
+    {
+     "id": "T2-vocab-M3-03",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "本やで じしょを 一（　） 買いました。",
+     "passage": null,
+     "options": [
+      "だい",
+      "さつ",
+      "ほん",
+      "まい"
+     ],
+     "answer": 2,
+     "explanation": "Counter for books: さつ."
+    },
+    {
+     "id": "T2-vocab-M3-04",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "「トイレは どこですか。」「あの （　）の 右です。」",
+     "passage": null,
+     "options": [
+      "ぼうし",
+      "てがみ",
+      "かいだん",
+      "きって"
+     ],
+     "answer": 3,
+     "explanation": "A place: the stairs (かいだん)."
+    },
+    {
+     "id": "T2-vocab-M3-05",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "日よう日は （　）ですから、うちで テレビを 見ます。",
+     "passage": null,
+     "options": [
+      "ひま",
+      "じょうぶ",
+      "へた",
+      "にぎやか"
+     ],
+     "answer": 1,
+     "explanation": "Free (ひま), so I watch TV at home."
+    },
+    {
+     "id": "T2-vocab-M3-06",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "ギターを （　） ことが できますか。",
+     "passage": null,
+     "options": [
+      "あそぶ",
+      "ふく",
+      "うたう",
+      "ひく"
+     ],
+     "answer": 4,
+     "explanation": "Play an instrument with strings: ひく."
+    },
+    {
+     "id": "T2-vocab-M4-01",
+     "section": "vocab",
+     "type": "Paraphrases 言い換え類義",
+     "question": "おととい えいがを 見ました。",
+     "passage": null,
+     "options": [
+      "きのう えいがを 見ました。",
+      "二日まえに えいがを 見ました。",
+      "三日まえに えいがを 見ました。",
+      "あした えいがを 見ます。"
+     ],
+     "answer": 2,
+     "explanation": "おととい = two days ago."
+    },
+    {
+     "id": "T2-vocab-M4-02",
+     "section": "vocab",
+     "type": "Paraphrases 言い換え類義",
+     "question": "父の 母は 八十さいです。",
+     "passage": null,
+     "options": [
+      "あねは 八十さいです。",
+      "おばは 八十さいです。",
+      "そぼは 八十さいです。",
+      "そふは 八十さいです。"
+     ],
+     "answer": 3,
+     "explanation": "Father's mother = grandmother (そぼ)."
+    },
+    {
+     "id": "T2-vocab-M4-03",
+     "section": "vocab",
+     "type": "Paraphrases 言い換え類義",
+     "question": "この かばんは たかくないです。",
+     "passage": null,
+     "options": [
+      "この かばんは かるいです。",
+      "この かばんは おもいです。",
+      "この かばんは あたらしいです。",
+      "この かばんは やすいです。"
+     ],
+     "answer": 4,
+     "explanation": "not expensive = cheap."
+    },
+    {
+     "id": "T2-grammar-M1-01",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "会社へ 電車（　） 行きます。",
+     "passage": null,
+     "options": [
+      "に",
+      "が",
+      "で",
+      "を"
+     ],
+     "answer": 3,
+     "explanation": "Means of transport: で."
+    },
+    {
+     "id": "T2-grammar-M1-02",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "つくえの 上に 本（　） ノートが あります。",
+     "passage": null,
+     "options": [
+      "と",
+      "を",
+      "に",
+      "で"
+     ],
+     "answer": 1,
+     "explanation": "A と B = A and B."
+    },
+    {
+     "id": "T2-grammar-M1-03",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "「この かさは だれ（　）ですか。」「山下さんのです。」",
+     "passage": null,
+     "options": [
+      "に",
+      "の",
+      "が",
+      "を"
+     ],
+     "answer": 2,
+     "explanation": "Whose: だれの."
+    },
+    {
+     "id": "T2-grammar-M1-04",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "きのう デパートへ かいもの（　） 行きました。",
+     "passage": null,
+     "options": [
+      "で",
+      "に",
+      "を",
+      "が"
+     ],
+     "answer": 2,
+     "explanation": "Purpose of going: に."
+    },
+    {
+     "id": "T2-grammar-M1-05",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "大きい こえで 話さ（　） ください。",
+     "passage": null,
+     "options": [
+      "ないで",
+      "なくて",
+      "ない",
+      "なく"
+     ],
+     "answer": 1,
+     "explanation": "Please do not: ～ないで ください."
+    },
+    {
+     "id": "T2-grammar-M1-06",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "ここで しゃしんを とって（　） いいですか。",
+     "passage": null,
+     "options": [
+      "は",
+      "を",
+      "も",
+      "が"
+     ],
+     "answer": 3,
+     "explanation": "Permission: ～ても いいですか."
+    },
+    {
+     "id": "T2-grammar-M1-07",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "わたしの へやは ひろく（　）、きれいです。",
+     "passage": null,
+     "options": [
+      "で",
+      "に",
+      "くて",
+      "て"
+     ],
+     "answer": 4,
+     "explanation": "ひろい → ひろくて (joining)."
+    },
+    {
+     "id": "T2-grammar-M1-08",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "「もう ひるごはんを 食べましたか。」「いいえ、（　） 食べて いません。」",
+     "passage": null,
+     "options": [
+      "もう",
+      "すぐ",
+      "まだ",
+      "よく"
+     ],
+     "answer": 3,
+     "explanation": "Not yet: まだ～ていません."
+    },
+    {
+     "id": "T2-grammar-M1-09",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "きのう 先生に てがみを 書き（　）。",
+     "passage": null,
+     "options": [
+      "ます",
+      "ません",
+      "ましょう",
+      "ました"
+     ],
+     "answer": 4,
+     "explanation": "きのう needs the past."
+    },
+    {
+     "id": "T2-grammar-M2-01",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "あしたは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ へ 行きます。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "学校",
+      "あさ",
+      "はやく",
+      "おきて"
+     ],
+     "answer": 4,
+     "explanation": "Correct order: あさ → はやく → おきて → 学校"
+    },
+    {
+     "id": "T2-grammar-M2-02",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "駅の ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ が あります。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "新しい",
+      "店",
+      "まえ",
+      "に"
+     ],
+     "answer": 1,
+     "explanation": "Correct order: まえ → に → 新しい → 店"
+    },
+    {
+     "id": "T2-grammar-M2-03",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "わたしは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ が できます。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "を",
+      "日本語",
+      "話す",
+      "こと"
+     ],
+     "answer": 3,
+     "explanation": "Correct order: 日本語 → を → 話す → こと"
+    },
+    {
+     "id": "T2-grammar-M2-04",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "これは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ です。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "わたし",
+      "かいた",
+      "え",
+      "が"
+     ],
+     "answer": 2,
+     "explanation": "Correct order: わたし → が → かいた → え"
+    },
+    {
+     "id": "T2-grammar-M3-01",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （1）?",
+     "passage": "【わたしの かぞく】\n　わたしの かぞくは 四人です。父と 母と おとうとと わたしです。父は ぎんこうで （1）。母は りょうりが 上手です。わたしは 母の りょうりが いちばん すきです。\n　おとうとは 十五さいです。サッカーが すきで、毎日 学校の あとで サッカーを （2）。\n　わたしは いま 日本に います。かぞくは とおい 国に います。（3）、ときどき さびしいです。でも、毎週 電話で 話します。こんどの なつ休みに （4）。",
+     "options": [
+      "はたらきたいですか",
+      "はたらいて ください",
+      "はたらいて います",
+      "はたらきましょう"
+     ],
+     "answer": 3,
+     "explanation": "Describing a job: はたらいて います."
+    },
+    {
+     "id": "T2-grammar-M3-02",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （2）?",
+     "passage": "【わたしの かぞく】\n　わたしの かぞくは 四人です。父と 母と おとうとと わたしです。父は ぎんこうで （1）。母は りょうりが 上手です。わたしは 母の りょうりが いちばん すきです。\n　おとうとは 十五さいです。サッカーが すきで、毎日 学校の あとで サッカーを （2）。\n　わたしは いま 日本に います。かぞくは とおい 国に います。（3）、ときどき さびしいです。でも、毎週 電話で 話します。こんどの なつ休みに （4）。",
+     "options": [
+      "しましょう",
+      "して います",
+      "しませんか",
+      "して ください"
+     ],
+     "answer": 2,
+     "explanation": "Habit: して います."
+    },
+    {
+     "id": "T2-grammar-M3-03",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （3）?",
+     "passage": "【わたしの かぞく】\n　わたしの かぞくは 四人です。父と 母と おとうとと わたしです。父は ぎんこうで （1）。母は りょうりが 上手です。わたしは 母の りょうりが いちばん すきです。\n　おとうとは 十五さいです。サッカーが すきで、毎日 学校の あとで サッカーを （2）。\n　わたしは いま 日本に います。かぞくは とおい 国に います。（3）、ときどき さびしいです。でも、毎週 電話で 話します。こんどの なつ休みに （4）。",
+     "options": [
+      "でも",
+      "しかし",
+      "では",
+      "だから"
+     ],
+     "answer": 4,
+     "explanation": "Far away, so (だから) lonely."
+    },
+    {
+     "id": "T2-grammar-M3-04",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （4）?",
+     "passage": "【わたしの かぞく】\n　わたしの かぞくは 四人です。父と 母と おとうとと わたしです。父は ぎんこうで （1）。母は りょうりが 上手です。わたしは 母の りょうりが いちばん すきです。\n　おとうとは 十五さいです。サッカーが すきで、毎日 学校の あとで サッカーを （2）。\n　わたしは いま 日本に います。かぞくは とおい 国に います。（3）、ときどき さびしいです。でも、毎週 電話で 話します。こんどの なつ休みに （4）。",
+     "options": [
+      "国へ かえります",
+      "国へ かえって いました",
+      "国へ かえりました",
+      "国へ かえりませんでした"
+     ],
+     "answer": 1,
+     "explanation": "こんどの (next) needs a non-past verb."
+    },
+    {
+     "id": "T2-reading-M4-01",
+     "section": "reading",
+     "type": "Short passage 内容理解（短文）",
+     "question": "学生は 火よう日に 何を もって 行きますか。",
+     "passage": "（学校で）学生が この おしらせを 読みました。\n\nりゅうがくせいの みなさんへ\n来週の 月よう日は 休みです。火よう日は いつもの じゅぎょうが あります。火よう日の 一時間目は テストですから、くろい ペンを もって 来て ください。えんぴつは つかいません。",
+     "options": [
+      "えんぴつ",
+      "何も もって 行きません",
+      "くろい ペンと えんぴつ",
+      "くろい ペン"
+     ],
+     "answer": 4,
+     "explanation": null
+    },
+    {
+     "id": "T2-reading-M4-02",
+     "section": "reading",
+     "type": "Short passage 内容理解（短文）",
+     "question": "キムさんは 土よう日、何時に どこへ 行きますか。",
+     "passage": "（キムさんが ジョンさんから メールを もらいました。）\n\nキムさん\nこんどの 土よう日、いっしょに えいがを 見ませんか。えいがは 二時からです。一時半に 駅の まえで 会いましょう。えいがの あとで、ごはんを 食べに 行きましょう。\nジョン",
+     "options": [
+      "二時に 駅の まえへ 行きます。",
+      "一時半に えいがかんへ 行きます。",
+      "一時半に 駅の まえへ 行きます。",
+      "二時に レストランへ 行きます。"
+     ],
+     "answer": 3,
+     "explanation": null
+    },
+    {
+     "id": "T2-reading-M5-01",
+     "section": "reading",
+     "type": "Mid-size passage 内容理解（中文）",
+     "question": "リンさんの カメラは だれに もらいましたか。",
+     "passage": "【わたしの しゅみ】\n\n　わたしの しゅみは しゃしんを とる ことです。日本へ 来る とき、国で 父に カメラを もらいました。\n　休みの 日は いつも カメラを もって、いろいろな ところへ 行きます。はるは こうえんで 花の しゃしんを とりました。なつは うみの しゃしんを たくさん とりました。\n　先月、とった しゃしんを 学校の 先生に 見せました。先生は 「とても きれいですね。みんなに 見せましょう。」と 言いました。来月、学校の 入口に わたしの しゃしんが ならびます。とても うれしいです。",
+     "options": [
+      "先生",
+      "お母さん",
+      "お父さん",
+      "友だち"
+     ],
+     "answer": 3,
+     "explanation": null
+    },
+    {
+     "id": "T2-reading-M5-02",
+     "section": "reading",
+     "type": "Mid-size passage 内容理解（中文）",
+     "question": "来月、何が ありますか。",
+     "passage": "【わたしの しゅみ】\n\n　わたしの しゅみは しゃしんを とる ことです。日本へ 来る とき、国で 父に カメラを もらいました。\n　休みの 日は いつも カメラを もって、いろいろな ところへ 行きます。はるは こうえんで 花の しゃしんを とりました。なつは うみの しゃしんを たくさん とりました。\n　先月、とった しゃしんを 学校の 先生に 見せました。先生は 「とても きれいですね。みんなに 見せましょう。」と 言いました。来月、学校の 入口に わたしの しゃしんが ならびます。とても うれしいです。",
+     "options": [
+      "リンさんが 新しい カメラを 買います。",
+      "学校の 入口で リンさんの しゃしんを 見る ことが できます。",
+      "リンさんが うみへ しゃしんを とりに 行きます。",
+      "リンさんが 先生の しゃしんを とります。"
+     ],
+     "answer": 2,
+     "explanation": null
+    },
+    {
+     "id": "T2-reading-M6-01",
+     "section": "reading",
+     "type": "Information retrieval 情報検索",
+     "question": "アンナさんは どの クラスに 入りますか。",
+     "passage": "アンナさんは ひらがなと カタカナが わかります。月よう日から 金よう日の 午前中に 時間が あります。\n\n日本語 クラスの あんない\nA　月・水 18:00～19:30　はじめて 日本語を べんきょうする 人　3,000円\nB　火・木 10:00～11:30　ひらがなと カタカナが わかる 人　3,000円\nC　土 13:00～16:00　かんじを べんきょうしたい 人　4,000円\nD　日 10:00～12:00　会話を れんしゅうしたい 人　2,500円",
+     "options": [
+      "A",
+      "D",
+      "B",
+      "C"
+     ],
+     "answer": 3,
+     "explanation": "Only B is on a weekday morning and fits her level."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "questions": [
+    {
+     "id": "T3-vocab-M1-01",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【外国】へ 行きたいです。",
+     "passage": null,
+     "options": [
+      "そとくに",
+      "がいごく",
+      "かいこく",
+      "がいこく"
+     ],
+     "answer": 4,
+     "explanation": "外国 (がいこく) = foreign country."
+    },
+    {
+     "id": "T3-vocab-M1-02",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【母】と かいものを しました。",
+     "passage": null,
+     "options": [
+      "あね",
+      "いもうと",
+      "はは",
+      "ちち"
+     ],
+     "answer": 3,
+     "explanation": "母 (はは) = (my) mother."
+    },
+    {
+     "id": "T3-vocab-M1-03",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【午後】 三時に 会いましょう。",
+     "passage": null,
+     "options": [
+      "こご",
+      "ごこ",
+      "ごご",
+      "ごぜん"
+     ],
+     "answer": 3,
+     "explanation": "午後 (ごご) = p.m.; 午前 (ごぜん) = a.m."
+    },
+    {
+     "id": "T3-vocab-M1-04",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【新しい】 くつを 買いました。",
+     "passage": null,
+     "options": [
+      "あたらしい",
+      "あらたしい",
+      "ふるい",
+      "あたしい"
+     ],
+     "answer": 1,
+     "explanation": "新しい (あたらしい) = new."
+    },
+    {
+     "id": "T3-vocab-M1-05",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "これは 【百円】の ペンです。",
+     "passage": null,
+     "options": [
+      "ひゃくねん",
+      "はくえん",
+      "びゃくえん",
+      "ひゃくえん"
+     ],
+     "answer": 4,
+     "explanation": "百 (ひゃく) + 円 (えん)."
+    },
+    {
+     "id": "T3-vocab-M1-06",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【川】で およぎました。",
+     "passage": null,
+     "options": [
+      "やま",
+      "かわ",
+      "いけ",
+      "うみ"
+     ],
+     "answer": 2,
+     "explanation": "川 (かわ) = river."
+    },
+    {
+     "id": "T3-vocab-M1-07",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【毎ばん】 テレビを 見ます。",
+     "passage": null,
+     "options": [
+      "まいばん",
+      "まいにち",
+      "まいぱん",
+      "まいあさ"
+     ],
+     "answer": 1,
+     "explanation": "毎ばん (まいばん) = every evening."
+    },
+    {
+     "id": "T3-vocab-M2-01",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【タクシー】で かえりました。",
+     "passage": null,
+     "options": [
+      "タクツー",
+      "タワシー",
+      "ククシー",
+      "タクシー"
+     ],
+     "answer": 4,
+     "explanation": "タクシー = taxi."
+    },
+    {
+     "id": "T3-vocab-M2-02",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【ひだりて】で 書きます。",
+     "passage": null,
+     "options": [
+      "左手",
+      "左毛",
+      "右手",
+      "在手"
+     ],
+     "answer": 1,
+     "explanation": "左手 (ひだりて) = left hand."
+    },
+    {
+     "id": "T3-vocab-M2-03",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【まいしゅう】 プールへ 行きます。",
+     "passage": null,
+     "options": [
+      "毎周",
+      "毎遇",
+      "母週",
+      "毎週"
+     ],
+     "answer": 4,
+     "explanation": "毎週 (まいしゅう) = every week."
+    },
+    {
+     "id": "T3-vocab-M2-04",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【おおきい】 いぬが います。",
+     "passage": null,
+     "options": [
+      "太きい",
+      "いぬきい",
+      "大きい",
+      "天きい"
+     ],
+     "answer": 3,
+     "explanation": "大きい (おおきい) = big."
+    },
+    {
+     "id": "T3-vocab-M2-05",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【がっこう】の まえで まって います。",
+     "passage": null,
+     "options": [
+      "学校",
+      "学枚",
+      "字校",
+      "学交"
+     ],
+     "answer": 1,
+     "explanation": "学校 (がっこう) = school."
+    },
+    {
+     "id": "T3-vocab-M3-01",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "のどが かわきましたから、（　）を 飲みたいです。",
+     "passage": null,
+     "options": [
+      "にく",
+      "みず",
+      "パン",
+      "くつ"
+     ],
+     "answer": 2,
+     "explanation": "Only water can be drunk."
+    },
+    {
+     "id": "T3-vocab-M3-02",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "かぜを ひいて、あたまが （　）です。",
+     "passage": null,
+     "options": [
+      "いたい",
+      "うすい",
+      "ふとい",
+      "せまい"
+     ],
+     "answer": 1,
+     "explanation": "Headache: あたまが いたい."
+    },
+    {
+     "id": "T3-vocab-M3-03",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "この へやは （　）ですから、人が たくさん 入ります。",
+     "passage": null,
+     "options": [
+      "ちいさい",
+      "ひくい",
+      "ひろい",
+      "せまい"
+     ],
+     "answer": 3,
+     "explanation": "A big (ひろい) room holds many people."
+    },
+    {
+     "id": "T3-vocab-M3-04",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "「（　）」と 言って、ごはんを 食べました。",
+     "passage": null,
+     "options": [
+      "ごちそうさまでした",
+      "いってきます",
+      "おかえりなさい",
+      "いただきます"
+     ],
+     "answer": 4,
+     "explanation": "Said before eating: いただきます."
+    },
+    {
+     "id": "T3-vocab-M3-05",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "ふゆは さむいですから、（　）を つけます。",
+     "passage": null,
+     "options": [
+      "れいぞうこ",
+      "まど",
+      "ストーブ",
+      "エレベーター"
+     ],
+     "answer": 3,
+     "explanation": "Turn on the heater (ストーブ)."
+    },
+    {
+     "id": "T3-vocab-M3-06",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "「この りんごは （　）ですか。」「一つ 百円です。」",
+     "passage": null,
+     "options": [
+      "いくら",
+      "いくつ",
+      "どれ",
+      "いつ"
+     ],
+     "answer": 1,
+     "explanation": "Asking a price: いくら."
+    },
+    {
+     "id": "T3-vocab-M4-01",
+     "section": "vocab",
+     "type": "Paraphrases 言い換え類義",
+     "question": "あさごはんの まえに シャワーを あびました。",
+     "passage": null,
+     "options": [
+      "あさごはんを 食べてから、シャワーを あびました。",
+      "シャワーを あびてから、あさごはんを 食べました。",
+      "あさごはんを 食べないで、シャワーを あびました。",
+      "ひるごはんの まえに シャワーを あびました。"
+     ],
+     "answer": 2,
+     "explanation": "Shower first, then breakfast."
+    },
+    {
+     "id": "T3-vocab-M4-02",
+     "section": "vocab",
+     "type": "Paraphrases 言い換え類義",
+     "question": "げんかんに だれも いません。",
+     "passage": null,
+     "options": [
+      "げんかんに 人が いません。",
+      "げんかんに 人が います。",
+      "げんかんに 人が たくさん います。",
+      "げんかんに 人が 一人 います。"
+     ],
+     "answer": 1,
+     "explanation": "だれも いません = nobody is there."
+    },
+    {
+     "id": "T3-vocab-M4-03",
+     "section": "vocab",
+     "type": "Paraphrases 言い換え類義",
+     "question": "この もんだいは やさしいです。",
+     "passage": null,
+     "options": [
+      "この もんだいは おもしろくないです。",
+      "この もんだいは みじかいです。",
+      "この もんだいは むずかしくないです。",
+      "この もんだいは ながくないです。"
+     ],
+     "answer": 3,
+     "explanation": "やさしい = easy = not difficult."
+    },
+    {
+     "id": "T3-grammar-M1-01",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "なにか 飲みもの（　） ほしいです。",
+     "passage": null,
+     "options": [
+      "を",
+      "が",
+      "に",
+      "で"
+     ],
+     "answer": 2,
+     "explanation": "ほしい takes が."
+    },
+    {
+     "id": "T3-grammar-M1-02",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "あの 人は 学生（　） ありません。",
+     "passage": null,
+     "options": [
+      "では",
+      "には",
+      "とは",
+      "から"
+     ],
+     "answer": 1,
+     "explanation": "Negative of です: では ありません."
+    },
+    {
+     "id": "T3-grammar-M1-03",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "きのうの テストは やさし（　）です。",
+     "passage": null,
+     "options": [
+      "かった",
+      "く",
+      "い",
+      "くて"
+     ],
+     "answer": 1,
+     "explanation": "Past of やさしい: やさしかったです."
+    },
+    {
+     "id": "T3-grammar-M1-04",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "「いつ 日本へ 来ましたか。」「三年（　）に 来ました。」",
+     "passage": null,
+     "options": [
+      "あと",
+      "から",
+      "まで",
+      "まえ"
+     ],
+     "answer": 4,
+     "explanation": "Three years ago: 三年まえに."
+    },
+    {
+     "id": "T3-grammar-M1-05",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "毎日 一時間（　） 日本語を べんきょうします。",
+     "passage": null,
+     "options": [
+      "ごろ",
+      "から",
+      "ぐらい",
+      "まで"
+     ],
+     "answer": 3,
+     "explanation": "About an hour: 一時間ぐらい (ごろ is for a point in time)."
+    },
+    {
+     "id": "T3-grammar-M1-06",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "つかれましたから、少し やすみ（　）です。",
+     "passage": null,
+     "options": [
+      "ない",
+      "たい",
+      "ます",
+      "て"
+     ],
+     "answer": 2,
+     "explanation": "Want to: ～たいです."
+    },
+    {
+     "id": "T3-grammar-M1-07",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "「あなたの かさは どれですか。」「その あおい（　）です。」",
+     "passage": null,
+     "options": [
+      "で",
+      "の",
+      "が",
+      "な"
+     ],
+     "answer": 2,
+     "explanation": "The blue one: あおいの."
+    },
+    {
+     "id": "T3-grammar-M1-08",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "この へやは しずか（　） きれいです。",
+     "passage": null,
+     "options": [
+      "に",
+      "くて",
+      "で",
+      "て"
+     ],
+     "answer": 3,
+     "explanation": "しずか → しずかで (joining)."
+    },
+    {
+     "id": "T3-grammar-M1-09",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "えいがを 見（　）、ごはんを 食べました。",
+     "passage": null,
+     "options": [
+      "てから",
+      "たから",
+      "まえ",
+      "るから"
+     ],
+     "answer": 1,
+     "explanation": "After watching: 見てから."
+    },
+    {
+     "id": "T3-grammar-M2-01",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "テストの ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ しました。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "まえ",
+      "べんきょう",
+      "よく",
+      "に"
+     ],
+     "answer": 3,
+     "explanation": "Correct order: まえ → に → よく → べんきょう"
+    },
+    {
+     "id": "T3-grammar-M2-02",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "これは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ です。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "もらった",
+      "に",
+      "先生",
+      "じしょ"
+     ],
+     "answer": 1,
+     "explanation": "Correct order: 先生 → に → もらった → じしょ"
+    },
+    {
+     "id": "T3-grammar-M2-03",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "日よう日は ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ ませんでした。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "へ",
+      "どこ",
+      "行き",
+      "も"
+     ],
+     "answer": 4,
+     "explanation": "Correct order: どこ → へ → も → 行き"
+    },
+    {
+     "id": "T3-grammar-M2-04",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "わたしの ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ が、あかるいです。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "です",
+      "せまい",
+      "は",
+      "へや"
+     ],
+     "answer": 2,
+     "explanation": "Correct order: へや → は → せまい → です"
+    },
+    {
+     "id": "T3-grammar-M3-01",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （1）?",
+     "passage": "【日本の 電車】\n　わたしの 国では、電車は あまり （1）。でも、日本では 電車が とても べんりです。毎あさ たくさんの 人が 電車に のって、会社や 学校へ 行きます。あさの 電車は 人が 多いですから、いつも （2）。\n　わたしは 毎日 電車で 大学へ 行きます。電車の 中で 日本語の 本を 読んだり、おんがくを （3） します。\n　日本の 電車は 時間に おくれません。わたしは 日本の 電車が （4）。",
+     "options": [
+      "あるでしょう",
+      "ありましょう",
+      "ありません",
+      "あります"
+     ],
+     "answer": 3,
+     "explanation": "あまり needs a negative."
+    },
+    {
+     "id": "T3-grammar-M3-02",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （2）?",
+     "passage": "【日本の 電車】\n　わたしの 国では、電車は あまり （1）。でも、日本では 電車が とても べんりです。毎あさ たくさんの 人が 電車に のって、会社や 学校へ 行きます。あさの 電車は 人が 多いですから、いつも （2）。\n　わたしは 毎日 電車で 大学へ 行きます。電車の 中で 日本語の 本を 読んだり、おんがくを （3） します。\n　日本の 電車は 時間に おくれません。わたしは 日本の 電車が （4）。",
+     "options": [
+      "すわる ことが できません",
+      "すわりましょう",
+      "すわって ください",
+      "すわりたく ありません"
+     ],
+     "answer": 1,
+     "explanation": "Crowded, so you cannot sit."
+    },
+    {
+     "id": "T3-grammar-M3-03",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （3）?",
+     "passage": "【日本の 電車】\n　わたしの 国では、電車は あまり （1）。でも、日本では 電車が とても べんりです。毎あさ たくさんの 人が 電車に のって、会社や 学校へ 行きます。あさの 電車は 人が 多いですから、いつも （2）。\n　わたしは 毎日 電車で 大学へ 行きます。電車の 中で 日本語の 本を 読んだり、おんがくを （3） します。\n　日本の 電車は 時間に おくれません。わたしは 日本の 電車が （4）。",
+     "options": [
+      "聞く",
+      "聞かない",
+      "聞いて",
+      "聞いたり"
+     ],
+     "answer": 4,
+     "explanation": "～たり ～たり する."
+    },
+    {
+     "id": "T3-grammar-M3-04",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （4）?",
+     "passage": "【日本の 電車】\n　わたしの 国では、電車は あまり （1）。でも、日本では 電車が とても べんりです。毎あさ たくさんの 人が 電車に のって、会社や 学校へ 行きます。あさの 電車は 人が 多いですから、いつも （2）。\n　わたしは 毎日 電車で 大学へ 行きます。電車の 中で 日本語の 本を 読んだり、おんがくを （3） します。\n　日本の 電車は 時間に おくれません。わたしは 日本の 電車が （4）。",
+     "options": [
+      "きらいに なりました",
+      "大すきに なりました",
+      "大すきでは ありません",
+      "きらいでした"
+     ],
+     "answer": 2,
+     "explanation": "The text praises the trains."
+    },
+    {
+     "id": "T3-reading-M4-01",
+     "section": "reading",
+     "type": "Short passage 内容理解（短文）",
+     "question": "「わたし」は おきてから すぐ 何を しますか。",
+     "passage": "わたしは 毎あさ 六時に おきます。おきてから、いぬと いっしょに 三十分 さんぽします。それから シャワーを あびて、あさごはんを 食べます。七時半に うちを 出ます。",
+     "options": [
+      "うちを 出ます。",
+      "シャワーを あびます。",
+      "あさごはんを 食べます。",
+      "いぬと さんぽします。"
+     ],
+     "answer": 4,
+     "explanation": null
+    },
+    {
+     "id": "T3-reading-M4-02",
+     "section": "reading",
+     "type": "Short passage 内容理解（短文）",
+     "question": "トムさんは テレビを 見る まえに 何を しますか。",
+     "passage": "（うちで）トムさんが 学校から かえりました。テーブルの 上に お母さんの メモが ありました。\n\nトムへ\nお母さんは かいものに 行きます。六時ごろ かえります。れいぞうこに ケーキが ありますから、食べて ください。しゅくだいを してから、テレビを 見て くださいね。\n母",
+     "options": [
+      "しゅくだいを します。",
+      "かいものに 行きます。",
+      "ケーキを 買います。",
+      "お母さんに 電話を かけます。"
+     ],
+     "answer": 1,
+     "explanation": null
+    },
+    {
+     "id": "T3-reading-M5-01",
+     "section": "reading",
+     "type": "Mid-size passage 内容理解（中文）",
+     "question": "マイクさんは 一週間に 何日 はたらきますか。",
+     "passage": "【アルバイト】\n\n　わたしは 毎週 土よう日と 日よう日に、駅の ちかくの レストランで アルバイトを して います。あさ 十時から 午後 四時まで はたらきます。\n　はじめは 日本語が あまり 上手では ありませんでしたから、おきゃくさんの 言う ことが よく わかりませんでした。店の 人は いつも ゆっくり 話しました。\n　いまは おきゃくさんと 日本語で 話す ことが できます。アルバイトは たいへんですが、日本語が 上手に なりましたから、とても たのしいです。",
+     "options": [
+      "四日",
+      "六日",
+      "二日",
+      "一日"
+     ],
+     "answer": 3,
+     "explanation": null
+    },
+    {
+     "id": "T3-reading-M5-02",
+     "section": "reading",
+     "type": "Mid-size passage 内容理解（中文）",
+     "question": "マイクさんは どうして アルバイトが たのしいですか。",
+     "passage": "【アルバイト】\n\n　わたしは 毎週 土よう日と 日よう日に、駅の ちかくの レストランで アルバイトを して います。あさ 十時から 午後 四時まで はたらきます。\n　はじめは 日本語が あまり 上手では ありませんでしたから、おきゃくさんの 言う ことが よく わかりませんでした。店の 人は いつも ゆっくり 話しました。\n　いまは おきゃくさんと 日本語で 話す ことが できます。アルバイトは たいへんですが、日本語が 上手に なりましたから、とても たのしいです。",
+     "options": [
+      "おきゃくさんが やさしいからです。",
+      "店が 駅の ちかくに あるからです。",
+      "はたらく 時間が みじかいからです。",
+      "日本語が 上手に なったからです。"
+     ],
+     "answer": 4,
+     "explanation": null
+    },
+    {
+     "id": "T3-reading-M6-01",
+     "section": "reading",
+     "type": "Information retrieval 情報検索",
+     "question": "マリアさんは 何時の バスに のりますか。",
+     "passage": "マリアさんは 九時の じゅぎょうに 出ます。じゅぎょうの 十分まえに 大学に つきたいです。いちばん おそい バスに のりたいです。\n\nさくら駅 → みどり大学 バス\n7:10　7:40　8:05　8:30　9:00\n※ さくら駅から みどり大学まで 二十分 かかります。",
+     "options": [
+      "8:30",
+      "9:00",
+      "7:40",
+      "8:05"
+     ],
+     "answer": 1,
+     "explanation": "Arrive by 8:50; 8:30 + 20 min = 8:50."
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "questions": [
+    {
+     "id": "T4-vocab-M1-01",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "この 【本】は おもしろいです。",
+     "passage": null,
+     "options": [
+      "ぼん",
+      "ほう",
+      "ほん",
+      "もと"
+     ],
+     "answer": 3,
+     "explanation": "本 (ほん) = book."
+    },
+    {
+     "id": "T4-vocab-M1-02",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【友だち】と あそびました。",
+     "passage": null,
+     "options": [
+      "ともたち",
+      "ともだち",
+      "ともがち",
+      "ゆうだち"
+     ],
+     "answer": 2,
+     "explanation": "友だち (ともだち) = friend."
+    },
+    {
+     "id": "T4-vocab-M1-03",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【白い】 ねこが います。",
+     "passage": null,
+     "options": [
+      "あおい",
+      "あかい",
+      "くろい",
+      "しろい"
+     ],
+     "answer": 4,
+     "explanation": "白い (しろい) = white."
+    },
+    {
+     "id": "T4-vocab-M1-04",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【入口】は あちらです。",
+     "passage": null,
+     "options": [
+      "にゅうぐち",
+      "いりくち",
+      "でぐち",
+      "いりぐち"
+     ],
+     "answer": 4,
+     "explanation": "入口 (いりぐち) = entrance; ぐ has dakuten."
+    },
+    {
+     "id": "T4-vocab-M1-05",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【九月】に りょこうします。",
+     "passage": null,
+     "options": [
+      "くつき",
+      "くげつ",
+      "くがつ",
+      "きゅうがつ"
+     ],
+     "answer": 3,
+     "explanation": "September is くがつ, not きゅうがつ."
+    },
+    {
+     "id": "T4-vocab-M1-06",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "ここに 【名前】を 書いて ください。",
+     "passage": null,
+     "options": [
+      "なまえ",
+      "ななえ",
+      "めいぜん",
+      "なめえ"
+     ],
+     "answer": 1,
+     "explanation": "名前 (なまえ) = name."
+    },
+    {
+     "id": "T4-vocab-M1-07",
+     "section": "vocab",
+     "type": "Kanji reading 漢字読み",
+     "question": "【休み】の 日は 何を しますか。",
+     "passage": null,
+     "options": [
+      "やずみ",
+      "やすみ",
+      "すみ",
+      "きゅうみ"
+     ],
+     "answer": 2,
+     "explanation": "休み (やすみ) = day off; holiday."
+    },
+    {
+     "id": "T4-vocab-M2-01",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【コーヒー】を 飲みます。",
+     "passage": null,
+     "options": [
+      "コーヒイ",
+      "コーヒー",
+      "コーピー",
+      "ローヒー"
+     ],
+     "answer": 2,
+     "explanation": "コーヒー = coffee."
+    },
+    {
+     "id": "T4-vocab-M2-02",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【そら】が あおいです。",
+     "passage": null,
+     "options": [
+      "空",
+      "穴",
+      "宅",
+      "究"
+     ],
+     "answer": 1,
+     "explanation": "空 (そら) = sky."
+    },
+    {
+     "id": "T4-vocab-M2-03",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "しんぶんを 【よみます】。",
+     "passage": null,
+     "options": [
+      "話みます",
+      "続みます",
+      "読みます",
+      "語みます"
+     ],
+     "answer": 3,
+     "explanation": "読みます (よみます) = read."
+    },
+    {
+     "id": "T4-vocab-M2-04",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "【ごぜん】 十時に 会いましょう。",
+     "passage": null,
+     "options": [
+      "牛前",
+      "午箭",
+      "千前",
+      "午前"
+     ],
+     "answer": 4,
+     "explanation": "午前 (ごぜん) = a.m."
+    },
+    {
+     "id": "T4-vocab-M2-05",
+     "section": "vocab",
+     "type": "Orthography 表記",
+     "question": "ごはんを 【たべます】。",
+     "passage": null,
+     "options": [
+      "養べます",
+      "食べます",
+      "飲べます",
+      "良べます"
+     ],
+     "answer": 2,
+     "explanation": "食べます (たべます) = eat."
+    },
+    {
+     "id": "T4-vocab-M3-01",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "わたしの へやは 二（　）に あります。",
+     "passage": null,
+     "options": [
+      "まい",
+      "かい",
+      "だい",
+      "ばん"
+     ],
+     "answer": 2,
+     "explanation": "Floor counter: かい (二かい = 2nd floor)."
+    },
+    {
+     "id": "T4-vocab-M3-02",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "あたまが いたかったですから、会社を （　）。",
+     "passage": null,
+     "options": [
+      "つとめました",
+      "はたらきました",
+      "すみました",
+      "やすみました"
+     ],
+     "answer": 4,
+     "explanation": "Headache, so I took a day off (やすみました)."
+    },
+    {
+     "id": "T4-vocab-M3-03",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "この 道を （　） 行くと、駅が あります。",
+     "passage": null,
+     "options": [
+      "たくさん",
+      "まっすぐ",
+      "とても",
+      "ちょうど"
+     ],
+     "answer": 2,
+     "explanation": "Go straight (まっすぐ)."
+    },
+    {
+     "id": "T4-vocab-M3-04",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "「では、（　）。」「また あした。」",
+     "passage": null,
+     "options": [
+      "いらっしゃいませ",
+      "いただきます",
+      "さようなら",
+      "こんにちは"
+     ],
+     "answer": 3,
+     "explanation": "Saying goodbye."
+    },
+    {
+     "id": "T4-vocab-M3-05",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "日本の なつは とても （　）ですから、よく シャワーを あびます。",
+     "passage": null,
+     "options": [
+      "あつい",
+      "すずしい",
+      "さむい",
+      "つめたい"
+     ],
+     "answer": 1,
+     "explanation": "Hot (あつい), so showers."
+    },
+    {
+     "id": "T4-vocab-M3-06",
+     "section": "vocab",
+     "type": "Contextually-defined expressions 文脈規定",
+     "question": "「あの 人は （　）ですか。」「山下さんです。」",
+     "passage": null,
+     "options": [
+      "どこ",
+      "なに",
+      "いつ",
+      "だれ"
+     ],
+     "answer": 4,
+     "explanation": "Asking who: だれ."
+    },
+    {
+     "id": "T4-vocab-M4-01",
+     "section": "vocab",
+     "type": "Paraphrases 言い換え類義",
+     "question": "来月 けっこんします。",
+     "passage": null,
+     "options": [
+      "この 月に けっこんします。",
+      "まえの 月に けっこんしました。",
+      "先月 けっこんしました。",
+      "つぎの 月に けっこんします。"
+     ],
+     "answer": 4,
+     "explanation": "来月 = next month."
+    },
+    {
+     "id": "T4-vocab-M4-02",
+     "section": "vocab",
+     "type": "Paraphrases 言い換え類義",
+     "question": "毎ばん 本を 読みます。",
+     "passage": null,
+     "options": [
+      "よるは いつも 本を 読みます。",
+      "よるは あまり 本を 読みません。",
+      "あさは いつも 本を 読みます。",
+      "ときどき よる 本を 読みます。"
+     ],
+     "answer": 1,
+     "explanation": "毎ばん = every evening."
+    },
+    {
+     "id": "T4-vocab-M4-03",
+     "section": "vocab",
+     "type": "Paraphrases 言い換え類義",
+     "question": "トイレは あちらです。",
+     "passage": null,
+     "options": [
+      "きょうしつは あちらです。",
+      "おてあらいは あちらです。",
+      "げんかんは あちらです。",
+      "だいどころは あちらです。"
+     ],
+     "answer": 2,
+     "explanation": "トイレ = おてあらい."
+    },
+    {
+     "id": "T4-grammar-M1-01",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "「へやに だれ（　） いますか。」「いいえ、だれも いません。」",
+     "passage": null,
+     "options": [
+      "が",
+      "も",
+      "を",
+      "か"
+     ],
+     "answer": 4,
+     "explanation": "Yes/no question \"anyone?\": だれか."
+    },
+    {
+     "id": "T4-grammar-M1-02",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "毎ばん 十時（　） ねます。",
+     "passage": null,
+     "options": [
+      "ずつ",
+      "しか",
+      "も",
+      "ごろ"
+     ],
+     "answer": 4,
+     "explanation": "Around (a time): ごろ."
+    },
+    {
+     "id": "T4-grammar-M1-03",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "わたしは あに（　） せが たかいです。",
+     "passage": null,
+     "options": [
+      "まで",
+      "から",
+      "より",
+      "ほど"
+     ],
+     "answer": 3,
+     "explanation": "Taller than: より."
+    },
+    {
+     "id": "T4-grammar-M1-04",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "日本語の 本を 読む（　）が すきです。",
+     "passage": null,
+     "options": [
+      "を",
+      "の",
+      "で",
+      "に"
+     ],
+     "answer": 2,
+     "explanation": "Verb + の makes a noun: 読むのが すき."
+    },
+    {
+     "id": "T4-grammar-M1-05",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "「りんごは 一つ 百円です。三つ（　） 三百円です。」",
+     "passage": null,
+     "options": [
+      "で",
+      "が",
+      "に",
+      "を"
+     ],
+     "answer": 1,
+     "explanation": "Three of them in total: 三つで."
+    },
+    {
+     "id": "T4-grammar-M1-06",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "ここに 名前を 書いて（　）。",
+     "passage": null,
+     "options": [
+      "ですか",
+      "だから",
+      "でしょう",
+      "ください"
+     ],
+     "answer": 4,
+     "explanation": "Please write: 書いて ください."
+    },
+    {
+     "id": "T4-grammar-M1-07",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "「先生は もう かえりましたか。」「いいえ、まだ きょうしつに （　）。」",
+     "passage": null,
+     "options": [
+      "います",
+      "あります",
+      "いません",
+      "ありません"
+     ],
+     "answer": 1,
+     "explanation": "People: いる. まだ + positive = still there."
+    },
+    {
+     "id": "T4-grammar-M1-08",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "来週の 日よう日に 友だちと 山へ 行く（　）です。",
+     "passage": null,
+     "options": [
+      "ほど",
+      "つもり",
+      "ため",
+      "まで"
+     ],
+     "answer": 2,
+     "explanation": "Plan: 行く つもりです."
+    },
+    {
+     "id": "T4-grammar-M1-09",
+     "section": "grammar",
+     "type": "Grammar form 文法形式の判断",
+     "question": "雨が ふって いる（　）、出かけません。",
+     "passage": null,
+     "options": [
+      "まで",
+      "ながら",
+      "から",
+      "のに"
+     ],
+     "answer": 3,
+     "explanation": "Reason: because it is raining."
+    },
+    {
+     "id": "T4-grammar-M2-01",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "この ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ です。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "おいしい",
+      "は",
+      "からくて",
+      "りょうり"
+     ],
+     "answer": 3,
+     "explanation": "Correct order: りょうり → は → からくて → おいしい"
+    },
+    {
+     "id": "T4-grammar-M2-02",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "あの ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ 人は だれですか。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "かけて",
+      "めがね",
+      "いる",
+      "を"
+     ],
+     "answer": 1,
+     "explanation": "Correct order: めがね → を → かけて → いる"
+    },
+    {
+     "id": "T4-grammar-M2-03",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "ここは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ アパートです。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "いる",
+      "すんで",
+      "わたし",
+      "が"
+     ],
+     "answer": 2,
+     "explanation": "Correct order: わたし → が → すんで → いる"
+    },
+    {
+     "id": "T4-grammar-M2-04",
+     "section": "grammar",
+     "type": "Sentence composition 文の組み立て",
+     "question": "ゆうべは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ で、すぐ ねました。\n(Put the pieces in order. Which one goes in ★?)",
+     "passage": null,
+     "options": [
+      "くすり",
+      "を",
+      "あと",
+      "のんだ"
+     ],
+     "answer": 4,
+     "explanation": "Correct order: くすり → を → のんだ → あと"
+    },
+    {
+     "id": "T4-grammar-M3-01",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （1）?",
+     "passage": "【しゅうまつ】\n　先週の 土よう日、友だちと いっしょに 山へ 行きました。あさ 六時に 駅で 友だちに （1）、電車に のりました。山まで 電車で 二時間 （2）。\n　山は 少し さむかったですが、天気が よかったです。山の 上から まちが よく 見えました。（3） きれいでした。山の 上で 母が つくった おべんとうを 食べました。とても おいしかったです。\n　ゆうがた うちへ かえりました。とても つかれましたが、たのしい 一日でした。また 友だちと 山へ （4）。",
+     "options": [
+      "会いたい",
+      "会いに",
+      "会って",
+      "会うから"
+     ],
+     "answer": 3,
+     "explanation": "Met, then got on: 会って."
+    },
+    {
+     "id": "T4-grammar-M3-02",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （2）?",
+     "passage": "【しゅうまつ】\n　先週の 土よう日、友だちと いっしょに 山へ 行きました。あさ 六時に 駅で 友だちに （1）、電車に のりました。山まで 電車で 二時間 （2）。\n　山は 少し さむかったですが、天気が よかったです。山の 上から まちが よく 見えました。（3） きれいでした。山の 上で 母が つくった おべんとうを 食べました。とても おいしかったです。\n　ゆうがた うちへ かえりました。とても つかれましたが、たのしい 一日でした。また 友だちと 山へ （4）。",
+     "options": [
+      "しました",
+      "かかりました",
+      "なりました",
+      "ありました"
+     ],
+     "answer": 2,
+     "explanation": "Time taken: かかる."
+    },
+    {
+     "id": "T4-grammar-M3-03",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （3）?",
+     "passage": "【しゅうまつ】\n　先週の 土よう日、友だちと いっしょに 山へ 行きました。あさ 六時に 駅で 友だちに （1）、電車に のりました。山まで 電車で 二時間 （2）。\n　山は 少し さむかったですが、天気が よかったです。山の 上から まちが よく 見えました。（3） きれいでした。山の 上で 母が つくった おべんとうを 食べました。とても おいしかったです。\n　ゆうがた うちへ かえりました。とても つかれましたが、たのしい 一日でした。また 友だちと 山へ （4）。",
+     "options": [
+      "とても",
+      "もう",
+      "あまり",
+      "ぜんぜん"
+     ],
+     "answer": 1,
+     "explanation": "Positive sentence: とても."
+    },
+    {
+     "id": "T4-grammar-M3-04",
+     "section": "grammar",
+     "type": "Text grammar 文章の文法",
+     "question": "Which goes in blank （4）?",
+     "passage": "【しゅうまつ】\n　先週の 土よう日、友だちと いっしょに 山へ 行きました。あさ 六時に 駅で 友だちに （1）、電車に のりました。山まで 電車で 二時間 （2）。\n　山は 少し さむかったですが、天気が よかったです。山の 上から まちが よく 見えました。（3） きれいでした。山の 上で 母が つくった おべんとうを 食べました。とても おいしかったです。\n　ゆうがた うちへ かえりました。とても つかれましたが、たのしい 一日でした。また 友だちと 山へ （4）。",
+     "options": [
+      "行きましたか",
+      "行きませんでした",
+      "行って いません",
+      "行きたいです"
+     ],
+     "answer": 4,
+     "explanation": "Wish for the future."
+    },
+    {
+     "id": "T4-reading-M4-01",
+     "section": "reading",
+     "type": "Short passage 内容理解（短文）",
+     "question": "「わたし」は ふゆ、こうえんで 何を しますか。",
+     "passage": "わたしの まちには 大きい こうえんが あります。こうえんの 中に としょかんと プールが あります。わたしは なつは プールで およぎます。ふゆは さむいですから、としょかんで 本を 読みます。",
+     "options": [
+      "プールで およぎます。",
+      "さんぽを します。",
+      "本を 読みます。",
+      "プールの そうじを します。"
+     ],
+     "answer": 3,
+     "explanation": null
+    },
+    {
+     "id": "T4-reading-M4-02",
+     "section": "reading",
+     "type": "Short passage 内容理解（短文）",
+     "question": "八月十六日は 何時に 店が あきますか。",
+     "passage": "（店の 入口に この かみが あります。）\n\nお休みの おしらせ\n八月十三日から 十五日まで 休みます。十六日は 十一時から 店を あけます。（いつもは 十時からです。）",
+     "options": [
+      "十時",
+      "十一時",
+      "十五時",
+      "十三時"
+     ],
+     "answer": 2,
+     "explanation": null
+    },
+    {
+     "id": "T4-reading-M5-01",
+     "section": "reading",
+     "type": "Mid-size passage 内容理解（中文）",
+     "question": "新しい アパートは どんな アパートですか。",
+     "passage": "【わたしの へや】\n\n　わたしは 先月、新しい アパートに ひっこしました。前の アパートは 駅から とおかったですが、新しい アパートは 駅から あるいて 五分です。\n　へやは 少し せまいですが、まどが 大きくて、とても あかるいです。まどから 小さい こうえんが 見えます。\n　一つ こまる ことが あります。となりの へやの 人が よる おそくまで おんがくを 聞きます。だから、ときどき よく ねる ことが できません。こんど、となりの 人に 話しに 行きます。",
+     "options": [
+      "駅から ちかくて、へやが あかるいです。",
+      "駅から とおくて、へやが せまいです。",
+      "駅から ちかいですが、へやが くらいです。",
+      "駅から とおいですが、へやが ひろいです。"
+     ],
+     "answer": 1,
+     "explanation": null
+    },
+    {
+     "id": "T4-reading-M5-02",
+     "section": "reading",
+     "type": "Mid-size passage 内容理解（中文）",
+     "question": "サラさんは どうして こまって いますか。",
+     "passage": "【わたしの へや】\n\n　わたしは 先月、新しい アパートに ひっこしました。前の アパートは 駅から とおかったですが、新しい アパートは 駅から あるいて 五分です。\n　へやは 少し せまいですが、まどが 大きくて、とても あかるいです。まどから 小さい こうえんが 見えます。\n　一つ こまる ことが あります。となりの へやの 人が よる おそくまで おんがくを 聞きます。だから、ときどき よく ねる ことが できません。こんど、となりの 人に 話しに 行きます。",
+     "options": [
+      "駅が とおいからです。",
+      "となりの 人が よる おそくまで おんがくを 聞くからです。",
+      "まどが 小さいからです。",
+      "へやが せまいからです。"
+     ],
+     "answer": 2,
+     "explanation": null
+    },
+    {
+     "id": "T4-reading-M6-01",
+     "section": "reading",
+     "type": "Information retrieval 情報検索",
+     "question": "キムさんが 安く 買う ことが できる ものは どれですか。",
+     "passage": "キムさんは 土よう日の 午前 十一時に スーパーへ 行きます。\n\nやまだ スーパー　土よう日の 安い もの\nたまご 10こ 180円（10時から）\nぎゅうにゅう 1本 150円（一日中）\nりんご 3こ 300円（午後 3時から）\nパン 1こ 100円（あさ 9時から 10時まで）",
+     "options": [
+      "ぎゅうにゅう と パン",
+      "パン と りんご",
+      "たまご と りんご",
+      "たまご と ぎゅうにゅう"
+     ],
+     "answer": 4,
+     "explanation": "At 11:00 only eggs (from 10:00) and milk (all day) are on sale."
+    }
+   ]
+  }
+ ]
+}

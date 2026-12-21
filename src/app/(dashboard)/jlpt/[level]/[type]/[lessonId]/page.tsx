@@ -5,11 +5,13 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { CompleteLessonButton } from "@/components/lessons/complete-lesson-button";
 import { KanjiCardSection } from "@/components/kanji/kanji-card-section";
+import { GrammarPointCard, type GrammarUsage } from "@/components/lessons/grammar-point-card";
 import { getLocale } from "@/lib/get-locale";
 import { loadMessages } from "@/lib/load-messages";
+import { lessonNeighbours, PATH_STEPS, stepIndex, type PathContentType } from "@/lib/learning-path";
 
 type Messages = Record<string, unknown>;
 
@@ -44,16 +46,23 @@ export default async function LessonDetailPage({
   const lesson = await prisma.lesson.findUnique({
     where: { id: lessonId },
     include: {
-      grammarItems: true,
-      vocabularyItems: true,
-      kanjiItems: true,
+      grammarItems: { orderBy: [{ sortOrder: "asc" }, { id: "asc" }] },
+      vocabularyItems: { orderBy: [{ sortOrder: "asc" }, { id: "asc" }] },
+      kanjiItems: { orderBy: [{ sortOrder: "asc" }, { id: "asc" }] },
       userProgress: { where: { userId } },
+      _count: { select: { quizQuestions: true } },
     },
   });
 
-  if (!lesson) notFound();
+  if (!lesson || !PATH_STEPS.some((s) => s.contentType === contentType)) notFound();
 
   const done = lesson.userProgress[0]?.completed ?? false;
+  const lessonScore = lesson.userProgress[0]?.score ?? null;
+  const nav = await lessonNeighbours(level, contentType as PathContentType, lesson.id);
+  const stepNo = stepIndex(contentType) + 1;
+  // Grammar lessons have their own quiz questions; word and kanji quizzes are made from the lesson's items.
+  const hasQuiz =
+    lesson._count.quizQuestions > 0 || lesson.vocabularyItems.length >= 4 || lesson.kanjiItems.length >= 4;
 
   return (
     <div className="max-w-3xl mx-auto space-y-6">
@@ -68,6 +77,12 @@ export default async function LessonDetailPage({
         <h1 className="text-xl font-bold text-gray-900 dark:text-gray-100">{lesson.title}</h1>
       </div>
 
+      {/* Where this lesson sits in the level's path */}
+      <p className="text-xs font-medium text-gray-400 dark:text-gray-500">
+        Step {stepNo} of 4: {nav.step.label} · Lesson {nav.position} of {nav.total}
+        {lessonScore != null && <> · Last quiz score {lessonScore}%</>}
+      </p>
+
       {lesson.description && (
         <p className="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">{lesson.description}</p>
       )}
@@ -75,50 +90,32 @@ export default async function LessonDetailPage({
       {/* Grammar items */}
       {contentType === "GRAMMAR" &&
         lesson.grammarItems.map((g) => {
-          const usage = g.usage as { a: string; b: string } | null;
-          const examples = (g.examples as { jp: string; hiragana?: string; en: string }[]) ?? [];
-          const tExamples = tStrArr(messages, "grammar", g.pattern, "exampleTrans");
+          const usage = g.usage as GrammarUsage | null;
+          const examples = (g.examples as { jp: string; hiragana?: string; romaji?: string; en: string }[]) ?? [];
+          // Translations exist only for the first sample points, which had the short {a, b} usage.
+          const translated = !usage?.forms;
+          const tExamples = translated ? tStrArr(messages, "grammar", g.pattern, "exampleTrans") : null;
           return (
-            <Card key={g.id} className="hover:shadow-md transition-all duration-200">
-              <CardContent className="pt-5 space-y-4">
-                <div className="flex items-center gap-3">
-                  <span className="text-2xl font-bold text-rose-700 dark:text-rose-400">{g.pattern}</span>
-                  <Badge variant="outline">{g.examType}</Badge>
-                </div>
-                <p className="text-indigo-600 dark:text-indigo-400 font-medium">
-                  {tStr(messages, "grammar", g.pattern, "meaning") ?? g.meaning}
-                </p>
-                {usage && (
-                  <div className="border-l-2 border-gray-300 dark:border-gray-600 pl-3 space-y-1 text-sm text-gray-600 dark:text-gray-400">
-                    <p>{tStr(messages, "grammar", g.pattern, "usage_a") ?? usage.a}</p>
-                    <p>{tStr(messages, "grammar", g.pattern, "usage_b") ?? usage.b}</p>
-                  </div>
-                )}
-                {g.commonMistakes && (
-                  <div className="border-l-2 border-amber-400 dark:border-amber-500 pl-3 py-1.5 space-y-0.5 bg-amber-50 dark:bg-amber-950/30 rounded-r-md">
-                    <p className="text-xs font-semibold text-amber-700 dark:text-amber-400 uppercase tracking-wide">Common Mistake</p>
-                    <p className="text-sm text-amber-800 dark:text-amber-300 whitespace-pre-line">
-                      {tStr(messages, "grammar", g.pattern, "commonMistakes") ?? g.commonMistakes}
-                    </p>
-                  </div>
-                )}
-                {examples.length > 0 && (
-                  <div className="space-y-2">
-                    {examples.map((ex, i) => (
-                      <div key={i} className="border-l-2 border-red-400 dark:border-red-500 pl-3 space-y-0.5">
-                        <p className="text-sm font-medium text-gray-800 dark:text-gray-200">{ex.jp}</p>
-                        {ex.hiragana && (
-                          <p className="text-sm text-gray-500 dark:text-gray-400">{ex.hiragana}</p>
-                        )}
-                        <p className="text-xs text-gray-400 dark:text-gray-500">
-                          {tExamples?.[i] ?? ex.en}
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-                )}
-              </CardContent>
-            </Card>
+            <GrammarPointCard
+              key={g.id}
+              pattern={g.pattern}
+              meaning={(translated && tStr(messages, "grammar", g.pattern, "meaning")) || g.meaning}
+              usage={
+                usage && translated
+                  ? {
+                      ...usage,
+                      a: tStr(messages, "grammar", g.pattern, "usage_a") ?? usage.a,
+                      b: tStr(messages, "grammar", g.pattern, "usage_b") ?? usage.b,
+                    }
+                  : usage
+              }
+              commonMistakes={
+                g.commonMistakes
+                  ? (translated && tStr(messages, "grammar", g.pattern, "commonMistakes")) || g.commonMistakes
+                  : null
+              }
+              examples={examples.map((ex, i) => ({ ...ex, en: tExamples?.[i] ?? ex.en }))}
+            />
           );
         })}
 
@@ -196,13 +193,45 @@ export default async function LessonDetailPage({
       )}
 
       {/* Actions */}
-      <div className="flex gap-3 pt-2">
-        <CompleteLessonButton lessonId={lessonId} done={done} />
-        <Button variant="secondary" asChild>
-          <Link href={`/quizzes?examType=JLPT&level=${level}&contentType=${contentType}`}>
-            Take a quiz
-          </Link>
-        </Button>
+      <div className="flex flex-wrap items-start gap-3 pt-2">
+        <CompleteLessonButton
+          lessonId={lessonId}
+          done={done}
+          hasCards={lesson.vocabularyItems.length + lesson.kanjiItems.length > 0}
+        />
+        {hasQuiz && (
+          <Button variant="secondary" asChild>
+            <Link href={`/quizzes?lessonId=${lesson.id}`}>Quiz on this lesson</Link>
+          </Button>
+        )}
+      </div>
+
+      {/* Previous / next in the path */}
+      <div className="flex flex-col sm:flex-row gap-3 justify-between border-t border-gray-100 dark:border-gray-800 pt-4">
+        {nav.prev ? (
+          <Button variant="ghost" asChild className="justify-start h-auto py-2">
+            <Link href={nav.prev.href}>
+              <ArrowLeft className="w-4 h-4" />
+              <span className="text-left">
+                <span className="block text-xs text-gray-400">Previous</span>
+                {nav.prev.label}
+              </span>
+            </Link>
+          </Button>
+        ) : (
+          <span />
+        )}
+        {nav.next && (
+          <Button variant={nav.nextIsNewStep ? "default" : "outline"} asChild className="justify-end h-auto py-2">
+            <Link href={nav.next.href}>
+              <span className="text-right">
+                <span className="block text-xs opacity-70">{nav.nextIsNewStep ? "Next step" : "Next lesson"}</span>
+                {nav.next.label}
+              </span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </Button>
+        )}
       </div>
     </div>
   );
