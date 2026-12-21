@@ -1,0 +1,516 @@
+﻿#,Kanji,Word no.,Word,Front form (N5 kanji only),Reading,Reading split (【】 = this kanji),Special reading,Meaning on card,Meaning (JMdict)
+1,日,1,毎日,毎日,まいにち,まい【にち】,,every day,every day
+1,日,2,今日,今日,きょう,【きょう】,yes,"today, this day",today; this day
+1,日,3,日曜日,日よう日,にちようび,【にち】よう【び】,,Sunday,Sunday
+1,日,4,日本,日本,にほん,【に】ほん,,Japan,Japan
+1,日,5,休日,休日,きゅうじつ,きゅう【じつ】,,"holiday, day off",holiday; day off
+2,一,1,一つ,一つ,ひとつ,【ひと】つ,,one,one
+2,一,2,一人,一人,ひとり,【ひと】り,,one person,one person
+2,一,3,一月,一月,いちがつ,【いち】がつ,,January,January
+2,一,4,一日,一日,いちにち,【いち】にち,,one day,one day
+2,一,5,一番,一ばん,いちばん,【いち】ばん,,"number one, first",number one; first; first place
+3,国,1,外国,外国,がいこく,がい【こく】,,foreign country,foreign country
+3,国,2,国,国,くに,【くに】,,"country, state",country; state
+3,国,3,中国,中国,ちゅうごく,ちゅう【ごく】,,China,China
+3,国,4,国語,国語,こくご,【こく】ご,,national language,national language
+3,国,5,外国人,外国人,がいこくじん,がい【こく】じん,,foreigner,foreigner; foreign citizen; foreign national
+4,会,1,会社,会社,かいしゃ,【かい】しゃ,,"company, corporation",company; corporation
+4,会,2,会う,会う,あう,【あ】う,,"to meet, to encounter",to meet; to encounter; to see
+4,会,3,会話,会話,かいわ,【かい】わ,,conversation,conversation
+4,会,4,会場,会じょう,かいじょう,【かい】じょう,,assembly hall,assembly hall; meeting place; venue
+4,会,5,大会,大会,たいかい,たい【かい】,,mass meeting,mass meeting; convention; rally
+5,人,1,人,人,ひと,【ひと】,,"man, person",man; person
+5,人,2,日本人,日本人,にほんじん,にほん【じん】,,Japanese person,Japanese person; Japanese people
+5,人,3,三人,三人,さんにん,さん【にん】,,three people,three people
+5,人,4,大人,大人,おとな,【おとな】,yes,"adult, grown-up",adult; grown-up
+5,人,5,外国人,外国人,がいこくじん,がいこく【じん】,,foreigner,foreigner; foreign citizen; foreign national
+6,年,1,今年,今年,ことし,【ことし】,yes,this year,this year
+6,年,2,来年,来年,らいねん,らい【ねん】,,next year,next year
+6,年,3,毎年,毎年,まいとし,まい【とし】,,"every year, yearly",every year; yearly; annually
+6,年,4,去年,きょ年,きょねん,きょ【ねん】,,last year,last year
+6,年,5,年,年,とし,【とし】,,year,year
+7,大,1,大きい,大きい,おおきい,【おお】きい,,"big, large",big; large; great
+7,大,2,大学,大学,だいがく,【だい】がく,,"university, college",university; college
+7,大,3,大人,大人,おとな,【おとな】,yes,"adult, grown-up",adult; grown-up
+7,大,4,大切,大せつ,たいせつ,【たい】せつ,,"important, necessary",important; necessary; indispensable
+7,大,5,大好き,大すき,だいすき,【だい】すき,,loveable,loveable; very likeable; like very much
+8,十,1,十,十,じゅう,【じゅう】,,ten,ten
+8,十,2,十分,十分,じゅっぷん,【じゅっ】ぷん,,10 minutes,10 minutes
+8,十,3,十日,十日,とおか,【とお】か,,the 10th (date),tenth day of the month
+8,十,4,十月,十月,じゅうがつ,【じゅう】がつ,,October,October
+8,十,5,二十日,二十日,はつか,【はつか】,yes,the 20th (date),twentieth day of the month
+9,二,1,二つ,二つ,ふたつ,【ふた】つ,,two,two
+9,二,2,二人,二人,ふたり,【ふた】り,,two persons,two persons; two people; pair
+9,二,3,二月,二月,にがつ,【に】がつ,,February,February
+9,二,4,二十,二十,にじゅう,【に】じゅう,,"twenty, 20",twenty; 20
+9,二,5,十二,十二,じゅうに,じゅう【に】,,"twelve, 12",twelve; 12
+10,本,1,本,本,ほん,【ほん】,,"book, volume",book; volume; script
+10,本,2,日本,日本,にほん,に【ほん】,,Japan,Japan
+10,本,3,本当,本とう,ほんとう,【ほん】とう,,"truth, reality",truth; reality; actuality
+10,本,4,本屋,本や,ほんや,【ほん】や,,"bookstore, bookshop",bookstore; bookshop
+10,本,5,一本,一本,いっぽん,いっ【ぽん】,,"one (long, thin thing)","one long cylindrical thing; one film, TV show, etc.; one goal, home run, etc."
+11,中,1,中,中,なか,【なか】,,"inside, interior",inside; interior; in
+11,中,2,中国,中国,ちゅうごく,【ちゅう】ごく,,China,China
+11,中,3,午前中,午前中,ごぜんちゅう,ごぜん【ちゅう】,,in the morning,in the morning; during the morning
+11,中,4,中学校,中学校,ちゅうがっこう,【ちゅう】がっこう,,junior high school,junior high school; middle school; lower secondary school
+11,中,5,一日中,一日中,いちにちじゅう,いちにち【じゅう】,,all day long,all day long; all the day; throughout the day
+12,長,1,長い,長い,ながい,【なが】い,,long,"long (distance, length)"
+12,長,2,社長,社長,しゃちょう,しゃ【ちょう】,,company president,company president; manager; director
+12,長,3,校長,校長,こうちょう,こう【ちょう】,,"principal, headmaster",principal; headmaster
+12,長,4,長さ,長さ,ながさ,【なが】さ,,length,length
+12,長,5,部長,ぶ長,ぶちょう,ぶ【ちょう】,,department head,"head (chief, director) of a section or department"
+13,出,1,出る,出る,でる,【で】る,,"to leave, to exit",to leave; to exit; to go out
+13,出,2,出す,出す,だす,【だ】す,,to take out,to take out; to get out
+13,出,3,出口,出口,でぐち,【で】ぐち,,"exit, gateway",exit; gateway; way out
+13,出,4,出かける,出かける,でかける,【で】かける,,"to go out, to leave",to go out (e.g. on an excursion or outing); to leave; to depart
+13,出,5,出発,出ぱつ,しゅっぱつ,【しゅっ】ぱつ,,departure,departure
+14,三,1,三つ,三つ,みっつ,【みっ】つ,,three,three
+14,三,2,三月,三月,さんがつ,【さん】がつ,,March,March
+14,三,3,三人,三人,さんにん,【さん】にん,,three people,three people
+14,三,4,三日,三日,みっか,【みっ】か,,the 3rd (date),third day of the month
+14,三,5,三百,三百,さんびゃく,【さん】びゃく,,"300, three hundred",300; three hundred
+15,時,1,時間,時間,じかん,【じ】かん,,time,time
+15,時,2,時,時,とき,【とき】,,"time, hour",time; hour; moment
+15,時,3,時計,時けい,とけい,【と】けい,,"clock, watch",clock; watch; timepiece
+15,時,4,時々,時々,ときどき,【ときどき】,,sometimes,sometimes; occasionally; at times
+15,時,5,一時,一時,いちじ,いち【じ】,,one o'clock,one o'clock
+16,行,1,行く,行く,いく,【い】く,,"to go, to move",to go; to move (in a direction or towards a specific location); to head (towards)
+16,行,2,銀行,ぎん行,ぎんこう,ぎん【こう】,,bank,bank; banking institution
+16,行,3,旅行,りょ行,りょこう,りょ【こう】,,"travel, trip",travel; trip; journey
+16,行,4,行う,行う,おこなう,【おこな】う,,"to perform, to do",to perform; to do; to conduct oneself
+16,行,5,一行,一行,いちぎょう,いち【ぎょう】,,"line, row",(one) line; (one) row
+17,社,1,会社,会社,かいしゃ,かい【しゃ】,,"company, corporation",company; corporation
+17,社,2,社長,社長,しゃちょう,【しゃ】ちょう,,company president,company president; manager; director
+17,社,3,神社,じん社,じんじゃ,じん【じゃ】,,Shinto shrine,Shinto shrine
+17,社,4,社会,社会,しゃかい,【しゃ】かい,,"society, public",society; public; community
+17,社,5,本社,本社,ほんしゃ,ほん【しゃ】,,head office,head office; main office; headquarters
+18,見,1,見る,見る,みる,【み】る,,"to see, to look",to see; to look; to watch
+18,見,2,見せる,見せる,みせる,【み】せる,,"to show, to display",to show; to display
+18,見,3,花見,花見,はなみ,はな【み】,,cherry blossom viewing,cherry blossom viewing; flower viewing
+18,見,4,見える,見える,みえる,【み】える,,to be seen,to be seen; to be in sight
+18,見,5,意見,い見,いけん,い【けん】,,"opinion, view",opinion; view; comment
+19,月,1,月,月,つき,【つき】,,moon,moon
+19,月,2,今月,今月,こんげつ,こん【げつ】,,this month,this month
+19,月,3,月曜日,月よう日,げつようび,【げつ】ようび,,Monday,Monday
+19,月,4,来月,来月,らいげつ,らい【げつ】,,next month,next month
+19,月,5,毎月,毎月,まいつき,まい【つき】,,every month,every month; each month; monthly
+20,分,1,分かる,分かる,わかる,【わ】かる,,to understand,to understand; to comprehend; to grasp
+20,分,2,五分,五分,ごふん,ご【ふん】,,five minutes,five minutes
+20,分,3,自分,じ分,じぶん,じ【ぶん】,,"myself, yourself",myself; yourself; oneself
+20,分,4,半分,半分,はんぶん,はん【ぶん】,,half,half
+20,分,5,分ける,分ける,わける,【わ】ける,,"to divide, to split",to divide (into); to split (into); to part
+21,後,1,後ろ,後ろ,うしろ,【うし】ろ,,"back, behind",back; behind; rear
+21,後,2,午後,午後,ごご,ご【ご】,,"afternoon, p.m.",afternoon; p.m.
+21,後,3,後,後,あと,【あと】,,"behind, rear",behind; rear
+21,後,4,後で,後で,あとで,【あと】で,,afterwards,afterwards
+21,後,5,最後,さい後,さいご,さい【ご】,,"end, conclusion",end; conclusion
+22,前,1,前,前,まえ,【まえ】,,"in front, before",in front (of); before (e.g. a building)
+22,前,2,名前,名前,なまえ,な【まえ】,,name,name
+22,前,3,午前,午前,ごぜん,ご【ぜん】,,"morning, a.m.",morning; a.m.
+22,前,4,前半,前半,ぜんはん,【ぜん】はん,,first half,first half
+22,前,5,駅前,駅前,えきまえ,えき【まえ】,,in front of a station,in front of a station
+23,生,1,先生,先生,せんせい,せん【せい】,,"teacher, instructor",teacher; instructor; master
+23,生,2,学生,学生,がくせい,がく【せい】,,student,student (esp. a university student)
+23,生,3,生まれる,生まれる,うまれる,【う】まれる,,to be born,to be born
+23,生,4,生活,生かつ,せいかつ,【せい】かつ,,"living, life",living; life (one's daily existence); livelihood
+23,生,5,一生,一生,いっしょう,いっ【しょう】,,"whole life, a lifetime",whole life; a lifetime; all through life
+24,五,1,五つ,五つ,いつつ,【いつ】つ,,five,five
+24,五,2,五月,五月,ごがつ,【ご】がつ,,May,May
+24,五,3,五日,五日,いつか,【いつ】か,,the 5th (date),fifth day of the month
+24,五,4,五十,五十,ごじゅう,【ご】じゅう,,"fifty, 50",fifty; 50
+24,五,5,十五,十五,じゅうご,じゅう【ご】,,"15, fifteen",15; fifteen
+25,間,1,時間,時間,じかん,じ【かん】,,time,time
+25,間,2,間,間,あいだ,【あいだ】,,"space, gap",space (between); gap; interval
+25,間,3,人間,人間,にんげん,にん【げん】,,"human being, human",human being; human; person
+25,間,4,一週間,一週間,いっしゅうかん,いっしゅう【かん】,,one week,one week
+25,間,5,間に合う,間にあう,まにあう,【ま】にあう,,to be in time,to be in time (for)
+26,上,1,上,上,うえ,【うえ】,,"above, up",above; up; over
+26,上,2,上手,上手,じょうず,【じょう】ず,,"skillful, skilled",skillful; skilled; proficient
+26,上,3,上げる,上げる,あげる,【あ】げる,,"to raise, to elevate",to raise; to elevate
+26,上,4,上がる,上がる,あがる,【あ】がる,,"to rise, to go up",to rise; to go up; to come up
+26,上,5,年上,年上,としうえ,とし【うえ】,,"older, senior",older; senior
+27,東,1,東,東,ひがし,【ひがし】,,east,east
+27,東,2,東京,東きょう,とうきょう,【とう】きょう,,Tokyo,Tokyo
+27,東,3,東口,東口,ひがしぐち,【ひがし】ぐち,,east entrance,east entrance
+27,東,4,東西,東西,とうざい,【とう】ざい,,east and west,east and west
+27,東,5,関東,かん東,かんとう,かん【とう】,,Kanto,Kanto; region consisting of Tokyo and surrounding prefectures
+28,四,1,四つ,四つ,よっつ,【よっ】つ,,four,four
+28,四,2,四月,四月,しがつ,【し】がつ,,April,April
+28,四,3,四日,四日,よっか,【よっ】か,,the 4th (date),fourth day of the month
+28,四,4,四人,四人,よにん,【よ】にん,,four people,four people
+28,四,5,四時,四時,よじ,【よ】じ,,four o'clock,four o'clock
+29,今,1,今,今,いま,【いま】,,"now, the present time",now; the present time; just now
+29,今,2,今日,今日,きょう,【きょう】,yes,"today, this day",today; this day
+29,今,3,今週,今週,こんしゅう,【こん】しゅう,,this week,this week
+29,今,4,今月,今月,こんげつ,【こん】げつ,,this month,this month
+29,今,5,今晩,今ばん,こんばん,【こん】ばん,,"tonight, this evening",tonight; this evening
+30,新,1,新しい,新しい,あたらしい,【あたら】しい,,"new, novel",new; novel; fresh
+30,新,2,新聞,新聞,しんぶん,【しん】ぶん,,newspaper,newspaper
+30,新,3,新年,新年,しんねん,【しん】ねん,,New Year,New Year
+30,新,4,新人,新人,しんじん,【しん】じん,,"new face, newcomer",new face; newcomer; rookie
+30,新,5,新車,新車,しんしゃ,【しん】しゃ,,new car,new car
+31,金,1,お金,お金,おかね,お【かね】,,money,money
+31,金,2,金曜日,金よう日,きんようび,【きん】ようび,,Friday,Friday
+31,金,3,金魚,金魚,きんぎょ,【きん】ぎょ,,goldfish,goldfish (Carassius auratus)
+31,金,4,金色,金いろ,きんいろ,【きん】いろ,,golden,"golden (colour, color)"
+31,金,5,料金,りょう金,りょうきん,りょう【きん】,,"fee, charge",fee; charge; fare
+32,九,1,九つ,九つ,ここのつ,【ここの】つ,,nine,nine
+32,九,2,九月,九月,くがつ,【く】がつ,,September,September
+32,九,3,九日,九日,ここのか,【ここの】か,,the 9th (date),ninth day of the month
+32,九,4,九時,九時,くじ,【く】じ,,nine o'clock,nine o'clock
+32,九,5,九十,九十,きゅうじゅう,【きゅう】じゅう,,"ninety, 90",ninety; 90
+33,入,1,入る,入る,はいる,【はい】る,,"to enter, to go into",to enter; to go into
+33,入,2,入れる,入れる,いれる,【い】れる,,"to put in, to let in",to put in; to let in; to take in
+33,入,3,入り口,入り口,いりぐち,【い】りぐち,,"entrance, entry",entrance; entry; gate
+33,入,4,入学,入学,にゅうがく,【にゅう】がく,,entering a school,"entry to school or university; matriculation; enrolment (in university, etc.) (enrollment)"
+33,入,5,入院,入いん,にゅういん,【にゅう】いん,,hospitalization,hospitalization; hospitalisation
+34,立,1,立つ,立つ,たつ,【た】つ,,"to stand, to rise",to stand; to rise; to stand up
+34,立,2,立てる,立てる,たてる,【た】てる,,"to stand up, to put up",to stand up; to put up; to set up
+34,立,3,国立,国立,こくりつ,こく【りつ】,,national,national
+34,立,4,役に立つ,やくに立つ,やくにたつ,やくに【た】つ,,to be helpful,to be helpful; to be useful
+34,立,5,私立,し立,しりつ,し【りつ】,,private,private (establishment)
+35,手,1,手,手,て,【て】,,"hand, arm",hand; arm
+35,手,2,上手,上手,じょうず,じょう【ず】,,"skillful, skilled",skillful; skilled; proficient
+35,手,3,切手,きっ手,きって,きっ【て】,,stamp,stamp (postage); merchandise certificate
+35,手,4,手紙,手がみ,てがみ,【て】がみ,,"letter, missive",letter; missive; note
+35,手,5,歌手,か手,かしゅ,か【しゅ】,,singer,singer
+36,学,1,学校,学校,がっこう,【がっ】こう,,school,school
+36,学,2,学生,学生,がくせい,【がく】せい,,student,student (esp. a university student)
+36,学,3,大学,大学,だいがく,だい【がく】,,"university, college",university; college
+36,学,4,学ぶ,学ぶ,まなぶ,【まな】ぶ,,"to study, to learn",to study (in depth); to learn; to take lessons in
+36,学,5,留学生,りゅう学生,りゅうがくせい,りゅう【がく】せい,,overseas student,overseas student; exchange student
+37,高,1,高い,高い,たかい,【たか】い,,"high, tall",high; tall
+37,高,2,高校,高校,こうこう,【こう】こう,,senior high school,senior high school; high school
+37,高,3,高校生,高校生,こうこうせい,【こう】こうせい,,high school student,senior high school student
+37,高,4,高さ,高さ,たかさ,【たか】さ,,"height, altitude",height; altitude; elevation
+37,高,5,最高,さい高,さいこう,さい【こう】,,"most, highest",most; highest; maximum
+38,円,1,円,円,えん,【えん】,,yen,yen (Japanese monetary unit)
+38,円,2,百円,百円,ひゃくえん,ひゃく【えん】,,100 yen,100 yen
+38,円,3,円い,円い,まるい,【まる】い,,"round, circular",round; circular; spherical
+38,円,4,千円,千円,せんえん,せん【えん】,,1000 yen,1000 yen
+38,円,5,円安,円安,えんやす,【えん】やす,,cheap yen,cheap yen
+39,子,1,子供,子ども,こども,【こ】ども,,child,child
+39,子,2,女の子,女の子,おんなのこ,おんなの【こ】,,"girl, daughter",girl; daughter; baby girl
+39,子,3,男の子,男の子,おとこのこ,おとこの【こ】,,"boy, son",boy; son; baby boy
+39,子,4,子,子,こ,【こ】,,child,child
+39,子,5,様子,よう子,ようす,よう【す】,,state,state; state of affairs; situation
+40,目,1,目,目,め,【め】,,"eye, eyeball",eye; eyeball
+40,目,2,目的,目てき,もくてき,【もく】てき,,"purpose, goal",purpose; goal; aim
+40,目,3,目上,目上,めうえ,【め】うえ,,"superior, superiors",superior; superiors; senior
+40,目,4,目覚まし,目ざまし,めざまし,【め】ざまし,,alarm clock,alarm clock
+40,目,5,二つ目,二つ目,ふたつめ,ふたつ【め】,,the second one,one after next; second
+41,外,1,外,外,そと,【そと】,,"outside, exterior",outside; exterior
+41,外,2,外国,外国,がいこく,【がい】こく,,foreign country,foreign country
+41,外,3,外国人,外国人,がいこくじん,【がい】こくじん,,foreigner,foreigner; foreign citizen; foreign national
+41,外,4,外出,外出,がいしゅつ,【がい】しゅつ,,"going out, outing","going out; outing; leaving (one's home, office, etc.)"
+41,外,5,外国語,外国語,がいこくご,【がい】こくご,,foreign language,foreign language
+42,言,1,言う,言う,いう,【い】う,,"to say, to utter",to say; to utter; to declare
+42,言,2,言葉,言ば,ことば,【こと】ば,,"language, dialect",language; dialect
+42,言,3,一言,一言,ひとこと,ひと【こと】,,single word,single word; a few words; brief comment
+42,言,4,方言,ほう言,ほうげん,ほう【げん】,,"dialect, provincialism",dialect; provincialism
+42,言,5,言語,言語,げんご,【げん】ご,,language,language
+43,八,1,八つ,八つ,やっつ,【やっ】つ,,eight,eight
+43,八,2,八月,八月,はちがつ,【はち】がつ,,August,August
+43,八,3,八日,八日,ようか,【よう】か,,the 8th (date),eighth day of the month
+43,八,4,八百屋,八百や,やおや,【やおや】,yes,greengrocer,greengrocer; fruit and vegetable shop
+43,八,5,八時,八時,はちじ,【はち】じ,,eight o'clock,eight o'clock
+44,六,1,六つ,六つ,むっつ,【むっ】つ,,six,six
+44,六,2,六月,六月,ろくがつ,【ろく】がつ,,June,June
+44,六,3,六日,六日,むいか,【むい】か,,the 6th (date),sixth day of the month
+44,六,4,六時,六時,ろくじ,【ろく】じ,,six o'clock,six o'clock
+44,六,5,六百,六百,ろっぴゃく,【ろっ】ぴゃく,,"600, six hundred",600; six hundred
+45,下,1,下,下,した,【した】,,"below, down",below; down; under
+45,下,2,地下鉄,ち下てつ,ちかてつ,ち【か】てつ,,underground train,underground train; subway
+45,下,3,下手,下手,へた,【へた】,yes,"unskillful, poor",unskillful; poor; awkward
+45,下,4,下りる,下りる,おりる,【お】りる,,"to descend, to go down",to descend (e.g. a mountain); to go down; to come down
+45,下,5,下さい,下さい,ください,【くだ】さい,,please,please (give me)
+46,来,1,来る,来る,くる,【く】る,,"to come, to approach",to come (spatially or temporally); to approach; to arrive
+46,来,2,来年,来年,らいねん,【らい】ねん,,next year,next year
+46,来,3,来週,来週,らいしゅう,【らい】しゅう,,next week,next week
+46,来,4,来月,来月,らいげつ,【らい】げつ,,next month,next month
+46,来,5,来日,来日,らいにち,【らい】にち,,arrival in Japan,arrival in Japan; coming to Japan; visit to Japan
+47,気,1,天気,天気,てんき,てん【き】,,"weather, the elements",weather; the elements
+47,気,2,元気,げん気,げんき,げん【き】,,"lively, full of spirit",lively; full of spirit; energetic
+47,気,3,電気,電気,でんき,でん【き】,,electricity,electricity
+47,気,4,気持ち,気もち,きもち,【き】もち,,"feeling, sensation",feeling; sensation; mood
+47,気,5,気分,気分,きぶん,【き】ぶん,,"feeling, mood",feeling; mood
+48,小,1,小さい,小さい,ちいさい,【ちい】さい,,"small, little",small; little; tiny
+48,小,2,小学校,小学校,しょうがっこう,【しょう】がっこう,,primary school,primary school; elementary school; grade school
+48,小,3,小川,小川,おがわ,【お】がわ,,"stream, brook",stream; brook; creek
+48,小,4,小学生,小学生,しょうがくせい,【しょう】がくせい,,elementary student,elementary school student; primary school student; grade school student
+48,小,5,小鳥,小とり,ことり,【こ】とり,,small bird,small bird; little bird
+49,七,1,七つ,七つ,ななつ,【なな】つ,,seven,seven
+49,七,2,七月,七月,しちがつ,【しち】がつ,,July,July
+49,七,3,七日,七日,なのか,【なの】か,,the 7th (date),seventh day of the month
+49,七,4,七時,七時,しちじ,【しち】じ,,seven o'clock,seven o'clock
+49,七,5,十七,十七,じゅうしち,じゅう【しち】,,"17, seventeen",17; seventeen
+50,山,1,山,山,やま,【やま】,,"mountain, hill",mountain; hill
+50,山,2,富士山,ふじ山,ふじさん,ふじ【さん】,,"Mount Fuji, Mt. Fuji",Mount Fuji; Mt. Fuji; Fujiyama
+50,山,3,火山,火山,かざん,か【ざん】,,volcano,volcano
+50,山,4,山登り,山のぼり,やまのぼり,【やま】のぼり,,mountain climbing,mountain climbing; mountaineering
+50,山,5,登山,と山,とざん,と【ざん】,,mountain climbing,mountain climbing
+51,話,1,話す,話す,はなす,【はな】す,,"to talk, to speak",to talk; to speak; to converse
+51,話,2,電話,電話,でんわ,でん【わ】,,telephone call,telephone call; phone call
+51,話,3,話,話,はなし,【はなし】,,"talk, speech",talk; speech; chat
+51,話,4,会話,会話,かいわ,かい【わ】,,conversation,conversation
+51,話,5,電話番号,電話ばんごう,でんわばんごう,でん【わ】ばんごう,,telephone number,telephone number
+52,多,1,多い,多い,おおい,【おお】い,,"many, numerous",many; numerous; a lot
+52,多,2,多分,多分,たぶん,【た】ぶん,,"perhaps, probably",perhaps; probably
+52,多,3,多少,多少,たしょう,【た】しょう,,"a little, some",a little; some; somewhat
+52,多,4,多く,多く,おおく,【おお】く,,"many, much",many; much; plenty
+52,多,5,多数,多すう,たすう,【た】すう,,"large number, many",large number (of); many
+53,安,1,安い,安い,やすい,【やす】い,,"cheap, inexpensive",cheap; inexpensive
+53,安,2,安心,安しん,あんしん,【あん】しん,,"relief, peace of mind",relief; peace of mind
+53,安,3,円安,円安,えんやす,えん【やす】,,cheap yen,cheap yen
+53,安,4,不安,ふ安,ふあん,ふ【あん】,,"anxiety, uneasiness",anxiety; uneasiness; worry
+53,安,5,安全,安ぜん,あんぜん,【あん】ぜん,,"safety, security",safety; security
+54,女,1,女,女,おんな,【おんな】,,"female, woman",female; woman; female sex
+54,女,2,女の子,女の子,おんなのこ,【おんな】のこ,,"girl, daughter",girl; daughter; baby girl
+54,女,3,女性,女せい,じょせい,【じょ】せい,,"woman, female",woman; female
+54,女,4,女子,女子,じょし,【じょ】し,,"woman, girl",woman; girl
+54,女,5,彼女,かの女,かのじょ,かの【じょ】,,"she, her",she; her
+55,北,1,北,北,きた,【きた】,,north,north
+55,北,2,東北,東北,とうほく,とう【ほく】,,north-east,north-east
+55,北,3,南北,南北,なんぼく,なん【ぼく】,,north and south,north and south; north to south
+55,北,4,北口,北口,きたぐち,【きた】ぐち,,north entrance,north entrance
+55,北,5,北海道,北かい道,ほっかいどう,【ほっ】かいどう,,Hokkaido,"Hokkaido (island, prefectural-level administrative unit)"
+56,午,1,午前,午前,ごぜん,【ご】ぜん,,"morning, a.m.",morning; a.m.
+56,午,2,午後,午後,ごご,【ご】ご,,"afternoon, p.m.",afternoon; p.m.
+56,午,3,正午,しょう午,しょうご,しょう【ご】,,"noon, midday",noon; midday
+56,午,4,午年,午年,うまどし,【うま】どし,,year of the Horse,year of the Horse
+56,午,5,午前中,午前中,ごぜんちゅう,【ご】ぜんちゅう,,in the morning,in the morning; during the morning
+57,百,1,百,百,ひゃく,【ひゃく】,,"100, hundred",100; hundred
+57,百,2,三百,三百,さんびゃく,さん【びゃく】,,"300, three hundred",300; three hundred
+57,百,3,八百屋,八百や,やおや,【やおや】,yes,greengrocer,greengrocer; fruit and vegetable shop
+57,百,4,二百,二百,にひゃく,に【ひゃく】,,"200, two hundred",200; two hundred
+57,百,5,六百,六百,ろっぴゃく,ろっ【ぴゃく】,,"600, six hundred",600; six hundred
+58,書,1,書く,書く,かく,【か】く,,"to write, to compose",to write; to compose; to pen
+58,書,2,辞書,じ書,じしょ,じ【しょ】,,"dictionary, lexicon",dictionary; lexicon
+58,書,3,図書館,と書かん,としょかん,と【しょ】かん,,library,library
+58,書,4,読書,読書,どくしょ,どく【しょ】,,reading,reading (books)
+58,書,5,書店,書店,しょてん,【しょ】てん,,"bookshop, bookstore",bookshop; bookstore
+59,先,1,先生,先生,せんせい,【せん】せい,,"teacher, instructor",teacher; instructor; master
+59,先,2,先週,先週,せんしゅう,【せん】しゅう,,last week,last week; the week before
+59,先,3,先,先,さき,【さき】,,"point, tip",point; tip; end
+59,先,4,先月,先月,せんげつ,【せん】げつ,,last month,last month
+59,先,5,先に,先に,さきに,【さき】に,,"previously, before",previously; before; earlier
+60,名,1,名前,名前,なまえ,【な】まえ,,name,name
+60,名,2,有名,ゆう名,ゆうめい,ゆう【めい】,,famous,famous
+60,名,3,名人,名人,めいじん,【めい】じん,,"master, expert",master; expert
+60,名,4,名字,名じ,みょうじ,【みょう】じ,,"surname, family name",surname; family name
+60,名,5,地名,ち名,ちめい,ち【めい】,,"place name, toponym",place name; toponym
+61,川,1,川,川,かわ,【かわ】,,"river, stream",river; stream
+61,川,2,小川,小川,おがわ,お【がわ】,,"stream, brook",stream; brook; creek
+61,川,3,川上,川上,かわかみ,【かわ】かみ,,upper reaches of a river,upper reaches of a river; upstream
+61,川,4,川口,川口,かわぐち,【かわ】ぐち,,mouth of river,mouth of river; estuary
+61,川,5,川下,川下,かわしも,【かわ】しも,,downstream,downstream
+62,千,1,千,千,せん,【せん】,,"1,000, thousand","1,000; thousand"
+62,千,2,三千,三千,さんぜん,さん【ぜん】,,"3000, three thousand",3000; three thousand
+62,千,3,千円,千円,せんえん,【せん】えん,,1000 yen,1000 yen
+62,千,4,一千,一千,いっせん,いっ【せん】,,"1,000, one thousand","1,000; one thousand"
+62,千,5,千年,千年,せんねん,【せん】ねん,,millennium,millennium; one thousand years; long time
+63,道,1,道,道,みち,【みち】,,"road, path",road; path; street
+63,道,2,水道,水道,すいどう,すい【どう】,,water supply,water supply; water service; waterworks
+63,道,3,北海道,北かい道,ほっかいどう,ほっかい【どう】,,Hokkaido,"Hokkaido (island, prefectural-level administrative unit)"
+63,道,4,書道,書道,しょどう,しょ【どう】,,calligraphy,calligraphy
+63,道,5,歩道,ほ道,ほどう,ほ【どう】,,"footpath, walkway",footpath; walkway; sidewalk
+64,水,1,水,水,みず,【みず】,,water,"water (esp. cool, fresh water, e.g. drinking water)"
+64,水,2,水曜日,水よう日,すいようび,【すい】ようび,,Wednesday,Wednesday
+64,水,3,水道,水道,すいどう,【すい】どう,,water supply,water supply; water service; waterworks
+64,水,4,水着,水ぎ,みずぎ,【みず】ぎ,,"bathing suit, swimsuit",bathing suit; swimsuit; swimmers
+64,水,5,水中,水中,すいちゅう,【すい】ちゅう,,underwater,underwater
+65,半,1,半分,半分,はんぶん,【はん】ぶん,,half,half
+65,半,2,半年,半年,はんとし,【はん】とし,,half a year,half a year; six months
+65,半,3,半ば,半ば,なかば,【なか】ば,,"middle, halfway",middle; halfway; midway
+65,半,4,前半,前半,ぜんはん,ぜん【はん】,,first half,first half
+65,半,5,後半,後半,こうはん,こう【はん】,,second half,second half; latter half
+66,男,1,男,男,おとこ,【おとこ】,,"man, male",man; male
+66,男,2,男の子,男の子,おとこのこ,【おとこ】のこ,,"boy, son",boy; son; baby boy
+66,男,3,男性,男せい,だんせい,【だん】せい,,"man, male",man; male
+66,男,4,男子,男子,だんし,【だん】し,,"youth, young man",youth; young man
+66,男,5,長男,長男,ちょうなん,ちょう【なん】,,eldest son,eldest son (may be the only son); first-born son
+67,西,1,西,西,にし,【にし】,,west,west
+67,西,2,東西,東西,とうざい,とう【ざい】,,east and west,east and west
+67,西,3,関西,かん西,かんさい,かん【さい】,,Kansai,"Kansai; region consisting of Osaka, Kobe, Kyoto and surrounding prefectures"
+67,西,4,西口,西口,にしぐち,【にし】ぐち,,west entrance,west entrance
+67,西,5,西日本,西日本,にしにほん,【にし】にほん,,western Japan,"western Japan; Japan west of the Itoigawa-Shizuoka Tectonic Line, i.e. the Chūbu region and westward"
+68,電,1,電車,電車,でんしゃ,【でん】しゃ,,"train, electric train",train; electric train
+68,電,2,電話,電話,でんわ,【でん】わ,,telephone call,telephone call; phone call
+68,電,3,電気,電気,でんき,【でん】き,,electricity,electricity
+68,電,4,電話番号,電話ばんごう,でんわばんごう,【でん】わばんごう,,telephone number,telephone number
+68,電,5,電池,電ち,でんち,【でん】ち,,"battery, cell",battery; cell
+69,口,1,口,口,くち,【くち】,,mouth,mouth
+69,口,2,出口,出口,でぐち,で【ぐち】,,"exit, gateway",exit; gateway; way out
+69,口,3,入り口,入り口,いりぐち,いり【ぐち】,,"entrance, entry",entrance; entry; gate
+69,口,4,人口,人口,じんこう,じん【こう】,,population,population
+69,口,5,一口,一口,ひとくち,ひと【くち】,,"mouthful, morsel",mouthful; morsel; bite
+70,少,1,少し,少し,すこし,【すこ】し,,"small quantity, little",small quantity; little; few
+70,少,2,少ない,少ない,すくない,【すく】ない,,"few, a little",few; a little; scarce
+70,少,3,少年,少年,しょうねん,【しょう】ねん,,"boy, juvenile",boy; juvenile; young boy
+70,少,4,少々,少々,しょうしょう,【しょうしょう】,,just a minute,just a minute; small quantity
+70,少,5,少女,少女,しょうじょ,【しょう】じょ,,"little girl, maiden",little girl; maiden; young lady
+71,校,1,学校,学校,がっこう,がっ【こう】,,school,school
+71,校,2,高校,高校,こうこう,こう【こう】,,senior high school,senior high school; high school
+71,校,3,校長,校長,こうちょう,【こう】ちょう,,"principal, headmaster",principal; headmaster
+71,校,4,校門,校もん,こうもん,【こう】もん,,school gate,school gate
+71,校,5,中学校,中学校,ちゅうがっこう,ちゅうがっ【こう】,,junior high school,junior high school; middle school; lower secondary school
+72,語,1,日本語,日本語,にほんご,にほん【ご】,,Japanese,Japanese (language)
+72,語,2,英語,えい語,えいご,えい【ご】,,English,English (language)
+72,語,3,物語,もの語,ものがたり,【ものがたり】,yes,"tale, story",tale; story; legend
+72,語,4,国語,国語,こくご,こく【ご】,,national language,national language
+72,語,5,語学,語学,ごがく,【ご】がく,,study of foreign languages,study of foreign languages
+73,空,1,空,空,そら,【そら】,,"sky, the air",sky; the air; the heavens
+73,空,2,空気,空気,くうき,【くう】き,,"air, atmosphere",air; atmosphere
+73,空,3,空港,空こう,くうこう,【くう】こう,,airport,airport
+73,空,4,空く,空く,あく,【あ】く,,to open,to open (e.g. doors)
+73,空,5,空手,空手,からて,【から】て,,karate,karate
+74,土,1,土,土,つち,【つち】,,"earth, soil",earth; soil; dirt
+74,土,2,土曜日,土よう日,どようび,【ど】ようび,,Saturday,Saturday
+74,土,3,土地,土ち,とち,【と】ち,,"plot of land, lot",plot of land; lot; soil
+74,土,4,土日,土日,どにち,【ど】にち,,weekend,weekend; Saturday and Sunday
+74,土,5,国土,国土,こくど,こく【ど】,,"country, territory",country; territory; domain
+75,木,1,木,木,き,【き】,,"tree, shrub",tree; shrub; bush
+75,木,2,木曜日,木よう日,もくようび,【もく】ようび,,Thursday,Thursday
+75,木,3,大木,大木,たいぼく,たい【ぼく】,,large tree,large tree
+75,木,4,木の葉,木のは,このは,【こ】のは,,foliage,foliage; leaves of trees
+75,木,5,並木,なみ木,なみき,なみ【き】,,roadside tree,roadside tree; row of trees
+76,聞,1,聞く,聞く,きく,【き】く,,to hear,to hear
+76,聞,2,新聞,新聞,しんぶん,しん【ぶん】,,newspaper,newspaper
+76,聞,3,聞こえる,聞こえる,きこえる,【き】こえる,,to be heard,to be heard; to be audible
+76,聞,4,見聞,見聞,けんぶん,けん【ぶん】,,information,information; experience; knowledge
+76,聞,5,新聞社,新聞社,しんぶんしゃ,しん【ぶん】しゃ,,newspaper company,newspaper company
+77,食,1,食べる,食べる,たべる,【た】べる,,to eat,to eat
+77,食,2,食べ物,食べもの,たべもの,【た】べもの,,food,food
+77,食,3,食堂,食どう,しょくどう,【しょく】どう,,dining room,dining room; dining hall; cafeteria
+77,食,4,食事,食じ,しょくじ,【しょく】じ,,"meal, dinner",meal; dinner
+77,食,5,夕食,ゆう食,ゆうしょく,ゆう【しょく】,,"evening meal, dinner",evening meal; dinner
+78,車,1,車,車,くるま,【くるま】,,"car, automobile",car; automobile; vehicle
+78,車,2,電車,電車,でんしゃ,でん【しゃ】,,"train, electric train",train; electric train
+78,車,3,自転車,じてん車,じてんしゃ,じてん【しゃ】,,"bicycle, bike",bicycle; bike
+78,車,4,車道,車道,しゃどう,【しゃ】どう,,roadway,roadway
+78,車,5,新車,新車,しんしゃ,しん【しゃ】,,new car,new car
+79,何,1,何,何,なに,【なに】,,what,what
+79,何,2,何時,何時,なんじ,【なん】じ,,"what time, which hour",what time; which hour
+79,何,3,何人,何人,なんにん,【なん】にん,,how many people,how many people; a number of people
+79,何,4,何か,何か,なにか,【なに】か,,"something, some",something; some; any
+79,何,5,何回,何かい,なんかい,【なん】かい,,how many times?,how many times?
+80,南,1,南,南,みなみ,【みなみ】,,south,south
+80,南,2,南口,南口,みなみぐち,【みなみ】ぐち,,south entrance,south entrance
+80,南,3,東南,東南,とうなん,とう【なん】,,south-east,south-east
+80,南,4,南西,南西,なんせい,【なん】せい,,southwest,southwest
+80,南,5,南米,南べい,なんべい,【なん】べい,,South America,South America
+81,足,1,足,足,あし,【あし】,,"foot, paw","foot; paw; arm (of an octopus, squid, etc.)"
+81,足,2,足りる,足りる,たりる,【た】りる,,to be sufficient,to be sufficient; to be enough
+81,足,3,一足,一足,いっそく,いっ【そく】,,a pair,a pair (of shoes or socks)
+81,足,4,足す,足す,たす,【た】す,,to add,to add (numbers)
+81,足,5,手足,手足,てあし,て【あし】,,"hands and feet, limbs",hands and feet; limbs
+82,万,1,一万,一万,いちまん,いち【まん】,,"10,000, ten thousand","10,000; ten thousand"
+82,万,2,万年筆,万年ひつ,まんねんひつ,【まん】ねんひつ,,fountain pen,fountain pen
+82,万,3,万一,万一,まんいち,【まん】いち,,"emergency, the worst",(unlikely event of) emergency; the worst(-case scenario); 10000 to 1
+82,万,4,一万円,一万円,いちまんえん,いち【まん】えん,,"10,000 yen","10,000 yen"
+82,万,5,百万,百万,ひゃくまん,ひゃく【まん】,,"1,000,000, one million","1,000,000; one million; million"
+83,店,1,店,店,みせ,【みせ】,,"store, shop",store; shop; establishment
+83,店,2,喫茶店,きっさ店,きっさてん,きっさ【てん】,,"coffee shop, tearoom",coffee shop; tearoom; coffee lounge
+83,店,3,書店,書店,しょてん,しょ【てん】,,"bookshop, bookstore",bookshop; bookstore
+83,店,4,店員,店いん,てんいん,【てん】いん,,employee,employee (of a store); shop assistant; clerk
+83,店,5,本店,本店,ほんてん,ほん【てん】,,head office,head office; main office; main store
+84,毎,1,毎日,毎日,まいにち,【まい】にち,,every day,every day
+84,毎,2,毎朝,毎あさ,まいあさ,【まい】あさ,,every morning,every morning
+84,毎,3,毎週,毎週,まいしゅう,【まい】しゅう,,every week,every week
+84,毎,4,毎月,毎月,まいつき,【まい】つき,,every month,every month; each month; monthly
+84,毎,5,毎年,毎年,まいとし,【まい】とし,,"every year, yearly",every year; yearly; annually
+85,白,1,白い,白い,しろい,【しろ】い,,white,white
+85,白,2,白,白,しろ,【しろ】,,white,white
+85,白,3,面白い,おも白い,おもしろい,おも【しろ】い,,interesting,interesting; fascinating; intriguing
+85,白,4,白人,白人,はくじん,【はく】じん,,white person,white person; Caucasian
+85,白,5,白紙,白し,はくし,【はく】し,,"white paper, flyleaf",white paper; flyleaf
+86,古,1,古い,古い,ふるい,【ふる】い,,"old, aged",old; aged; ancient
+86,古,2,中古,中古,ちゅうこ,ちゅう【こ】,,"used, second-hand",used; second-hand; old
+86,古,3,古本,古本,ふるほん,【ふる】ほん,,secondhand book,secondhand book
+86,古,4,古代,古だい,こだい,【こ】だい,,ancient times,ancient times
+86,古,5,中古車,中古車,ちゅうこしゃ,ちゅう【こ】しゃ,,used car,used car; secondhand car
+87,天,1,天気,天気,てんき,【てん】き,,"weather, the elements",weather; the elements
+87,天,2,天,天,てん,【てん】,,sky,sky
+87,天,3,天国,天国,てんごく,【てん】ごく,,"paradise, heaven",paradise; heaven; Kingdom of Heaven
+87,天,4,天気予報,天気よほう,てんきよほう,【てん】きよほう,,weather forecast,weather forecast; weather report
+87,天,5,天才,天さい,てんさい,【てん】さい,,"genius, prodigy",genius; prodigy; natural gift
+88,買,1,買う,買う,かう,【か】う,,"to buy, to purchase",to buy; to purchase
+88,買,2,買い物,買いもの,かいもの,【か】いもの,,shopping,shopping; purchased goods
+88,買,3,売買,ばい買,ばいばい,ばい【ばい】,,trade,"trade; buying and selling; trafficking (e.g. of humans, arms, drugs)"
+88,買,4,買い上げ,買い上げ,かいあげ,【か】いあげ,,"buying, purchasing",buying; purchasing; procurement
+88,買,5,買い手,買い手,かいて,【か】いて,,buyer,buyer
+89,週,1,今週,今週,こんしゅう,こん【しゅう】,,this week,this week
+89,週,2,来週,来週,らいしゅう,らい【しゅう】,,next week,next week
+89,週,3,週末,週まつ,しゅうまつ,【しゅう】まつ,,weekend,weekend
+89,週,4,毎週,毎週,まいしゅう,まい【しゅう】,,every week,every week
+89,週,5,先週,先週,せんしゅう,せん【しゅう】,,last week,last week; the week before
+90,母,1,母,母,はは,【はは】,,mother,mother
+90,母,2,お母さん,お母さん,おかあさん,お【かあ】さん,yes,"mother, mom",mother; mom; mum
+90,母,3,祖母,そ母,そぼ,そ【ぼ】,,grandmother,grandmother
+90,母,4,母国,母国,ぼこく,【ぼ】こく,,one's home country,one's home country; one's homeland
+90,母,5,母語,母語,ぼご,【ぼ】ご,,mother tongue,mother tongue; native language
+91,火,1,火,火,ひ,【ひ】,,"fire, flame",fire; flame; blaze
+91,火,2,火曜日,火よう日,かようび,【か】ようび,,Tuesday,Tuesday
+91,火,3,花火,花火,はなび,はな【び】,,fireworks,fireworks
+91,火,4,火山,火山,かざん,【か】ざん,,volcano,volcano
+91,火,5,火事,火じ,かじ,【か】じ,,"fire, conflagration",fire; conflagration
+92,花,1,花,花,はな,【はな】,,"flower, blossom",flower; blossom; bloom
+92,花,2,花見,花見,はなみ,【はな】み,,cherry blossom viewing,cherry blossom viewing; flower viewing
+92,花,3,花火,花火,はなび,【はな】び,,fireworks,fireworks
+92,花,4,花びん,花びん,かびん,【か】びん,,vase,(flower) vase
+92,花,5,生け花,生け花,いけばな,いけ【ばな】,,ikebana,ikebana; Japanese art of flower arrangement
+93,右,1,右,右,みぎ,【みぎ】,,"right, right-hand side",right; right-hand side
+93,右,2,右手,右手,みぎて,【みぎ】て,,right hand,right hand
+93,右,3,左右,左右,さゆう,さ【ゆう】,,left and right,left and right; right and left
+93,右,4,右側,右がわ,みぎがわ,【みぎ】がわ,,right side,right side; right-hand side
+93,右,5,右折,右せつ,うせつ,【う】せつ,,turning to the right,turning to the right; right turn
+94,読,1,読む,読む,よむ,【よ】む,,to read,to read
+94,読,2,読書,読書,どくしょ,【どく】しょ,,reading,reading (books)
+94,読,3,読み方,読みかた,よみかた,【よ】みかた,,"pronunciation, reading",pronunciation; reading (e.g. of a kanji)
+94,読,4,読者,読しゃ,どくしゃ,【どく】しゃ,,reader,reader
+94,読,5,音読,おん読,おんどく,おん【どく】,,reading aloud,reading aloud
+95,友,1,友達,友だち,ともだち,【とも】だち,,"friend, companion",friend; companion
+95,友,2,友人,友人,ゆうじん,【ゆう】じん,,friend,friend
+95,友,3,親友,しん友,しんゆう,しん【ゆう】,,close friend,"close friend; bosom (old, intimate) friend; buddy"
+95,友,4,友情,友じょう,ゆうじょう,【ゆう】じょう,,"friendship, fellowship",friendship; fellowship; camaraderie
+95,友,5,友好,友こう,ゆうこう,【ゆう】こう,,friendship,friendship
+96,左,1,左,左,ひだり,【ひだり】,,"left, left hand side",left; left hand side
+96,左,2,左手,左手,ひだりて,【ひだり】て,,left hand,left hand
+96,左,3,左右,左右,さゆう,【さ】ゆう,,left and right,left and right; right and left
+96,左,4,左折,左せつ,させつ,【さ】せつ,,turning to the left,turning to the left; left turn
+96,左,5,左側,左がわ,ひだりがわ,【ひだり】がわ,,left side,left side; left-hand side
+97,休,1,休む,休む,やすむ,【やす】む,,to be absent,to be absent; to take a day off
+97,休,2,休み,休み,やすみ,【やす】み,,"rest, recess",rest; recess; respite
+97,休,3,休日,休日,きゅうじつ,【きゅう】じつ,,"holiday, day off",holiday; day off
+97,休,4,休憩,休けい,きゅうけい,【きゅう】けい,,"rest, break",rest; break; recess
+97,休,5,夏休み,なつ休み,なつやすみ,なつ【やす】み,,summer vacation,summer vacation; summer holiday
+98,父,1,父,父,ちち,【ちち】,,father,father
+98,父,2,お父さん,お父さん,おとうさん,お【とう】さん,yes,"father, dad",father; dad; papa
+98,父,3,祖父,そ父,そふ,そ【ふ】,,grandfather,grandfather
+98,父,4,父母,父母,ふぼ,【ふ】ぼ,,father and mother,father and mother; parents
+98,父,5,父親,父おや,ちちおや,【ちち】おや,,father,father
+99,駅,1,駅,駅,えき,【えき】,,railway station,railway station; train station
+99,駅,2,駅前,駅前,えきまえ,【えき】まえ,,in front of a station,in front of a station
+99,駅,3,駅員,駅いん,えきいん,【えき】いん,,station attendant,(train) station attendant; station employee; station staff
+99,駅,4,駅長,駅長,えきちょう,【えき】ちょう,,station master,station master
+99,駅,5,各駅,かく駅,かくえき,かく【えき】,,every station,every station
+100,雨,1,雨,雨,あめ,【あめ】,,rain,rain
+100,雨,2,大雨,大雨,おおあめ,おお【あめ】,,heavy rain,heavy rain
+100,雨,3,雨天,雨天,うてん,【う】てん,,rainy weather,rainy weather
+100,雨,4,雨具,雨ぐ,あまぐ,【あま】ぐ,,rain gear,rain gear
+100,雨,5,雨水,雨水,あまみず,【あま】みず,,rain water,rain water
+101,飲,1,飲む,飲む,のむ,【の】む,,"to drink, to gulp",to drink; to gulp; to swallow
+101,飲,2,飲み物,飲みもの,のみもの,【の】みもの,,"drink, beverage",drink; beverage
+101,飲,3,飲食,飲食,いんしょく,【いん】しょく,,food and drink,food and drink; eating and drinking
+101,飲,4,飲み会,飲み会,のみかい,【の】みかい,,drinking party,drinking party; get-together
+101,飲,5,飲食店,飲食店,いんしょくてん,【いん】しょくてん,,restaurant,restaurant
+102,魚,1,魚,魚,さかな,【さかな】,,fish,fish
+102,魚,2,金魚,金魚,きんぎょ,きん【ぎょ】,,goldfish,goldfish (Carassius auratus)
+102,魚,3,人魚,人魚,にんぎょ,にん【ぎょ】,,"mermaid, merman",mermaid; merman
+102,魚,4,魚屋,魚や,さかなや,【さかな】や,,fish market,fish market; fish dealer
+102,魚,5,小魚,小魚,こざかな,こ【ざかな】,,"small fish, fry",small fish; fry
+103,耳,1,耳,耳,みみ,【みみ】,,ear,ear
+103,耳,2,耳鼻科,耳びか,じびか,【じ】びか,,otolaryngology,"otolaryngology; ear, nose, and throat department"
+103,耳,3,中耳,中耳,ちゅうじ,ちゅう【じ】,,"middle ear, tympanum",middle ear; tympanum
+103,耳,4,耳たぶ,耳たぶ,みみたぶ,【みみ】たぶ,,earlobe,earlobe
+103,耳,5,両耳,りょう耳,りょうみみ,りょう【みみ】,,both ears,both ears

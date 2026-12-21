@@ -1,0 +1,38 @@
+芽|bud; sprout||芽{め}が出{で}る=sprout;新芽{しんめ}=new shoot;芽{め}を摘{つ}む=nip in the bud|まいた種{たね}から、小{ちい}さな[[芽]]が出{で}てきた。|Small shoots have come up from the seeds I sowed.
+板|board; plank||木{き}の板{いた}=a wooden board;まな板{いた}=chopping board;黒板{こくばん}=a blackboard|[[板]]とくぎで、小{ちい}さな本棚{ほんだな}を作{つく}った。|I made a small bookshelf with boards and nails.
+宇宙|space; the universe||宇宙{うちゅう}飛行士{ひこうし}=astronaut;宇宙{うちゅう}旅行{りょこう}=space travel;宇宙{うちゅう}人{じん}=an alien|子どものころ、[[宇宙]]飛行士{ひこうし}になりたかった。|As a child I wanted to be an astronaut.
+衛星|satellite||人工{じんこう}衛星{えいせい}=man-made satellite;衛星{えいせい}放送{ほうそう}=satellite broadcasting;衛星{えいせい}写真{しゃしん}=a satellite photo|天気{てんき}予報{よほう}には、[[衛星]]の写真{しゃしん}が使{つか}われている。|Satellite images are used in weather forecasts.
+核|core; nuclear||核{かく}兵器{へいき}=nuclear weapons;問題{もんだい}の核{かく}=the core of the problem;核{かく}家族{かぞく}=a nuclear family|世界{せかい}から[[核]]兵器{へいき}をなくしたい。|I want to rid the world of nuclear weapons.
+管|pipe; tube||水道{すいどう}管{かん}=water pipe;ガス管{かん}=gas pipe;血管{けっかん}=blood vessel|寒{さむ}さで水道{すいどう}[[管]]が凍{こお}ってしまった。|The water pipes froze in the cold.
+機械|machine||機械{きかい}を動{うご}かす=run a machine;機械{きかい}に弱{よわ}い=bad with machines;機械{きかい}化{か}=mechanisation|父{ちち}は[[機械]]に弱{よわ}くて、スマホがうまく使{つか}えない。|My father is no good with machines and can't use his smartphone well.
+気体|gas (state of matter)||気体{きたい}になる=turn into gas;液体{えきたい}と気体{きたい}=liquids and gases;気体{きたい}が発生{はっせい}する=a gas is produced|水{みず}は百度{ひゃくど}で[[気体]]になる。|Water turns into gas at 100 degrees.
+機能|function; feature||機能{きのう}がある=have a function;便利{べんり}な機能{きのう}=a handy feature;機能{きのう}が低下{ていか}する=function declines|このカメラには、写真{しゃしん}を自動{じどう}で直{なお}す[[機能]]がある。|This camera has a feature that fixes photos automatically.
+吸収|absorbing; taking in||吸収{きゅうしゅう}する=absorb;知識{ちしき}を吸収{きゅうしゅう}する=soak up knowledge;水{みず}を吸収{きゅうしゅう}する=absorb water|このタオルは、水{みず}をよく[[吸収]]する。|This towel absorbs water well.
+金属|metal||金属{きんぞく}製{せい}=made of metal;金属{きんぞく}の音{おと}=a metallic sound;金属{きんぞく}製品{せいひん}=metal goods|この箱{はこ}は軽{かる}い[[金属]]でできている。|This box is made of a light metal.
+技師|engineer; technician|書|電気{でんき}技師{ぎし}=electrical engineer;技師{ぎし}として働{はたら}く=work as an engineer;技師{ぎし}の資格{しかく}=an engineer's licence|兄{あに}は、病院{びょういん}でレントゲンの[[技師]]をしている。|My brother works as an X-ray technician at a hospital.
+銀|silver||銀{ぎん}メダル=silver medal;銀{ぎん}色{いろ}=silver colour;銀{ぎん}の指輪{ゆびわ}=a silver ring|オリンピックで、日本{にほん}の選手{せんしゅ}が[[銀]]メダルを取{と}った。|A Japanese athlete won a silver medal at the Olympics.
+鎖|chain||鎖{くさり}でつなぐ=chain up;鉄{てつ}の鎖{くさり}=an iron chain;鎖{くさり}を外{はず}す=take off a chain|門{もん}が[[鎖]]でしっかり閉{し}められていた。|The gate was firmly chained shut.
+建設|construction||建設{けんせつ}する=build;建設{けんせつ}会社{がいしゃ}=construction company;建設{けんせつ}中{ちゅう}=under construction|駅前{えきまえ}で、新{あたら}しい病院{びょういん}の[[建設]]が始{はじ}まった。|Work has started on a new hospital in front of the station.
+建築|architecture; building||建築{けんちく}家{か}=architect;木造{もくぞう}建築{けんちく}=wooden building;建築{けんちく}現場{げんば}=a building site|この寺{てら}は、日本{にほん}でいちばん古{ふる}い木造{もくぞう}[[建築]]だ。|This temple is the oldest wooden building in Japan.
+現象|phenomenon||自然{しぜん}現象{げんしょう}=natural phenomenon;ふしぎな現象{げんしょう}=a strange phenomenon;社会{しゃかい}現象{げんしょう}=a social phenomenon|虹{にじ}は、光{ひかり}と雨{あめ}でできる自然{しぜん}[[現象]]だ。|A rainbow is a natural phenomenon made by light and rain.
+酸性|acidity; acidic||酸性{さんせい}雨{う}=acid rain;酸性{さんせい}の土{つち}=acidic soil;酸性{さんせい}の液体{えきたい}=an acidic liquid|レモンのしるは[[酸性]]だ。|Lemon juice is acidic.
+酸素|oxygen||酸素{さんそ}が足{た}りない=lack oxygen;酸素{さんそ}ボンベ=oxygen tank;酸素{さんそ}を吸{す}う=breathe oxygen|高{たか}い山{やま}の上{うえ}は、[[酸素]]が少{すく}ない。|There is less oxygen high up in the mountains.
+自動|automatic||自動{じどう}ドア=automatic door;自動{じどう}販売{はんばい}機{き}=vending machine;自動{じどう}車{しゃ}=a car|このドアは[[自動]]で開{あ}きます。|This door opens automatically.
+人工|artificial; man-made||人工{じんこう}知能{ちのう}=artificial intelligence;人工{じんこう}の島{しま}=a man-made island;人工{じんこう}衛星{えいせい}=a man-made satellite|空港{くうこう}は、海{うみ}の上{うえ}に作{つく}った[[人工]]の島{しま}にある。|The airport is on a man-made island built in the sea.
+製造|manufacturing; production||製造{せいぞう}する=manufacture;製造{せいぞう}業{ぎょう}=manufacturing industry;製造{せいぞう}年月日{ねんがっぴ}=date of manufacture|この工場{こうじょう}では、車{くるま}の部品{ぶひん}を[[製造]]している。|This factory makes car parts.
+製品|product (made in a factory)||新{しん}製品{せいひん}=new product;日本{にほん}製品{せいひん}=Japanese-made goods;製品{せいひん}を開発{かいはつ}する=develop a product|この会社{かいしゃ}の[[製品]]は、世界{せかい}中{じゅう}で売{う}られている。|This company's products are sold all over the world.
+石炭|coal||石炭{せきたん}を燃{も}やす=burn coal;石炭{せきたん}を掘{ほ}る=mine coal;石炭{せきたん}を運{はこ}ぶ=carry coal|昔{むかし}は、[[石炭]]で汽車{きしゃ}を動{うご}かしていた。|In the old days, steam trains ran on coal.
+石油|oil; petroleum||石油{せきゆ}ストーブ=kerosene heater;石油{せきゆ}の値段{ねだん}=oil prices;石油{せきゆ}会社{がいしゃ}=an oil company|日本{にほん}は[[石油]]のほとんどを外国{がいこく}から買{か}っている。|Japan buys almost all of its oil from abroad.
+設計|design; plan (for building)||設計{せっけい}する=design;設計{せっけい}図{ず}=blueprint;設計{せっけい}者{しゃ}=a designer|この家{いえ}は、有名{ゆうめい}な建築家{けんちくか}が[[設計]]した。|This house was designed by a famous architect.
+設備|facilities; equipment||設備{せつび}が整{ととの}う=be well equipped;最新{さいしん}の設備{せつび}=the latest equipment;設備{せつび}投資{とうし}=investment in equipment|この病院{びょういん}は[[設備]]が新{あたら}しい。|This hospital has new facilities.
+操作|operation (of a machine)||操作{そうさ}する=operate;操作{そうさ}が簡単{かんたん}=easy to use;遠隔{えんかく}操作{そうさ}=remote control|このパソコンは、[[操作]]が簡単{かんたん}だ。|This computer is easy to use.
+装置|device; equipment||安全{あんぜん}装置{そうち}=safety device;装置{そうち}をつける=install a device;装置{そうち}を動{うご}かす=run a device|この機械{きかい}には、止{と}まるための安全{あんぜん}[[装置]]がついている。|This machine has a safety device to stop it.
+鉄|iron||鉄{てつ}の橋{はし}=an iron bridge;鉄{てつ}は熱{あつ}いうちに打{う}て=strike while the iron is hot;鉄{てつ}道{どう}=a railway|この橋{はし}は[[鉄]]でできている。|This bridge is made of iron.
+電子|electronic; electron||電子{でんし}レンジ=microwave oven;電子{でんし}メール=email;電子{でんし}辞書{じしょ}=an electronic dictionary|残{のこ}ったごはんを、[[電子]]レンジで温{あたた}めた。|I warmed the leftover rice in the microwave.
+発射|launch; firing||ロケットを発射{はっしゃ}する=launch a rocket;発射{はっしゃ}台{だい}=launch pad;発射{はっしゃ}ボタン=a launch button|テレビで、ロケットの[[発射]]を見{み}た。|I watched the rocket launch on TV.
+#syn 建設 or 建築?|建設{けんせつ}=building big things: roads, bridges, dams, cities.|建築{けんちく}=building houses and buildings; also architecture as an art.|新{あたら}しい橋{はし}を建設{けんせつ}する。=Build a new bridge.=1|古{ふる}い建築{けんちく}を見{み}に行{い}く。=Go to see old buildings.=1|道路{どうろ}を建築{けんちく}する。=For roads and bridges, use 建設.=0
+#syn 製品 or 商品?|製品{せいひん}=something made in a factory.|商品{しょうひん}=something sold in a shop; goods for sale.|工場{こうじょう}で新{あたら}しい製品{せいひん}を作{つく}る。=Make a new product in the factory.=1|この店{みせ}の商品{しょうひん}は安{やす}い。=This shop's goods are cheap.=1|八百屋{やおや}の製品{せいひん}は新鮮{しんせん}だ。=For goods on sale, use 商品.=0
+#reg 製造{せいぞう}する|作{つく}る|make
+#reg 設計{せっけい}する|デザインする|design
+#reg 操作{そうさ}する|使{つか}う|operate; use
+#use 機械 機能 製品

@@ -1,0 +1,62 @@
+値|price; value||値{ね}が上{あ}がる=the price goes up;値{ね}段{だん}=price;値{ね}が下{さ}がる=the price falls|この時計{とけい}は古{ふる}いが、[[値]]が高{たか}いらしい。|This watch is old, but it seems to be worth a lot.
+配達|delivery||配達{はいたつ}する=deliver;新聞{しんぶん}配達{はいたつ}=newspaper delivery;配達{はいたつ}料{りょう}=a delivery charge|注文{ちゅうもん}した本{ほん}は、明日{あした}の午前中{ごぜんちゅう}に[[配達]]される。|The book I ordered will be delivered tomorrow morning.
+破産|bankruptcy||破産{はさん}する=go bankrupt;会社{かいしゃ}の破産{はさん}=a company's bankruptcy;破産{はさん}寸前{すんぜん}=on the brink of bankruptcy|その会社{かいしゃ}は、去年{きょねん}[[破産]]した。|That company went bankrupt last year.
+販売|sales; selling|書|販売{はんばい}する=sell;自動{じどう}販売{はんばい}機{き}=vending machine;販売{はんばい}員{いん}=a salesperson|この商品{しょうひん}は、ネットでも[[販売]]している。|This product is also sold online.
+費用|cost; expenses||費用{ひよう}がかかる=cost money;旅行{りょこう}の費用{ひよう}=travel costs;費用{ひよう}を出{だ}す=pay the costs|留学{りゅうがく}の[[費用]]は、自分{じぶん}で貯{た}めた。|I saved up the cost of studying abroad myself.
+物価|prices (cost of living)||物価{ぶっか}が高{たか}い=the cost of living is high;物価{ぶっか}が上{あ}がる=prices rise;物価{ぶっか}が安{やす}い=prices are low|東京{とうきょう}は[[物価]]が高{たか}い。|The cost of living in Tokyo is high.
+包装|wrapping; packaging||包装{ほうそう}する=wrap;包装{ほうそう}紙{し}=wrapping paper;包装{ほうそう}をとく=unwrap|プレゼント用{よう}に[[包装]]してもらえますか。|Could you gift-wrap it for me?
+保証|guarantee; warranty||保証{ほしょう}する=guarantee;保証{ほしょう}書{しょ}=warranty;品質{ひんしつ}保証{ほしょう}=quality guarantee|このテレビは一年間{いちねんかん}の[[保証]]がついている。|This TV comes with a one-year warranty.
+無料|free (of charge)||無料{むりょう}で=for free;入場{にゅうじょう}無料{むりょう}=free entry;無料{むりょう}サービス=a free service|この美術館{びじゅつかん}は、子どもは[[無料]]です。|This museum is free for children.
+予算|budget||予算{よさん}を立{た}てる=draw up a budget;予算{よさん}が足{た}りない=not have enough budget;予算{よさん}内{ない}で=within budget|旅行{りょこう}の[[予算]]は、一人{ひとり}五万円{ごまんえん}です。|The travel budget is fifty thousand yen per person.
+利益|profit||利益{りえき}が出{で}る=make a profit;利益{りえき}を上{あ}げる=raise profits;利益{りえき}を得{え}る=earn a profit|今年{ことし}は、去年{きょねん}より[[利益]]が増{ふ}えた。|Profits are up on last year.
+両替|changing money||両替{りょうがえ}する=change money;外貨{がいか}両替{りょうがえ}=foreign exchange;両替{りょうがえ}所{じょ}=a bureau de change|空港{くうこう}で円{えん}をドルに[[両替]]した。|I changed yen into dollars at the airport.
+料金|charge; fee; fare||電気{でんき}料金{りょうきん}=electricity bill;料金{りょうきん}を払{はら}う=pay a fee;料金{りょうきん}表{ひょう}=a price list|タクシーの[[料金]]は、夜{よる}になると高{たか}くなる。|Taxi fares go up at night.
+依頼|request (for work)|書|依頼{いらい}する=ask; commission;仕事{しごと}の依頼{いらい}=a job request;依頼{いらい}を受{う}ける=take on a request|取引先{とりひきさき}から、新{あたら}しい仕事{しごと}の[[依頼]]があった。|A client has asked us to do a new job.
+引退|retirement (from sport or public life)||引退{いんたい}する=retire;引退{いんたい}試合{しあい}=farewell match;引退{いんたい}後{ご}=after retiring|その選手{せんしゅ}は、三十五歳{さんじゅうごさい}で[[引退]]した。|That player retired at thirty-five.
+営業|sales; business; being open||営業{えいぎょう}時間{じかん}=opening hours;営業{えいぎょう}部{ぶ}=sales department;営業{えいぎょう}中{ちゅう}=open (for business)|この店{みせ}の[[営業]]時間{じかん}は、朝{あさ}十時{じゅうじ}から夜{よる}八時{はちじ}までです。|This shop is open from 10 a.m. to 8 p.m.
+係|person in charge||係{かかり}の人=the staff in charge;受付{うけつけ}係{がかり}=receptionist;係{かかり}員{いん}=a staff member|分{わ}からないことは、[[係]]の人に聞{き}いてください。|If you are not sure about anything, ask a member of staff.
+管理|management; control||管理{かんり}する=manage;健康{けんこう}管理{かんり}=looking after one's health;管理{かんり}人{にん}=a caretaker|このマンションは、管理{かんり}会社{がいしゃ}が[[管理]]している。|This block of flats is run by a management company.
+企業|company; business|書|大{だい}企業{きぎょう}=a big company;企業{きぎょう}に就職{しゅうしょく}する=join a company;企業{きぎょう}の社長{しゃちょう}=a company president|兄{あに}は、大{おお}きな[[企業]]で働{はたら}いている。|My brother works at a big company.
+休暇|holiday; time off work|書|休暇{きゅうか}を取{と}る=take time off;夏{なつ}の休暇{きゅうか}=summer holiday;休暇{きゅうか}中{ちゅう}=on holiday|来週{らいしゅう}、三日間{みっかかん}の[[休暇]]を取{と}ります。|Next week I am taking three days off.
+休憩|break; rest||休憩{きゅうけい}する=take a break;休憩{きゅうけい}時間{じかん}=break time;休憩{きゅうけい}室{しつ}=a break room|二時間{にじかん}働{はたら}いたら、十分{じゅっぷん}[[休憩]]しましょう。|After two hours of work, let's take a ten-minute break.
+協力|cooperation; help||協力{きょうりょく}する=cooperate;協力{きょうりょく}を求{もと}める=ask for help;協力{きょうりょく}し合{あ}う=work together|皆{みな}さんの[[協力]]で、イベントは成功{せいこう}した。|Thanks to everyone's help, the event was a success.
+組合|union; association||労働{ろうどう}組合{くみあい}=labour union;組合{くみあい}に入{はい}る=join a union;組合{くみあい}員{いん}=a union member|[[組合]]は、給料{きゅうりょう}を上{あ}げるよう会社{かいしゃ}に求{もと}めた。|The union asked the company to raise wages.
+経営|running (a business); management||店{みせ}を経営{けいえい}する=run a shop;経営{けいえい}者{しゃ}=manager; owner;経営{けいえい}が苦{くる}しい=the business is struggling|おじは、駅前{えきまえ}でレストランを[[経営]]している。|My uncle runs a restaurant in front of the station.
+契約|contract||契約{けいやく}する=make a contract;契約{けいやく}書{しょ}=written contract;契約{けいやく}を結{むす}ぶ=sign a contract|アパートの[[契約]]は、二年{にねん}ごとに更新{こうしん}する。|The flat contract is renewed every two years.
+現場|site; scene (where something happens)||工事{こうじ}現場{げんば}=building site;事故{じこ}の現場{げんば}=scene of an accident;現場{げんば}に向{む}かう=head to the scene|事故{じこ}の[[現場]]に、すぐ警察{けいさつ}が来{き}た。|The police soon arrived at the scene of the accident.
+作業|work; task (often physical)||作業{さぎょう}する=work;作業{さぎょう}服{ふく}=work clothes;作業{さぎょう}員{いん}=a worker|雨{あめ}が強{つよ}くなったので、外{そと}での[[作業]]を中止{ちゅうし}した。|The rain got heavier, so we stopped working outside.
+資格|qualification; licence||資格{しかく}を取{と}る=get a qualification;資格{しかく}がある=be qualified;資格{しかく}試験{しけん}=a qualifying exam|仕事{しごと}のために、英語{えいご}の[[資格]]を取{と}りたいです。|I want to get an English qualification for my job.
+支給|paying out; providing (by a company or state)|書|給料{きゅうりょう}を支給{しきゅう}する=pay wages;交通費{こうつうひ}支給{しきゅう}=travel costs paid;制服{せいふく}を支給{しきゅう}する=provide a uniform|この会社{かいしゃ}では、交通費{こうつうひ}が全額{ぜんがく}[[支給]]される。|At this company, travel costs are paid in full.
+失業|losing one's job; unemployment||失業{しつぎょう}する=lose one's job;失業{しつぎょう}率{りつ}=unemployment rate;失業{しつぎょう}中{ちゅう}=out of work|会社{かいしゃ}が倒産{とうさん}して、父{ちち}は[[失業]]した。|My father lost his job when his company went under.
+支店|branch (office)||支店{してん}長{ちょう}=branch manager;大阪{おおさか}支店{してん}=the Osaka branch;支店{してん}に転勤{てんきん}する=be moved to a branch|四月{しがつ}から、福岡{ふくおか}[[支店]]で働{はたら}くことになった。|From April I'll be working at the Fukuoka branch.
+就職|getting a job; starting work||会社{かいしゃ}に就職{しゅうしょく}する=get a job at a company;就職{しゅうしょく}活動{かつどう}=job hunting;就職{しゅうしょく}が決{き}まる=land a job|兄{あに}は、四月{しがつ}から銀行{ぎんこう}に[[就職]]します。|My brother starts work at a bank in April.
+職|job; post||職{しょく}を探{さが}す=look for work;職{しょく}を失{うしな}う=lose one's job;職{しょく}に就{つ}く=take up a job|彼{かれ}は今{いま}、新{あたら}しい[[職]]を探{さが}している。|He is now looking for a new job.
+職業|occupation; profession||職業{しょくぎょう}を選{えら}ぶ=choose a career;職業{しょくぎょう}欄{らん}=occupation box (on a form);職業{しょくぎょう}病{びょう}=an occupational illness|申込書{もうしこみしょ}に、名前{なまえ}と[[職業]]を書{か}いてください。|Please write your name and occupation on the form.
+処理|dealing with; processing||処理{しょり}する=deal with;ごみ処理{しょり}=waste disposal;データを処理{しょり}する=process data|この書類{しょるい}は、今日{きょう}中{じゅう}に[[処理]]しなければならない。|These papers have to be dealt with today.
+書類|documents; paperwork||書類{しょるい}を出{だ}す=hand in papers;書類{しょるい}を作{つく}る=prepare documents;書類{しょるい}をそろえる=get papers ready|ビザを申請{しんせい}するには、たくさんの[[書類]]が必要{ひつよう}だ。|You need a lot of paperwork to apply for a visa.
+事務|office work||事務{じむ}所{しょ}=office;事務{じむ}の仕事{しごと}=office job;事務{じむ}員{いん}=an office worker|姉{あね}は病院{びょういん}で[[事務]]の仕事{しごと}をしている。|My sister does office work at a hospital.
+上司|boss; superior||上司{じょうし}に相談{そうだん}する=talk to one's boss;上司{じょうし}と部下{ぶか}=boss and staff;上司{じょうし}に報告{ほうこく}する=report to one's boss|困{こま}ったことがあったら、すぐ[[上司]]に相談{そうだん}してください。|If you have a problem, talk to your boss straight away.
+助手|assistant||助手{じょしゅ}をする=work as an assistant;研究{けんきゅう}助手{じょしゅ}=research assistant;助手{じょしゅ}席{せき}=the front passenger seat|大学{だいがく}で、教授{きょうじゅ}の[[助手]]として働{はたら}いている。|I work at the university as a professor's assistant.
+責任|responsibility||責任{せきにん}を取{と}る=take responsibility;責任{せきにん}がある=be responsible;責任{せきにん}者{しゃ}=the person in charge|失敗{しっぱい}したら、わたしが[[責任]]を取{と}ります。|If it goes wrong, I will take responsibility.
+組織|organisation||組織{そしき}を作{つく}る=set up an organisation;大{おお}きな組織{そしき}=a big organisation;組織{そしき}の一員{いちいん}=a member of an organisation|会社{かいしゃ}は大{おお}きな[[組織]]なので、決{き}めるのに時間{じかん}がかかる。|A company is a big organisation, so decisions take time.
+担当|being in charge (of)||仕事{しごと}を担当{たんとう}する=be in charge of a job;担当{たんとう}者{しゃ}=the person in charge;担当{たんとう}の先生{せんせい}=the teacher in charge|このプロジェクトは、山田{やまだ}さんが[[担当]]しています。|Ms Yamada is in charge of this project.
+代理|acting for someone; deputy||代理{だいり}で出{で}る=attend on someone's behalf;代理{だいり}人{にん}=agent;社長{しゃちょう}代理{だいり}=acting president|部長{ぶちょう}の[[代理]]で、わたしが会議{かいぎ}に出{で}た。|I attended the meeting on behalf of the department head.
+遅刻|being late (for work, school or a meeting)||会議{かいぎ}に遅刻{ちこく}する=be late for a meeting;遅刻{ちこく}が多{おお}い=often be late;遅刻{ちこく}しそうだ=be about to be late|電車{でんしゃ}が止{と}まって、会社{かいしゃ}に十分{じっぷん}[[遅刻]]しました。|The train stopped, and I was ten minutes late for work.
+通勤|commuting to work||電車{でんしゃ}で通勤{つうきん}する=commute by train;通勤{つうきん}時間{じかん}=commuting time;通勤{つうきん}ラッシュ=the rush hour|[[通勤]]に毎日{まいにち}一時間{いちじかん}かかります。|My commute takes an hour every day.
+就く|to take (a job or position)|書|仕事{しごと}に就{つ}く=get a job;席{せき}に就{つ}く=take one's seat;眠{ねむ}りに就{つ}く=fall asleep|将来{しょうらい}は、人{ひと}の役{やく}に立{た}つ仕事{しごと}に[[就き]]たい。|In future I want a job that helps people.
+勤め|work; one's job||勤{つと}め先{さき}=one's workplace;会社{かいしゃ}勤{づと}め=working for a company;勤{つと}めを辞{や}める=quit one's job|[[勤め]]先{さき}の住所{じゅうしょ}を書{か}いてください。|Please write the address of your workplace.
+務め|duty; role||務{つと}めを果{は}たす=do one's duty;親{おや}の務{つと}め=a parent's duty;務{つと}めを終{お}える=finish one's duties|子どもを守{まも}るのは、親{おや}の[[務め]]だ。|Protecting children is a parent's duty.
+同僚|colleague; co-worker||職場{しょくば}の同僚{どうりょう}=a colleague at work;同僚{どうりょう}と飲{の}みに行{い}く=go drinking with colleagues;元{もと}同僚{どうりょう}=a former colleague|仕事{しごと}のあと、[[同僚]]と飲{の}みに行{い}った。|After work I went for a drink with colleagues.
+働き|work; function||働{はたら}きがいい=work well;働{はたら}き者{もの}=a hard worker;頭{あたま}の働{はたら}き=how one's mind works|彼{かれ}の[[働き]]のおかげで、仕事{しごと}が早{はや}く終{お}わった。|Thanks to his work, the job finished early.
+報告|report||報告{ほうこく}する=report;報告{ほうこく}書{しょ}=written report;報告{ほうこく}を受{う}ける=receive a report|会議{かいぎ}の結果{けっか}を、部長{ぶちょう}に[[報告]]した。|I reported the outcome of the meeting to the department head.
+任せる|to leave (a job) to someone||仕事{しごと}を任{まか}せる=leave a job to someone;任{まか}せてください=leave it to me;運{うん}に任{まか}せる=leave it to chance|その仕事{しごと}は、わたしに[[任せ]]てください。|Please leave that job to me.
+名刺|business card||名刺{めいし}を渡{わた}す=hand over a business card;名刺{めいし}交換{こうかん}=exchanging cards;名刺{めいし}入{い}れ=a card case|初{はじ}めて会{あ}った人{ひと}と、[[名刺]]を交換{こうかん}した。|I exchanged business cards with someone I'd just met.
+命じる|to order|書|転勤{てんきん}を命{めい}じる=order a transfer;命{めい}じられる=be ordered;帰国{きこく}を命{めい}じる=order someone home|社長{しゃちょう}は、部長{ぶちょう}に新{あたら}しい店{みせ}の準備{じゅんび}を[[命じ]]た。|The president ordered the department head to prepare the new shop.
+命令|order; command||命令{めいれい}する=order;命令{めいれい}に従{したが}う=follow orders;命令{めいれい}を出{だ}す=give an order|兵士{へいし}は上官{じょうかん}の[[命令]]に従{したが}った。|The soldiers followed their officer's orders.
+面接|interview (for a job or school)||面接{めんせつ}を受{う}ける=have an interview;面接{めんせつ}に合格{ごうかく}する=pass an interview;面接{めんせつ}官{かん}=an interviewer|あしたの[[面接]]で、自分{じぶん}の経験{けいけん}について話{はな}します。|At tomorrow's interview I will talk about my experience.
+#syn 遅刻する or 遅れる?|遅刻{ちこく}する=arrive late for something with a set start time: work, school, a meeting. Used only for people.|遅{おく}れる=be late or behind: people, trains, clocks, plans.|学校{がっこう}に遅刻{ちこく}した。=I was late for school.=1|バスが十分{じっぷん}遅{おく}れた。=The bus was ten minutes late.=1|バスが遅刻{ちこく}した。=A bus cannot 遅刻.=0
+#syn 仕事 or 職業?|仕事{しごと}=the work you do; your job; a task. Everyday word.|職業{しょくぎょう}=occupation; the kind of job. Used on forms and in formal talk.|今日{きょう}は仕事{しごと}が多{おお}い。=I have a lot of work today.=1|職業{しょくぎょう}の欄{らん}に「会社員{かいしゃいん}」と書{か}く。=Write "office worker" in the occupation box.=1|今日{きょう}は職業{しょくぎょう}が多{おお}い。=For work to do, use 仕事.=0
+#reg 勤務{きんむ}する|働{はたら}く|work
+#reg 退職{たいしょく}する|会社{かいしゃ}をやめる|leave a job
+#reg 休憩{きゅうけい}する|休{やす}む|take a break
+#use 責任 休暇 面接

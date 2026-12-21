@@ -1,0 +1,269 @@
+﻿ID,Test,Section,Mondai,No.,Type,Stem / question,Option 1,Option 2,Option 3,Option 4,Answer,Explanation / note
+T1-vocab-M1-01,1,vocab,1,1,Kanji reading 漢字読み,あしたは 【水よう日】です。,もくようび,すいようひ,みずようび,すいようび,4,水 is すい in 水よう日 (Wednesday).
+T1-vocab-M1-02,1,vocab,1,2,Kanji reading 漢字読み,この 【店】は やすいです。,いえ,えき,みせ,まち,3,店 (みせ) = shop.
+T1-vocab-M1-03,1,vocab,1,3,Kanji reading 漢字読み,【左】の ほうに ポストが あります。,ひたり,ひだり,みぎ,ひだし,2,左 (ひだり) = left; 右 is みぎ.
+T1-vocab-M1-04,1,vocab,1,4,Kanji reading 漢字読み,毎日 【学校】へ 行きます。,がっこう,がこう,がっこ,かっこう,1,がっこう has small っ and a long こう.
+T1-vocab-M1-05,1,vocab,1,5,Kanji reading 漢字読み,その かばんは 【高い】です。,ひろい,ながい,たがい,たかい,4,高い (たかい) = expensive / tall.
+T1-vocab-M1-06,1,vocab,1,6,Kanji reading 漢字読み,【父】は 会社で はたらいて います。,あに,そふ,ちち,はは,3,父 (ちち) = (my) father.
+T1-vocab-M1-07,1,vocab,1,7,Kanji reading 漢字読み,けさ 【六時】に おきました。,ろくじ,ろっじ,りくじ,むじ,1,六 is ろく; 時 is じ.
+T2-vocab-M1-01,2,vocab,1,1,Kanji reading 漢字読み,【電車】で 行きます。,でんじゃ,でんしゃ,てんしゃ,でんしや,2,"でんしゃ: small ゃ, no dakuten on しゃ."
+T2-vocab-M1-02,2,vocab,1,2,Kanji reading 漢字読み,へやに 【女の人】が います。,じょのひと,おんなのひと,おとこのひと,おんなのにん,2,女の人 (おんなのひと) = woman.
+T2-vocab-M1-03,2,vocab,1,3,Kanji reading 漢字読み,【雨】が ふって います。,かぜ,ゆき,あめ,くも,3,雨 (あめ) = rain.
+T2-vocab-M1-04,2,vocab,1,4,Kanji reading 漢字読み,【先週】 えいがを 見ました。,らいしゅう,ぜんしゅう,せんしゅ,せんしゅう,4,先週 (せんしゅう) = last week; long しゅう.
+T2-vocab-M1-05,2,vocab,1,5,Kanji reading 漢字読み,この 道は 【長い】です。,ながい,たかい,なかい,ちょうい,1,長い (ながい) = long.
+T2-vocab-M1-06,2,vocab,1,6,Kanji reading 漢字読み,【北】へ あるきます。,にし,きた,ひがし,みなみ,2,北 (きた) = north.
+T2-vocab-M1-07,2,vocab,1,7,Kanji reading 漢字読み,ケーキを 【半分】 食べました。,はんぶん,はんぷん,ほんぶん,はんふん,1,半分 (はんぶん) = half; ぶ has dakuten.
+T3-vocab-M1-01,3,vocab,1,1,Kanji reading 漢字読み,【外国】へ 行きたいです。,そとくに,がいごく,かいこく,がいこく,4,外国 (がいこく) = foreign country.
+T3-vocab-M1-02,3,vocab,1,2,Kanji reading 漢字読み,【母】と かいものを しました。,あね,いもうと,はは,ちち,3,母 (はは) = (my) mother.
+T3-vocab-M1-03,3,vocab,1,3,Kanji reading 漢字読み,【午後】 三時に 会いましょう。,こご,ごこ,ごご,ごぜん,3,午後 (ごご) = p.m.; 午前 (ごぜん) = a.m.
+T3-vocab-M1-04,3,vocab,1,4,Kanji reading 漢字読み,【新しい】 くつを 買いました。,あたらしい,あらたしい,ふるい,あたしい,1,新しい (あたらしい) = new.
+T3-vocab-M1-05,3,vocab,1,5,Kanji reading 漢字読み,これは 【百円】の ペンです。,ひゃくねん,はくえん,びゃくえん,ひゃくえん,4,百 (ひゃく) + 円 (えん).
+T3-vocab-M1-06,3,vocab,1,6,Kanji reading 漢字読み,【川】で およぎました。,やま,かわ,いけ,うみ,2,川 (かわ) = river.
+T3-vocab-M1-07,3,vocab,1,7,Kanji reading 漢字読み,【毎ばん】 テレビを 見ます。,まいばん,まいにち,まいぱん,まいあさ,1,毎ばん (まいばん) = every evening.
+T4-vocab-M1-01,4,vocab,1,1,Kanji reading 漢字読み,この 【本】は おもしろいです。,ぼん,ほう,ほん,もと,3,本 (ほん) = book.
+T4-vocab-M1-02,4,vocab,1,2,Kanji reading 漢字読み,【友だち】と あそびました。,ともたち,ともだち,ともがち,ゆうだち,2,友だち (ともだち) = friend.
+T4-vocab-M1-03,4,vocab,1,3,Kanji reading 漢字読み,【白い】 ねこが います。,あおい,あかい,くろい,しろい,4,白い (しろい) = white.
+T4-vocab-M1-04,4,vocab,1,4,Kanji reading 漢字読み,【入口】は あちらです。,にゅうぐち,いりくち,でぐち,いりぐち,4,入口 (いりぐち) = entrance; ぐ has dakuten.
+T4-vocab-M1-05,4,vocab,1,5,Kanji reading 漢字読み,【九月】に りょこうします。,くつき,くげつ,くがつ,きゅうがつ,3,"September is くがつ, not きゅうがつ."
+T4-vocab-M1-06,4,vocab,1,6,Kanji reading 漢字読み,ここに 【名前】を 書いて ください。,なまえ,ななえ,めいぜん,なめえ,1,名前 (なまえ) = name.
+T4-vocab-M1-07,4,vocab,1,7,Kanji reading 漢字読み,【休み】の 日は 何を しますか。,やずみ,やすみ,すみ,きゅうみ,2,休み (やすみ) = day off; holiday.
+T1-vocab-M2-01,1,vocab,2,1,Orthography 表記,【やま】に のぼりました。,川,田,出,山,4,山 = mountain.
+T1-vocab-M2-02,1,vocab,2,2,Orthography 表記,【みみ】が いたいです。,手,耳,口,目,2,耳 = ear.
+T1-vocab-M2-03,1,vocab,2,3,Orthography 表記,【テスト】は あしたです。,テヌト,チスト,テスト,ラスト,3,テスト = test.
+T1-vocab-M2-04,1,vocab,2,4,Orthography 表記,先生の 【はなし】を 聞きました。,話,語,言,読,1,話 (はなし) = talk; story.
+T1-vocab-M2-05,1,vocab,2,5,Orthography 表記,【なんにん】 来ますか。,何八,何人,何入,可人,2,何人 (なんにん) = how many people.
+T2-vocab-M2-01,2,vocab,2,1,Orthography 表記,【みなみ】の 国へ 行きたいです。,東,北,西,南,4,南 (みなみ) = south.
+T2-vocab-M2-02,2,vocab,2,2,Orthography 表記,【ノート】を 買いました。,ノート,ヌート,ノーメ,ソート,1,ノート = notebook.
+T2-vocab-M2-03,2,vocab,2,3,Orthography 表記,ともだちに 【でんわ】を かけます。,雪話,電語,電話,雷話,3,電話 (でんわ) = telephone.
+T2-vocab-M2-04,2,vocab,2,4,Orthography 表記,【らいねん】 日本へ 行きます。,末年,未年,来年,来牛,3,来年 (らいねん) = next year.
+T2-vocab-M2-05,2,vocab,2,5,Orthography 表記,【しろい】 シャツを 買いました。,百い,白い,日い,自い,2,白い (しろい) = white.
+T3-vocab-M2-01,3,vocab,2,1,Orthography 表記,【タクシー】で かえりました。,タクツー,タワシー,ククシー,タクシー,4,タクシー = taxi.
+T3-vocab-M2-02,3,vocab,2,2,Orthography 表記,【ひだりて】で 書きます。,左手,左毛,右手,在手,1,左手 (ひだりて) = left hand.
+T3-vocab-M2-03,3,vocab,2,3,Orthography 表記,【まいしゅう】 プールへ 行きます。,毎周,毎遇,母週,毎週,4,毎週 (まいしゅう) = every week.
+T3-vocab-M2-04,3,vocab,2,4,Orthography 表記,【おおきい】 いぬが います。,太きい,いぬきい,大きい,天きい,3,大きい (おおきい) = big.
+T3-vocab-M2-05,3,vocab,2,5,Orthography 表記,【がっこう】の まえで まって います。,学校,学枚,字校,学交,1,学校 (がっこう) = school.
+T4-vocab-M2-01,4,vocab,2,1,Orthography 表記,【コーヒー】を 飲みます。,コーヒイ,コーヒー,コーピー,ローヒー,2,コーヒー = coffee.
+T4-vocab-M2-02,4,vocab,2,2,Orthography 表記,【そら】が あおいです。,空,穴,宅,究,1,空 (そら) = sky.
+T4-vocab-M2-03,4,vocab,2,3,Orthography 表記,しんぶんを 【よみます】。,話みます,続みます,読みます,語みます,3,読みます (よみます) = read.
+T4-vocab-M2-04,4,vocab,2,4,Orthography 表記,【ごぜん】 十時に 会いましょう。,牛前,午箭,千前,午前,4,午前 (ごぜん) = a.m.
+T4-vocab-M2-05,4,vocab,2,5,Orthography 表記,ごはんを 【たべます】。,養べます,食べます,飲べます,良べます,2,食べます (たべます) = eat.
+T1-vocab-M3-01,1,vocab,3,1,Contextually-defined expressions 文脈規定,さむいですから、まどを （　） ください。,あけて,つけて,しめて,けして,3,"It is cold, so close (しめて) the window."
+T1-vocab-M3-02,1,vocab,3,2,Contextually-defined expressions 文脈規定,としょかんで 本を 三（　） かりました。,こ,さつ,まい,ほん,2,Counter for books: さつ.
+T1-vocab-M3-03,1,vocab,3,3,Contextually-defined expressions 文脈規定,この コーヒーは （　）ですね。さとうを 入れましょう。,にがい,ひろい,あまい,からい,1,"Bitter (にがい), so add sugar."
+T1-vocab-M3-04,1,vocab,3,4,Contextually-defined expressions 文脈規定,毎あさ シャワーを （　）。,ふきます,あらいます,はいります,あびます,4,シャワーを あびる = take a shower.
+T1-vocab-M3-05,1,vocab,3,5,Contextually-defined expressions 文脈規定,「（　）。」「いいえ、どういたしまして。」,おはよう ございます,ありがとう ございました,いただきます,おやすみなさい,2,どういたしまして answers a thank-you.
+T1-vocab-M3-06,1,vocab,3,6,Contextually-defined expressions 文脈規定,駅の まえで タクシーを （　）。,ひきました,かけました,よびました,おしました,3,タクシーを よぶ = call a taxi.
+T2-vocab-M3-01,2,vocab,3,1,Contextually-defined expressions 文脈規定,わたしは 毎ばん 十一時に （　）。,ねます,たちます,おきます,でかけます,1,Every night at 11 I go to bed (ねます).
+T2-vocab-M3-02,2,vocab,3,2,Contextually-defined expressions 文脈規定,この へやは （　）ですから、よく 見えません。,あかるい,しずか,ひろい,くらい,4,"Dark (くらい), so you cannot see well."
+T2-vocab-M3-03,2,vocab,3,3,Contextually-defined expressions 文脈規定,本やで じしょを 一（　） 買いました。,だい,さつ,ほん,まい,2,Counter for books: さつ.
+T2-vocab-M3-04,2,vocab,3,4,Contextually-defined expressions 文脈規定,「トイレは どこですか。」「あの （　）の 右です。」,ぼうし,てがみ,かいだん,きって,3,A place: the stairs (かいだん).
+T2-vocab-M3-05,2,vocab,3,5,Contextually-defined expressions 文脈規定,日よう日は （　）ですから、うちで テレビを 見ます。,ひま,じょうぶ,へた,にぎやか,1,"Free (ひま), so I watch TV at home."
+T2-vocab-M3-06,2,vocab,3,6,Contextually-defined expressions 文脈規定,ギターを （　） ことが できますか。,あそぶ,ふく,うたう,ひく,4,Play an instrument with strings: ひく.
+T3-vocab-M3-01,3,vocab,3,1,Contextually-defined expressions 文脈規定,のどが かわきましたから、（　）を 飲みたいです。,にく,みず,パン,くつ,2,Only water can be drunk.
+T3-vocab-M3-02,3,vocab,3,2,Contextually-defined expressions 文脈規定,かぜを ひいて、あたまが （　）です。,いたい,うすい,ふとい,せまい,1,Headache: あたまが いたい.
+T3-vocab-M3-03,3,vocab,3,3,Contextually-defined expressions 文脈規定,この へやは （　）ですから、人が たくさん 入ります。,ちいさい,ひくい,ひろい,せまい,3,A big (ひろい) room holds many people.
+T3-vocab-M3-04,3,vocab,3,4,Contextually-defined expressions 文脈規定,「（　）」と 言って、ごはんを 食べました。,ごちそうさまでした,いってきます,おかえりなさい,いただきます,4,Said before eating: いただきます.
+T3-vocab-M3-05,3,vocab,3,5,Contextually-defined expressions 文脈規定,ふゆは さむいですから、（　）を つけます。,れいぞうこ,まど,ストーブ,エレベーター,3,Turn on the heater (ストーブ).
+T3-vocab-M3-06,3,vocab,3,6,Contextually-defined expressions 文脈規定,「この りんごは （　）ですか。」「一つ 百円です。」,いくら,いくつ,どれ,いつ,1,Asking a price: いくら.
+T4-vocab-M3-01,4,vocab,3,1,Contextually-defined expressions 文脈規定,わたしの へやは 二（　）に あります。,まい,かい,だい,ばん,2,Floor counter: かい (二かい = 2nd floor).
+T4-vocab-M3-02,4,vocab,3,2,Contextually-defined expressions 文脈規定,あたまが いたかったですから、会社を （　）。,つとめました,はたらきました,すみました,やすみました,4,"Headache, so I took a day off (やすみました)."
+T4-vocab-M3-03,4,vocab,3,3,Contextually-defined expressions 文脈規定,この 道を （　） 行くと、駅が あります。,たくさん,まっすぐ,とても,ちょうど,2,Go straight (まっすぐ).
+T4-vocab-M3-04,4,vocab,3,4,Contextually-defined expressions 文脈規定,「では、（　）。」「また あした。」,いらっしゃいませ,いただきます,さようなら,こんにちは,3,Saying goodbye.
+T4-vocab-M3-05,4,vocab,3,5,Contextually-defined expressions 文脈規定,日本の なつは とても （　）ですから、よく シャワーを あびます。,あつい,すずしい,さむい,つめたい,1,"Hot (あつい), so showers."
+T4-vocab-M3-06,4,vocab,3,6,Contextually-defined expressions 文脈規定,「あの 人は （　）ですか。」「山下さんです。」,どこ,なに,いつ,だれ,4,Asking who: だれ.
+T1-vocab-M4-01,1,vocab,4,1,Paraphrases 言い換え類義,この へやは くらいです。,この へやは あかるくないです。,この へやは しずかでは ありません。,この へやは ひろくないです。,この へやは きれいでは ありません。,1,くらい = not bright.
+T1-vocab-M4-02,1,vocab,4,2,Paraphrases 言い換え類義,あさって 学校へ 行きます。,きのうの つぎの 日に 学校へ 行きます。,あしたの まえの 日に 学校へ 行きます。,あしたの つぎの 日に 学校へ 行きます。,きのうの まえの 日に 学校へ 行きます。,3,あさって = the day after tomorrow.
+T1-vocab-M4-03,1,vocab,4,3,Paraphrases 言い換え類義,わたしは りょうりが じょうずでは ありません。,わたしは りょうりが きらいです。,わたしは りょうりが じょうずです。,わたしは りょうりが すきです。,わたしは りょうりが へたです。,4,not good at = へた.
+T2-vocab-M4-01,2,vocab,4,1,Paraphrases 言い換え類義,おととい えいがを 見ました。,きのう えいがを 見ました。,二日まえに えいがを 見ました。,三日まえに えいがを 見ました。,あした えいがを 見ます。,2,おととい = two days ago.
+T2-vocab-M4-02,2,vocab,4,2,Paraphrases 言い換え類義,父の 母は 八十さいです。,あねは 八十さいです。,おばは 八十さいです。,そぼは 八十さいです。,そふは 八十さいです。,3,Father's mother = grandmother (そぼ).
+T2-vocab-M4-03,2,vocab,4,3,Paraphrases 言い換え類義,この かばんは たかくないです。,この かばんは かるいです。,この かばんは おもいです。,この かばんは あたらしいです。,この かばんは やすいです。,4,not expensive = cheap.
+T3-vocab-M4-01,3,vocab,4,1,Paraphrases 言い換え類義,あさごはんの まえに シャワーを あびました。,あさごはんを 食べてから、シャワーを あびました。,シャワーを あびてから、あさごはんを 食べました。,あさごはんを 食べないで、シャワーを あびました。,ひるごはんの まえに シャワーを あびました。,2,"Shower first, then breakfast."
+T3-vocab-M4-02,3,vocab,4,2,Paraphrases 言い換え類義,げんかんに だれも いません。,げんかんに 人が いません。,げんかんに 人が います。,げんかんに 人が たくさん います。,げんかんに 人が 一人 います。,1,だれも いません = nobody is there.
+T3-vocab-M4-03,3,vocab,4,3,Paraphrases 言い換え類義,この もんだいは やさしいです。,この もんだいは おもしろくないです。,この もんだいは みじかいです。,この もんだいは むずかしくないです。,この もんだいは ながくないです。,3,やさしい = easy = not difficult.
+T4-vocab-M4-01,4,vocab,4,1,Paraphrases 言い換え類義,来月 けっこんします。,この 月に けっこんします。,まえの 月に けっこんしました。,先月 けっこんしました。,つぎの 月に けっこんします。,4,来月 = next month.
+T4-vocab-M4-02,4,vocab,4,2,Paraphrases 言い換え類義,毎ばん 本を 読みます。,よるは いつも 本を 読みます。,よるは あまり 本を 読みません。,あさは いつも 本を 読みます。,ときどき よる 本を 読みます。,1,毎ばん = every evening.
+T4-vocab-M4-03,4,vocab,4,3,Paraphrases 言い換え類義,トイレは あちらです。,きょうしつは あちらです。,おてあらいは あちらです。,げんかんは あちらです。,だいどころは あちらです。,2,トイレ = おてあらい.
+T1-grammar-M1-01,1,grammar,1,1,Grammar form 文法形式の判断,わたしは 毎あさ 七時（　） おきます。,を,に,で,が,2,A clock time takes に.
+T1-grammar-M1-02,1,grammar,1,2,Grammar form 文法形式の判断,駅（　） 学校まで あるきます。,まで,へ,に,から,4,From A to B: AからBまで.
+T1-grammar-M1-03,1,grammar,1,3,Grammar form 文法形式の判断,わたしは くだもの（　） すきです。,で,を,が,に,3,すき takes が.
+T1-grammar-M1-04,1,grammar,1,4,Grammar form 文法形式の判断,きのうは 雨（　）が、きょうは いい 天気です。,でした,に,で,です,1,きのう needs the past: でした.
+T1-grammar-M1-05,1,grammar,1,5,Grammar form 文法形式の判断,この ケーキは あまり おいしく （　）。,です,ありました,ありません,ないでした,3,あまり goes with a negative.
+T1-grammar-M1-06,1,grammar,1,6,Grammar form 文法形式の判断,「いっしょに えいがを 見（　）。」「ええ、見ましょう。」,ませんでしたか,ませんか,でしたか,ましたか,2,Invitation: ～ませんか.
+T1-grammar-M1-07,1,grammar,1,7,Grammar form 文法形式の判断,へやの 中に ねこ（　） います。,が,で,を,へ,1,Existence: (place)に (thing)が いる.
+T1-grammar-M1-08,1,grammar,1,8,Grammar form 文法形式の判断,しゅくだいを して（　）、あそびに 行きます。,まで,が,ので,から,4,After doing: ～てから.
+T1-grammar-M1-09,1,grammar,1,9,Grammar form 文法形式の判断,この 本は おもしろい（　）、たかいです。,ですから,ので,と,ですが,4,"Contrast: interesting, but expensive."
+T2-grammar-M1-01,2,grammar,1,1,Grammar form 文法形式の判断,会社へ 電車（　） 行きます。,に,が,で,を,3,Means of transport: で.
+T2-grammar-M1-02,2,grammar,1,2,Grammar form 文法形式の判断,つくえの 上に 本（　） ノートが あります。,と,を,に,で,1,A と B = A and B.
+T2-grammar-M1-03,2,grammar,1,3,Grammar form 文法形式の判断,「この かさは だれ（　）ですか。」「山下さんのです。」,に,の,が,を,2,Whose: だれの.
+T2-grammar-M1-04,2,grammar,1,4,Grammar form 文法形式の判断,きのう デパートへ かいもの（　） 行きました。,で,に,を,が,2,Purpose of going: に.
+T2-grammar-M1-05,2,grammar,1,5,Grammar form 文法形式の判断,大きい こえで 話さ（　） ください。,ないで,なくて,ない,なく,1,Please do not: ～ないで ください.
+T2-grammar-M1-06,2,grammar,1,6,Grammar form 文法形式の判断,ここで しゃしんを とって（　） いいですか。,は,を,も,が,3,Permission: ～ても いいですか.
+T2-grammar-M1-07,2,grammar,1,7,Grammar form 文法形式の判断,わたしの へやは ひろく（　）、きれいです。,で,に,くて,て,4,ひろい → ひろくて (joining).
+T2-grammar-M1-08,2,grammar,1,8,Grammar form 文法形式の判断,「もう ひるごはんを 食べましたか。」「いいえ、（　） 食べて いません。」,もう,すぐ,まだ,よく,3,Not yet: まだ～ていません.
+T2-grammar-M1-09,2,grammar,1,9,Grammar form 文法形式の判断,きのう 先生に てがみを 書き（　）。,ます,ません,ましょう,ました,4,きのう needs the past.
+T3-grammar-M1-01,3,grammar,1,1,Grammar form 文法形式の判断,なにか 飲みもの（　） ほしいです。,を,が,に,で,2,ほしい takes が.
+T3-grammar-M1-02,3,grammar,1,2,Grammar form 文法形式の判断,あの 人は 学生（　） ありません。,では,には,とは,から,1,Negative of です: では ありません.
+T3-grammar-M1-03,3,grammar,1,3,Grammar form 文法形式の判断,きのうの テストは やさし（　）です。,かった,く,い,くて,1,Past of やさしい: やさしかったです.
+T3-grammar-M1-04,3,grammar,1,4,Grammar form 文法形式の判断,「いつ 日本へ 来ましたか。」「三年（　）に 来ました。」,あと,から,まで,まえ,4,Three years ago: 三年まえに.
+T3-grammar-M1-05,3,grammar,1,5,Grammar form 文法形式の判断,毎日 一時間（　） 日本語を べんきょうします。,ごろ,から,ぐらい,まで,3,About an hour: 一時間ぐらい (ごろ is for a point in time).
+T3-grammar-M1-06,3,grammar,1,6,Grammar form 文法形式の判断,つかれましたから、少し やすみ（　）です。,ない,たい,ます,て,2,Want to: ～たいです.
+T3-grammar-M1-07,3,grammar,1,7,Grammar form 文法形式の判断,「あなたの かさは どれですか。」「その あおい（　）です。」,で,の,が,な,2,The blue one: あおいの.
+T3-grammar-M1-08,3,grammar,1,8,Grammar form 文法形式の判断,この へやは しずか（　） きれいです。,に,くて,で,て,3,しずか → しずかで (joining).
+T3-grammar-M1-09,3,grammar,1,9,Grammar form 文法形式の判断,えいがを 見（　）、ごはんを 食べました。,てから,たから,まえ,るから,1,After watching: 見てから.
+T4-grammar-M1-01,4,grammar,1,1,Grammar form 文法形式の判断,「へやに だれ（　） いますか。」「いいえ、だれも いません。」,が,も,を,か,4,"Yes/no question ""anyone?"": だれか."
+T4-grammar-M1-02,4,grammar,1,2,Grammar form 文法形式の判断,毎ばん 十時（　） ねます。,ずつ,しか,も,ごろ,4,Around (a time): ごろ.
+T4-grammar-M1-03,4,grammar,1,3,Grammar form 文法形式の判断,わたしは あに（　） せが たかいです。,まで,から,より,ほど,3,Taller than: より.
+T4-grammar-M1-04,4,grammar,1,4,Grammar form 文法形式の判断,日本語の 本を 読む（　）が すきです。,を,の,で,に,2,Verb + の makes a noun: 読むのが すき.
+T4-grammar-M1-05,4,grammar,1,5,Grammar form 文法形式の判断,「りんごは 一つ 百円です。三つ（　） 三百円です。」,で,が,に,を,1,Three of them in total: 三つで.
+T4-grammar-M1-06,4,grammar,1,6,Grammar form 文法形式の判断,ここに 名前を 書いて（　）。,ですか,だから,でしょう,ください,4,Please write: 書いて ください.
+T4-grammar-M1-07,4,grammar,1,7,Grammar form 文法形式の判断,「先生は もう かえりましたか。」「いいえ、まだ きょうしつに （　）。」,います,あります,いません,ありません,1,People: いる. まだ + positive = still there.
+T4-grammar-M1-08,4,grammar,1,8,Grammar form 文法形式の判断,来週の 日よう日に 友だちと 山へ 行く（　）です。,ほど,つもり,ため,まで,2,Plan: 行く つもりです.
+T4-grammar-M1-09,4,grammar,1,9,Grammar form 文法形式の判断,雨が ふって いる（　）、出かけません。,まで,ながら,から,のに,3,Reason: because it is raining.
+T1-grammar-M2-01,1,grammar,2,1,Sentence composition 文の組み立て,わたしは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ が いちばん すきです。,の,中で,くだもの,りんご,2,Correct order: くだもの → の → 中で → りんご
+T1-grammar-M2-02,1,grammar,2,2,Sentence composition 文の組み立て,きのう ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ を 見ました。,いっしょに,えいが,友だち,と,1,Correct order: 友だち → と → いっしょに → えいが
+T1-grammar-M2-03,1,grammar,2,3,Sentence composition 文の組み立て,この ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ ありません。,は,たかく,あまり,かばん,3,Correct order: かばん → は → あまり → たかく
+T1-grammar-M2-04,1,grammar,2,4,Sentence composition 文の組み立て,つくえの ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ は わたしのです。,に,本,上,ある,4,Correct order: 上 → に → ある → 本
+T2-grammar-M2-01,2,grammar,2,1,Sentence composition 文の組み立て,あしたは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ へ 行きます。,学校,あさ,はやく,おきて,4,Correct order: あさ → はやく → おきて → 学校
+T2-grammar-M2-02,2,grammar,2,2,Sentence composition 文の組み立て,駅の ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ が あります。,新しい,店,まえ,に,1,Correct order: まえ → に → 新しい → 店
+T2-grammar-M2-03,2,grammar,2,3,Sentence composition 文の組み立て,わたしは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ が できます。,を,日本語,話す,こと,3,Correct order: 日本語 → を → 話す → こと
+T2-grammar-M2-04,2,grammar,2,4,Sentence composition 文の組み立て,これは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ です。,わたし,かいた,え,が,2,Correct order: わたし → が → かいた → え
+T3-grammar-M2-01,3,grammar,2,1,Sentence composition 文の組み立て,テストの ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ しました。,まえ,べんきょう,よく,に,3,Correct order: まえ → に → よく → べんきょう
+T3-grammar-M2-02,3,grammar,2,2,Sentence composition 文の組み立て,これは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ です。,もらった,に,先生,じしょ,1,Correct order: 先生 → に → もらった → じしょ
+T3-grammar-M2-03,3,grammar,2,3,Sentence composition 文の組み立て,日よう日は ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ ませんでした。,へ,どこ,行き,も,4,Correct order: どこ → へ → も → 行き
+T3-grammar-M2-04,3,grammar,2,4,Sentence composition 文の組み立て,わたしの ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ が、あかるいです。,です,せまい,は,へや,2,Correct order: へや → は → せまい → です
+T4-grammar-M2-01,4,grammar,2,1,Sentence composition 文の組み立て,この ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ です。,おいしい,は,からくて,りょうり,3,Correct order: りょうり → は → からくて → おいしい
+T4-grammar-M2-02,4,grammar,2,2,Sentence composition 文の組み立て,あの ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ 人は だれですか。,かけて,めがね,いる,を,1,Correct order: めがね → を → かけて → いる
+T4-grammar-M2-03,4,grammar,2,3,Sentence composition 文の組み立て,ここは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ アパートです。,いる,すんで,わたし,が,2,Correct order: わたし → が → すんで → いる
+T4-grammar-M2-04,4,grammar,2,4,Sentence composition 文の組み立て,ゆうべは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ で、すぐ ねました。,くすり,を,あと,のんだ,4,Correct order: くすり → を → のんだ → あと
+T1-grammar-M3-01,1,grammar,3,1,Text grammar 文章の文法,わたしの すきな ところ — blank 1,あるきに,あるいたり,あるいてから,あるくから,3,After walking: ～てから.
+T1-grammar-M3-02,1,grammar,3,2,Text grammar 文章の文法,わたしの すきな ところ — blank 2,だから,では,それから,でも,1,"Many children, so (だから) it is lively."
+T1-grammar-M3-03,1,grammar,3,3,Text grammar 文章の文法,わたしの すきな ところ — blank 3,ここ,あそこ,どこ,そこ,4,そこ points back to the café just mentioned.
+T1-grammar-M3-04,1,grammar,3,4,Text grammar 文章の文法,わたしの すきな ところ — blank 4,行きました,行きたいです,行きませんでした,行って いました,2,来週 needs a future meaning: 行きたいです.
+T2-grammar-M3-01,2,grammar,3,1,Text grammar 文章の文法,わたしの かぞく — blank 1,はたらきたいですか,はたらいて ください,はたらいて います,はたらきましょう,3,Describing a job: はたらいて います.
+T2-grammar-M3-02,2,grammar,3,2,Text grammar 文章の文法,わたしの かぞく — blank 2,しましょう,して います,しませんか,して ください,2,Habit: して います.
+T2-grammar-M3-03,2,grammar,3,3,Text grammar 文章の文法,わたしの かぞく — blank 3,でも,しかし,では,だから,4,"Far away, so (だから) lonely."
+T2-grammar-M3-04,2,grammar,3,4,Text grammar 文章の文法,わたしの かぞく — blank 4,国へ かえります,国へ かえって いました,国へ かえりました,国へ かえりませんでした,1,こんどの (next) needs a non-past verb.
+T3-grammar-M3-01,3,grammar,3,1,Text grammar 文章の文法,日本の 電車 — blank 1,あるでしょう,ありましょう,ありません,あります,3,あまり needs a negative.
+T3-grammar-M3-02,3,grammar,3,2,Text grammar 文章の文法,日本の 電車 — blank 2,すわる ことが できません,すわりましょう,すわって ください,すわりたく ありません,1,"Crowded, so you cannot sit."
+T3-grammar-M3-03,3,grammar,3,3,Text grammar 文章の文法,日本の 電車 — blank 3,聞く,聞かない,聞いて,聞いたり,4,～たり ～たり する.
+T3-grammar-M3-04,3,grammar,3,4,Text grammar 文章の文法,日本の 電車 — blank 4,きらいに なりました,大すきに なりました,大すきでは ありません,きらいでした,2,The text praises the trains.
+T4-grammar-M3-01,4,grammar,3,1,Text grammar 文章の文法,しゅうまつ — blank 1,会いたい,会いに,会って,会うから,3,"Met, then got on: 会って."
+T4-grammar-M3-02,4,grammar,3,2,Text grammar 文章の文法,しゅうまつ — blank 2,しました,かかりました,なりました,ありました,2,Time taken: かかる.
+T4-grammar-M3-03,4,grammar,3,3,Text grammar 文章の文法,しゅうまつ — blank 3,とても,もう,あまり,ぜんぜん,1,Positive sentence: とても.
+T4-grammar-M3-04,4,grammar,3,4,Text grammar 文章の文法,しゅうまつ — blank 4,行きましたか,行きませんでした,行って いません,行きたいです,4,Wish for the future.
+T1-reading-M4-01,1,reading,4,1,Short passage 内容理解（短文）,マリアさんは あした、会ぎの まえに 何を しますか。,かみを 五まい コピーします。,十時に 会ぎに 出ます。,山下さんに 電話を かけます。,かみを 十一まい コピーします。,1,
+T1-reading-M4-02,1,reading,4,2,Short passage 内容理解（短文）,「わたし」は きのうの 午後 何を しましたか。,雨の 中、かいものに 行きました。,友だちと ケーキを 食べて、ゲームを しました。,友だちの うちへ 行きました。,へやの そうじを しました。,2,
+T2-reading-M4-01,2,reading,4,1,Short passage 内容理解（短文）,学生は 火よう日に 何を もって 行きますか。,えんぴつ,何も もって 行きません,くろい ペンと えんぴつ,くろい ペン,4,
+T2-reading-M4-02,2,reading,4,2,Short passage 内容理解（短文）,キムさんは 土よう日、何時に どこへ 行きますか。,二時に 駅の まえへ 行きます。,一時半に えいがかんへ 行きます。,一時半に 駅の まえへ 行きます。,二時に レストランへ 行きます。,3,
+T3-reading-M4-01,3,reading,4,1,Short passage 内容理解（短文）,「わたし」は おきてから すぐ 何を しますか。,うちを 出ます。,シャワーを あびます。,あさごはんを 食べます。,いぬと さんぽします。,4,
+T3-reading-M4-02,3,reading,4,2,Short passage 内容理解（短文）,トムさんは テレビを 見る まえに 何を しますか。,しゅくだいを します。,かいものに 行きます。,ケーキを 買います。,お母さんに 電話を かけます。,1,
+T4-reading-M4-01,4,reading,4,1,Short passage 内容理解（短文）,「わたし」は ふゆ、こうえんで 何を しますか。,プールで およぎます。,さんぽを します。,本を 読みます。,プールの そうじを します。,3,
+T4-reading-M4-02,4,reading,4,2,Short passage 内容理解（短文）,八月十六日は 何時に 店が あきますか。,十時,十一時,十五時,十三時,2,
+T1-reading-M5-01,1,reading,5,1,Mid-size passage 内容理解（中文）,ジョンさんは 日本へ 来る まえ、さかなが どうでしたか。,あまり すきでは ありませんでした。,国で よく 食べて いました。,とても すきでした。,毎週 食べて いました。,1,
+T1-reading-M5-02,1,reading,5,2,Mid-size passage 内容理解（中文）,いま、ジョンさんは なっとうが どうですか。,ぜんぶ 食べる ことが できて、とても すきです。,ぜんぜん 食べません。,少ししか 食べる ことが できません。,ぜんぶ 食べる ことが できますが、まだ あまり すきでは ありません。,4,
+T2-reading-M5-01,2,reading,5,1,Mid-size passage 内容理解（中文）,リンさんの カメラは だれに もらいましたか。,先生,お母さん,お父さん,友だち,3,
+T2-reading-M5-02,2,reading,5,2,Mid-size passage 内容理解（中文）,来月、何が ありますか。,リンさんが 新しい カメラを 買います。,学校の 入口で リンさんの しゃしんを 見る ことが できます。,リンさんが うみへ しゃしんを とりに 行きます。,リンさんが 先生の しゃしんを とります。,2,
+T3-reading-M5-01,3,reading,5,1,Mid-size passage 内容理解（中文）,マイクさんは 一週間に 何日 はたらきますか。,四日,六日,二日,一日,3,
+T3-reading-M5-02,3,reading,5,2,Mid-size passage 内容理解（中文）,マイクさんは どうして アルバイトが たのしいですか。,おきゃくさんが やさしいからです。,店が 駅の ちかくに あるからです。,はたらく 時間が みじかいからです。,日本語が 上手に なったからです。,4,
+T4-reading-M5-01,4,reading,5,1,Mid-size passage 内容理解（中文）,新しい アパートは どんな アパートですか。,駅から ちかくて、へやが あかるいです。,駅から とおくて、へやが せまいです。,駅から ちかいですが、へやが くらいです。,駅から とおいですが、へやが ひろいです。,1,
+T4-reading-M5-02,4,reading,5,2,Mid-size passage 内容理解（中文）,サラさんは どうして こまって いますか。,駅が とおいからです。,となりの 人が よる おそくまで おんがくを 聞くからです。,まどが 小さいからです。,へやが せまいからです。,2,
+T1-reading-M6-01,1,reading,6,1,Information retrieval 情報検索,リーさんたちは ぜんぶで いくら はらいますか。,"1,000円",600円,400円,800円,2,400 (adult) + 200 (8 years) + 0 (4 years) = 600円.
+T2-reading-M6-01,2,reading,6,1,Information retrieval 情報検索,アンナさんは どの クラスに 入りますか。,A,D,B,C,3,Only B is on a weekday morning and fits her level.
+T3-reading-M6-01,3,reading,6,1,Information retrieval 情報検索,マリアさんは 何時の バスに のりますか。,8:30,9:00,7:40,8:05,1,Arrive by 8:50; 8:30 + 20 min = 8:50.
+T4-reading-M6-01,4,reading,6,1,Information retrieval 情報検索,キムさんが 安く 買う ことが できる ものは どれですか。,ぎゅうにゅう と パン,パン と りんご,たまご と りんご,たまご と ぎゅうにゅう,4,At 11:00 only eggs (from 10:00) and milk (all day) are on sale.
+T1-listening-M1-01,1,listening,1,1,Task-based comprehension 課題理解,男の人は 何を 買いますか。,たまご と パン,たまご だけ,ぎゅうにゅう と パン,たまご と ぎゅうにゅう,4,
+T1-listening-M1-02,1,listening,1,2,Task-based comprehension 課題理解,学生は あした 何時までに 学校へ 来ますか。,9:30,8:30,9:00,8:00,2,
+T1-listening-M1-03,1,listening,1,3,Task-based comprehension 課題理解,女の 学生は あした 何を もって 行きますか。,飲みもの,おべんとう,飲みもの と おかし,おかし,1,
+T1-listening-M1-04,1,listening,1,4,Task-based comprehension 課題理解,女の人は どの シャツを 買いますか。,大きい 白い シャツ,小さい 白い シャツ,大きい あおい シャツ,小さい あおい シャツ,3,
+T1-listening-M1-05,1,listening,1,5,Task-based comprehension 課題理解,男の人は はじめに 何を しますか。,会ぎに 出ます。,会ぎの へやを そうじします。,てがみを 出します。,てがみを 書きます。,2,
+T1-listening-M1-06,1,listening,1,6,Task-based comprehension 課題理解,二人は どこで 会いますか。,駅の 南口,えいがかんの 中,えいがかんの まえ,駅の 北口,4,
+T1-listening-M1-07,1,listening,1,7,Task-based comprehension 課題理解,学生は きょう、何ページの しゅくだいを しますか。,21ページ,22ページ,20ページ,20ページ と 21ページ,3,
+T2-listening-M1-01,2,listening,1,1,Task-based comprehension 課題理解,男の人は 何で 行きますか。,電車,バス,タクシー,じてんしゃ,1,
+T2-listening-M1-02,2,listening,1,2,Task-based comprehension 課題理解,女の 学生は きょう 何を しますか。,テニス,べんきょう,アルバイト,かいもの,3,
+T2-listening-M1-03,2,listening,1,3,Task-based comprehension 課題理解,男の人は いくら はらいますか。,300円,360円,120円,380円,2,
+T2-listening-M1-04,2,listening,1,4,Task-based comprehension 課題理解,学生は あした 何を もって 来ますか。,あかい 本 と ノート,あおい 本 と ノート,あかい 本 と ノート と じしょ,あかい 本 と じしょ,1,
+T2-listening-M1-05,2,listening,1,5,Task-based comprehension 課題理解,男の人は 何時ごろ また 電話を しますか。,4:00,2:00,3:00,3:30,4,
+T2-listening-M1-06,2,listening,1,6,Task-based comprehension 課題理解,男の人は どこに かばんを おきますか。,いすの 下,つくえの 下,つくえの 上,いすの 上,2,
+T2-listening-M1-07,2,listening,1,7,Task-based comprehension 課題理解,二人は 何を 食べますか。,ラーメン,パン,すし,カレー,3,
+T3-listening-M1-01,3,listening,1,1,Task-based comprehension 課題理解,男の子は はじめに 何を しますか。,手を あらいます。,おふろに 入ります。,ごはんを 食べます。,ねます。,1,
+T3-listening-M1-02,3,listening,1,2,Task-based comprehension 課題理解,女の人は 何ばんの 電車に のりますか。,2ばん,1ばん,4ばん,3ばん,4,
+T3-listening-M1-03,3,listening,1,3,Task-based comprehension 課題理解,男の人は きってを 何まい 買いますか。,8まい,5まい,4まい,6まい,4,
+T3-listening-M1-04,3,listening,1,4,Task-based comprehension 課題理解,女の人は あした 何を きますか。,セーター と コート,セーター,シャツ,コート,1,
+T3-listening-M1-05,3,listening,1,5,Task-based comprehension 課題理解,学生は どこに さくぶんを 書きますか。,ノート,こくばん,かみ,本,3,
+T3-listening-M1-06,3,listening,1,6,Task-based comprehension 課題理解,男の人は 何時の バスに のりますか。,10:50,10:40,10:05,10:15,2,
+T3-listening-M1-07,3,listening,1,7,Task-based comprehension 課題理解,女の人は きょう はじめに どこへ 行きますか。,ゆうびんきょく,駅,ぎんこう,デパート,3,
+T4-listening-M1-01,4,listening,1,1,Task-based comprehension 課題理解,男の人は 何を もって 行きますか。,くだもの,おかし,ケーキ,飲みもの,1,
+T4-listening-M1-02,4,listening,1,2,Task-based comprehension 課題理解,女の人は 何よう日に びょういんへ 来ますか。,金よう日,木よう日,水よう日,火よう日,2,
+T4-listening-M1-03,4,listening,1,3,Task-based comprehension 課題理解,男の人は ケーキを いくつ たのみますか。,一つ,三つ,四つ,二つ,4,
+T4-listening-M1-04,4,listening,1,4,Task-based comprehension 課題理解,女の 学生は としょかんで はじめに 何を しますか。,本を かえします。,本を かります。,しゅくだいを します。,しんぶんを 読みます。,1,
+T4-listening-M1-05,4,listening,1,5,Task-based comprehension 課題理解,男の人は どこで しゃしんを とりますか。,入口の 中,へやの 中,二かい,外,4,
+T4-listening-M1-06,4,listening,1,6,Task-based comprehension 課題理解,女の人の かさは どれですか。,みじかい 白い かさ,長い 白い かさ,長い くろい かさ,みじかい くろい かさ,3,
+T4-listening-M1-07,4,listening,1,7,Task-based comprehension 課題理解,学生は あした 九時までに どこへ 行きますか。,こうえん,学校の 前,バスの 中,駅,2,
+T1-listening-M2-01,1,listening,2,1,Point comprehension ポイント理解,男の人は きのう 何を しましたか。,本を 読みました。,かいものを しました。,えいがを 見ました。,友だちに 会いました。,1,
+T1-listening-M2-02,1,listening,2,2,Point comprehension ポイント理解,女の人の たんじょうびは いつですか。,8月8日,8月4日,4月4日,4月8日,4,
+T1-listening-M2-03,1,listening,2,3,Point comprehension ポイント理解,男の人の かぞくは 何人ですか。,5人,4人,6人,3人,2,
+T1-listening-M2-04,1,listening,2,4,Point comprehension ポイント理解,女の人は どうして きのう 学校を 休みましたか。,アルバイトが あったからです。,かぜを ひいたからです。,お母さんが びょうきだったからです。,雨だったからです。,3,
+T1-listening-M2-05,1,listening,2,5,Point comprehension ポイント理解,男の人は 毎あさ 何を 飲みますか。,ジュース,おちゃ,ぎゅうにゅう,コーヒー,2,
+T1-listening-M2-06,1,listening,2,6,Point comprehension ポイント理解,女の人の へやは 何かいですか。,5かい,2かい,4かい,3がい,1,
+T2-listening-M2-01,2,listening,2,1,Point comprehension ポイント理解,男の人は けさ 何時に おきましたか。,7:00,6:30,7:30,6:00,3,
+T2-listening-M2-02,2,listening,2,2,Point comprehension ポイント理解,女の人は きのう 何を 買いましたか。,かばん,ぼうし,シャツ,くつ,4,
+T2-listening-M2-03,2,listening,2,3,Point comprehension ポイント理解,男の人は 日本に 何年 いますか。,2年,3年,4年,1年,1,
+T2-listening-M2-04,2,listening,2,4,Point comprehension ポイント理解,女の人は 週まつ どこへ 行きましたか。,川,デパート,うみ,山,3,
+T2-listening-M2-05,2,listening,2,5,Point comprehension ポイント理解,男の人は どうして おくれましたか。,道が わからなかったからです。,あさ おそく おきたからです。,バスに のったからです。,電車が おくれたからです。,4,
+T2-listening-M2-06,2,listening,2,6,Point comprehension ポイント理解,女の人は りんごを いくつ 買いましたか。,四つ,五つ,一つ,六つ,2,
+T3-listening-M2-01,3,listening,2,1,Point comprehension ポイント理解,男の人は いつも 何で 会社へ 行きますか。,バス,車,電車,じてんしゃ,4,
+T3-listening-M2-02,3,listening,2,2,Point comprehension ポイント理解,女の人は どこに すんで いますか。,大学の ちかく,会社の ちかく,びょういんの ちかく,駅の ちかく,1,
+T3-listening-M2-03,3,listening,2,3,Point comprehension ポイント理解,テストは 何よう日ですか。,水よう日,月よう日,火よう日,木よう日,3,
+T3-listening-M2-04,3,listening,2,4,Point comprehension ポイント理解,男の人が よく する スポーツは 何ですか。,すいえい,テニス,サッカー,やきゅう,2,
+T3-listening-M2-05,3,listening,2,5,Point comprehension ポイント理解,女の人は きのう 何時に ねましたか。,2時,11時,12時,10時,1,
+T3-listening-M2-06,3,listening,2,6,Point comprehension ポイント理解,男の人の 先生は どの 人ですか。,めがねを かけて いなくて、せが たかい 人,めがねを かけて いなくて、せが ひくい 人,めがねを かけて いて、せが たかい 人,めがねを かけて いて、せが ひくい 人,4,
+T4-listening-M2-01,4,listening,2,1,Point comprehension ポイント理解,女の人は きのう 何時間 べんきょうしましたか。,1時間,3時間,2時間,4時間,3,
+T4-listening-M2-02,4,listening,2,2,Point comprehension ポイント理解,男の人は きょう どこで ばんごはんを 食べますか。,会社,レストラン,うち,友だちの うち,2,
+T4-listening-M2-03,4,listening,2,3,Point comprehension ポイント理解,女の人の おとうとは 何さいですか。,12さい,15さい,9さい,10さい,1,
+T4-listening-M2-04,4,listening,2,4,Point comprehension ポイント理解,男の人は 何を わすれましたか。,かぎ,かさ,さいふ,けいたい,3,
+T4-listening-M2-05,4,listening,2,5,Point comprehension ポイント理解,きょう、店は 何時までですか。,7時,8時,9時,6時,4,
+T4-listening-M2-06,4,listening,2,6,Point comprehension ポイント理解,女の人は きょう 何で 来ましたか。,電車,バス,車,タクシー,2,
+T1-listening-M3-01,1,listening,3,1,Utterance expressions 発話表現,何と 言いますか。,おはよう ございます。,おやすみなさい。,こんばんは。,,1,
+T1-listening-M3-02,1,listening,3,2,Utterance expressions 発話表現,何と 言いますか。,いってきます。,おじゃまします。,ただいま。,,2,
+T1-listening-M3-03,1,listening,3,3,Utterance expressions 発話表現,何と 言いますか。,いってらっしゃい。,ごちそうさまでした。,いただきます。,,3,
+T1-listening-M3-04,1,listening,3,4,Utterance expressions 発話表現,何と 言いますか。,その ペンを 見て ください。,その ペンを 見ましょう。,その ペンを 見せて ください。,,3,
+T1-listening-M3-05,1,listening,3,5,Utterance expressions 発話表現,何と 言いますか。,かさを かして ください。,かさを かりて ください。,かさを かえして ください。,,1,
+T2-listening-M3-01,2,listening,3,1,Utterance expressions 発話表現,何と 言いますか。,いってらっしゃい。,いってきます。,おかえりなさい。,,2,
+T2-listening-M3-02,2,listening,3,2,Utterance expressions 発話表現,何と 言いますか。,ありがとう。,すみません。,どういたしまして。,,2,
+T2-listening-M3-03,2,listening,3,3,Utterance expressions 発話表現,何と 言いますか。,先生、しつもんして ください。,先生、しつもんしませんか。,先生、ちょっと しつもんしても いいですか。,,3,
+T2-listening-M3-04,2,listening,3,4,Utterance expressions 発話表現,何と 言いますか。,じゃ、また あした。,いらっしゃい。,おかえりなさい。,,1,
+T2-listening-M3-05,2,listening,3,5,Utterance expressions 発話表現,何と 言いますか。,これ、いただきます。,これ、ください。,これ、どうぞ。,,3,
+T3-listening-M3-01,3,listening,3,1,Utterance expressions 発話表現,何と 言いますか。,おやすみなさい。,おはよう。,こんにちは。,,1,
+T3-listening-M3-02,3,listening,3,2,Utterance expressions 発話表現,店の 人は 何と 言いますか。,いってきます。,いらっしゃいませ。,おじゃまします。,,2,
+T3-listening-M3-03,3,listening,3,3,Utterance expressions 発話表現,何と 言いますか。,いってらっしゃい。,しつれいします。,ごちそうさまでした。,,2,
+T3-listening-M3-04,3,listening,3,4,Utterance expressions 発話表現,何と 言いますか。,すみません、駅に いますか。,すみません、駅へ 行って ください。,すみません、駅は どこですか。,,3,
+T3-listening-M3-05,3,listening,3,5,Utterance expressions 発話表現,何と 言いますか。,もう いっかい 言って ください。,もう いっかい 言いましょう。,もう いっかい 言いました。,,1,
+T4-listening-M3-01,4,listening,3,1,Utterance expressions 発話表現,何と 言いますか。,はじめまして。,いただきます。,ごちそうさまでした。,,3,
+T4-listening-M3-02,4,listening,3,2,Utterance expressions 発話表現,何と 言いますか。,はじめまして。,おやすみなさい。,おかえりなさい。,,1,
+T4-listening-M3-03,4,listening,3,3,Utterance expressions 発話表現,何と 言いますか。,おかえりなさい。,ただいま。,いってきます。,,2,
+T4-listening-M3-04,4,listening,3,4,Utterance expressions 発話表現,何と 言いますか。,すわりましょうか。,すわって いますよ。,どうぞ、すわって ください。,,3,
+T4-listening-M3-05,4,listening,3,5,Utterance expressions 発話表現,何と 言いますか。,まどを あけましたか。,まどを あけても いいですか。,まどを あけて いますか。,,2,
+T1-listening-M4-01,1,listening,4,1,Quick response 即時応答,おげんきですか。,いいえ、どういたしまして。,はい、げんきです。,はい、おげんきです。,,2,
+T1-listening-M4-02,1,listening,4,2,Quick response 即時応答,これは だれの かばんですか。,わたしのです。,わたしが かばんです。,かばんは あそこです。,,1,
+T1-listening-M4-03,1,listening,4,3,Quick response 即時応答,いっしょに かえりませんか。,ええ、かえりませんでした。,いいえ、かえりましょう。,ええ、かえりましょう。,,3,
+T1-listening-M4-04,1,listening,4,4,Quick response 即時応答,きのうは さむかったですね。,ええ、とても さむかったですね。,ええ、あした さむいです。,いいえ、さむいです。,,1,
+T1-listening-M4-05,1,listening,4,5,Quick response 即時応答,すみません、いま 何時ですか。,三日です。,三時半です。,三時間です。,,2,
+T1-listening-M4-06,1,listening,4,6,Quick response 即時応答,ありがとう ございました。,いいえ、すみません。,はい、ありがとう。,いいえ、どういたしまして。,,3,
+T2-listening-M4-01,2,listening,4,1,Quick response 即時応答,おなまえは？,キムです。,かんこくです。,二十さいです。,,1,
+T2-listening-M4-02,2,listening,4,2,Quick response 即時応答,どこから 来ましたか。,きのう 来ました。,タイから 来ました。,バスで 来ました。,,2,
+T2-listening-M4-03,2,listening,4,3,Quick response 即時応答,コーヒー、もう 一ぱい いかがですか。,いいえ、どうぞ。,はい、いかがです。,いいえ、けっこうです。,,3,
+T2-listening-M4-04,2,listening,4,4,Quick response 即時応答,しゅくだいは もう おわりましたか。,いいえ、まだです。,いいえ、もうです。,はい、まだです。,,1,
+T2-listening-M4-05,2,listening,4,5,Quick response 即時応答,あしたは 何時に 来ますか。,十時に 来ました。,十時間 来ます。,十時ごろ 来ます。,,3,
+T2-listening-M4-06,2,listening,4,6,Quick response 即時応答,この ペン、かりても いいですか。,いいえ、どうぞ。,ええ、どうぞ。,ええ、かりて ください。,,2,
+T3-listening-M4-01,3,listening,4,1,Quick response 即時応答,すみません、トイレは どこですか。,あそこです。,トイレです。,はい、そうです。,,1,
+T3-listening-M4-02,3,listening,4,2,Quick response 即時応答,日本語は むずかしいですか。,いいえ、とても むずかしいです。,はい、むずかしくないです。,いいえ、あまり むずかしくないです。,,3,
+T3-listening-M4-03,3,listening,4,3,Quick response 即時応答,なにか 飲みますか。,はい、飲みました。,じゃ、おちゃを おねがいします。,いいえ、飲みたいです。,,2,
+T3-listening-M4-04,3,listening,4,4,Quick response 即時応答,いつ 日本へ 来ましたか。,きょねん 来ました。,来年 来ます。,ひこうきで 来ました。,,1,
+T3-listening-M4-05,3,listening,4,5,Quick response 即時応答,はじめまして。リンです。よろしく おねがいします。,どういたしまして。,いってらっしゃい。,はじめまして。山下です。よろしく おねがいします。,,3,
+T3-listening-M4-06,3,listening,4,6,Quick response 即時応答,その りんご、いくらですか。,一つ あります。,一つ 百円です。,りんごです。,,2,
+T4-listening-M4-01,4,listening,4,1,Quick response 即時応答,週まつは 何を しましたか。,はい、しました。,来週 します。,友だちと テニスを しました。,,3,
+T4-listening-M4-02,4,listening,4,2,Quick response 即時応答,あの 人は だれですか。,大学です。,山川さんです。,あそこです。,,2,
+T4-listening-M4-03,4,listening,4,3,Quick response 即時応答,すみません、しおを とって ください。,はい、どうぞ。,はい、いただきます。,はい、とりました。,,1,
+T4-listening-M4-04,4,listening,4,4,Quick response 即時応答,どうぞ、すわって ください。,どういたしまして。,すわりません。,しつれいします。,,3,
+T4-listening-M4-05,4,listening,4,5,Quick response 即時応答,おさきに しつれいします。,いただきます。,おつかれさまでした。,いってらっしゃい。,,2,
+T4-listening-M4-06,4,listening,4,6,Quick response 即時応答,いい 天気ですね。,そうですね。,そうですか。,どうですか。,,1,

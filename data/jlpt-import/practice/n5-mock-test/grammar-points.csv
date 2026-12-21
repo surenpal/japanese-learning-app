@@ -1,0 +1,103 @@
+﻿No.,Group,Grammar point,Meaning,Example
+1,Particles,は,topic marker,わたしは 学生です。
+2,Particles,が,subject; with すき/ほしい/わかる/ある/いる,ねこが います。
+3,Particles,を,object,パンを 食べます。
+4,Particles,を (route),through / along / out of,こうえんを さんぽします。
+5,Particles,に (time),"at (clock time, day)",七時に おきます。
+6,Particles,に (place of existence),in / at,へやに います。
+7,Particles,に (destination),to,学校に 行きます。
+8,Particles,に (recipient),to (a person),友だちに 電話します。
+9,Particles,に (purpose),in order to (with 行く/来る),かいものに 行きます。
+10,Particles,へ,toward,日本へ 行きます。
+11,Particles,で (place of action),at / in,としょかんで 読みます。
+12,Particles,で (means),by / with,電車で 行きます。
+13,Particles,で (total),in total; together,三つで 三百円です。
+14,Particles,と (and),and (full list),本と ノート
+15,Particles,と (with),together with,友だちと 行きます。
+16,Particles,と (quote),quotation: と 言う,「はい」と 言いました。
+17,Particles,や,and (examples),パンや たまご
+18,Particles,も,also; too,わたしも 行きます。
+19,Particles,も (negative),not ... any (だれも/なにも/どこへも),だれも いません。
+20,Particles,の,of; possessive; noun link,わたしの 本
+21,Particles,の (pronoun),one (that),青いのを ください。
+22,Particles,か,question,行きますか。
+23,Particles,か (or),or,コーヒーか おちゃ
+24,Particles,から (from),from (time/place),九時から
+25,Particles,まで,until; as far as,五時まで
+26,Particles,から (because),because,雨ですから、行きません。
+27,Particles,より,than,あには わたしより たかいです。
+28,Particles,ぐらい・くらい,about (amount),一時間ぐらい
+29,Particles,ごろ,about (point in time),三時ごろ
+30,Particles,だけ,only,一つだけ
+31,Particles,しか～ない,only (with negative),百円しか ありません。
+32,Particles,ね,right? (agreement),いい 天気ですね。
+33,Particles,よ,emphasis; new info,おいしいですよ。
+34,Particles,が (but),but,たかいですが、おいしいです。
+35,Particles,ずつ,each; at a time,一つずつ
+36,Particles,など,and so on,パンや たまごなど
+37,Question words,なに・なん,what,これは なんですか。
+38,Question words,だれ・どなた,who,あの 人は だれですか。
+39,Question words,どこ・どちら,where; which way,トイレは どこですか。
+40,Question words,いつ,when,いつ 来ましたか。
+41,Question words,いくら,how much (price),いくらですか。
+42,Question words,いくつ,how many; how old,いくつ ありますか。
+43,Question words,どう・いかが,how,どうですか。
+44,Question words,どうして,why,どうして 休みましたか。
+45,Question words,どんな,what kind of,どんな 人ですか。
+46,Question words,どれ・どの,which (of 3+),どれが いいですか。
+47,Question words,疑問詞 + か,"some- (だれか, なにか, どこか)",なにか 飲みますか。
+48,Demonstratives,これ・それ・あれ・どれ,this/that one,これは 本です。
+49,Demonstratives,この・その・あの・どの,this/that + noun,この 本
+50,Demonstratives,ここ・そこ・あそこ・どこ,here/there,ここに あります。
+51,Demonstratives,こんな・そんな・あんな・どんな,this kind of,こんな 本
+52,Copula,です・ではありません,is / is not,学生です。
+53,Copula,でした・ではありませんでした,was / was not,雨でした。
+54,Copula,だ (plain),plain copula,雨だ。
+55,Copula,でしょう,probably; right?,あしたは 雨でしょう。
+56,Verbs,～ます・～ません,polite non-past,行きます。
+57,Verbs,～ました・～ませんでした,polite past,行きました。
+58,Verbs,～ましょう,let us,行きましょう。
+59,Verbs,～ましょうか,shall I/we,手つだいましょうか。
+60,Verbs,～ませんか,won't you (invitation),行きませんか。
+61,Verbs,～たい,want to,食べたいです。
+62,Verbs,～て ください,please do,見て ください。
+63,Verbs,～ないで ください,please do not,すわないで ください。
+64,Verbs,～て います (progressive),is doing,読んで います。
+65,Verbs,～て います (state/habit),state; job; habit,けっこんして います。
+66,Verbs,～ても いいです,may; it is OK to,入っても いいですか。
+67,Verbs,～ては いけません,must not,ここで たばこを すっては いけません。
+68,Verbs,～なければ なりません,must,行かなければ なりません。
+69,Verbs,～てから,after doing,食べてから、行きます。
+70,Verbs,～て、～ (sequence),and then,おきて、シャワーを あびます。
+71,Verbs,～たり ～たり する,do things like,読んだり 書いたり します。
+72,Verbs,～た あとで,after,食べた あとで
+73,Verbs,～る まえに,before,ねる まえに
+74,Verbs,～ながら,while doing,聞きながら 食べます。
+75,Verbs,～に 行く・来る,go/come to do,あそびに 行きます。
+76,Verbs,～ことが できる,can,話す ことが できます。
+77,Verbs,～のが すき・じょうず,like / good at doing,うたうのが すきです。
+78,Verbs,～つもり,intend to,行く つもりです。
+79,Verbs,～た ことが ある,have done (experience; many lists put it at N4),見た ことが あります。
+80,Verbs,～ないで,without doing,食べないで 行きます。
+81,Verbs,ある・いる,exist (things / living),ねこが います。
+82,Verbs,あげる・もらう・くれる,give / receive,友だちに もらいました。
+83,Verbs,～く/～に なる,become,大きく なりました。
+84,Verbs,～く/～に する,make; decide on,これに します。
+85,Verbs,かかる,take (time/money),二時間 かかります。
+86,Adjectives,い-adj: ～くない・～かった・～くなかった,negative/past,たかくないです。
+87,Adjectives,な-adj: ～じゃない・～でした,negative/past,しずかでした。
+88,Adjectives,～くて・～で (joining),and,やすくて おいしい
+89,Adjectives,～く (adverb),-ly,はやく 行きます。
+90,Adjectives,～の 中で ～が いちばん,the most among,くだものの 中で りんごが いちばん すきです。
+91,Adjectives,AとBと どちらが,which is more,バスと 電車と どちらが はやいですか。
+92,Adjectives,Aより Bの ほうが,B is more than A,バスより 電車の ほうが はやいです。
+93,Adverbs,まだ・もう,not yet / already,まだ 食べて いません。
+94,Adverbs,あまり～ない・ぜんぜん～ない,not much / not at all,あまり すきじゃないです。
+95,Adverbs,とても・すこし・ちょっと・たくさん,very; a little; many,とても おいしい
+96,Adverbs,いつも・よく・ときどき,always; often; sometimes,よく 行きます。
+97,Adverbs,いちばん,the most,いちばん すきです。
+98,Conjunctions,そして・それから・でも・しかし・だから,and; then; but; so,でも、たかいです。
+99,Time,～とき,when,ひまな とき
+100,Time,～まえ・～あと・～ごろ,before / after / around,三年まえに
+101,Counters,～つ・～人・～まい・～さつ・～ほん・～こ・～だい・～かい・～ひき,counters,本を 三さつ
+102,Set phrases,あいさつ,greetings and set phrases,いただきます・ごちそうさまでした

@@ -1,0 +1,46 @@
+受取り|receipt; receiving||受取{うけと}りを書{か}く=write a receipt;荷物{にもつ}の受取{うけと}り=collecting a parcel;受取{うけと}り人{にん}=the recipient|お金{かね}を払{はら}ったら、[[受取り]]をもらってください。|Please get a receipt when you pay.
+売り上げ|sales; takings||売{う}り上{あ}げが伸{の}びる=sales go up;一日{いちにち}の売{う}り上{あ}げ=a day's takings;売{う}り上{あ}げ目標{もくひょう}=a sales target|今月{こんげつ}は店{みせ}の[[売り上げ]]が先月{せんげつ}より増{ふ}えた。|The shop's sales were up this month on last month.
+売り切れ|sold out||売{う}り切{き}れになる=sell out;本日{ほんじつ}売{う}り切{き}れ=sold out today;すぐ売{う}り切{き}れ=sells out fast|人気{にんき}のパンは、昼{ひる}にはもう[[売り切れ]]だった。|The popular bread was already sold out by noon.
+売り切れる|to sell out||すぐに売{う}り切{き}れる=sell out quickly;チケットが売{う}り切{き}れる=tickets sell out;売{う}り切{き}れてしまう=be sold out|コンサートのチケットは、一時間{いちじかん}で[[売り切れた]]。|The concert tickets sold out in an hour.
+売れ行き|sales (how well something sells)||売{う}れ行{ゆ}きがいい=sell well;売{う}れ行{ゆ}きが悪{わる}い=sell badly;売{う}れ行{ゆ}きを見{み}る=watch the sales|新{あたら}しいお菓子{かし}の[[売れ行き]]がとてもいい。|The new sweets are selling very well.
+貸出|lending (e.g. books)||本{ほん}の貸出{かしだし}=book lending;貸出{かしだし}中{ちゅう}=on loan;貸出{かしだし}期間{きかん}=the loan period|図書館{としょかん}の本{ほん}の[[貸出]]は二週間{にしゅうかん}までです。|Library books can be borrowed for up to two weeks.
+課税|taxation; taxing|書|課税{かぜい}する=tax;課税{かぜい}対象{たいしょう}=taxable;課税{かぜい}が重{おも}い=taxes are heavy|この商品{しょうひん}には十{じゅう}パーセント[[課税]]される。|This product is taxed at ten per cent.
+為替|exchange; money order||為替{かわせ}レート=exchange rate;外国{がいこく}為替{かわせ}=foreign exchange;郵便{ゆうびん}為替{かわせ}=a postal order|旅行{りょこう}の前{まえ}に、[[為替]]レートを確認{かくにん}した。|I checked the exchange rate before my trip.
+小遣い|pocket money; spending money||お小遣{こづか}いをもらう=get pocket money;小遣{こづか}い稼{かせ}ぎ=earning extra money;月{つき}のお小遣{こづか}い=monthly allowance|子{こ}どものころ、お[[小遣い]]は月{つき}に五百円{ごひゃくえん}だった。|As a child my pocket money was 500 yen a month.
+紙幣|banknote; paper money|書|一万円{いちまんえん}紙幣{しへい}=a 10,000-yen note;新{あたら}しい紙幣{しへい}=new banknotes;紙幣{しへい}と硬貨{こうか}=notes and coins|二〇二四年に、新{あたら}しい[[紙幣]]が発行{はっこう}された。|New banknotes were issued in 2024.
+集金|collecting money||集金{しゅうきん}に来{く}る=come to collect money;会費{かいひ}の集金{しゅうきん}=collecting fees;集金{しゅうきん}係{がかり}=the person collecting money|毎月{まいつき}、新聞{しんぶん}代{だい}の[[集金]]に人{ひと}が来{く}る。|Every month someone comes to collect the newspaper money.
+賞金|prize money||賞金{しょうきん}をもらう=win prize money;賞金{しょうきん}百万円{ひゃくまんえん}=a million-yen prize;賞金{しょうきん}付{つ}き=with a cash prize|大会{たいかい}で優勝{ゆうしょう}して、[[賞金]]をもらった。|I won the tournament and got prize money.
+商業|commerce; business||商業{しょうぎょう}地域{ちいき}=a business district;商業{しょうぎょう}高校{こうこう}=a commercial high school;商業{しょうぎょう}施設{しせつ}=shopping facilities|駅{えき}の周{まわ}りは[[商業]]施設{しせつ}が多{おお}い。|There are lots of shops and businesses around the station.
+商店|shop; store||商店{しょうてん}街{がい}=a shopping street;小{ちい}さな商店{しょうてん}=a small shop;商店{しょうてん}を開{ひら}く=open a shop|駅前{えきまえ}の[[商店]]街{がい}は、いつもにぎやかだ。|The shopping street in front of the station is always lively.
+ショップ|shop (often a specialist one)||ペットショップ=a pet shop;百円{ひゃくえん}ショップ=a 100-yen shop;オンラインショップ=an online shop|百円{ひゃくえん}[[ショップ]]で文房具{ぶんぼうぐ}を買{か}った。|I bought some stationery at the 100-yen shop.
+書店|bookshop|書|大{おお}きな書店{しょてん}=a big bookshop;駅前{えきまえ}の書店{しょてん}=a bookshop by the station;書店{しょてん}で買{か}う=buy at a bookshop|この本{ほん}は全国{ぜんこく}の[[書店]]で買{か}えます。|This book is available in bookshops nationwide.
+損得|profit and loss; what's in it for you||損得{そんとく}を考{かんが}える=think about what you'll gain;損得{そんとく}抜{ぬ}きで=without thinking of gain;損得{そんとく}勘定{かんじょう}=weighing pros and cons|彼{かれ}は[[損得]]を考{かんが}えずに、困{こま}っている人{ひと}を助{たす}ける。|He helps people in trouble without thinking about what's in it for him.
+蓄える|to save up; to store||お金{かね}を蓄{たくわ}える=save money;力{ちから}を蓄{たくわ}える=build up strength;知識{ちしき}を蓄{たくわ}える=build up knowledge|老後{ろうご}のために、お金{かね}を[[蓄えて]]いる。|I'm saving money for when I retire.
+チップ|tip (money); chip||チップを渡{わた}す=give a tip;チップを払{はら}う=pay a tip;チップは不要{ふよう}=no tipping needed|日本{にほん}のレストランでは、[[チップ]]を払{はら}う必要{ひつよう}はない。|You don't need to tip in Japanese restaurants.
+通帳|bankbook; passbook||銀行{ぎんこう}の通帳{つうちょう}=a bank book;通帳{つうちょう}を作{つく}る=open an account;通帳{つうちょう}に記帳{きちょう}する=update a passbook|銀行{ぎんこう}で新{あたら}しい[[通帳]]を作{つく}った。|I opened a new account at the bank and got a passbook.
+定価|list price; full price||定価{ていか}で買{か}う=buy at full price;定価{ていか}の半額{はんがく}=half the list price;定価{ていか}千円{せんえん}=list price 1,000 yen|この本{ほん}を[[定価]]の半分{はんぶん}で買{か}った。|I bought this book at half the list price.
+定休日|regular closing day||定休日{ていきゅうび}は月曜日{げつようび}=closed on Mondays;定休日{ていきゅうび}を確認{かくにん}する=check the closing day;定休日{ていきゅうび}なし=open every day|あのラーメン屋{や}の[[定休日]]は水曜日{すいようび}です。|That ramen shop is closed on Wednesdays.
+手頃|reasonable (price); handy (size)||手頃{てごろ}な値段{ねだん}=a reasonable price;手頃{てごろ}な大{おお}きさ=a handy size;手頃{てごろ}な店{みせ}=an affordable restaurant|この店{みせ}は料理{りょうり}がおいしくて、値段{ねだん}も[[手頃]]だ。|This restaurant has good food at reasonable prices.
+特売|special sale||特売{とくばい}日{び}=a sale day;特売{とくばい}品{ひん}=sale items;卵{たまご}の特売{とくばい}=eggs on special offer|今日{きょう}はスーパーの[[特売]]日{び}で、卵{たまご}が安{やす}い。|It's sale day at the supermarket, so eggs are cheap.
+発売|release (for sale); going on sale||新{しん}発売{はつばい}=newly released;発売{はつばい}日{び}=the release date;発売{はつばい}中{ちゅう}=on sale now|新{あたら}しいゲームが来週{らいしゅう}[[発売]]される。|A new game goes on sale next week.
+払い込む|to pay in (at a bank or shop)||料金{りょうきん}を払{はら}い込{こ}む=pay a fee;銀行{ぎんこう}に払{はら}い込{こ}む=pay in at the bank;コンビニで払{はら}い込{こ}む=pay at a convenience store|授業料{じゅぎょうりょう}を銀行{ぎんこう}に[[払い込んだ]]。|I paid the tuition fees in at the bank.
+払い戻す|to refund||料金{りょうきん}を払{はら}い戻{もど}す=refund a fee;切符{きっぷ}を払{はら}い戻{もど}す=refund a ticket;全額{ぜんがく}払{はら}い戻{もど}す=refund in full|試合{しあい}が中止{ちゅうし}になり、チケット代{だい}が[[払い戻された]]。|The match was cancelled and the ticket money was refunded.
+売店|kiosk; stall||駅{えき}の売店{ばいてん}=a station kiosk;病院{びょういん}の売店{ばいてん}=the hospital shop;売店{ばいてん}で買{か}う=buy at a stall|駅{えき}の[[売店]]で新聞{しんぶん}と水{みず}を買{か}った。|I bought a newspaper and water at the station kiosk.
+売買|buying and selling; trade||土地{とち}の売買{ばいばい}=buying and selling land;株{かぶ}の売買{ばいばい}=trading shares;売買{ばいばい}契約{けいやく}=a sales contract|この店{みせ}では古{ふる}い本{ほん}の[[売買]]をしている。|This shop buys and sells old books.
+店屋|shop (old-fashioned word)|話|店屋{みせや}さん=shopkeeper;お店屋{みせや}さんごっこ=playing shops;店屋{みせや}物{もの}=takeaway food|子{こ}どもたちが、お[[店屋]]さんごっこをして遊{あそ}んでいる。|The children are playing shops.
+見本|sample; model; example||見本{みほん}を見{み}せる=show a sample;無料{むりょう}見本{みほん}=a free sample;いい見本{みほん}=a good example|お店{みせ}の人{ひと}に布{ぬの}の[[見本]]を見{み}せてもらった。|The shop assistant showed me some cloth samples.
+免税|tax-free||免税{めんぜい}店{てん}=a duty-free shop;免税{めんぜい}になる=be tax-free;免税{めんぜい}品{ひん}=duty-free goods|空港{くうこう}の[[免税]]店{てん}でお土産{みやげ}を買{か}った。|I bought souvenirs at the duty-free shop at the airport.
+儲かる|to make a profit; to pay||商売{しょうばい}が儲{もう}かる=the business is profitable;儲{もう}かる仕事{しごと}=a job that pays well;儲{もう}からない=doesn't pay|この店{みせ}はお客{きゃく}が多{おお}くて、よく[[儲かって]]いる。|This shop has lots of customers and is doing very well.
+儲ける|to earn; to make money||お金{かね}を儲{もう}ける=make money;大{おお}きく儲{もう}ける=make a lot of money;一{ひと}儲{もう}けする=make a quick profit|彼{かれ}は株{かぶ}でたくさんお金{かね}を[[儲けた]]。|He made a lot of money on shares.
+有料|paid; not free||有料{ゆうりょう}駐車場{ちゅうしゃじょう}=a pay car park;有料{ゆうりょう}道路{どうろ}=a toll road;有料{ゆうりょう}サービス=a paid service|この駐車場{ちゅうしゃじょう}は[[有料]]です。|This car park charges a fee.
+洋品店|clothes shop (Western clothes)||町{まち}の洋品店{ようひんてん}=a local clothes shop;古{ふる}い洋品店{ようひんてん}=an old outfitter's;洋品店{ようひんてん}で買{か}う=buy at a clothes shop|商店{しょうてん}街{がい}の[[洋品店]]で、セーターを買{か}った。|I bought a sweater at a clothes shop on the shopping street.
+領収|receiving (money)|書|領収{りょうしゅう}書{しょ}=a receipt;確{たし}かに領収{りょうしゅう}しました=received with thanks;領収{りょうしゅう}済{ず}み=paid|会社{かいしゃ}で使{つか}うので、[[領収]]書{しょ}をください。|It's for my company, so could I have a receipt?
+割引|discount||学生{がくせい}割引{わりびき}=a student discount;二割{にわり}引{び}き=20% off;割引{わりびき}券{けん}=a discount coupon|学生証{がくせいしょう}を見{み}せると、[[割引]]になる。|You get a discount if you show your student ID.
+ウェイトレス|waitress||ウェイトレスを呼{よ}ぶ=call the waitress;ウェイトレスとして働{はたら}く=work as a waitress;店{みせ}のウェイトレス=the restaurant's waitress|姉{あね}は大学生{だいがくせい}のとき、喫茶店{きっさてん}で[[ウェイトレス]]をしていた。|When she was at university, my sister worked as a waitress in a café.
+受け持つ|to be in charge of||クラスを受{う}け持{も}つ=be in charge of a class;仕事{しごと}を受{う}け持{も}つ=take on a job;受{う}け持{も}ちの先生{せんせい}=the teacher in charge|田中{たなか}先生{せんせい}は三年{さんねん}一組{いちくみ}を[[受け持って]]いる。|Mr Tanaka is in charge of class 3-1.
+#syn 儲かる or 儲ける?|儲{もう}かる=a business or job makes money (takes が; no person doing it).|儲{もう}ける=a person earns money (takes を).|この店{みせ}は儲{もう}かっている。=This shop is making money.=1|彼{かれ}は株{かぶ}で百万円{ひゃくまんえん}儲{もう}けた。=He made a million yen on shares.=1|彼{かれ}は株{かぶ}で百万円{ひゃくまんえん}儲{もう}かった。=A person earning money: use 儲ける.=0
+#syn 定価 or 値段?|定価{ていか}=the official, fixed price set by the maker.|値段{ねだん}=the price something is being sold for (can change).|定価{ていか}二千円{にせんえん}の本{ほん}=a book with a list price of 2,000 yen=1|このスーパーは値段{ねだん}が安{やす}い。=This supermarket's prices are low.=1|このスーパーは定価{ていか}が安{やす}い。=For a shop's prices: use 値段.=0
+#reg 書店{しょてん}|本屋{ほんや}|bookshop
+#reg 紙幣{しへい}|お札{さつ}|banknote
+#reg 領収書{りょうしゅうしょ}|レシート|receipt
+#use 売り切れる 手頃 割引

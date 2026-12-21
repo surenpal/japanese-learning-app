@@ -1,0 +1,996 @@
+﻿No.,Word,Reading,Romaji,Meaning,Part of speech,In standard N5 list,Frequency rank (PDF2),Source,PDF2 word,PDF2 meaning,PDF2 meaning cut off,PDF1 vs PDF2 differences,Notes,JMdict entry,PDF1 #,PDF1 page,PDF2 #,PDF2 page
+1,ああ,ああ,aa,Ah!; Oh!; Alas!,phrase,yes,472,PDF2 only,嗚呼,Ah!; Oh!; Alas!,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 嗚呼; part of speech from JMdict",1565440,,,472,15
+2,挨拶,あいさつ,aisatsu,greeting,noun,,,PDF1 only,,,,,,1151120,6,2,,
+3,間,あいだ,aida,between; during,noun,,,PDF1 only,,,,,,1215230,5,2,,
+4,相手,あいて,aite,partner; opponent,noun,,,PDF1 only,,,,,,1401000,7,2,,
+5,会う,あう,au,to meet,verb,yes,231,both,会う,to meet; to encounter,,,,1198180,42,3,231,8
+6,青,あお,ao,blue,noun,yes,322,PDF2 only,青,blue,,,romaji generated from reading; related PDF1 entry: 青い (あおい); part of speech from JMdict,1381380,,,322,11
+7,青い,あおい,aoi,blue; green,i-adjective,yes,488,both,青い,blue; green,,,,1381390,23,2,488,16
+8,赤,あか,aka,red; crimson; scarlet,noun,yes,297,PDF2 only,赤,red; crimson; scarlet,,,romaji generated from reading; related PDF1 entry: 赤い (あかい); part of speech from JMdict,2013900,,,297,10
+9,赤い,あかい,akai,red,i-adjective,yes,429,both,赤い,red,,,,1383240,10,2,429,14
+10,赤ちゃん,あかちゃん,akachan,baby,noun,,,PDF1 only,,,,,,1383260,9,2,,
+11,明るい,あかるい,akarui,bright,i-adjective,yes,273,both,明るい,bright; colourful,,,,1532350,11,2,273,9
+12,秋,あき,aki,autumn; fall,noun,yes,163,both,秋,autumn; fall,,,,1332650,13,2,163,6
+13,開く,あく,aku,to open (intransitive),verb,yes,659,both,開く,to open (e.g. doors),,,,1586270,14,2,659,21
+14,開ける,あける,akeru,to open,verb,yes,310,both,開ける,"to open (a door, etc.); to unwrap (e.g. parcel, package)",,,,1202450,12,2,310,10
+15,上げる,あげる,ageru,to give; to raise,verb,yes,162,both,上げる,to raise; to elevate,,,,1352320,4,2,162,6
+16,朝,あさ,asa,morning,noun,yes,111,both,朝,morning,,,,1428280,30,3,111,4
+17,朝ご飯,あさごはん,asagohan,breakfast,noun,yes,671,both,朝ご飯,breakfast,,,,1586330,31,3,671,21
+18,明後日,あさって,asatte,day after tomorrow,noun,yes,650,both,明後日,day after tomorrow,,,,1584640,32,3,650,21
+19,足,あし,ashi,foot; leg,noun,yes,179,both,足,foot,,,,1404630,33,3,179,6
+20,明日,あした,ashita,tomorrow,noun,yes,414,both,明日,tomorrow,,,,1584660,34,3,414,13
+21,味,あじ,aji,taste; flavor,noun,,,PDF1 only,,,,,,1526960,8,2,,
+22,あそこ,あそこ,asoko,over there,pronoun,yes,555,both,彼処,there (place physically distant from both speaker and li…,yes,written form: PDF1 あそこ / PDF2 彼処,,1000320,36,3,555,18
+23,遊ぶ,あそぶ,asobu,to play; to hang out,verb,yes,369,both,遊ぶ,to play; to enjoy oneself; to have a good time,,,,1542160,35,3,369,12
+24,暖かい,あたたかい,atatakai,warm,i-adjective,yes,,PDF1 only,,,,,,1586420,39,3,,
+25,頭,あたま,atama,head,noun,yes,285,both,頭,head,,,,1582310,37,3,285,9
+26,新しい,あたらしい,atarashii,new,i-adjective,yes,94,both,新しい,new; novel; fresh,,,,1361490,38,3,94,3
+27,あちら,あちら,achira,over there (polite),pronoun,yes,623,both,彼方,that way (direction distant from both speaker and liste…,yes,written form: PDF1 あちら / PDF2 彼方; meanings share no key word,,1483185,3,2,623,20
+28,厚い,あつい,atsui,thick; deep; heavy,i-adjective,yes,435,PDF2 only,厚い,thick; deep; heavy,,,romaji generated from reading; part of speech from JMdict,1275320,,,435,14
+29,暑い,あつい,atsui,hot (weather),i-adjective,yes,497,both,暑い,"hot (weather, etc.); warm",,,,1343460,40,3,497,16
+30,熱い,あつい,atsui,hot (to touch),i-adjective,yes,411,both,熱い,hot (thing),,,,1467720,41,3,411,13
+31,後,あと,ato,behind; rear,noun,yes,24,PDF2 only,後,behind; rear,,,romaji generated from reading; part of speech from JMdict,1269320,,,24,1
+32,あなた,あなた,anata,you,noun,yes,264,both,貴方,you (referring to someone of equal or lower status),,written form: PDF1 あなた / PDF2 貴方,,1223615,18,2,264,9
+33,兄,あに,ani,older brother (own),noun,yes,370,both,兄,older brother,,,,1249900,20,2,370,12
+34,姉,あね,ane,older sister (own),noun,yes,458,both,姉,older sister; elder sister,,,,1307630,19,2,458,15
+35,あの,あの,ano,that over there (before noun),pronoun,yes,225,both,彼の,that (someone or something distant from both speaker…,yes,written form: PDF1 あの / PDF2 彼の,,1000420,21,2,225,8
+36,あのう,あのう,anou,say; well; errr ...,phrase,,666,PDF2 only,あのう,say; well; errr ...,,,romaji generated from reading; part of speech from JMdict,1000430,,,666,21
+37,アパート,アパート,apaato,apartment building; apartment block; apartment house,noun,yes,365,PDF2 only,アパート,apartment building; apartment block; apartment house,,,romaji generated from reading; part of speech from JMdict,1017760,,,365,12
+38,浴びる,あびる,abiru,to take (a shower),verb,yes,308,both,浴びる,to dash over oneself (e.g. water); to bathe; to bask in (e…,yes,meanings share no key word,,1547450,1,2,308,10
+39,危ない,あぶない,abunai,dangerous,i-adjective,yes,520,both,危ない,dangerous; risky; hazardous,,,,1218380,2,2,520,17
+40,甘い,あまい,amai,sweet,i-adjective,yes,342,both,甘い,sweet; delicious,,,,1213400,15,2,342,11
+41,あまり,あまり,amari,not very (with negative),adverb,yes,,PDF1 only,,,,,,1584930,16,2,,
+42,余り,あまり,amari,remainder; rest; balance,noun,yes,201,PDF2 only,余り,remainder; rest; balance,,,romaji generated from reading; part of speech from JMdict,1584930,,,201,7
+43,雨,あめ,ame,rain,noun,yes,243,both,雨,rain,,,,1171900,17,2,243,8
+44,飴,あめ,ame,(hard) candy; toffee,noun,yes,649,PDF2 only,飴,(hard) candy; toffee,,,romaji generated from reading; part of speech from JMdict,1153520,,,649,21
+45,洗う,あらう,arau,to wash,verb,yes,448,both,洗う,to wash,,,,1390930,24,2,448,14
+46,ありがとうございます,ありがとうございます,arigatou gozaimasu,thank you (polite),phrase,,652,both,有難うございます,thank you,,written form: PDF1 ありがとうございます / PDF2 有難うございます,PDF1 row text overlaps across columns; fixed from page image,1541040,26,3,652,21
+47,ある,ある,aru,to exist (inanimate),verb,yes,5,both,在る,to be (usu. of inanimate objects); to exist; to live,,written form: PDF1 ある / PDF2 在る,,1296400,27,3,5,1
+48,歩く,あるく,aruku,to walk,verb,yes,232,both,歩く,to walk,,,,1514320,29,3,232,8
+49,アルバイト,アルバイト,arubaito,part-time job,noun,,,PDF1 only,,,,,PDF1 Kanji column blank,1019420,28,3,,
+50,あれ,あれ,are,that over there,pronoun,yes,227,both,彼,that (indicating something distant from both speaker a…,yes,written form: PDF1 あれ / PDF2 彼,,1000580,25,2,227,8
+51,安全,あんぜん,anzen,safe; safety,na-adjective,,,PDF1 only,,,,,,1153930,22,2,,
+52,良い,いい,ii,good,i-adjective,yes,,PDF1 only,,,,,"PDF2 also lists this word as #725 (イイ) with a wrong meaning ""Iran-Iraq""; that row was removed",,221,10,,
+53,いいえ,いいえ,iie,no; nay,phrase,yes,320,PDF2 only,否,no; nay,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 否; part of speech from JMdict",1583250,,,320,10
+54,言う,いう,iu,to say,verb,yes,28,both,言う,to say,,,,1587040,252,12,28,1
+55,家,いえ,ie,house; home,noun,yes,62,both,家,house; residence; dwelling,,,,1191730,220,10,62,2
+56,以下,いか,ika,less than; below,noun,,,PDF1 only,,,,,,1155060,223,10,,
+57,行く,いく,iku,to go,verb,yes,101,both,行く,to go,,,,1578850,226,11,101,4
+58,いくつ,いくつ,ikutsu,how many; how old,pronoun,yes,485,both,幾つ,how many?,,written form: PDF1 いくつ / PDF2 幾つ,,1219960,228,11,485,16
+59,いくら,いくら,ikura,how much,pronoun,yes,371,both,幾ら,how much?; how many?,,written form: PDF1 いくら / PDF2 幾ら,"PDF2 also lists this word as #685 (イクラ) with a wrong meaning ""salted salmon roe""; that row was removed",1219980,227,11,371,12
+60,池,いけ,ike,pond,noun,yes,366,both,池,pond,,,,1421700,224,10,366,12
+61,意見,いけん,iken,opinion,noun,,,PDF1 only,,,,,,1156530,225,10,,
+62,石,いし,ishi,stone; rock,noun,,,PDF1 only,,,,,,1382440,240,11,,
+63,医者,いしゃ,isha,doctor,noun,yes,452,both,医者,(medical) doctor; physician,,,,1159980,239,11,452,15
+64,以上,いじょう,ijou,more than; above,noun,,,PDF1 only,,,,,,1155120,222,10,,
+65,椅子,いす,isu,chair,noun,yes,406,both,椅子,chair; stool,,,,1157070,244,11,406,13
+66,忙しい,いそがしい,isogashii,busy,i-adjective,yes,398,both,忙しい,busy; hectic; occupied,,,,1519290,241,11,398,13
+67,急ぐ,いそぐ,isogu,to hurry,verb,,,PDF1 only,,,,,,1228650,242,11,,
+68,痛い,いたい,itai,painful,i-adjective,yes,392,both,痛い,painful; sore,,,,1432680,246,11,392,13
+69,いただきます,いただきます,itadakimasu,bon appetit (before eating),phrase,,704,both,頂きます,expression of gratitude before meals,,written form: PDF1 いただきます / PDF2 頂きます; meanings share no key word,,1410800,245,11,704,22
+70,一,いち,ichi,one,noun,yes,54,PDF2 only,一,one,,,romaji generated from reading; part of speech from JMdict,1160790,,,54,2
+71,一日,いちにち,ichinichi,first day of the month,noun,yes,138,PDF2 only,一日,first day of the month,,,romaji generated from reading; part of speech from JMdict,1576260,,,138,5
+72,一番,いちばん,ichiban,number one; most,adverb,yes,153,both,一番,best; first; number one,,,,1165970,219,10,153,5
+73,一昨日,いっさくじつ,issakujitsu,day before yesterday,noun,yes,657,PDF2 only,一昨日,day before yesterday,,,romaji generated from reading; PDF1 has 一昨日 read おととい; part of speech from JMdict,1576050,,,657,21
+74,一昨年,いっさくねん,issakunen,year before last,noun,,260,PDF2 only,一昨年,year before last,,,romaji generated from reading; part of speech from JMdict,1576060,,,260,9
+75,一緒,いっしょ,issho,together,noun,yes,203,PDF2 only,一緒,together,,,romaji generated from reading; related PDF1 entry: 一緒に (いっしょに); part of speech from JMdict,1163400,,,203,7
+76,一緒に,いっしょに,issho ni,together,adverb,,,PDF1 only,,,,,,1163420,243,11,,
+77,いってきます,いってきます,ittekimasu,I'm leaving (home),phrase,,,PDF1 only,,,,,,2020140,250,11,,
+78,いってらっしゃい,いってらっしゃい,itterasshai,have a good day,phrase,,,PDF1 only,,,,,PDF1 row text overlaps across columns; fixed from page image,2088750,251,12,,
+79,いつ,いつ,itsu,when,pronoun,yes,265,both,何時,when; how soon,,written form: PDF1 いつ / PDF2 何時,,1188760,247,11,265,9
+80,五日,いつか,itsuka,the fifth day of the month,noun,yes,696,PDF2 only,五日,the fifth day of the month,,,romaji generated from reading; part of speech from JMdict,1268570,,,696,22
+81,五つ,いつつ,itsutsu,five (things),counter,yes,506,both,五つ,five,,,,1268070,249,11,506,16
+82,いつも,いつも,itsumo,always,adverb,yes,252,both,何時も,always; usually; every time,,written form: PDF1 いつも / PDF2 何時も,,1188890,248,11,252,8
+83,犬,いぬ,inu,dog,noun,yes,327,both,犬,dog (Canis (lupus) familiaris),,,,1258330,232,11,327,11
+84,今,いま,ima,now,noun,yes,46,both,今,now; the present time; just now,,,,1288850,229,11,46,2
+85,意味,いみ,imi,meaning,noun,yes,120,both,意味,meaning; significance,,,,1156800,230,11,120,4
+86,妹,いもうと,imouto,younger sister,noun,yes,433,both,妹,younger sister,,,,1524590,231,11,433,14
+87,嫌,いや,iya,disagreeable; detestable; unpleasant,na-adjective,yes,457,PDF2 only,嫌,disagreeable; detestable; unpleasant,,,romaji generated from reading; part of speech from JMdict,1587610,,,457,15
+88,いらっしゃいませ,いらっしゃいませ,irasshaimase,"welcome (in shops, etc.)",phrase,,676,PDF2 only,いらっしゃいませ,"welcome (in shops, etc.)",,,romaji generated from reading; part of speech from JMdict,1000930,,,676,22
+89,入口,いりぐち,iriguchi,entrance,noun,yes,418,both,入口,entrance; entry; gate,,,,1582820,234,11,418,14
+90,いる,いる,iru,to exist (animate),verb,yes,569,both,居る,to be (of animate objects); to exist,,written form: PDF1 いる / PDF2 居る,,1577980,238,11,569,18
+91,要る,いる,iru,to need,verb,yes,620,both,要る,to need,,,,1546640,237,11,620,20
+92,入れる,いれる,ireru,to put in; to insert,verb,yes,115,both,入れる,to put in; to let in; to take in,,,,1465610,233,11,115,4
+93,色,いろ,iro,color,noun,yes,191,both,色,colour; color,,,,1357600,235,11,191,6
+94,色々,いろいろ,iroiro,various,na-adjective,yes,251,both,色々,various,,,,1587850,236,11,251,8
+95,上,うえ,ue,above; on top,noun,yes,57,both,上,above; up; over,,,,1352130,740,31,57,2
+96,牛,うし,ushi,cow,noun,,,PDF1 only,,,,,,1231490,747,31,,
+97,後ろ,うしろ,ushiro,behind; back,noun,yes,431,both,後ろ,back; behind; rear,,,,1269410,748,31,431,14
+98,薄い,うすい,usui,thin,i-adjective,yes,350,PDF2 only,薄い,thin,,,romaji generated from reading; part of speech from JMdict,1475480,,,350,11
+99,歌,うた,uta,song,noun,yes,220,both,歌,song,,,,1193180,749,31,220,7
+100,歌う,うたう,utau,to sing,verb,yes,272,both,歌う,to sing,,,,1588120,750,31,272,9
+101,家,うち,uchi,house; home (one's own),noun,yes,59,PDF2 only,家,house; home (one's own),,,romaji generated from reading; PDF1 has 家 read いえ; part of speech from JMdict,1191740,,,59,2
+102,うどん,うどん,udon,udon noodles,noun,,,PDF1 only,,,,,,1574470,739,31,,
+103,馬,うま,uma,horse,noun,,,PDF1 only,,,,,,1471560,741,31,,
+104,生まれる,うまれる,umareru,to be born,verb,yes,160,both,生まれる,to be born,,,,1378690,742,31,160,5
+105,海,うみ,umi,sea; ocean,noun,yes,154,both,海,sea; beach,,,,1201190,743,31,154,5
+106,売る,うる,uru,to sell,verb,yes,239,both,売る,to sell,,,,1473950,746,31,239,8
+107,うるさい,うるさい,urusai,noisy; loud,i-adjective,yes,549,PDF2 only,煩い,noisy; loud,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 煩い; part of speech from JMdict",1481920,,,549,18
+108,嬉しい,うれしい,ureshii,happy; glad; delighted,i-adjective,,,PDF1 only,,,,,"listed twice in PDF1 (#744, #745); meanings combined",1219510,"744, 745",31,,
+109,上着,うわぎ,uwagi,jacket; coat,noun,yes,606,both,上着,coat; tunic; jacket,,,,1580340,751,32,606,19
+110,絵,え,e,picture; painting,noun,yes,242,both,絵,picture; drawing; painting,,,,1202270,112,6,242,8
+111,エアコン,エアコン,eakon,air conditioner,noun,,,PDF1 only,,,,,PDF1 Kanji column blank,1027180,114,6,,
+112,映画,えいが,eiga,movie,noun,yes,92,both,映画,movie; film,,,,1173720,115,6,92,3
+113,映画館,えいがかん,eigakan,movie theater,noun,yes,516,both,映画館,movie theatre (theater); cinema,,,,1173750,116,6,516,17
+114,英語,えいご,eigo,English language,noun,yes,258,both,英語,English (language),,,,1174420,117,6,258,9
+115,ええ,ええ,ee,yes; that is correct; right,phrase,yes,600,PDF2 only,ええ,yes; that is correct; right,,,romaji generated from reading; part of speech from JMdict,1001140,,,600,19
+116,駅,えき,eki,station,noun,yes,133,both,駅,station,,,,1175140,118,6,133,5
+117,選ぶ,えらぶ,erabu,to choose,verb,,,PDF1 only,,,,,,1588730,121,6,,
+118,エレベーター,エレベーター,erebeetaa,elevator,noun,yes,521,both,エレベーター,elevator; lift,,,PDF1 Kanji column blank,1030630,122,6,521,17
+119,円,えん,en,yen (currency),counter,yes,11,both,円,Yen; money,,,,1175570,119,6,11,1
+120,鉛筆,えんぴつ,enpitsu,pencil,noun,yes,563,both,鉛筆,pencil,,,,1178590,120,6,563,18
+121,美味しい,おいしい,oishii,delicious,i-adjective,yes,368,both,美味しい,delicious; tasty; sweet,,,,1486650,502,22,368,12
+122,多い,おおい,ooi,many; much,i-adjective,yes,53,both,多い,many; numerous,,,,1407460,527,23,53,2
+123,大きい,おおきい,ookii,big; large,i-adjective,yes,69,both,大きい,big; large; great,,,,1588880,528,23,69,3
+124,大きな,おおきな,ookina,big; large; great,pre-noun adjective,yes,82,PDF2 only,大きな,big; large; great,,,romaji generated from reading; part of speech from JMdict,1412890,,,82,3
+125,大勢,おおぜい,oozei,many; crowd; great number of people,noun,yes,344,PDF2 only,大勢,many; crowd; great number of people,,,romaji generated from reading; part of speech from JMdict,1414220,,,344,11
+126,お母さん,おかあさん,okaasan,mother (polite),noun,yes,419,both,お母さん,mother,,,,1002650,505,22,419,14
+127,おかえりなさい,おかえりなさい,okaerinasai,welcome home,phrase,,,PDF1 only,,,,,PDF1 row text overlaps across columns; fixed from page image,1001740,506,22,,
+128,お菓子,おかし,okashi,snack; sweets,noun,yes,677,both,お菓子,confections; sweets; candy,,,,1001710,508,22,677,22
+129,お金,おかね,okane,money,noun,yes,336,both,お金,money,,,,1001820,507,22,336,11
+130,起きる,おきる,okiru,to wake up; to get up,verb,yes,137,both,起きる,to get up; to rise,,,,1223640,509,22,137,5
+131,置く,おく,oku,to put; to place,verb,yes,145,both,置く,to put; to place,,,,1421850,511,22,145,5
+132,奥さん,おくさん,okusan,wife (someone else's),noun,yes,690,both,奥さん,wife; your wife; his wife,,,,1179330,514,22,690,22
+133,送る,おくる,okuru,to send,verb,,,PDF1 only,,,,,,1402730,513,22,,
+134,遅れる,おくれる,okureru,to be late,verb,,,PDF1 only,,,,,,1589040,512,22,,
+135,お元気ですか,おげんきですか,ogenkidesuka,how are you?,phrase,,742,PDF2 only,お元気ですか,how are you?,,,romaji generated from reading; part of speech from JMdict,2272760,,,742,24
+136,怒る,おこる,okoru,to get angry,verb,,,PDF1 only,,,,,,1445690,510,22,,
+137,お酒,おさけ,osake,alcohol; sake,noun,yes,672,both,お酒,alcohol; sake,,,,1329015,530,23,672,21
+138,お皿,おさら,osara,plate; dish,noun,yes,698,PDF2 only,お皿,plate; dish,,,romaji generated from reading; related PDF1 entry: 皿 (さら); part of speech from JMdict,1299685,,,698,22
+139,押入れ,おしいれ,oshiire,closet (Japanese),noun,,,PDF1 only,,,,,,1589110,532,23,,
+140,教える,おしえる,oshieru,to teach; to tell,verb,yes,237,both,教える,to teach; to inform; to instruct,,,,1236900,531,23,237,8
+141,お正月,おしょうがつ,oshougatsu,New Year,noun,,,PDF1 only,,,,,,2826498,533,23,,
+142,おじいさん,おじいさん,ojiisan,grandfather (polite),noun,yes,610,both,お祖父さん,grandfather,,written form: PDF1 おじいさん / PDF2 お祖父さん,,1002320,503,22,610,20
+143,おじさん,おじさん,ojisan,uncle; middle-aged man,noun,yes,532,both,伯父さん,uncle,,written form: PDF1 おじさん / PDF2 伯父さん,,2261490,504,22,532,17
+144,押す,おす,osu,to push; to press,verb,yes,301,both,押す,to push; to press,,,,1180470,535,23,301,10
+145,遅い,おそい,osoi,slow; late,i-adjective,yes,341,both,遅い,slow,,,,1421970,534,23,341,11
+146,お茶,おちゃ,ocha,tea,noun,yes,444,both,お茶,tea (usu. green),,,,1002430,499,21,444,14
+147,お手洗い,おてあらい,otearai,restroom,noun,yes,681,both,お手洗い,toilet; restroom; lavatory,,,,1002100,536,23,681,22
+148,音,おと,oto,sound; noise,noun,,,PDF1 only,,,,,,1576900,537,23,,
+149,お父さん,おとうさん,otousan,father (polite),noun,yes,464,both,お父さん,father; dad; papa,,,,1002590,542,23,464,15
+150,弟,おとうと,otouto,younger brother,noun,yes,367,both,弟,younger brother,,,,1581930,543,23,367,12
+151,男,おとこ,otoko,man,noun,yes,79,PDF2 only,男,man,,,romaji generated from reading; part of speech from JMdict,1419990,,,79,3
+152,男の子,おとこのこ,otokonoko,boy,noun,yes,476,both,男の子,boy; male child; baby boy,,,,1420010,539,23,476,15
+153,男の人,おとこのひと,otokonohito,man,noun,,,PDF1 only,,,,,,1420020,538,23,,
+154,一昨日,おととい,ototoi,day before yesterday,noun,yes,,PDF1 only,,,,,,1576050,541,23,,
+155,大人,おとな,otona,adult,noun,yes,290,both,大人,adult,,,,1414170,540,23,290,10
+156,お腹,おなか,onaka,stomach; belly,noun,yes,565,both,お腹,stomach,,,,1002610,520,22,565,18
+157,同じ,おなじ,onaji,same; identical; equal,pre-noun adjective,yes,68,PDF2 only,同じ,same; identical; equal,,,romaji generated from reading; part of speech from JMdict,1451750,,,68,3
+158,お兄さん,おにいさん,oniisan,older brother (polite),noun,yes,679,both,お兄さん,older brother; elder brother,,,,1001830,524,22,679,22
+159,お姉さん,おねえさん,oneesan,older sister (polite),noun,yes,680,both,お姉さん,elder sister,,,,1001990,521,22,680,22
+160,お願いします,おねがいします,onegaishimasu,please (requesting),phrase,,678,both,お願いします,please,,,PDF1 reading column shows kanji; kana reading supplied,1001720,522,22,678,22
+161,お花見,おはなみ,ohanami,cherry blossom viewing,noun,,,PDF1 only,,,,,,,500,21,,
+162,おはようございます,おはようございます,ohayou gozaimasu,good morning,phrase,,653,both,お早うございます,good morning,,written form: PDF1 おはようございます / PDF2 お早うございます,PDF1 row text overlaps across columns; fixed from page image,1002340,501,22,653,21
+163,おばあさん,おばあさん,obaasan,grandmother (polite),noun,yes,595,both,お祖母さん,grandmother,,written form: PDF1 おばあさん / PDF2 お祖母さん,,1002330,495,21,595,19
+164,おばさん,おばさん,obasan,aunt; middle-aged woman,noun,yes,574,both,伯母さん,aunt,,written form: PDF1 おばさん / PDF2 伯母さん,,2261500,496,21,574,18
+165,お風呂,おふろ,ofuro,bath,noun,yes,738,PDF2 only,お風呂,bath,,,romaji generated from reading; part of speech from JMdict,2220600,,,738,24
+166,お弁当,おべんとう,obentou,boxed lunch,noun,yes,675,both,お弁当,bento (Japanese box lunch),,meanings share no key word,,1513065,497,21,675,22
+167,覚える,おぼえる,oboeru,to remember; to memorize,verb,yes,326,both,覚える,to memorize; to memorise; to commit to memory,,,,1206050,498,21,326,11
+168,お祭り,おまつり,omatsuri,festival,noun,,,PDF1 only,,,,,,1604135,515,22,,
+169,お巡りさん,おまわりさん,omawarisan,policeman,noun,yes,656,PDF2 only,お巡りさん,policeman,,,romaji generated from reading; part of speech from JMdict,1002120,,,656,21
+170,お土産,おみやげ,omiyage,souvenir,noun,,,PDF1 only,,,,,"PDF1 Kanji column blank; reading column shows お土産, kana reading supplied",1002500,516,22,,
+171,重い,おもい,omoi,heavy,i-adjective,yes,274,both,重い,heavy; weighty; massive,,,,1335750,517,22,274,9
+172,思う,おもう,omou,to think,verb,,,PDF1 only,,,,,,1589350,519,22,,
+173,面白い,おもしろい,omoshiroi,interesting; funny,i-adjective,yes,295,both,面白い,interesting; amusing,,,,1533580,518,22,295,10
+174,おやすみなさい,おやすみなさい,oyasuminasai,good night,phrase,,668,both,お休みなさい,good night,,written form: PDF1 おやすみなさい / PDF2 お休みなさい,PDF1 row text overlaps across columns; fixed from page image,1001780,545,23,668,21
+175,お湯,おゆ,oyu,hot water,noun,,,PDF1 only,,,,,,1002510,547,23,,
+176,泳ぐ,およぐ,oyogu,to swim,verb,yes,503,both,泳ぐ,to swim,,,,1174340,546,23,503,16
+177,降りる,おりる,oriru,to get off; to descend,verb,yes,383,both,降りる,to descend (e.g. a mountain); to go down; to come down,,,,1589500,529,23,383,12
+178,終わる,おわる,owaru,to end; to finish,verb,yes,130,both,終わる,to finish; to end; to close,,,,1589600,544,23,130,5
+179,音楽,おんがく,ongaku,music,noun,yes,135,both,音楽,music; musical movement,,,,1183720,523,22,135,5
+180,女,おんな,onna,woman,noun,yes,176,PDF2 only,女,woman,,,romaji generated from reading; part of speech from JMdict,1344930,,,176,6
+181,女の子,おんなのこ,onnanoko,girl,noun,yes,434,both,女の子,girl,,,,1344970,526,23,434,14
+182,女の人,おんなのひと,onnanohito,woman,noun,,,PDF1 only,,,,,,1344980,525,22,,
+183,か,か,ka,question particle,particle,,729,both,か,indicates question (sentence end),,,,1190710,268,12,729,23
+184,回,かい,kai,counter for occurrences,counter,yes,23,PDF2 only,回,counter for occurrences,,,romaji generated from reading; part of speech from JMdict,1199330,,,23,1
+185,階,かい,kai,counter for floors,counter,yes,181,both,階,storey; story; floor,,meanings share no key word,,1203020,276,13,181,6
+186,会社,かいしゃ,kaisha,company,noun,yes,37,both,会社,company; corporation,,,,1198550,280,13,37,2
+187,会社員,かいしゃいん,kaishain,company employee,noun,,,PDF1 only,,,,,,1198560,281,13,,
+188,階段,かいだん,kaidan,stairs,noun,yes,466,both,階段,stairs; stairway; staircase,,,,1203090,277,13,466,15
+189,買い物,かいもの,kaimono,shopping,noun,yes,427,both,買い物,shopping; purchased goods,,,,1589730,278,13,427,14
+190,買い物する,かいものする,kaimono suru,to shop,verb,yes,,PDF1 only,,,,,,1589730,279,13,,
+191,会話,かいわ,kaiwa,conversation,noun,,,PDF1 only,,,,,,1198880,282,13,,
+192,買う,かう,kau,to buy,verb,yes,171,both,買う,to buy; to purchase,,,,1473740,309,14,171,6
+193,返す,かえす,kaesu,to return (something),verb,yes,335,both,返す,to return (something); to restore; to put back,,,,1512130,273,12,335,11
+194,帰る,かえる,kaeru,to return; to go home,verb,yes,223,both,帰る,to return; to come home; to go home,,,,1221270,272,12,223,7
+195,顔,かお,kao,face,noun,yes,141,both,顔,face (person),,,,1217730,295,13,141,5
+196,かかる,かかる,kakaru,to take (time/money),verb,yes,572,both,掛かる,to take,,written form: PDF1 かかる / PDF2 掛かる,,1207590,284,13,572,18
+197,鏡,かがみ,kagami,mirror,noun,,,PDF1 only,,,,,,1238550,274,12,,
+198,鍵,かぎ,kagi,key,noun,yes,557,both,鍵,key,,,,1260490,275,12,557,18
+199,書く,かく,kaku,to write,verb,yes,110,both,書く,to write,,,,1343950,286,13,110,4
+200,掛ける,かける,kakeru,to hang; to make (a call),verb,yes,64,both,掛ける,to hang (e.g. picture); to hoist (e.g. sail); to raise (e.g. flag),,,,1207610,285,13,64,2
+201,カ月,かげつ,kagetsu,(number of) months,counter,yes,77,PDF2 only,カ月,(number of) months,,,romaji generated from reading; part of speech from JMdict,1194480,,,77,3
+202,傘,かさ,kasa,umbrella,noun,yes,541,both,傘,umbrella; parasol,,,,1301940,304,14,541,17
+203,火事,かじ,kaji,fire (disaster),noun,,,PDF1 only,,,,,,1193950,283,13,,
+204,貸す,かす,kasu,to lend,verb,yes,428,both,貸す,to lend; to loan,,,,1411160,305,14,428,14
+205,風,かぜ,kaze,wind,noun,yes,642,both,風,wind; breeze,,,,1499720,314,14,642,21
+206,風邪,かぜ,kaze,cold (illness),noun,yes,501,both,風邪,cold (illness); common cold,,,,1583720,315,14,501,16
+207,家族,かぞく,kazoku,family,noun,yes,113,both,家族,family; members of a family,,,,1192150,316,14,113,4
+208,方,かた,kata,person (polite); way,noun,yes,51,both,方,direction; way,,,,1516925,306,14,51,2
+209,硬い,かたい,katai,hard; tough,i-adjective,,,PDF1 only,,,,,,1257110,308,14,,
+210,片仮名,かたかな,katakana,katakana; angular Japanese syllabary used primarily for loanwords,noun,yes,651,PDF2 only,片仮名,katakana; angular Japanese syllabary used primarily fo…,yes,,romaji generated from reading; meaning cut off in PDF2; PDF2 meaning was cut off; meaning taken from JMdict; part of speech from JMdict,1511600,,,651,21
+211,形,かたち,katachi,shape; form,noun,,,PDF1 only,,,,,,1250220,307,14,,
+212,カップ,カップ,kappu,"cup (drinking vessel, measure, brassiere, prize, etc.)",noun,yes,330,PDF2 only,カップ,"cup (drinking vessel, measure, brassiere, prize, etc.)",,,romaji generated from reading; part of speech from JMdict,1037670,,,330,11
+213,家庭,かてい,katei,home; family; household,noun,yes,165,PDF2 only,家庭,home; family; household,,,romaji generated from reading; part of speech from JMdict,1192280,,,165,6
+214,角,かど,kado,corner,noun,yes,692,both,角,"corner (e.g. desk, pavement)",,,,1206110,271,12,692,22
+215,門,かど,kado,gate,noun,yes,718,PDF2 only,門,gate,,,romaji generated from reading; PDF1 has 門 read もん; part of speech from JMdict,1584800,,,718,23
+216,悲しい,かなしい,kanashii,sad,i-adjective,,,PDF1 only,,,,,,1483190,290,13,,
+217,彼女,かのじょ,kanojo,she; girlfriend,noun,,,PDF1 only,,,,,,1483150,293,13,,
+218,かばん,かばん,kaban,bag,noun,yes,662,both,鞄,bag; satchel; briefcase,,written form: PDF1 かばん / PDF2 鞄,,1208910,269,12,662,21
+219,花瓶,かびん,kabin,(flower) vase,noun,yes,644,PDF2 only,花瓶,(flower) vase,,,romaji generated from reading; part of speech from JMdict,1194870,,,644,21
+220,被る,かぶる,kaburu,to put on (one's head); to wear; to have on,verb,yes,470,PDF2 only,被る,to put on (one's head); to wear; to have on,,,romaji generated from reading; part of speech from JMdict,1484330,,,470,15
+221,壁,かべ,kabe,wall,noun,,,PDF1 only,,,,,,1509290,270,12,,
+222,紙,かみ,kami,paper,noun,yes,132,both,紙,paper,,,,1311530,288,13,132,5
+223,髪,かみ,kami,hair,noun,yes,,PDF1 only,,,,,,1477950,289,13,,
+224,カメラ,カメラ,kamera,camera,noun,yes,316,both,カメラ,camera,,,PDF1 Kanji column blank,1038350,287,13,316,10
+225,火曜日,かようび,kayoubi,Tuesday,noun,yes,604,both,火曜日,Tuesday,,,,1194290,313,14,604,19
+226,から,から,kara,from; because particle,particle,,,PDF1 only,,,,,,1002980,296,13,,
+227,辛い,からい,karai,spicy; hot,i-adjective,yes,597,both,辛い,spicy; hot,,,,1365850,298,13,597,19
+228,体,からだ,karada,body,noun,yes,131,both,体,body,,,,1409140,297,13,131,5
+229,借りる,かりる,kariru,to borrow,verb,yes,331,both,借りる,to borrow; to have a loan,,,,1323560,302,14,331,11
+230,軽い,かるい,karui,light (weight),i-adjective,yes,307,both,軽い,light (i.e. not heavy); feeling light (i.e. offering little resi…,yes,,,1252560,303,14,307,10
+231,彼,かれ,kare,he; boyfriend,noun,,,PDF1 only,,,,,,1483070,299,13,,
+232,カレー,カレー,karee,curry,noun,yes,582,both,カレー,curry,,,PDF1 Kanji column blank,1039140,300,13,582,19
+233,彼ら,かれら,karera,they (male),noun,,,PDF1 only,,,,,,1483090,301,14,,
+234,カレンダー,カレンダー,karendaa,calendar,noun,yes,584,PDF2 only,カレンダー,calendar,,,romaji generated from reading; part of speech from JMdict,1039220,,,584,19
+235,川,かわ,kawa,river,noun,yes,193,both,川,river; stream,,,,1390020,310,14,193,7
+236,可愛い,かわいい,kawaii,cute; adorable; charming,i-adjective,yes,510,PDF2 only,可愛い,cute; adorable; charming,,,romaji generated from reading; part of speech from JMdict,1577200,,,510,16
+237,代わりに,かわりに,kawari ni,instead of,phrase,,,PDF1 only,,,,,,1590790,311,14,,
+238,変わる,かわる,kawaru,to change (intransitive),verb,,,PDF1 only,,,,,,1510790,312,14,,
+239,関係,かんけい,kankei,relationship; connection,noun,,,PDF1 only,,,,,,1215810,292,13,,
+240,漢字,かんじ,kanji,Chinese characters,noun,yes,474,both,漢字,Chinese characters; kanji,,,,1213170,291,13,474,15
+241,簡単,かんたん,kantan,easy; simple,na-adjective,,,PDF1 only,,,,,,1214330,294,13,,
+242,が,が,ga,subject marker particle,particle,,,PDF1 only,,,,,,2028930,139,7,,
+243,外国,がいこく,gaikoku,foreign country,noun,yes,148,both,外国,foreign country,,,,1203620,140,7,148,5
+244,外国人,がいこくじん,gaikokujin,foreigner,noun,yes,170,both,外国人,foreigner,,,,1203650,141,7,170,6
+245,学生,がくせい,gakusei,student,noun,yes,112,both,学生,student (esp. a university student),,,,1206900,143,7,112,4
+246,学校,がっこう,gakkou,school,noun,yes,104,both,学校,school,,,,1206730,142,7,104,4
+247,月,がつ,gatsu,"month (after a number, e.g. 一月 January)",counter,yes,732,PDF2 only,月,month (of the year); used after number or question wor…,yes,,romaji generated from reading; meaning cut off in PDF2; PDF1 has 月 read つき; PDF2 meaning was cut off; completed by hand,,,,732,23
+248,がる,がる,garu,to show signs of being; to feel; to think,suffix,yes,469,PDF2 only,がる,to feel (on adj-stem to represent a third party's appare…,yes,,romaji generated from reading; meaning cut off in PDF2; PDF2 meaning was cut off; meaning taken from JMdict; part of speech from JMdict,1631750,,,469,15
+249,側,がわ,gawa,"side (of something, or taking someone's side); part",noun,yes,717,PDF2 only,側,"side (of something, or taking someone's side); part",,,romaji generated from reading; PDF1 has 側 read そば; part of speech from JMdict,1581310,,,717,23
+250,木,き,ki,tree; wood,noun,yes,195,both,木,tree; wood; timber,,,,1534520,326,15,195,7
+251,黄色,きいろ,kiiro,yellow; amber,noun,yes,525,PDF2 only,黄色,yellow; amber,,,romaji generated from reading; related PDF1 entry: 黄色い (きいろい); part of speech from JMdict,1576760,,,525,17
+252,黄色い,きいろい,kiiroi,yellow,i-adjective,yes,592,both,黄色い,yellow,,,,1182030,328,15,592,19
+253,消える,きえる,kieru,to disappear; to go out,verb,yes,257,both,消える,to go out; to vanish; to disappear,,,,1350040,327,15,257,9
+254,聞く,きく,kiku,to listen; to ask,verb,yes,80,both,聞く,to hear,,meanings share no key word,,1591110,330,15,80,3
+255,聞こえる,きこえる,kikoeru,to be audible; can hear,verb,,,PDF1 only,,,,,,1591150,329,15,,
+256,北,きた,kita,north,noun,yes,116,PDF2 only,北,north,,,romaji generated from reading; part of speech from JMdict,1520670,,,116,4
+257,汚い,きたない,kitanai,dirty,i-adjective,yes,560,both,汚い,dirty; filthy; foul,,,,1178940,340,15,560,18
+258,喫茶店,きっさてん,kissaten,coffee shop,noun,yes,538,both,喫茶店,coffee lounge; coffee shop; (rather formal) cafe,,,,1226440,339,15,538,17
+259,切手,きって,kitte,stamp,noun,yes,492,both,切手,stamp (postage); merchandise certificate,,,,1385070,341,15,492,16
+260,切符,きっぷ,kippu,ticket,noun,yes,523,both,切符,ticket,,,,1385170,334,15,523,17
+261,昨日,きのう,kinou,yesterday,noun,yes,531,both,昨日,yesterday,,,,1579260,332,15,531,17
+262,気持ち,きもち,kimochi,feeling,noun,,,PDF1 only,,,,,,1591430,331,15,,
+263,九,きゅう,kyuu,nine,noun,yes,12,PDF2 only,九,nine,,,romaji generated from reading; part of speech from JMdict,1578150,,,12,1
+264,給料,きゅうりょう,kyuuryou,salary,noun,,,PDF1 only,,,,,,1230360,392,17,,
+265,今日,きょう,kyou,today,noun,yes,245,both,今日,today; this day,,,,1579110,388,17,245,8
+266,教科書,きょうかしょ,kyoukasho,textbook,noun,,,PDF1 only,,,,,,1237020,390,17,,
+267,教室,きょうしつ,kyoushitsu,classroom,noun,yes,291,both,教室,classroom,,,,1237150,391,17,291,10
+268,兄弟,きょうだい,kyoudai,siblings,noun,yes,380,both,兄弟,siblings; brothers and sisters,,,,1249960,389,17,380,12
+269,去年,きょねん,kyonen,last year,noun,yes,527,both,去年,last year,,,,1231690,387,17,527,17
+270,嫌い,きらい,kirai,to dislike; to hate,na-adjective,yes,480,both,嫌い,dislike; hate,,,,1257240,335,15,480,15
+271,切る,きる,kiru,to cut,verb,yes,188,both,切る,to cut (usu. to cut through),,,,1384830,338,15,188,6
+272,着る,きる,kiru,to wear (upper body),verb,yes,348,both,着る,"to wear (in modern Japanese, from the shoulders down…",yes,,,1423000,337,15,348,11
+273,きれい,きれい,kirei,beautiful; clean,na-adjective,yes,360,both,奇麗,pretty; lovely; beautiful,,written form: PDF1 きれい / PDF2 奇麗,,1591900,336,15,360,12
+274,キロ,キロ,kiro,kilo-; 10^3,noun,yes,74,PDF2 only,キロ,kilo-; 10^3,,,romaji generated from reading; part of speech from JMdict,1042610,,,74,3
+275,キログラム,キログラム,kiroguramu,kilogram; kilogramme,noun,yes,588,PDF2 only,瓩,kilogram; kilogramme,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 瓩; part of speech from JMdict",1042620,,,588,19
+276,キロメートル,キロメートル,kiromeetoru,kilometer; kilometre,noun,yes,603,PDF2 only,粁,kilometer; kilometre,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 粁; part of speech from JMdict",1042650,,,603,19
+277,金曜日,きんようび,kinyoubi,Friday,noun,yes,693,both,金曜日,Friday,,,,1243320,333,15,693,22
+278,ギター,ギター,gitaa,guitar,noun,yes,528,both,ギター,guitar,,,PDF1 Kanji column blank,1042820,148,7,528,17
+279,牛肉,ぎゅうにく,gyuuniku,beef,noun,yes,495,both,牛肉,beef,,,,1231580,158,8,495,16
+280,牛乳,ぎゅうにゅう,gyuunyuu,milk,noun,yes,490,both,牛乳,(cow's) milk,,,,1231590,159,8,490,16
+281,銀行,ぎんこう,ginkou,bank,noun,yes,89,both,銀行,bank,,,,1243490,147,7,89,3
+282,空港,くうこう,kuukou,airport,noun,,,PDF1 only,,,,,,1245570,386,17,,
+283,薬,くすり,kusuri,medicine,noun,yes,280,both,薬,medicine; pharmaceuticals; (legal) drugs,,,,1538160,383,17,280,9
+284,ください,ください,kudasai,please give me,phrase,yes,580,PDF2 only,下さい,please give me,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 下さい; part of speech from JMdict",1184270,,,580,19
+285,果物,くだもの,kudamono,fruit,noun,yes,511,both,果物,fruit,,,,1193060,374,16,511,16
+286,口,くち,kuchi,mouth,noun,yes,173,both,口,mouth,,,,1275640,373,16,173,6
+287,靴,くつ,kutsu,shoes,noun,yes,432,both,靴,shoes; footwear,,,,1246700,384,17,432,14
+288,靴下,くつした,kutsushita,socks,noun,yes,617,both,靴下,socks; sock; stockings,,,,1246740,385,17,617,20
+289,国,くに,kuni,country,noun,yes,19,both,国,country; (the) state,,,,1592250,377,17,19,1
+290,雲,くも,kumo,cloud,noun,,,PDF1 only,,,,,,1173100,375,16,,
+291,曇り,くもり,kumori,cloudiness; cloudy weather; shadow,noun,yes,624,PDF2 only,曇り,cloudiness; cloudy weather; shadow,,,romaji generated from reading; part of speech from JMdict,1592340,,,624,20
+292,曇る,くもる,kumoru,to become cloudy,verb,yes,638,both,曇る,to get cloudy; to cloud over; to become overcast,,,,1457560,376,17,638,20
+293,くらい,くらい,kurai,approximately; about; around,particle,yes,240,PDF2 only,くらい,approximately; about; around,,,romaji generated from reading; part of speech from JMdict,1154340,,,240,8
+294,暗い,くらい,kurai,dark,i-adjective,yes,230,both,暗い,dark; gloomy,,,,1154330,378,17,230,8
+295,クラス,クラス,kurasu,class,noun,yes,288,PDF2 only,クラス,class,,,romaji generated from reading; part of speech from JMdict,1044070,,,288,9
+296,来る,くる,kuru,to come,verb,yes,103,both,来る,to come (spatially or temporally); to approach; to arrive,,,,1547720,381,17,103,4
+297,車,くるま,kuruma,car,noun,yes,83,both,車,car; automobile; vehicle,,,,1323080,382,17,83,3
+298,くれる,くれる,kureru,to give (to me),verb,,,PDF1 only,,,,,,1269130,379,17,,
+299,黒,くろ,kuro,black,noun,yes,323,PDF2 only,黒,black,,,romaji generated from reading; related PDF1 entry: 黒い (くろい); part of speech from JMdict,1287410,,,323,11
+300,黒い,くろい,kuroi,black,i-adjective,yes,426,both,黒い,black,,,,1287420,380,17,426,14
+301,ぐらい,ぐらい,gurai,about; approximately,particle,yes,,PDF1 only,,,,,,1154340,157,8,,
+302,グラム,グラム,guramu,gram; gramme,noun,yes,340,PDF2 only,瓦,gram; gramme,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 瓦; part of speech from JMdict",1046810,,,340,11
+303,計画,けいかく,keikaku,plan; project,noun,,,PDF1 only,,,,,,1252090,319,14,,
+304,警官,けいかん,keikan,policeman,noun,yes,382,PDF2 only,警官,policeman,,,romaji generated from reading; part of speech from JMdict,1252330,,,382,12
+305,経験,けいけん,keiken,experience,noun,,,PDF1 only,,,,,,1251270,320,14,,
+306,鶏肉,けいにく,keiniku,chicken meat,noun,yes,633,PDF2 only,鶏肉,chicken meat,,,romaji generated from reading; PDF1 has 鶏肉 read とりにく; part of speech from JMdict,1253020,,,633,20
+307,ケーキ,ケーキ,keeki,cake,noun,,,PDF1 only,,,,,PDF1 Kanji column blank,1047860,318,14,,
+308,今朝,けさ,kesa,this morning,noun,yes,616,both,今朝,this morning,,,,1579100,323,14,616,20
+309,消しゴム,けしゴム,keshigomu,eraser,noun,,,PDF1 only,,,,,,1350080,324,14,,
+310,消す,けす,kesu,to turn off; to erase,verb,yes,352,both,消す,to erase; to delete; to cross out,,,,1350110,325,14,352,11
+311,結果,けっか,kekka,result,noun,,,PDF1 only,,,,,,1254690,321,14,,
+312,結構,けっこう,kekkou,splendid; nice; wonderful,na-adjective,yes,417,PDF2 only,結構,splendid; nice; wonderful,,,romaji generated from reading; part of speech from JMdict,1254760,,,417,14
+313,結婚,けっこん,kekkon,marriage,noun,yes,187,PDF2 only,結婚,marriage,,,romaji generated from reading; related PDF1 entry: 結婚する (けっこんする); part of speech from JMdict,1254790,,,187,6
+314,結婚する,けっこんする,kekkon suru,to marry,verb,yes,,PDF1 only,,,,,,1254790,322,14,,
+315,けど,けど,kedo,but; however,conjunction,,,PDF1 only,,,,,,1004200,317,14,,
+316,月曜日,げつようび,getsuyoubi,Monday,noun,yes,695,both,月曜日,Monday,,,,1255890,146,7,695,22
+317,玄関,げんかん,genkan,entrance; front door,noun,yes,387,both,玄関,entranceway; entry hall; vestibule,,meanings share no key word,,1263400,144,7,387,13
+318,元気,げんき,genki,healthy; energetic,na-adjective,yes,299,both,元気,health(y); robust; vigor,,meanings share no key word,,1260720,145,7,299,10
+319,個,こ,ko,counter for articles,counter,yes,221,PDF2 only,個,counter for articles,,,romaji generated from reading; part of speech from JMdict,1264740,,,221,7
+320,公園,こうえん,kouen,park,noun,yes,224,both,公園,(public) park,,,,1273270,369,16,224,7
+321,交差点,こうさてん,kousaten,intersection,noun,yes,540,both,交差点,crossing; intersection,,,,1592970,370,16,540,17
+322,紅茶,こうちゃ,koucha,black tea,noun,yes,568,PDF2 only,紅茶,black tea,,,romaji generated from reading; part of speech from JMdict,1280770,,,568,18
+323,交番,こうばん,kouban,police box,noun,yes,612,both,交番,police box,,,,1272500,368,16,612,20
+324,声,こえ,koe,voice,noun,yes,67,both,声,voice,,,,1380440,344,15,67,3
+325,氷,こおり,koori,ice,noun,,,PDF1 only,,,,,,1488840,359,16,,
+326,黒板,こくばん,kokuban,blackboard,noun,,,PDF1 only,,,,,,1288080,348,15,,
+327,ここ,ここ,koko,here,pronoun,yes,109,both,此処,"here (place physically close to the speaker, place point…",yes,written form: PDF1 ここ / PDF2 此処,,1288810,345,15,109,4
+328,九日,ここのか,kokonoka,the ninth day of the month,noun,yes,694,PDF2 only,九日,the ninth day of the month,,,romaji generated from reading; part of speech from JMdict,1243850,,,694,22
+329,九つ,ここのつ,kokonotsu,nine (things),counter,yes,626,both,九つ,nine,,,,1243600,346,15,626,20
+330,心,こころ,kokoro,heart; mind,noun,,,PDF1 only,,,,,,1360480,347,15,,
+331,答え,こたえ,kotae,answer,noun,,,PDF1 only,,,,,,1449530,364,16,,
+332,答える,こたえる,kotaeru,to answer,verb,yes,152,both,答える,to answer; to reply,,,,1449540,365,16,152,5
+333,こちら,こちら,kochira,this way (polite),pronoun,yes,325,both,此方,this way (direction close to the speaker or towards the…,yes,written form: PDF1 こちら / PDF2 此方,,1004500,342,15,325,11
+334,こちらこそ,こちらこそ,kochirakoso,it is I who should say so,phrase,,682,PDF2 only,こちらこそ,it is I who should say so,,,romaji generated from reading; part of speech from JMdict,1004510,,,682,22
+335,コップ,コップ,koppu,cup; glass,noun,yes,585,both,コップ,glass (i.e. drinking vessel); tumbler,,,PDF1 Kanji column blank,1050390,361,16,585,19
+336,コート,コート,kooto,coat,noun,yes,482,both,コート,coat,,,PDF1 Kanji column blank,1049000,360,16,482,16
+337,今年,ことし,kotoshi,this year,noun,yes,42,both,今年,this year,,,,1579130,367,16,42,2
+338,言葉,ことば,kotoba,word; language,noun,yes,96,both,言葉,language; dialect,,,,1264540,366,16,96,3
+339,子供,こども,kodomo,child,noun,yes,66,both,子供,child; children,,,,1307850,343,15,66,3
+340,この,この,kono,this (before noun),pronoun,yes,670,both,此の,this (something or someone close to the speaker (inclu…,yes,written form: PDF1 この / PDF2 此の,,1582920,356,16,670,21
+341,コーヒー,コーヒー,koohii,coffee,noun,yes,468,both,珈琲,coffee,,written form: PDF1 コーヒー / PDF2 珈琲,PDF1 Kanji column blank,1049180,358,16,468,15
+342,コピー,コピー,kopii,copy; photocopy,noun,,408,PDF2 only,コピー,copy; photocopy,,,romaji generated from reading; part of speech from JMdict,1050590,,,408,13
+343,困る,こまる,komaru,to be troubled,verb,yes,276,both,困る,to be troubled; to be worried; to be bothered,,,,1289590,349,15,276,9
+344,込む,こむ,komu,to be crowded,verb,,,PDF1 only,,,,,,1593410,350,15,,
+345,これ,これ,kore,this (thing),pronoun,yes,17,both,此れ,"this (indicating an item near the speaker, the action of t…",yes,written form: PDF1 これ / PDF2 此れ,,1628530,362,16,17,1
+346,頃,ころ,koro,(approximate) time; around; about,noun,yes,174,PDF2 only,頃,(approximate) time; around; about,,,romaji generated from reading; part of speech from JMdict,1579080,,,174,6
+347,転ぶ,ころぶ,korobu,to fall down,verb,,,PDF1 only,,,,,,1582130,363,16,,
+348,怖い,こわい,kowai,scary,i-adjective,,,PDF1 only,,,,,,1593480,371,16,,
+349,壊れる,こわれる,kowareru,to break (intransitive),verb,,,PDF1 only,,,,,,1199900,372,16,,
+350,今月,こんげつ,kongetsu,this month,noun,yes,122,both,今月,this month,,,,1289100,354,16,122,4
+351,今週,こんしゅう,konshuu,this week,noun,yes,404,both,今週,this week,,,,1289220,357,16,404,13
+352,今度,こんど,kondo,next time; this time,noun,,,PDF1 only,,,,,,1289370,353,16,,
+353,こんな,こんな,konna,this sort of; this kind of; like this; such,pronoun,yes,182,PDF2 only,こんな,such (about something/someone close to the speaker (i…,yes,,romaji generated from reading; meaning cut off in PDF2; PDF2 meaning was cut off; meaning taken from JMdict; part of speech from JMdict,1004880,,,182,6
+354,こんにちは,こんにちは,konnichiwa,good afternoon; hello,phrase,,632,both,今日は,hello; good day (daytime greeting),,written form: PDF1 こんにちは / PDF2 今日は,,1289400,355,16,632,20
+355,今晩,こんばん,konban,this evening,noun,yes,648,both,今晩,tonight; this evening,,,,1289470,351,16,648,21
+356,こんばんは,こんばんは,konbanwa,good evening,phrase,,663,both,今晩は,good evening,,written form: PDF1 こんばんは / PDF2 今晩は,,1289480,352,16,663,21
+357,五,ご,go,five,noun,yes,158,PDF2 only,五,five,,,romaji generated from reading; part of speech from JMdict,1268060,,,158,5
+358,御,ご,go,honourable; honorable,prefix,yes,38,PDF2 only,御,honourable; honorable,,,romaji generated from reading; part of speech from JMdict,1270190,,,38,2
+359,語,ご,go,language,noun,yes,222,PDF2 only,語,language,,,romaji generated from reading; part of speech from JMdict,1270910,,,222,7
+360,午後,ごご,gogo,afternoon; PM,noun,yes,33,both,午後,afternoon; p.m.,,,,1268990,150,7,33,2
+361,ご主人,ごしゅじん,goshujin,husband (someone else's),noun,,,PDF1 only,,,,,,1270390,155,8,,
+362,午前,ごぜん,gozen,morning; AM,noun,yes,39,both,午前,morning; a.m.,,,,1269060,156,8,39,2
+363,ごちそうさまでした,ごちそうさまでした,gochisousama deshita,thank you for the meal,phrase,,683,both,ご馳走様でした,That was a delicious meal (said after meals); What a wo…,yes,written form: PDF1 ごちそうさまでした / PDF2 ご馳走様でした,PDF1 row text overlaps across columns; fixed from page image,1005080,149,7,683,22
+364,五人,ごにん,gonin,five people,counter,,,PDF1 only,,,,,,,153,8,,
+365,ご飯,ごはん,gohan,rice; meal,noun,yes,640,both,ご飯,cooked rice,,,,1270590,151,8,640,20
+366,ごめんください,ごめんください,gomenkudasai,may I come in?,phrase,,669,PDF2 only,ご免ください,may I come in?,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes ご免ください; part of speech from JMdict",1270690,,,669,21
+367,ごめんなさい,ごめんなさい,gomennasai,I'm sorry,phrase,,636,both,御免なさい,I beg your pardon; excuse me,,written form: PDF1 ごめんなさい / PDF2 御免なさい; meanings share no key word,,1270680,152,8,636,20
+368,ごろ,ごろ,goro,around (time),particle,yes,,PDF1 only,,,,,,1579080,154,8,,
+369,さあ,さあ,saa,come; come now,phrase,yes,544,PDF2 only,さあ,come; come now,,,romaji generated from reading; part of speech from JMdict,1005110,,,544,17
+370,歳,さい,sai,-years-old,counter,yes,30,PDF2 only,歳,-years-old,,,romaji generated from reading; part of speech from JMdict,1294940,,,30,1
+371,最近,さいきん,saikin,recently,adverb,,,PDF1 only,,,,,,1293780,578,25,,
+372,最後,さいご,saigo,last; end,noun,,,PDF1 only,,,,,,1293810,577,25,,
+373,最初,さいしょ,saisho,first; beginning,noun,,,PDF1 only,,,,,,1293990,579,25,,
+374,財布,さいふ,saifu,wallet,noun,yes,533,both,財布,purse; handbag; wallet,,,,1296970,576,25,533,17
+375,魚,さかな,sakana,fish,noun,yes,315,both,魚,fish,,,,1578010,580,25,315,10
+376,先,さき,saki,previous; prior; former,noun,yes,18,PDF2 only,先,previous; prior; former,,,romaji generated from reading; part of speech from JMdict,1387210,,,18,1
+377,咲く,さく,saku,to bloom,verb,yes,459,both,咲く,to bloom,,,,1297210,582,25,459,15
+378,作文,さくぶん,sakubun,composition; essay,noun,yes,514,both,作文,"writing (an essay, prose, etc.); composition",,,,1297960,583,25,514,17
+379,差す,さす,sasu,to shine,verb,yes,507,PDF2 only,差す,to shine,,,romaji generated from reading; part of speech from JMdict,1291330,,,507,16
+380,サッカー,サッカー,sakkaa,soccer,noun,,,PDF1 only,,,,,PDF1 Kanji column blank,1056700,581,25,,
+381,冊,さつ,satsu,counter for books,counter,yes,321,both,冊,counter for books,,,,1298520,591,25,321,11
+382,砂糖,さとう,satou,sugar,noun,yes,496,both,砂糖,sugar,,,,1291600,590,25,496,16
+383,寂しい,さびしい,sabishii,lonely,i-adjective,,,PDF1 only,,,,,,1579720,575,24,,
+384,寒い,さむい,samui,cold (weather),i-adjective,yes,518,both,寒い,cold (e.g. weather),,,,1210360,584,25,518,17
+385,さようなら,さようなら,sayounara,goodbye,phrase,,646,both,左様なら,good-bye,,written form: PDF1 さようなら / PDF2 左様なら; meanings share no key word,,1291050,593,25,646,21
+386,さよなら,さよなら,sayonara,good-bye,phrase,,630,PDF2 only,さよなら,good-bye,,,romaji generated from reading; part of speech from JMdict,2154810,,,630,20
+387,皿,さら,sara,plate; dish,noun,,,PDF1 only,,,,,,1299680,589,25,,
+388,再来年,さらいねん,sarainen,year after next,noun,yes,641,PDF2 only,再来年,year after next,,,romaji generated from reading; part of speech from JMdict,1293660,,,641,21
+389,触る,さわる,sawaru,to touch,verb,,,PDF1 only,,,,,,1357980,592,25,,
+390,さん,さん,san,"Mr, Mrs, Miss or Ms",suffix,yes,10,PDF2 only,さん,"Mr, Mrs, Miss or Ms",,,romaji generated from reading; part of speech from JMdict,1005340,,,10,1
+391,三,さん,san,three,noun,yes,236,PDF2 only,三,three,,,romaji generated from reading; part of speech from JMdict,1579350,,,236,8
+392,サンドイッチ,サンドイッチ,sandoicchi,sandwich,noun,,,PDF1 only,,,,,PDF1 Kanji column blank,1058580,585,25,,
+393,三人,さんにん,sannin,three people,counter,,,PDF1 only,,,,,,1301000,586,25,,
+394,散歩,さんぽ,sanpo,walk; stroll,noun,yes,491,both,散歩,walk; stroll,,,,1303620,587,25,491,16
+395,散歩する,さんぽする,sanpo suru,to take a walk,verb,yes,,PDF1 only,,,,,,1303620,588,25,,
+396,雑誌,ざっし,zasshi,magazine,noun,yes,256,both,雑誌,journal; magazine; periodical,,,,1299400,797,33,256,8
+397,残念,ざんねん,zannen,unfortunate; disappointing,na-adjective,,,PDF1 only,,,,,,1304680,796,33,,
+398,四,し,shi,four,noun,yes,667,PDF2 only,四,four,,,romaji generated from reading; part of speech from JMdict,1579470,,,667,21
+399,塩,しお,shio,salt,noun,yes,446,both,塩,salt (i.e. sodium chloride); common salt; table salt,,,,1576630,623,26,446,14
+400,しか,しか,shika,only (with negative),particle,,,PDF1 only,,,,,,1005460,613,26,,
+401,しかし,しかし,shikashi,however; but,conjunction,yes,25,both,然し,however; but,,written form: PDF1 しかし / PDF2 然し,,1505990,614,26,25,1
+402,試験,しけん,shiken,exam; test,noun,,,PDF1 only,,,,,,1312350,615,26,,
+403,仕事,しごと,shigoto,work; job,noun,yes,102,both,仕事,work; job; business,,,,1304970,612,26,102,4
+404,静か,しずか,shizuka,quiet,na-adjective,yes,377,both,静か,quiet; peaceful,,,,1381820,628,27,377,12
+405,下,した,shita,below; under,noun,yes,90,both,下,below; down; under,,,,1184140,626,27,90,3
+406,七,しち,shichi,seven,noun,yes,664,PDF2 only,七,seven,,,romaji generated from reading; part of speech from JMdict,1319210,,,664,21
+407,質問,しつもん,shitsumon,question; inquiry; enquiry,noun,yes,151,PDF2 only,質問,question; inquiry; enquiry,,,romaji generated from reading; related PDF1 entry: 質問する (しつもんする); part of speech from JMdict,1320760,,,151,5
+408,質問する,しつもんする,shitsumon suru,to ask a question,verb,yes,,PDF1 only,,,,,,1320760,627,27,,
+409,失礼しました,しつれいしました,shitsureishimashita,excuse me; I'm sorry,phrase,,701,PDF2 only,失礼しました,excuse me; I'm sorry,,,romaji generated from reading; part of speech from JMdict,1320240,,,701,22
+410,失礼します,しつれいします,shitsureishimasu,excuse me,phrase,,743,PDF2 only,失礼します,excuse me,,,romaji generated from reading; part of speech from JMdict,2276200,,,743,24
+411,死ぬ,しぬ,shinu,to die,verb,yes,216,both,死ぬ,to die,,,,1310730,622,26,216,7
+412,島,しま,shima,island,noun,,,PDF1 only,,,,,,1446760,616,26,,
+413,閉まる,しまる,shimaru,to close (intransitive),verb,yes,622,both,閉まる,to be shut; to close; to be closed,,,,1436560,617,26,622,20
+414,締める,しめる,shimeru,to tie; to fasten,verb,yes,539,PDF2 only,締める,to tie; to fasten,,,romaji generated from reading; part of speech from JMdict,1436570,,,539,17
+415,閉める,しめる,shimeru,to close,verb,yes,564,both,閉める,to close; to shut,,,,1508590,618,26,564,18
+416,社会,しゃかい,shakai,society,noun,,,PDF1 only,,,,,,1322700,608,26,,
+417,写真,しゃしん,shashin,photograph,noun,yes,61,both,写真,photograph; photo,,,,1321900,609,26,61,2
+418,シャツ,シャツ,shatsu,shirt,noun,yes,465,both,シャツ,shirt; singlet,,,PDF1 Kanji column blank,1061520,610,26,465,15
+419,シャワー,シャワー,shawaa,shower,noun,yes,578,both,シャワー,shower,,,PDF1 Kanji column blank,1061820,611,26,578,19
+420,週,しゅう,shuu,week,noun,,,PDF1 only,,,,,,1333450,636,27,,
+421,週間,しゅうかん,shuukan,week; weekly,noun,yes,229,PDF2 only,週間,week; weekly,,,romaji generated from reading; part of speech from JMdict,1333500,,,229,8
+422,宿題,しゅくだい,shukudai,homework,noun,yes,570,both,宿題,homework,,,,1337270,634,27,570,18
+423,主人,しゅじん,shujin,husband (own),noun,,,PDF1 only,,,,,,1579780,633,27,,
+424,趣味,しゅみ,shumi,hobby,noun,,,PDF1 only,,,,,,1329000,635,27,,
+425,紹介,しょうかい,shoukai,introduction,noun,,,PDF1 only,,,,,,1351430,630,27,,
+426,醤油,しょうゆ,shouyu,soy sauce,noun,yes,536,both,醤油,soy sauce; shoyu,,,,1595020,632,27,536,17
+427,将来,しょうらい,shourai,future,noun,,,PDF1 only,,,,,,1347710,631,27,,
+428,食堂,しょくどう,shokudou,cafeteria; dining hall,noun,yes,486,both,食堂,dining room; dining hall; cafeteria,,,,1358550,629,27,486,16
+429,知る,しる,shiru,to know,verb,yes,73,both,知る,to know; to understand; to be acquainted with,,,,1420470,625,26,73,3
+430,白,しろ,shiro,white,noun,yes,286,PDF2 only,白,white,,,romaji generated from reading; related PDF1 entry: 白い (しろい); part of speech from JMdict,1474900,,,286,9
+431,白い,しろい,shiroi,white,i-adjective,yes,353,both,白い,white,,,,1474910,624,26,353,12
+432,信号,しんごう,shingou,traffic light,noun,,,PDF1 only,,,,,,1359240,620,26,,
+433,親切,しんせつ,shinsetsu,kind; friendly,na-adjective,,,PDF1 only,,,,,,1365250,621,26,,
+434,新聞,しんぶん,shinbun,newspaper,noun,yes,100,both,新聞,newspaper,,,,1362360,619,26,100,4
+435,字,じ,ji,character; letter,noun,yes,,PDF1 only,,,,,,1315130,253,12,,
+436,時,じ,ji,hour; o'clock,counter,yes,727,PDF2 only,時,hour; o'clock,,,romaji generated from reading; part of speech from JMdict,2020680,,,727,23
+437,時間,じかん,jikan,time; hour,noun,yes,36,both,時間,time,,,,1315920,255,12,36,2
+438,事故,じこ,jiko,accident,noun,,,PDF1 only,,,,,,1313850,256,12,,
+439,辞書,じしょ,jisho,dictionary,noun,yes,529,both,辞書,dictionary; lexicon,,,,1318970,260,12,529,17
+440,地震,じしん,jishin,earthquake,noun,,,PDF1 only,,,,,,1421210,259,12,,
+441,自転車,じてんしゃ,jitensha,bicycle,noun,yes,357,both,自転車,bicycle,,,,1318290,261,12,357,12
+442,自動車,じどうしゃ,jidousha,automobile,noun,yes,134,PDF2 only,自動車,automobile,,,romaji generated from reading; part of speech from JMdict,1318400,,,134,5
+443,字引,じびき,jibiki,dictionary,noun,yes,665,PDF2 only,字引,dictionary,,,romaji generated from reading; part of speech from JMdict,1315140,,,665,21
+444,自分,じぶん,jibun,oneself,noun,yes,52,both,自分,myself; yourself; oneself,,,,1318610,254,12,52,2
+445,事務所,じむしょ,jimusho,office,noun,,,PDF1 only,,,,,,1314400,257,12,,
+446,じゃあ,じゃあ,jaa,then; well; so,conjunction,yes,159,PDF2 only,じゃあ,then; well; so,,,romaji generated from reading; part of speech from JMdict,1005900,,,159,5
+447,十,じゅう,juu,10; ten,noun,yes,577,PDF2 only,十,10; ten,,,romaji generated from reading; PDF1 has 十 read とお; part of speech from JMdict,1579840,,,577,19
+448,住所,じゅうしょ,juusho,address,noun,,,PDF1 only,,,,,,1334080,266,12,,
+449,授業,じゅぎょう,jugyou,class; lesson,noun,yes,293,both,授業,lesson; class work; teaching,,,,1330290,264,12,293,10
+450,ジュース,ジュース,juusu,juice,noun,,,PDF1 only,,,,,PDF1 Kanji column blank,1065950,267,12,,
+451,準備,じゅんび,junbi,preparation,noun,,,PDF1 only,,,,,,1341670,265,12,,
+452,上手,じょうず,jouzu,skilled; good at,na-adjective,yes,440,both,上手,skill; skillful; dexterity,,meanings share no key word,,1353320,263,12,440,14
+453,丈夫,じょうぶ,joubu,durable; strong,na-adjective,yes,589,both,丈夫,healthy; robust; strong,,,,1580480,262,12,589,19
+454,人,じん,jin,-ian (e.g. Italian); -ite (e.g. Tokyoite),suffix,yes,8,PDF2 only,人,"-ian (e.g. Italian, etc.) (attaches to name of country to d…",yes,,romaji generated from reading; meaning cut off in PDF2; PDF1 has 人 read ひと; PDF2 meaning was cut off; meaning taken from JMdict; part of speech from JMdict,1366410,,,8,1
+455,神社,じんじゃ,jinja,shrine,noun,,,PDF1 only,,,,,,1364670,258,12,,
+456,水曜日,すいようび,suiyoubi,Wednesday,noun,yes,703,both,水曜日,Wednesday,,,,1372190,655,28,703,22
+457,吸う,すう,suu,to smoke; to breathe in; to inhale,verb,yes,462,PDF2 only,吸う,to smoke; to breathe in; to inhale,,,romaji generated from reading; part of speech from JMdict,1228260,,,462,15
+458,スカート,スカート,sukaato,skirt,noun,yes,546,both,スカート,skirt,,,PDF1 Kanji column blank,1067470,656,28,546,18
+459,好き,すき,suki,to like; favorite,na-adjective,yes,214,both,好き,liking; fondness; love,,meanings share no key word,,1277450,657,28,214,7
+460,過ぎ,すぎ,sugi,past; after,noun,yes,338,PDF2 only,過ぎ,past; after,,,romaji generated from reading; part of speech from JMdict,1195960,,,338,11
+461,空く,すく,suku,to become empty,verb,,,PDF1 only,,,,,,1586265,659,28,,
+462,少ない,すくない,sukunai,few; little,i-adjective,yes,107,both,少ない,few; a little; scarce,,,,1348910,660,28,107,4
+463,すぐ,すぐ,sugu,immediately; soon,adverb,,,PDF1 only,,,,,,1430610,654,28,,
+464,すぐに,すぐに,suguni,instantly; immediately,adverb,yes,707,PDF2 only,直ぐに,instantly; immediately,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 直ぐに; part of speech from JMdict",1430620,,,707,23
+465,少し,すこし,sukoshi,a little,adverb,yes,184,both,少し,small quantity; little; few,,,,1348870,658,28,184,6
+466,寿司,すし,sushi,sushi,noun,,,PDF1 only,,,,,,1595650,667,28,,
+467,涼しい,すずしい,suzushii,cool (weather),i-adjective,yes,586,both,涼しい,cool; refreshing,,,,1554370,670,28,586,19
+468,酸っぱい,すっぱい,suppai,sour,i-adjective,,,PDF1 only,,,,,,1304280,664,28,,
+469,ストーブ,ストーブ,sutoobu,heater (from stove),noun,yes,607,PDF2 only,ストーブ,heater (from stove),,,romaji generated from reading; part of speech from JMdict,1070790,,,607,19
+470,スーパー,スーパー,suupaa,supermarket,noun,,,PDF1 only,,,,,PDF1 Kanji column blank,1066710,668,28,,
+471,スプーン,スプーン,supuun,spoon,noun,yes,629,both,スプーン,spoon,,,PDF1 Kanji column blank,1072590,665,28,629,20
+472,スポーツ,スポーツ,supootsu,sports,noun,yes,167,both,スポーツ,sport; sports,,,PDF1 Kanji column blank,1073210,663,28,167,6
+473,すみません,すみません,sumimasen,excuse me; I'm sorry,phrase,,661,both,済みません,sorry; excuse me; thank you,,written form: PDF1 すみません / PDF2 済みません,,1295060,661,28,661,21
+474,住む,すむ,sumu,to live; to reside,verb,yes,183,both,住む,to live (of humans); to reside; to inhabit,,,,1334040,662,28,183,6
+475,スリッパ,スリッパ,surippa,slipper; slippers,noun,,647,PDF2 only,スリッパ,slipper; slippers,,,romaji generated from reading; part of speech from JMdict,1073900,,,647,21
+476,する,する,suru,to do,verb,yes,2,both,為る,to do,,written form: PDF1 する / PDF2 為る,,1157170,666,28,2,1
+477,座る,すわる,suwaru,to sit,verb,yes,373,both,座る,to sit; to squat,,,,1291800,669,28,373,12
+478,ずつ,ずつ,zutsu,apiece; each,suffix,yes,233,PDF2 only,ずつ,apiece; each,,,romaji generated from reading; part of speech from JMdict,2006560,,,233,8
+479,ズボン,ズボン,zubon,trousers; pants,noun,yes,553,both,ズボン,trousers,,,PDF1 Kanji column blank,1074260,800,33,553,18
+480,背,せ,se,height; back,noun,yes,734,both,背,back; spine,,,,2147990,594,25,734,23
+481,背,せい,sei,height; stature,noun,yes,512,PDF2 only,背,height; stature,,,romaji generated from reading; PDF1 has 背 read せ; part of speech from JMdict,1472650,,,512,16
+482,生活,せいかつ,seikatsu,life; daily living,noun,,,PDF1 only,,,,,,1378860,596,25,,
+483,生徒,せいと,seito,pupil,noun,yes,200,PDF2 only,生徒,pupil,,,romaji generated from reading; part of speech from JMdict,1379380,,,200,7
+484,世界,せかい,sekai,world,noun,,,PDF1 only,,,,,,1373860,597,25,,
+485,席,せき,seki,seat,noun,,,PDF1 only,,,,,,1382250,598,25,,
+486,セーター,セーター,seetaa,sweater,noun,yes,575,both,セーター,sweater; jumper,,,PDF1 Kanji column blank,1074270,595,25,575,18
+487,石鹸,せっけん,sekken,soap,noun,yes,547,both,石鹸,soap,,,,1382590,599,25,547,18
+488,説明,せつめい,setsumei,explanation,noun,,,PDF1 only,,,,,,1386460,607,26,,
+489,背広,せびろ,sebiro,business suit,noun,yes,559,PDF2 only,背広,business suit,,,romaji generated from reading; part of speech from JMdict,1472740,,,559,18
+490,狭い,せまい,semai,narrow; small (space),i-adjective,yes,378,both,狭い,narrow; confined; small,,,,1237680,600,25,378,12
+491,千,せん,sen,thousand,noun,yes,473,both,千,"1,000; thousand",,,,1388740,601,26,473,15
+492,先月,せんげつ,sengetsu,last month,noun,yes,215,both,先月,last month,,,,1387500,602,26,215,7
+493,先週,せんしゅう,senshuu,last week,noun,yes,391,both,先週,last week; the week before,,,,1387870,604,26,391,13
+494,先生,せんせい,sensei,teacher,noun,yes,218,both,先生,teacher; master; doctor,,,,1387990,603,26,218,7
+495,洗濯,せんたく,sentaku,washing; laundry,noun,yes,498,PDF2 only,洗濯,washing; laundry,,,romaji generated from reading; related PDF1 entry: 洗濯する (せんたくする); related PDF1 entry: 洗濯機 (せんたくき); part of speech from JMdict,1390980,,,498,16
+496,洗濯機,せんたくき,sentakuki,washing machine,noun,,,PDF1 only,,,,,,1390990,606,26,,
+497,洗濯する,せんたくする,sentaku suru,to do laundry,verb,yes,,PDF1 only,,,,,,1390980,605,26,,
+498,ぜんぜん,ぜんぜん,zenzen,not at all (with negative),adverb,,,PDF1 only,,,,,,1395620,799,33,,
+499,全部,ぜんぶ,zenbu,all; everything,adverb,yes,329,both,全部,all; entire; whole,,,,1396130,798,33,329,11
+500,そう,そう,sou,so; really; seeming,adverb,yes,32,PDF2 only,そう,so; really; seeming,,,romaji generated from reading; part of speech from JMdict,1006610,,,32,1
+501,そうして,そうして,soushite,and; like that,conjunction,yes,615,PDF2 only,然うして,and; like that,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 然うして; part of speech from JMdict",1612860,,,615,20
+502,掃除,そうじ,souji,cleaning; sweeping,noun,yes,489,PDF2 only,掃除,cleaning; sweeping,,,romaji generated from reading; related PDF1 entry: 掃除する (そうじする); related PDF1 entry: 掃除機 (そうじき); part of speech from JMdict,1399790,,,489,16
+503,掃除機,そうじき,soujiki,vacuum cleaner,noun,,,PDF1 only,,,,,,1596390,653,28,,
+504,掃除する,そうじする,souji suru,to clean,verb,yes,,PDF1 only,,,,,,1399790,652,28,,
+505,速度,そくど,sokudo,speed,noun,,,PDF1 only,,,,,,1405050,643,27,,
+506,そこ,そこ,soko,there,pronoun,yes,146,both,其処,there (place relatively near listener),,written form: PDF1 そこ / PDF2 其処,,1006670,642,27,146,5
+507,そして,そして,soshite,and then,conjunction,yes,127,both,然して,and; and then; thus,,written form: PDF1 そして / PDF2 然して,,1006730,650,27,127,4
+508,そちら,そちら,sochira,that way (polite),pronoun,yes,621,both,其方,"that way (direction distant from the speaker, close to t…",yes,written form: PDF1 そちら / PDF2 其方,,1006780,640,27,621,20
+509,外,そと,soto,outside,noun,yes,143,both,外,outside; exterior,,,,1203250,651,28,143,5
+510,その,その,sono,that (before noun),pronoun,yes,15,both,其の,that (something or someone distant from the speaker…,yes,written form: PDF1 その / PDF2 其の,,1006830,644,27,15,1
+511,そば,そば,soba,soba noodles,noun,yes,,PDF1 only,,,,,,1238460,638,27,,
+512,側,そば,soba,nearby; beside,noun,yes,29,both,側,near; close; beside,,,,1403830,637,27,29,1
+513,祖父,そふ,sofu,grandfather (own),noun,,,PDF1 only,,,,,,1396840,641,27,,
+514,祖母,そぼ,sobo,grandmother (own),noun,,,PDF1 only,,,,,,1396860,639,27,,
+515,空,そら,sora,sky,noun,yes,654,both,空,sky; the heavens,,,,1245290,645,27,654,21
+516,それ,それ,sore,that (thing),pronoun,yes,35,both,其れ,"that (indicating an item or person near the listener, the…",yes,written form: PDF1 それ / PDF2 其れ,,1006970,646,27,35,2
+517,それから,それから,sorekara,after that; and then,conjunction,yes,416,both,其れから,and then; after that,,written form: PDF1 それから / PDF2 其れから,,1006980,648,27,416,13
+518,それでは,それでは,soredewa,well then,conjunction,yes,505,both,其れでは,well then ...,,written form: PDF1 それでは / PDF2 其れでは,,1406050,647,27,505,16
+519,そろそろ,そろそろ,sorosoro,soon; it's about time,adverb,,,PDF1 only,,,,,,1345605,649,27,,
+520,大使館,たいしかん,taishikan,embassy,noun,yes,282,both,大使館,embassy,,,,1413890,678,29,282,9
+521,大切,たいせつ,taisetsu,important; precious,na-adjective,yes,211,both,大切,important; valuable; worthy of care,,,,1414340,677,29,211,7
+522,大変,たいへん,taihen,terrible; very,na-adjective,yes,217,both,大変,very; greatly,,,,1415000,676,29,217,7
+523,太陽,たいよう,taiyou,sun,noun,,,PDF1 only,,,,,,1408370,679,29,,
+524,タオル,タオル,taoru,towel,noun,,,PDF1 only,,,,,PDF1 Kanji column blank,1076170,688,29,,
+525,高い,たかい,takai,tall; expensive,i-adjective,yes,76,both,高い,high; tall,,,,1283190,680,29,76,3
+526,たくさん,たくさん,takusan,many; a lot,adverb,yes,306,both,沢山,many; a lot; much,,written form: PDF1 たくさん / PDF2 沢山,,1415870,681,29,306,10
+527,タクシー,タクシー,takushii,taxi,noun,yes,374,both,タクシー,taxi,,,PDF1 Kanji column blank,1076190,682,29,374,12
+528,畳,たたみ,tatami,tatami mat,noun,,,PDF1 only,,,,,,1356750,690,29,,
+529,ただいま,ただいま,tadaima,I'm home,phrase,,,PDF1 only,,,,,,1538960,674,28,,
+530,正しい,ただしい,tadashii,correct; right,i-adjective,,,PDF1 only,,,,,,1376600,675,28,,
+531,達,たち,tachi,pluralizing suffix (esp. for people and animals; formerly honorific),suffix,yes,438,PDF2 only,達,pluralizing suffix (esp. for people & animals; formerly h…,yes,,romaji generated from reading; meaning cut off in PDF2; PDF2 meaning was cut off; meaning taken from JMdict; part of speech from JMdict,1416220,,,438,14
+532,立つ,たつ,tatsu,to stand,verb,yes,129,both,立つ,to stand; to rise; to stand up,,,,1597040,692,29,129,5
+533,縦,たて,tate,the vertical; height,noun,yes,381,PDF2 only,縦,the vertical; height,,,romaji generated from reading; part of speech from JMdict,1335640,,,381,12
+534,建物,たてもの,tatemono,building,noun,yes,284,both,建物,building,,,,1257540,691,29,284,9
+535,棚,たな,tana,shelf,noun,,,PDF1 only,,,,,,1416700,684,29,,
+536,楽しい,たのしい,tanoshii,fun; enjoyable,i-adjective,yes,269,both,楽しい,enjoyable; fun,,,,1207240,687,29,269,9
+537,頼む,たのむ,tanomu,to request; to order,verb,yes,339,both,頼む,to request; to beg; to ask,,,,1548370,686,29,339,11
+538,煙草,たばこ,tabako,tobacco; cigarettes,noun,yes,375,PDF2 only,煙草,tobacco; cigarettes,,,romaji generated from reading; part of speech from JMdict,1597150,,,375,12
+539,たぶん,たぶん,tabun,probably; maybe,adverb,yes,566,both,多分,perhaps; probably,,written form: PDF1 たぶん / PDF2 多分,"PDF2 also lists this word as #737 (タブン) with a wrong meaning ""tabun (nerve gas)""; that row was removed",1407980,673,28,566,18
+540,食べ物,たべもの,tabemono,food,noun,yes,499,both,食べ物,food,,,,1358340,671,28,499,16
+541,食べる,たべる,taberu,to eat,verb,yes,202,both,食べる,to eat,,,,1358280,672,28,202,7
+542,卵,たまご,tamago,egg,noun,yes,376,both,卵,eggs; egg; spawn,,,,1549140,683,29,376,12
+543,足りる,たりる,tariru,to be sufficient,verb,,,PDF1 only,,,,,,1404740,689,29,,
+544,誕生日,たんじょうび,tanjoubi,birthday,noun,yes,705,both,誕生日,birthday,,,,1419110,685,29,705,23
+545,台,だい,dai,counter for machines,counter,yes,72,both,台,stand; rack; table,,meanings share no key word,,1412560,77,5,72,3
+546,大学,だいがく,daigaku,university,noun,yes,60,both,大学,"post-secondary education institution, incl. university, c…",yes,,,1413240,79,5,60,2
+547,大丈夫,だいじょうぶ,daijoubu,all right; OK,na-adjective,yes,423,both,大丈夫,safe; all right; OK,,,,1414150,80,5,423,14
+548,大好き,だいすき,daisuki,loveable; very likeable; like very much,na-adjective,yes,500,PDF2 only,大好き,loveable; very likeable; like very much,,,romaji generated from reading; part of speech from JMdict,1413660,,,500,16
+549,大体,だいたい,daitai,mostly; approximately,adverb,,,PDF1 only,,,,,,1414470,81,5,,
+550,台所,だいどころ,daidokoro,kitchen,noun,yes,455,both,台所,kitchen,,,,1412640,78,5,455,15
+551,だから,だから,dakara,so; therefore,conjunction,,,PDF1 only,,,,,,1007310,82,5,,
+552,だけ,だけ,dake,only; just,particle,yes,22,both,丈,only; just; as,,written form: PDF1 だけ / PDF2 丈,,1007340,83,5,22,1
+553,出す,だす,dasu,to take out; to submit,verb,yes,49,both,出す,to take out; to get out,,,,1338180,86,5,49,2
+554,誰,だれ,dare,who,pronoun,yes,180,both,誰,who,,,,1416830,85,5,180,6
+555,誰か,だれか,dareka,someone; somebody,pronoun,yes,645,PDF2 only,誰か,someone; somebody,,,romaji generated from reading; part of speech from JMdict,1416840,,,645,21
+556,だんだん,だんだん,dandan,gradually,adverb,yes,513,both,段々,gradually; by degrees,,written form: PDF1 だんだん / PDF2 段々,,1597350,84,5,513,17
+557,小さい,ちいさい,chiisai,small; little,i-adjective,yes,278,both,小さい,small; little; tiny,,,,1347750,68,4,278,9
+558,小さな,ちいさな,chiisana,small; little; tiny,pre-noun adjective,yes,255,PDF2 only,小さな,small; little; tiny,,,romaji generated from reading; part of speech from JMdict,2136180,,,255,8
+559,近い,ちかい,chikai,near; close,i-adjective,yes,161,both,近い,near; close; short (distance),,,,1242130,69,4,161,6
+560,近く,ちかく,chikaku,nearby,noun,yes,95,both,近く,near; neighbourhood; neighborhood,,meanings share no key word,,1242160,70,4,95,3
+561,地下鉄,ちかてつ,chikatetsu,subway,noun,yes,385,both,地下鉄,underground train; subway,,,,1420900,72,4,385,13
+562,力,ちから,chikara,power; strength,noun,,,PDF1 only,,,,,,1554820,71,4,,
+563,違い,ちがい,chigai,difference,noun,,,PDF1 only,,,,,,1158870,66,4,,
+564,違う,ちがう,chigau,to differ; to be wrong,verb,yes,123,both,違う,to differ (from); to vary,,,,1158880,67,4,123,4
+565,地図,ちず,chizu,map,noun,yes,412,both,地図,map,,,,1421290,73,4,412,13
+566,父,ちち,chichi,father (own),noun,yes,185,both,父,father,,,,1497610,65,4,185,6
+567,茶色,ちゃいろ,chairo,light brown; tawny,noun,yes,591,PDF2 only,茶色,light brown; tawny,,,romaji generated from reading; related PDF1 entry: 茶色い (ちゃいろい); part of speech from JMdict,1422720,,,591,19
+568,茶色い,ちゃいろい,chairoi,brown,i-adjective,,,PDF1 only,,,,,,1983730,63,4,,
+569,茶碗,ちゃわん,chawan,rice bowl; teacup,noun,yes,627,both,茶わん,rice bowl; tea cup; teacup,,written form: PDF1 茶碗 / PDF2 茶わん,,1597530,64,4,627,20
+570,中,ちゅう,chuu,medium; average; middle,noun,yes,723,PDF2 only,中,medium; average; middle,,,romaji generated from reading; PDF1 has 中 read なか; part of speech from JMdict,1620400,,,723,23
+571,注意,ちゅうい,chuui,attention; caution,noun,,,PDF1 only,,,,,,1426530,76,5,,
+572,丁度,ちょうど,choudo,just; right; exactly,adverb,yes,394,PDF2 only,丁度,just; right; exactly,,,romaji generated from reading; part of speech from JMdict,1427340,,,394,13
+573,ちょっと,ちょっと,chotto,a bit; slightly,adverb,yes,250,both,一寸,just a minute; short time; just a little,,written form: PDF1 ちょっと / PDF2 一寸; meanings share no key word,,1163940,74,4,250,8
+574,ちょっと待ってください,ちょっとまってください,chotto matte kudasai,please wait a moment,phrase,,,PDF1 only,,,,,PDF1 row text overlaps across columns; fixed from page image,,75,4,,
+575,一日,ついたち,tsuitachi,first day of the month,noun,yes,739,PDF2 only,一日,first day of the month,,,romaji generated from reading; part of speech from JMdict,2225040,,,739,24
+576,使う,つかう,tsukau,to use,verb,yes,58,both,使う,"to use (a thing, method, etc.); to make use of; to put to…",yes,,,1305990,730,31,58,2
+577,疲れる,つかれる,tsukareru,to get tired,verb,yes,405,both,疲れる,to get tired; to tire,,,,1483740,729,31,405,13
+578,月,つき,tsuki,moon; month,noun,yes,,PDF1 only,,,,,,1255430,732,31,,
+579,次,つぎ,tsugi,next; following; subsequent,noun,yes,65,PDF2 only,次,next; following; subsequent,,,romaji generated from reading; part of speech from JMdict,1316380,,,65,3
+580,着く,つく,tsuku,to arrive,verb,yes,388,both,着く,to arrive at; to reach,,,,1422970,733,31,388,13
+581,机,つくえ,tsukue,desk,noun,yes,400,both,机,desk,,,,1220210,734,31,400,13
+582,作る,つくる,tsukuru,to make; to create,verb,yes,78,both,作る,to make; to produce; to manufacture,,,,1597890,735,31,78,3
+583,付ける,つける,tsukeru,to turn on; to attach,verb,yes,722,both,点ける,to turn on; to switch on; to light up,,written form: PDF1 付ける / PDF2 点ける,,1495770,731,31,722,23
+584,勤める,つとめる,tsutomeru,to work (for); to be employed (at); to serve (in),verb,yes,192,PDF2 only,勤める,to work (for); to be employed (at); to serve (in),,,romaji generated from reading; part of speech from JMdict,1240825,,,192,6
+585,つまらない,つまらない,tsumaranai,boring,i-adjective,yes,583,both,詰らない,dull; uninteresting; boring,,written form: PDF1 つまらない / PDF2 詰らない,,1008190,736,31,583,19
+586,冷たい,つめたい,tsumetai,cold (to touch),i-adjective,yes,451,both,冷たい,cold (to the touch); chilly; icy,,,,1556730,737,31,451,15
+587,強い,つよい,tsuyoi,strong,i-adjective,yes,50,both,強い,strong; powerful; mighty,,,,1236070,738,31,50,2
+588,手,て,te,hand,noun,yes,3,both,手,hand; arm,,,,1327190,693,29,3,1
+589,手紙,てがみ,tegami,letter,noun,yes,309,both,手紙,letter,,,,1327720,696,29,309,10
+590,テスト,テスト,tesuto,test,noun,yes,298,both,テスト,test,,,PDF1 Kanji column blank,1079760,703,30,298,10
+591,手袋,てぶくろ,tebukuro,gloves,noun,,,PDF1 only,,,,,,1328090,694,29,,
+592,テーブル,テーブル,teeburu,table,noun,yes,439,both,テーブル,table,,,PDF1 Kanji column blank,1078630,695,29,439,14
+593,テープ,テープ,teepu,tape,noun,yes,413,PDF2 only,テープ,tape,,,romaji generated from reading; part of speech from JMdict,1078750,,,413,13
+594,テープレコーダー,テープレコーダー,teepurekoodaa,tape recorder,noun,yes,634,PDF2 only,テープレコーダー,tape recorder,,,romaji generated from reading; part of speech from JMdict,1078810,,,634,20
+595,寺,てら,tera,temple,noun,,,PDF1 only,,,,,,1315240,701,30,,
+596,テレビ,テレビ,terebi,television,noun,yes,70,both,テレビ,television; TV,,,PDF1 Kanji column blank,1080510,702,30,70,3
+597,天気,てんき,tenki,weather,noun,yes,447,both,天気,weather; the elements,,,,1438690,698,29,447,14
+598,天気予報,てんきよほう,tenki yohou,weather forecast,noun,,,PDF1 only,,,,,,1438770,699,29,,
+599,天井,てんじょう,tenjou,ceiling,noun,,,PDF1 only,,,,,,1438340,697,29,,
+600,天ぷら,てんぷら,tenpura,tempura,noun,,,PDF1 only,,,,,,1440590,700,29,,
+601,で,で,de,place of action; means particle,particle,,,PDF1 only,,,,,,1896380,87,5,,
+602,出かける,でかける,dekakeru,to go out,verb,yes,384,both,出掛ける,to depart; to go out (e.g. on an excursion or outing); to…,yes,written form: PDF1 出かける / PDF2 出掛ける,,1598550,89,5,384,12
+603,出来る,できる,dekiru,can do; to be able,verb,yes,189,both,出来る,to be able (in a position) to do; to be up to the task,,,,1340450,90,5,189,6
+604,出口,でぐち,deguchi,exit,noun,yes,475,both,出口,exit; gateway; way out,,,,1338850,88,5,475,15
+605,では,では,dewa,then; well; so,conjunction,yes,551,PDF2 only,では,then; well; so,,,romaji generated from reading; part of speech from JMdict,1008450,,,551,18
+606,ではまた,ではまた,dehamata,see you later; goodbye; sincerely,phrase,,733,PDF2 only,ではまた,see you later (used in casual correspondence and conv…,yes,,romaji generated from reading; meaning cut off in PDF2; PDF2 meaning was cut off; meaning taken from JMdict; part of speech from JMdict,2135480,,,733,23
+607,デパート,デパート,depaato,department store,noun,yes,445,both,デパート,department store,,,PDF1 Kanji column blank,1083590,99,5,445,14
+608,でも,でも,demo,but; however,conjunction,yes,207,both,でも,but; however; though,,,"PDF2 also lists this word as #324 (デモ) with a wrong meaning ""demo; demonstration""; that row was removed",1008460,91,5,207,7
+609,出る,でる,deru,to go out; to leave,verb,yes,26,both,出る,to go out; to exit; to leave,,,,1338240,100,5,26,1
+610,電気,でんき,denki,electricity; light,noun,yes,268,both,電気,electricity,,,,1443000,93,5,268,9
+611,電車,でんしゃ,densha,train,noun,yes,346,both,電車,(electric) train,,,,1443530,94,5,346,11
+612,電子レンジ,でんしレンジ,denshi renji,microwave,noun,,,PDF1 only,,,,,,1443380,95,5,,
+613,電池,でんち,denchi,battery,noun,,,PDF1 only,,,,,,1443620,92,5,,
+614,電話,でんわ,denwa,telephone,noun,yes,87,both,電話,telephone,,,,1443840,96,5,87,3
+615,電話する,でんわする,denwa suru,to make a phone call,verb,yes,,PDF1 only,,,,,,1443840,98,5,,
+616,電話番号,でんわばんごう,denwa bangou,phone number,noun,,,PDF1 only,,,,,,1443940,97,5,,
+617,と,と,to,and; with particle,particle,yes,,PDF1 only,,,,,,1579840,704,30,,
+618,戸,と,to,door (esp. Japanese-style),noun,yes,254,PDF2 only,戸,door (esp. Japanese-style),,,romaji generated from reading; part of speech from JMdict,1266970,,,254,8
+619,トイレ,トイレ,toire,toilet; bathroom,noun,yes,399,both,トイレ,toilet; restroom; bathroom,,,PDF1 Kanji column blank,1084810,709,30,399,13
+620,十,とお,too,ten (things),counter,yes,,PDF1 only,,,,,,1579840,719,30,,
+621,遠い,とおい,tooi,far,i-adjective,yes,364,both,遠い,far; distant,,,,1177800,720,30,364,12
+622,十日,とおか,tooka,the tenth day of the month,noun,yes,702,PDF2 only,十日,the tenth day of the month,,,romaji generated from reading; part of speech from JMdict,1335000,,,702,22
+623,遠く,とおく,tooku,far away,noun,,,PDF1 only,,,,,,1177820,721,30,,
+624,時,とき,toki,time; hour,noun,yes,13,PDF2 only,時,time; hour,,,romaji generated from reading; part of speech from JMdict,1315840,,,13,1
+625,時々,ときどき,tokidoki,sometimes,adverb,yes,471,both,時々,sometimes; at times,,,,1598680,711,30,471,15
+626,特に,とくに,toku ni,especially,adverb,,,PDF1 only,,,,,,1454670,712,30,,
+627,特別,とくべつ,tokubetsu,special,na-adjective,,,PDF1 only,,,,,,1455280,713,30,,
+628,時計,とけい,tokei,clock; watch,noun,yes,467,both,時計,watch; clock; timepiece,,,,1316140,710,30,467,15
+629,所,ところ,tokoro,place; spot; scene,noun,yes,44,PDF2 only,所,place; spot; scene,,,romaji generated from reading; part of speech from JMdict,1343100,,,44,2
+630,年,とし,toshi,year; age,noun,yes,9,both,年,year,,,,1468060,726,31,9,1
+631,図書館,としょかん,toshokan,library,noun,yes,379,both,図書館,library,,,,1370420,727,31,379,12
+632,とても,とても,totemo,very; extremely,adverb,yes,279,both,迚も,very; awfully; exceedingly,,written form: PDF1 とても / PDF2 迚も,,1008630,728,31,279,9
+633,届く,とどく,todoku,to arrive; to reach,verb,,,PDF1 only,,,,,,1457200,708,30,,
+634,届ける,とどける,todokeru,to deliver; to report,verb,,,PDF1 only,,,,,"listed twice in PDF1 (#706, #707); meanings combined",1457210,"706, 707",30,,
+635,隣,となり,tonari,next to; neighbor; next door; neighboring,noun,yes,358,both,隣,neighbor (neighbour); next to (esp. living next door to),,,"listed twice in PDF1 (#717, #718); meanings combined",1555830,"717, 718",30,358,12
+636,飛ぶ,とぶ,tobu,to fly; to jump,verb,yes,283,both,跳ぶ,to jump; to leap; to spring,,written form: PDF1 飛ぶ / PDF2 跳ぶ,,1429700,705,30,283,9
+637,止まる,とまる,tomaru,to stop (intransitive),verb,yes,347,both,止まる,to stop (moving); to come to a stop,,,,1310620,714,30,347,11
+638,泊まる,とまる,tomaru,to stay (overnight),verb,yes,,PDF1 only,,,,,,1474850,715,30,,
+639,友達,ともだち,tomodachi,friend,noun,yes,410,both,友達,friend; companion,,,,1540170,716,30,410,13
+640,鳥,とり,tori,bird,noun,yes,359,both,鳥,bird,,,,1430250,722,30,359,12
+641,鶏肉,とりにく,toriniku,chicken (meat),noun,yes,,PDF1 only,,,,,,1253020,723,30,,
+642,取る,とる,toru,to take; to get,verb,yes,91,both,取る,to take; to pick up; to harvest,,,,1326980,725,30,91,3
+643,撮る,とる,toru,to take (a photo),verb,yes,108,both,撮る,to take (a photo),,,,1298790,724,30,108,4
+644,度,ど,do,"degree (angle, temperature, scale, etc.)",noun,yes,611,PDF2 only,度,"degree (angle, temperature, scale, etc.)",,,romaji generated from reading; part of speech from JMdict,1445160,,,611,20
+645,ドア,ドア,doa,door,noun,yes,361,both,ドア,door (Western-style),,,PDF1 Kanji column blank,1087820,101,6,361,12
+646,どう,どう,dou,how,adverb,yes,47,both,如何,how; in what way; how about,,written form: PDF1 どう / PDF2 如何,"PDF2 also lists this word as #740 (どう) with a wrong meaning ""whoa (command used to stop a horse, etc.)""; that row was removed",1008910,106,6,47,2
+647,どういたしまして,どういたしまして,douitashimashite,you are welcome; don't mention it; not at all,phrase,,684,PDF2 only,どう致しまして,you are welcome; don't mention it; not at all,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes どう致しまして; part of speech from JMdict",1009030,,,684,22
+648,どうして,どうして,doushite,why?; for what reason; how,adverb,yes,421,PDF2 only,如何して,why?; for what reason; how,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 如何して; part of speech from JMdict",1466940,,,421,14
+649,どうぞ,どうぞ,douzo,please; go ahead,phrase,yes,571,both,どうぞ,please; kindly,,,,1189130,110,6,571,18
+650,動物,どうぶつ,doubutsu,animal,noun,yes,262,both,動物,animal,,,,1451470,107,6,262,9
+651,動物園,どうぶつえん,doubutsuen,zoo,noun,,,PDF1 only,,,,,,1451490,108,6,,
+652,どうも,どうも,doumo,thanks (casual),phrase,yes,487,both,どうも,thanks,,,,1009000,109,6,487,16
+653,どうもありがとうございます,どうもありがとうございます,doumoarigatougozaimasu,thank you very much,phrase,,736,PDF2 only,どうも有難うございます,thank you very much,,,"romaji generated from reading; PDF2 reading cut off (どうもありがとうござい…); completed; word shown in its usual spelling, PDF2 writes どうも有難うございます; part of speech from JMdict",2194990,,,736,23
+654,どこ,どこ,doko,where,pronoun,yes,142,both,何処,where; what place,,written form: PDF1 どこ / PDF2 何処,,1577140,102,6,142,5
+655,どちら,どちら,dochira,which way; which direction; where,pronoun,yes,300,PDF2 only,何方,which way; which direction; where,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 何方; part of speech from JMdict",1189360,,,300,10
+656,どなた,どなた,donata,who?,pronoun,yes,631,PDF2 only,何方,who?,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 何方; part of speech from JMdict",1189370,,,631,20
+657,どの,どの,dono,which (before noun),pronoun,yes,372,both,何の,which; what (way),,written form: PDF1 どの / PDF2 何の,,1920240,104,6,372,12
+658,土曜日,どようび,doyoubi,Saturday,noun,yes,708,both,土曜日,Saturday,,,,1445590,111,6,708,23
+659,どれ,どれ,dore,which one,pronoun,yes,313,both,何れ,which (of three or more),,written form: PDF1 どれ / PDF2 何れ,,1009290,105,6,313,10
+660,どんな,どんな,donna,what kind of,pronoun,yes,213,both,どんな,what; what kind of,,,,1009330,103,6,213,7
+661,ない,ない,nai,"not (negative ending of verbs, e.g. 食べない)",auxiliary,yes,741,PDF2 only,ない,not (verb-negating suffix; may indicate question or invi…,yes,,romaji generated from reading; meaning cut off in PDF2; PDF2 meaning was cut off; completed by hand; part of speech from JMdict,1529520,,,741,24
+662,無い,ない,nai,nonexistent; not being (there),i-adjective,yes,608,PDF2 only,無い,nonexistent; not being (there),,,romaji generated from reading; part of speech from JMdict,1529520,,,608,19
+663,ナイフ,ナイフ,naifu,knife,noun,yes,484,both,ナイフ,knife,,,PDF1 Kanji column blank,1089890,455,20,484,16
+664,直す,なおす,naosu,to fix; to repair,verb,,,PDF1 only,,,,,,1599390,463,20,,
+665,中,なか,naka,inside; middle,noun,yes,14,both,中,inside; in,,,,1423310,456,20,14,1
+666,長い,ながい,nagai,long,i-adjective,yes,177,both,長い,long (distance),,,,1429750,454,20,177,6
+667,ながら,ながら,nagara,while; during; as,particle,,45,PDF2 only,乍ら,while; during; as,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 乍ら; part of speech from JMdict",1459640,,,45,2
+668,泣く,なく,naku,to cry,verb,yes,,PDF1 only,,,,,,1229840,458,20,,
+669,鳴く,なく,naku,to cry (animal); to chirp,verb,yes,581,both,鳴く,to sing (bird),,meanings share no key word,,1532870,457,20,581,19
+670,無くす,なくす,nakusu,to lose (something),verb,yes,395,both,無くす,to lose something,,,,1529530,459,20,395,13
+671,何故,なぜ,naze,why; how,adverb,yes,190,PDF2 only,何故,why; how,,,romaji generated from reading; part of speech from JMdict,1577120,,,190,6
+672,夏,なつ,natsu,summer,noun,yes,139,both,夏,summer,,,,1191320,468,20,139,5
+673,夏休み,なつやすみ,natsuyasumi,summer vacation,noun,yes,386,both,夏休み,summer vacation; summer holiday,,,,1191420,469,20,386,13
+674,など,など,nado,etc.; and so on,particle,yes,7,both,等,et cetera; etc.; and the like,,written form: PDF1 など / PDF2 等; meanings share no key word,,1582300,453,20,7,1
+675,七つ,ななつ,nanatsu,seven (things),counter,yes,573,both,七つ,seven,,,,1319220,461,20,573,18
+676,何,なに,nani,what,pronoun,yes,157,both,何,what,,,,1577100,462,20,157,5
+677,七日,なのか,nanoka,the seventh day of the month,noun,yes,715,PDF2 only,七日,the seventh day of the month,,,romaji generated from reading; part of speech from JMdict,1579630,,,715,23
+678,名前,なまえ,namae,name,noun,yes,208,both,名前,name; full name,,,,1531710,460,20,208,7
+679,習う,ならう,narau,to learn,verb,yes,534,both,習う,to take lessons in; to be taught; to learn,,,,1333070,466,20,534,17
+680,並ぶ,ならぶ,narabu,to line up,verb,yes,212,both,並ぶ,to line up; to stand in a line,,,,1508380,465,20,212,7
+681,並べる,ならべる,naraberu,to line up; to arrange,verb,yes,397,both,並べる,to line up; to set up,,,,1508390,464,20,397,13
+682,なる,なる,naru,to become,verb,yes,6,both,成る,to become; to get; to grow,,written form: PDF1 なる / PDF2 成る,,1375610,467,20,6,1
+683,に,に,ni,direction; time; location particle,particle,yes,,PDF1 only,,,,,,1195250,475,20,,
+684,二,に,ni,two,noun,yes,304,PDF2 only,二,two,,,romaji generated from reading; part of speech from JMdict,1461140,,,304,10
+685,匂い,におい,nioi,smell; scent,noun,,,PDF1 only,,,,,,1599760,484,21,,
+686,苦い,にがい,nigai,bitter,i-adjective,,,PDF1 only,,,,,,1244310,477,21,,
+687,賑やか,にぎやか,nigiyaka,lively; bustling,na-adjective,yes,542,both,賑やか,bustling; busy,,,,1463480,478,21,542,17
+688,肉,にく,niku,meat,noun,yes,396,both,肉,flesh,,meanings share no key word,,1463520,481,21,396,13
+689,西,にし,nishi,west,noun,yes,156,PDF2 only,西,west,,,romaji generated from reading; part of speech from JMdict,1380840,,,156,5
+690,日,にち,nichi,Sunday,noun,yes,730,PDF2 only,日,Sunday,,,romaji generated from reading; PDF1 has 日 read ひ; part of speech from JMdict,2083100,,,730,23
+691,日曜日,にちようび,nichiyoubi,Sunday,noun,yes,710,both,日曜日,Sunday,,,,1464900,476,21,710,23
+692,日本,にほん,nihon,Japan,noun,,,PDF1 only,,,,,,1582710,479,21,,
+693,日本語,にほんご,nihongo,Japanese language,noun,,249,both,日本語,Japanese (language),,,,1464530,480,21,249,8
+694,荷物,にもつ,nimotsu,luggage; baggage; package,noun,yes,502,both,荷物,luggage; baggage,,,"listed twice in PDF1 (#482, #483); meanings combined",1195430,"482, 483",21,502,16
+695,ニュース,ニュース,nyuusu,news,noun,yes,259,both,ニュース,news,,,PDF1 Kanji column blank,1091500,493,21,259,9
+696,庭,にわ,niwa,garden; yard,noun,yes,441,both,庭,garden,,,,1436130,485,21,441,14
+697,人,にん,nin,counter for people,counter,yes,735,PDF2 only,人,counter for people,,,romaji generated from reading; PDF1 has 人 read ひと; part of speech from JMdict,2149890,,,735,23
+698,脱ぐ,ぬぐ,nugu,to take off (clothes),verb,yes,576,both,脱ぐ,"to take off (clothes, shoes, etc.); to undress",,,,1416400,492,21,576,18
+699,温い,ぬるい,nurui,lukewarm; tepid,i-adjective,yes,598,PDF2 only,温い,lukewarm; tepid,,,romaji generated from reading; part of speech from JMdict,1183300,,,598,19
+700,ね,ね,ne,agreement particle,particle,,,PDF1 only,,,,,,1576900,470,20,,
+701,ネクタイ,ネクタイ,nekutai,necktie,noun,yes,524,both,ネクタイ,tie; necktie,,,PDF1 Kanji column blank,1092820,472,20,524,17
+702,猫,ねこ,neko,cat,noun,yes,461,both,猫,cat,,,,1467640,471,20,461,15
+703,眠い,ねむい,nemui,sleepy,i-adjective,,,PDF1 only,,,,,,1529330,473,20,,
+704,寝る,ねる,neru,to sleep; to go to bed,verb,yes,337,both,寝る,to lie down,,meanings share no key word,,1360010,474,20,337,11
+705,年,ねん,nen,year (e.g. AD),noun,yes,731,PDF2 only,年,year (e.g. AD),,,romaji generated from reading; PDF1 has 年 read とし; part of speech from JMdict,2084840,,,731,23
+706,の,の,no,possessive particle,particle,,,PDF1 only,,,,,,1469800,486,21,,
+707,ノート,ノート,nooto,notebook,noun,yes,483,both,ノート,notebook; copy-book; exercise book,,,PDF1 Kanji column blank,1093450,490,21,483,16
+708,登る,のぼる,noboru,to climb,verb,yes,312,both,上る,to ascend; to go up; to climb,,written form: PDF1 登る / PDF2 上る,,1352570,487,21,312,10
+709,飲み物,のみもの,nomimono,drink; beverage,noun,yes,625,both,飲み物,drink; beverage,,,,1600430,488,21,625,20
+710,飲む,のむ,nomu,to drink,verb,yes,270,both,飲む,to drink; to gulp; to swallow,,,,1169870,489,21,270,9
+711,乗る,のる,noru,to ride; to get on,verb,yes,198,both,乗る,"to get on (train, plane, bus, ship, etc.); to get in; to board",,,,1355120,491,21,198,7
+712,は,は,wa,topic marker particle,particle,yes,,PDF1 only,,,,,,2028920,752,32,,
+713,歯,は,ha,tooth,noun,yes,1,both,歯,tooth,,,,1313000,160,8,1,1
+714,はい,はい,hai,yes,phrase,yes,517,PDF2 only,はい,yes,,,romaji generated from reading; part of speech from JMdict,1010080,,,517,17
+715,杯,はい,hai,counter for cups/glasses,counter,yes,,PDF1 only,,,,,,2019640,163,8,,
+716,灰皿,はいざら,haizara,ashtray,noun,yes,628,PDF2 only,灰皿,ashtray,,,romaji generated from reading; part of speech from JMdict,1201940,,,628,20
+717,入る,はいる,hairu,to enter,verb,yes,562,both,入る,to enter,,,,1465590,164,8,562,18
+718,葉書,はがき,hagaki,postcard,noun,yes,407,both,葉書,postcard,,,,1546590,161,8,407,13
+719,履く,はく,haku,"to put on (lower-body clothing, e.g. pants, skirt, footwear); to wear",verb,yes,593,PDF2 only,履く,"to put on (or wear) lower-body clothing (i.e. pants, skirt…",yes,,romaji generated from reading; meaning cut off in PDF2; PDF2 meaning was cut off; meaning taken from JMdict; part of speech from JMdict,1607260,,,593,19
+720,箱,はこ,hako,box,noun,yes,355,both,箱,box,,,,1585650,168,8,355,12
+721,橋,はし,hashi,bridge,noun,yes,210,both,橋,bridge,,,,1237410,180,9,210,7
+722,箸,はし,hashi,chopsticks,noun,yes,618,both,箸,chopsticks,,,,1476410,181,9,618,20
+723,走る,はしる,hashiru,to run,verb,yes,196,both,走る,to run,,,,1402540,182,9,196,7
+724,始まる,はじまる,hajimaru,to begin (intransitive),verb,yes,93,both,始まる,to begin,,,,1307500,165,8,93,3
+725,始め,はじめ,hajime,beginning; start; outset,noun,yes,169,PDF2 only,始め,beginning; start; outset,,,romaji generated from reading; part of speech from JMdict,1342540,,,169,6
+726,初めて,はじめて,hajimete,for the first time,adverb,yes,63,both,初めて,for the first time,,,,1342550,167,8,63,2
+727,はじめまして,はじめまして,hajimemashite,nice to meet you,phrase,,724,both,初めまして,How do you do?; I am glad to meet you,,written form: PDF1 はじめまして / PDF2 初めまして,,1625780,166,8,724,23
+728,恥ずかしい,はずかしい,hazukashii,embarrassing; shy,i-adjective,,,PDF1 only,,,,,,1421630,188,9,,
+729,二十歳,はたち,hatachi,20 years old,noun,yes,456,PDF2 only,二十歳,20 years old,,,romaji generated from reading; part of speech from JMdict,1600790,,,456,15
+730,働く,はたらく,hataraku,to work,verb,yes,150,both,働く,to work; to labor; to labour,,,,1451150,183,9,150,5
+731,八,はち,hachi,eight,noun,yes,550,PDF2 only,八,eight,,,romaji generated from reading; part of speech from JMdict,1583090,,,550,18
+732,発音,はつおん,hatsuon,pronunciation,noun,,,PDF1 only,,,,,,1477170,184,9,,
+733,二十日,はつか,hatsuka,twentieth (day of the month),noun,yes,246,PDF2 only,二十日,twentieth (day of the month),,,romaji generated from reading; part of speech from JMdict,1600850,,,246,8
+734,花,はな,hana,flower,noun,yes,126,both,花,flower; blossom; bloom,,,,1194500,170,8,126,4
+735,鼻,はな,hana,nose,noun,yes,494,both,鼻,nose,,,,1486720,171,8,494,16
+736,話,はなし,hanashi,story; talk,noun,yes,85,both,話,talk; speech; chat,,,,1600900,172,8,85,3
+737,話す,はなす,hanasu,to speak; to talk,verb,yes,71,both,話す,to talk; to speak; to converse,,,,1562350,173,8,71,3
+738,母,はは,haha,mother (own),noun,yes,194,both,母,mother,,,,1514990,162,8,194,7
+739,早い,はやい,hayai,early,i-adjective,yes,125,both,早い,fast; quick; hasty,,meanings share no key word,,1404975,186,9,125,4
+740,速い,はやい,hayai,fast; quick,i-adjective,yes,,PDF1 only,,,,,,1404975,185,9,,
+741,林,はやし,hayashi,woods; grove,noun,,,PDF1 only,,,,,,1555440,187,9,,
+742,払う,はらう,harau,to pay,verb,,,PDF1 only,,,,,,1501620,177,9,,
+743,春,はる,haru,spring,noun,yes,175,both,春,spring; springtime,,,,1341000,179,9,175,6
+744,晴れ,はれ,hare,clear weather,noun,yes,292,PDF2 only,晴れ,clear weather,,,romaji generated from reading; related PDF1 entry: 晴れる (はれる); part of speech from JMdict,1376460,,,292,10
+745,晴れる,はれる,hareru,to clear up (weather),verb,yes,535,both,晴れる,to clear up; to clear away; to be sunny,,,,1376470,178,9,535,17
+746,半,はん,han,half,noun,yes,199,both,半,half; semi-,,,,1478750,169,8,199,7
+747,ハンカチ,ハンカチ,hankachi,handkerchief,noun,yes,587,both,ハンカチ,handkerchief,,,PDF1 Kanji column blank,1096420,175,8,587,19
+748,反対,はんたい,hantai,opposite; against,noun,,,PDF1 only,,,,,,1480670,176,9,,
+749,半分,はんぶん,hanbun,half,noun,yes,248,both,半分,half,,,,1479890,174,8,248,8
+750,場所,ばしょ,basho,place; location,noun,,,PDF1 only,,,,,,1355850,49,3,,
+751,バス,バス,basu,bus,noun,yes,271,both,バス,bus,,,PDF1 Kanji column blank,1098390,50,3,271,9
+752,バター,バター,bataa,butter,noun,yes,567,PDF2 only,バター,butter,,,romaji generated from reading; part of speech from JMdict,1098620,,,567,18
+753,バナナ,バナナ,banana,banana,noun,,,PDF1 only,,,,,PDF1 Kanji column blank,1099420,45,3,,
+754,晩,ばん,ban,evening; night,noun,yes,449,both,晩,evening,,,,1482110,43,3,449,15
+755,番,ばん,ban,number; turn,counter,yes,136,both,番,number (in a series),,,,2022640,44,3,136,5
+756,番組,ばんぐみ,bangumi,TV program,noun,,,PDF1 only,,,,,,1482340,48,3,,
+757,番号,ばんごう,bangou,number,noun,yes,287,both,番号,number; series of digits,,,,1482290,47,3,287,9
+758,晩ご飯,ばんごはん,bangohan,dinner,noun,yes,719,both,晩御飯,dinner; evening meal,,written form: PDF1 晩ご飯 / PDF2 晩御飯,,1601340,46,3,719,23
+759,パソコン,パソコン,pasokon,computer,noun,,,PDF1 only,,,,,PDF1 Kanji column blank,1101570,549,23,,
+760,パーティ,パーティ,paati,party,noun,,332,PDF2 only,パーティ,party,,,romaji generated from reading; part of speech from JMdict,1100760,,,332,11
+761,パン,パン,pan,bread,noun,yes,522,both,パン,bread; pastries (e.g. croissants); pastry-based products,,,PDF1 Kanji column blank,1103090,548,23,522,17
+762,日,ひ,hi,day; sun,noun,yes,4,both,日,day; days,,,,1463770,192,9,4,1
+763,火,ひ,hi,fire; flame; blaze,noun,,266,PDF2 only,火,fire; flame; blaze,,,romaji generated from reading; part of speech from JMdict,1193610,,,266,9
+764,光,ひかり,hikari,light,noun,,,PDF1 only,,,,,,1272780,194,9,,
+765,東,ひがし,higashi,east,noun,yes,709,PDF2 only,東,east,,,romaji generated from reading; part of speech from JMdict,1447440,,,709,23
+766,匹,ひき,hiki,counter for small animals,counter,yes,356,both,匹,counter for small animals,,,,1583370,195,9,356,12
+767,引き出し,ひきだし,hikidashi,drawer,noun,,,PDF1 only,,,,,,1601650,196,9,,
+768,引く,ひく,hiku,to pull; to draw,verb,yes,277,both,引く,to pull,,,,1169250,199,9,277,9
+769,弾く,ひく,hiku,to play (instrument),verb,yes,706,both,弾く,"to play (piano, guitar)",,,,1419370,198,9,706,23
+770,低い,ひくい,hikui,low; short (height),i-adjective,yes,209,both,低い,"low (height, tone, rank, degree, cost, etc.); short",,,,1434180,200,9,209,7
+771,飛行機,ひこうき,hikouki,airplane,noun,yes,393,both,飛行機,aeroplane; airplane; aircraft,,,,1485470,197,9,393,13
+772,久しぶり,ひさしぶり,hisashiburi,long time no see,phrase,,,PDF1 only,,,,,,1227370,205,10,,
+773,左,ひだり,hidari,left,noun,yes,168,both,左,left; left hand side,,,,1290800,193,9,168,6
+774,必要,ひつよう,hitsuyou,necessary,na-adjective,,,PDF1 only,,,,,,1487660,209,10,,
+775,人,ひと,hito,person,noun,yes,716,both,人,man; person,,,,1580640,206,10,716,23
+776,一つ,ひとつ,hitotsu,one (thing),counter,yes,86,both,一つ,one,,meanings share no key word,,1160820,208,10,86,3
+777,一月,ひとつき,hitotsuki,one month,noun,yes,689,PDF2 only,一月,one month,,,romaji generated from reading; part of speech from JMdict,1162130,,,689,22
+778,一人,ひとり,hitori,one person; alone,counter,yes,261,both,一人,one person,,,,1576150,207,10,261,9
+779,暇,ひま,hima,free (time),na-adjective,yes,554,both,暇,spare time; free time; leisure,,,,1577280,201,10,554,18
+780,百,ひゃく,hyaku,hundred,noun,yes,599,both,百,100; hundred,,,,1488000,218,10,599,19
+781,平仮名,ひらがな,hiragana,hiragana,noun,yes,637,PDF2 only,平仮名,hiragana; cursive Japanese syllabary used primarily for…,yes,,romaji generated from reading; meaning cut off in PDF2; PDF2 meaning was cut off; meaning taken from JMdict; part of speech from JMdict,1507090,,,637,20
+782,昼,ひる,hiru,noon; daytime,noun,yes,363,both,昼,noon; midday,,,,1426250,203,10,363,12
+783,昼ご飯,ひるごはん,hirugohan,lunch,noun,yes,720,both,昼ご飯,lunch; midday meal,,,,1602340,204,10,720,23
+784,広い,ひろい,hiroi,wide; spacious,i-adjective,yes,263,both,広い,spacious; vast; wide,,,,1278410,202,10,263,9
+785,病院,びょういん,byouin,hospital,noun,yes,75,both,病院,hospital,,,,1490220,61,4,75,3
+786,病気,びょうき,byouki,illness; sickness,noun,yes,253,both,病気,illness; disease; sickness,,,,1490230,62,4,253,8
+787,ピアノ,ピアノ,piano,piano,noun,,,PDF1 only,,,,,PDF1 Kanji column blank,1106400,551,24,,
+788,フィルム,フィルム,firumu,film,noun,yes,453,PDF2 only,フィルム,film,,,romaji generated from reading; part of speech from JMdict,1109380,,,453,15
+789,封筒,ふうとう,fuutou,envelope,noun,yes,543,both,封筒,envelope,,,,1499690,137,7,543,17
+790,フォーク,フォーク,fooku,fork,noun,yes,493,both,フォーク,fork,,,PDF1 Kanji column blank,1110110,123,6,493,16
+791,吹く,ふく,fuku,to blow,verb,yes,389,both,吹く,"to blow (wind, etc.); to play a wind instrument",,,,1370760,125,6,389,13
+792,服,ふく,fuku,clothes,noun,yes,345,both,服,clothes (esp. Western clothes),,,,1500940,126,7,345,11
+793,不思議,ふしぎ,fushigi,mysterious; strange,na-adjective,,,PDF1 only,,,,,,1492570,130,7,,
+794,二つ,ふたつ,futatsu,two (things),counter,yes,234,both,二つ,two,,,,1461160,132,7,234,8
+795,二人,ふたり,futari,two people,counter,yes,88,both,二人,two persons; two people; pair,,,,1582670,131,7,88,3
+796,普通,ふつう,futsuu,ordinary; normal,na-adjective,,,PDF1 only,,,,,,1497190,136,7,,
+797,二日,ふつか,futsuka,second day of the month,noun,yes,673,PDF2 only,二日,second day of the month,,,romaji generated from reading; part of speech from JMdict,1462900,,,673,22
+798,太い,ふとい,futoi,thick; fat,i-adjective,yes,519,both,太い,fat; thick,,,,1408180,133,7,519,17
+799,太る,ふとる,futoru,to gain weight,verb,,,PDF1 only,,,,,,1408220,135,7,,
+800,布団,ふとん,futon,futon; bedding,noun,,,PDF1 only,,,,,,1496890,134,7,,
+801,船,ふね,fune,ship; boat,noun,,,PDF1 only,,,,,,1602800,127,7,,
+802,不便,ふべん,fuben,inconvenient,na-adjective,,,PDF1 only,,,,,,1494860,124,6,,
+803,冬,ふゆ,fuyu,winter,noun,yes,281,both,冬,winter,,,,1446070,138,7,281,9
+804,降る,ふる,furu,to fall (rain/snow),verb,yes,697,both,降る,to precipitate; to fall (e.g. rain),,,,1282790,128,7,697,22
+805,古い,ふるい,furui,old (things),i-adjective,yes,311,both,古い,old (not person); aged; ancient,,,,1265070,129,7,311,10
+806,風呂,ふろ,furo,bath; bathtub,noun,,477,PDF2 only,風呂,bath; bathtub,,,romaji generated from reading; part of speech from JMdict,1500100,,,477,15
+807,分,ふん,fun,minute,noun,yes,20,PDF2 only,分,minute,,,romaji generated from reading; part of speech from JMdict,1502840,,,20,1
+808,豚,ぶた,buta,pig,noun,,,PDF1 only,,,,,,1457390,59,4,,
+809,豚肉,ぶたにく,butaniku,pork,noun,yes,605,both,豚肉,pork,,,,1457440,60,4,605,19
+810,文,ぶん,bun,sentence,noun,,,PDF1 only,,,,,,1505090,56,4,,
+811,文化,ぶんか,bunka,culture,noun,,,PDF1 only,,,,,,1505120,57,4,,
+812,文章,ぶんしょう,bunshou,sentence; article; composition,noun,yes,422,PDF2 only,文章,sentence; article; composition,,,romaji generated from reading; part of speech from JMdict,1505470,,,422,14
+813,文法,ぶんぽう,bunpou,grammar,noun,,,PDF1 only,,,,,,1505600,58,4,,
+814,プール,プール,puuru,pool,noun,yes,442,both,プール,(swimming) pool,,,PDF1 Kanji column blank,1115150,554,24,442,14
+815,プレゼント,プレゼント,purezento,present; gift,noun,,,PDF1 only,,,,,PDF1 Kanji column blank,1116840,553,24,,
+816,へ,へ,e,direction particle,particle,,,PDF1 only,,,,,,2254960,113,6,,
+817,下手,へた,heta,unskilled; bad at,na-adjective,yes,691,both,下手,unskillful; poor; awkward,,meanings share no key word,,1185200,190,9,691,22
+818,部屋,へや,heya,room,noun,yes,228,both,部屋,room,,,,1499320,191,9,228,8
+819,辺,へん,hen,area; vicinity,noun,yes,508,PDF2 only,辺,area; vicinity,,,romaji generated from reading; part of speech from JMdict,1512070,,,508,16
+820,返事,へんじ,henji,reply; answer,noun,,,PDF1 only,,,,,,1512220,189,9,,
+821,ベッド,ベッド,beddo,bed,noun,yes,425,both,ベッド,bed,,,PDF1 Kanji column blank,1119650,51,4,425,14
+822,勉強,べんきょう,benkyou,study,noun,yes,226,PDF2 only,勉強,study,,,romaji generated from reading; related PDF1 entry: 勉強する (べんきょうする); part of speech from JMdict,1512670,,,226,8
+823,勉強する,べんきょうする,benkyou suru,to study,verb,yes,,PDF1 only,,,,,,1512670,52,4,,
+824,便利,べんり,benri,convenient,na-adjective,yes,437,both,便利,convenient; handy; useful,,,,1512610,53,4,437,14
+825,ページ,ページ,peeji,page,noun,yes,351,PDF2 only,頁,page,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 頁; part of speech from JMdict",1120410,,,351,11
+826,ペット,ペット,petto,pet,noun,yes,479,PDF2 only,ペット,pet,,,romaji generated from reading; part of speech from JMdict,1120990,,,479,15
+827,ペン,ペン,pen,pen,noun,yes,537,both,ペン,pen,,,PDF1 Kanji column blank,1121380,550,23,537,17
+828,方,ほう,hou,direction; way; side,noun,yes,712,PDF2 only,方,direction; way; side,,,romaji generated from reading; PDF1 has 方 read かた; part of speech from JMdict,1516930,,,712,23
+829,方向,ほうこう,houkou,direction,noun,,,PDF1 only,,,,,,1516990,217,10,,
+830,外,ほか,hoka,other (esp. places and things); the rest,noun,yes,56,PDF2 only,外,other (esp. places and things); the rest,,,romaji generated from reading; PDF1 has 外 read そと; part of speech from JMdict,1203260,,,56,2
+831,星,ほし,hoshi,star,noun,,,PDF1 only,,,,,,1376310,213,10,,
+832,欲しい,ほしい,hoshii,wanted; desired,i-adjective,yes,118,both,欲しい,wanted; wished for; in need of,,,,1547330,214,10,118,4
+833,細い,ほそい,hosoi,thin; slender,i-adjective,yes,504,both,細い,thin; slender; fine,,,,1295510,215,10,504,16
+834,ホテル,ホテル,hoteru,hotel,noun,yes,144,both,ホテル,hotel,,,PDF1 Kanji column blank,1122650,216,10,144,5
+835,本,ほん,hon,book; counter for long things,noun / counter,yes,660,both,本,book; volume,,,"listed twice in PDF1 (#210, #211); meanings combined",1522150,"210, 211",10,660,21
+836,本棚,ほんだな,hondana,bookshelves; bookshelf; bookcase,noun,yes,643,PDF2 only,本棚,bookshelves; bookshelf; bookcase,,,romaji generated from reading; part of speech from JMdict,1522980,,,643,21
+837,本当,ほんとう,hontou,truth; reality,noun,yes,197,PDF2 only,本当,truth; reality,,,romaji generated from reading; related PDF1 entry: 本当に (ほんとうに); part of speech from JMdict,1523060,,,197,7
+838,本当に,ほんとうに,hontou ni,really; truly,adverb,,,PDF1 only,,,,,,1611580,212,10,,
+839,帽子,ぼうし,boushi,hat; cap,noun,yes,509,both,帽子,hat; cap,,,,1519170,55,4,509,16
+840,ボタン,ボタン,botan,button,noun,yes,478,both,釦,button,,written form: PDF1 ボタン / PDF2 釦,PDF1 Kanji column blank,1123880,54,4,478,15
+841,ボールペン,ボールペン,boorupen,ball-point pen,noun,yes,601,PDF2 only,ボールペン,ball-point pen,,,romaji generated from reading; part of speech from JMdict,1123590,,,601,19
+842,ポケット,ポケット,poketto,pocket,noun,yes,686,both,ポケット,pocket,,,PDF1 Kanji column blank,1124970,552,24,686,22
+843,ポスト,ポスト,posuto,post; position,noun,yes,238,PDF2 only,ポスト,post; position,,,romaji generated from reading; part of speech from JMdict,1125150,,,238,8
+844,枚,まい,mai,counter for flat things,counter,yes,206,both,枚,counter for flat objects (e.g. sheets of paper),,,,1524610,400,17,206,7
+845,毎朝,まいあさ,maiasa,every morning,noun,yes,545,both,毎朝,every morning,,,,1524700,401,18,545,18
+846,毎月,まいげつ,maigetsu,every month; each month; monthly,noun,yes,403,PDF2 only,毎月,every month; each month; monthly,,,romaji generated from reading; PDF1 has 毎月 read まいつき; part of speech from JMdict,1584350,,,403,13
+847,毎週,まいしゅう,maishuu,every week,noun,yes,424,both,毎週,every week,,,,1524690,404,18,424,14
+848,毎月,まいつき,maitsuki,every month,noun,yes,,PDF1 only,,,,,,1584350,406,18,,
+849,毎年,まいとし,maitoshi,every year,noun,yes,305,both,毎年,every year; yearly; annually,,,,1584360,405,18,305,10
+850,毎日,まいにち,mainichi,every day,noun,yes,117,both,毎日,every day,,,,1524720,403,18,117,4
+851,毎晩,まいばん,maiban,every night,noun,yes,609,both,毎晩,every night,,,,1524730,402,18,609,20
+852,前,まえ,mae,front; before,noun,yes,635,both,前,ago; before (some event); previously,,,,1392580,398,17,635,20
+853,曲がる,まがる,magaru,to turn; to bend,verb,yes,561,both,曲がる,to bend; to curve; to warp,,,,1239730,399,17,561,18
+854,まずい,まずい,mazui,bad-tasting,i-adjective,yes,711,both,不味い,"unappetising; unappetizing; unpleasant (taste, appear…",yes,written form: PDF1 まずい / PDF2 不味い; meanings share no key word,,1495000,415,18,711,23
+855,また,また,mata,again; also,adverb,yes,596,both,又,again; and; also,,written form: PDF1 また / PDF2 又,,1524930,412,18,596,19
+856,まだ,まだ,mada,still; not yet,adverb,yes,106,both,未だ,as yet; hitherto; still,,written form: PDF1 まだ / PDF2 未だ,,1527110,394,17,106,4
+857,町,まち,machi,town; city,noun,yes,41,both,町,town; block; neighbourhood,,,,1603990,393,17,41,2
+858,まっすぐ,まっすぐ,massugu,straight ahead,adverb,yes,590,both,真っ直ぐ,straight (ahead); direct; upright,,written form: PDF1 まっすぐ / PDF2 真っ直ぐ,,1580600,411,18,590,19
+859,マッチ,マッチ,macchi,match (for lighting),noun,yes,515,PDF2 only,燐寸,match (contest),,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 燐寸; meaning corrected (PDF2: match (contest)); reading and meaning corrected to マッチ, match (for lighting); part of speech from JMdict",1128430,,,515,17
+860,待つ,まつ,matsu,to wait,verb,yes,205,both,待つ,to wait,,,,1410590,413,18,205,7
+861,まで,まで,made,until; to particle,particle,,,PDF1 only,,,,,,1525680,395,17,,
+862,窓,まど,mado,window,noun,yes,354,both,窓,window,,,,1401400,396,17,354,12
+863,窓口,まどぐち,madoguchi,counter; window (service),noun,,,PDF1 only,,,,,,1401420,397,17,,
+864,間に合う,まにあう,maniau,to be in time,verb,,,PDF1 only,,,,,,1215260,408,18,,
+865,丸い,まるい,marui,round; circular,i-adjective,yes,558,both,丸い,round; circular; spherical,,,,1604230,410,18,558,18
+866,周り,まわり,mawari,surroundings; around,noun,,,PDF1 only,,,,,,1604290,414,18,,
+867,万,まん,man,ten thousand,noun,yes,594,both,万,"10,000; ten thousand",,,,1584460,407,18,594,19
+868,真ん中,まんなか,mannaka,center; middle,noun,,,PDF1 only,,,,,,1604350,409,18,,
+869,万年筆,まんねんひつ,mannenhitsu,fountain pen,noun,yes,619,PDF2 only,万年筆,fountain pen,,,romaji generated from reading; part of speech from JMdict,1526360,,,619,20
+870,見える,みえる,mieru,to be visible; can see,verb,,,PDF1 only,,,,,,1259140,420,18,,
+871,みかん,みかん,mikan,mandarin orange,noun,,,PDF1 only,,,,,,1528410,424,18,,
+872,磨く,みがく,migaku,to brush; to polish,verb,yes,526,both,磨く,to polish; to shine; to brush (e.g. teeth),,,,1523940,421,18,526,17
+873,右,みぎ,migi,right,noun,yes,155,both,右,right; right hand side,,,,1171010,422,18,155,5
+874,短い,みじかい,mijikai,short,i-adjective,yes,343,both,短い,short,,,,1418620,423,18,343,11
+875,水,みず,mizu,water,noun,yes,97,both,水,"water (esp. cool, fresh water, e.g. drinking water)",,,,1371260,433,19,97,4
+876,店,みせ,mise,shop; store,noun,yes,105,both,店,store; shop; establishment,,,,1582120,429,19,105,4
+877,見せる,みせる,miseru,to show,verb,yes,124,both,見せる,to show; to display,,,,1259210,430,19,124,4
+878,味噌汁,みそしる,misoshiru,miso soup,noun,,,PDF1 only,,,,,,1527050,431,19,,
+879,道,みち,michi,road; way,noun,yes,98,both,道,road; street; way,,,,1454080,419,18,98,4
+880,三日,みっか,mikka,the third day of the month,noun,yes,699,PDF2 only,三日,the third day of the month,,,romaji generated from reading; part of speech from JMdict,1301330,,,699,22
+881,三つ,みっつ,mittsu,three (things),counter,yes,328,both,三つ,three,,,,1299740,432,19,328,11
+882,緑,みどり,midori,green,noun,yes,302,PDF2 only,緑,green,,,romaji generated from reading; part of speech from JMdict,1555300,,,302,10
+883,皆,みな,mina,all; everyone; everybody,noun,,244,PDF2 only,皆,all; everyone; everybody,,,romaji generated from reading; part of speech from JMdict,1202150,,,244,8
+884,皆さん,みなさん,minasan,everyone,noun,yes,443,both,皆さん,all; everyone; everybody,,,,1202170,426,19,443,14
+885,南,みなみ,minami,south,noun,yes,121,PDF2 only,南,south,,,romaji generated from reading; part of speech from JMdict,1459870,,,121,4
+886,耳,みみ,mimi,ear,noun,yes,318,both,耳,ear,,,,1317170,425,18,318,10
+887,見る,みる,miru,to see; to watch,verb,yes,34,both,見る,to see; to look; to watch,,,,1259290,428,19,34,2
+888,みんな,みんな,minna,everyone; all,noun,yes,,PDF1 only,,,,,,1202150,427,19,,
+889,六日,むいか,muika,sixth day of the month,noun,yes,296,PDF2 only,六日,sixth day of the month,,,romaji generated from reading; part of speech from JMdict,1561470,,,296,10
+890,昔,むかし,mukashi,long ago; old times,noun,,,PDF1 only,,,,,,1382370,446,19,,
+891,向こう,むこう,mukou,over there; opposite side,noun,yes,463,both,向こう,opposite side; other side; opposite direction,,,,1277140,447,19,463,15
+892,虫,むし,mushi,insect; bug,noun,,,PDF1 only,,,,,,1426680,448,19,,
+893,息子,むすこ,musuko,son,noun,,,PDF1 only,,,,,,1404390,449,19,,
+894,娘,むすめ,musume,daughter,noun,,,PDF1 only,,,,,,1531190,450,19,,
+895,難しい,むずかしい,muzukashii,difficult,i-adjective,yes,147,both,難しい,difficult; hard; troublesome,,,,1460850,452,20,147,5
+896,六つ,むっつ,muttsu,six (things),counter,yes,556,both,六つ,six,,,,1585315,451,20,556,18
+897,村,むら,mura,village,noun,yes,172,PDF2 only,村,village,,,romaji generated from reading; part of speech from JMdict,1406820,,,172,6
+898,目,め,me,eye,noun,yes,27,both,目,eye; eyeball,,,,1604890,416,18,27,1
+899,眼鏡,めがね,megane,glasses,noun,yes,579,both,眼鏡,spectacles; glasses,,,,1577670,417,18,579,19
+900,珍しい,めずらしい,mezurashii,rare; unusual,i-adjective,,,PDF1 only,,,,,,1431850,418,18,,
+901,米,メートル,meetoru,metre; meter,noun,yes,21,PDF2 only,米,metre; meter,,,romaji generated from reading; part of speech from JMdict,1132570,,,21,1
+902,も,も,mo,also; too particle,particle,,,PDF1 only,,,,,,2028940,434,19,,
+903,もう,もう,mou,already; soon,adverb,yes,99,both,もう,already; anymore,,,,1012480,444,19,99,4
+904,もう一度,もういちど,mou ichido,one more time,adverb,,726,both,もう一度,once more; again,,,PDF1 reading column shows kanji; kana reading supplied,2005860,445,19,726,23
+905,目的,もくてき,mokuteki,purpose; goal,noun,,,PDF1 only,,,,,,1535560,435,19,,
+906,木曜日,もくようび,mokuyoubi,Thursday,noun,yes,713,both,木曜日,Thursday,,,,1534890,436,19,713,23
+907,もしもし,もしもし,moshimoshi,hello (e.g. on phone),phrase,yes,655,PDF2 only,もしもし,hello (e.g. on phone),,,romaji generated from reading; part of speech from JMdict,1012550,,,655,21
+908,もっと,もっと,motto,more,adverb,yes,186,both,もっと,(some) more; even more; longer,,,,1012620,443,19,186,6
+909,持つ,もつ,motsu,to hold; to have,verb,yes,43,both,持つ,to hold; to carry,,,,1315720,442,19,43,2
+910,物,もの,mono,thing; object,noun,yes,140,both,物,thing; object,,,,1502390,439,19,140,5
+911,もらう,もらう,morau,to receive,verb,,,PDF1 only,,,,,,1535910,440,19,,
+912,森,もり,mori,forest,noun,,,PDF1 only,,,,,,1362490,441,19,,
+913,門,もん,mon,gate,noun,yes,,PDF1 only,,,,,,1584800,437,19,,
+914,問題,もんだい,mondai,problem; question,noun,yes,16,both,問題,problem; question,,,,1536010,438,19,16,1
+915,や,や,ya,and (non-exhaustive list),particle,yes,,PDF1 only,,,,,,1587610,761,32,,
+916,屋,や,ya,(something) shop,suffix,yes,247,PDF2 only,屋,(something) shop,,,romaji generated from reading; part of speech from JMdict,2082160,,,247,8
+917,八百屋,やおや,yaoya,greengrocer,noun,yes,639,PDF2 only,八百屋,greengrocer,,,romaji generated from reading; part of speech from JMdict,1476960,,,639,20
+918,約,やく,yaku,approximately,adverb,,,PDF1 only,,,,,,1538100,762,32,,
+919,約束,やくそく,yakusoku,promise; appointment,noun,,,PDF1 only,,,,,,1538130,764,32,,
+920,役に立つ,やくにたつ,yaku ni tatsu,to be useful,verb,,,PDF1 only,,,,,,1537980,763,32,,
+921,野菜,やさい,yasai,vegetable,noun,yes,333,both,野菜,vegetable,,,,1537370,768,32,333,11
+922,優しい,やさしい,yasashii,kind; gentle,i-adjective,yes,,PDF1 only,,,,,,1539040,770,32,,
+923,易しい,やさしい,yasashii,easy; simple,i-adjective,yes,420,both,易しい,easy; plain; simple,,,,1157000,769,32,420,14
+924,安い,やすい,yasui,cheap; inexpensive,i-adjective,yes,166,both,安い,cheap; inexpensive,,,,1153670,771,32,166,6
+925,休み,やすみ,yasumi,holiday; rest,noun,yes,401,both,休み,rest; recess; respite,,,,1227500,772,32,401,13
+926,休む,やすむ,yasumu,to rest; to take a day off,verb,yes,409,both,休む,to be absent; to take a day off,,,,1227560,773,32,409,13
+927,八つ,やっつ,yattsu,eight (things),counter,yes,602,both,八つ,eight,,,,1583095,774,32,602,19
+928,屋根,やね,yane,roof,noun,,,PDF1 only,,,,,,1182700,766,32,,
+929,山,やま,yama,mountain,noun,yes,119,both,山,mountain; hill,,,,1302680,765,32,119,4
+930,やる,やる,yaru,to do (casual),verb,yes,55,both,遣る,to do,,written form: PDF1 やる / PDF2 遣る,,1012980,767,32,55,2
+931,柔らかい,やわらかい,yawarakai,soft,i-adjective,,,PDF1 only,,,,,,1605630,775,32,,
+932,夕方,ゆうがた,yuugata,evening; dusk,noun,yes,460,PDF2 only,夕方,evening; dusk,,,romaji generated from reading; part of speech from JMdict,1542790,,,460,15
+933,夕飯,ゆうはん,yuuhan,evening meal,noun,yes,658,PDF2 only,夕飯,evening meal,,,romaji generated from reading; part of speech from JMdict,1584910,,,658,21
+934,郵便局,ゆうびんきょく,yuubinkyoku,post office,noun,yes,454,both,郵便局,post office,,,,1542430,794,33,454,15
+935,夕べ,ゆうべ,yuube,evening,noun,yes,614,PDF2 only,夕べ,evening,,,romaji generated from reading; part of speech from JMdict,1542640,,,614,20
+936,有名,ゆうめい,yuumei,famous,na-adjective,yes,289,both,有名,famous,,,,1541620,795,33,289,10
+937,床,ゆか,yuka,floor,noun,,,PDF1 only,,,,,,1349380,790,33,,
+938,雪,ゆき,yuki,snow,noun,yes,319,both,雪,snow,,,,1386500,791,33,319,10
+939,ゆっくり,ゆっくり,yukkuri,slowly,adverb,,402,both,ゆっくり,slowly; at ease; restful,,,,1013050,792,33,402,13
+940,指,ゆび,yubi,finger,noun,,,PDF1 only,,,,,,1309650,789,33,,
+941,夢,ゆめ,yume,dream,noun,,,PDF1 only,,,,,,1529410,793,33,,
+942,よ,よ,yo,emphasis particle,particle,,,PDF1 only,,,,,,1579470,776,33,,
+943,良い,よい,yoi,good; excellent; fine,i-adjective,yes,48,PDF2 only,良い,good; excellent; fine,,,romaji generated from reading; PDF1 has 良い read いい; part of speech from JMdict,1605820,,,48,2
+944,八日,ようか,youka,the eighth day of the month,noun,yes,674,PDF2 only,八日,the eighth day of the month,,,romaji generated from reading; part of speech from JMdict,1476920,,,674,22
+945,用事,ようじ,youji,errand; things to do,noun,,,PDF1 only,,,,,,1546300,787,33,,
+946,洋服,ようふく,youfuku,Western-style clothes (cf traditional Japanese clothes),noun,yes,548,PDF2 only,洋服,Western-style clothes (cf traditional Japanese clothes),,,romaji generated from reading; part of speech from JMdict,1546020,,,548,18
+947,よく,よく,yoku,often; well,adverb,yes,721,both,良く,nicely; properly; well,,written form: PDF1 よく / PDF2 良く,,1605870,779,33,721,23
+948,横,よこ,yoko,beside; side,noun,yes,267,both,横,horizontal (as opposed to vertical); lying down,,meanings share no key word,,1180570,778,33,267,9
+949,四日,よっか,yokka,fourth day of month,noun,yes,700,PDF2 only,四日,fourth day of month,,,romaji generated from reading; part of speech from JMdict,1307320,,,700,22
+950,四つ,よっつ,yottsu,four (things),counter,yes,436,both,四つ,four,,,,1307040,786,33,436,14
+951,予定,よてい,yotei,plan; schedule,noun,,,PDF1 only,,,,,,1543240,785,33,,
+952,四人,よにん,yonin,four people,counter,,,PDF1 only,,,,,,1985310,781,33,,
+953,呼ぶ,よぶ,yobu,to call; to invite,verb,yes,114,both,呼ぶ,to call out (to); to call; to invoke,,,,1266440,777,33,114,4
+954,読む,よむ,yomu,to read,verb,yes,178,both,読む,to read,,,,1456360,780,33,178,6
+955,より,より,yori,from; out of; since,particle,,40,PDF2 only,より,from; out of; since,,,romaji generated from reading; part of speech from JMdict,1013190,,,40,2
+956,夜,よる,yoru,night; evening,noun,yes,81,both,夜,evening; night,,,,1536350,784,33,81,3
+957,喜ぶ,よろこぶ,yorokobu,to be glad,verb,,,PDF1 only,,,,,,1218760,782,33,,
+958,よろしく,よろしく,yoroshiku,well; properly; suitably,phrase,,552,PDF2 only,宜しく,well; properly; suitably,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes 宜しく; part of speech from JMdict",1224890,,,552,18
+959,よろしくお願いします,よろしくおねがいします,yoroshiku onegaishimasu,please take care of me,phrase,,,PDF1 only,,,,,PDF1 row text overlaps across columns; fixed from page image,2133750,783,33,,
+960,弱い,よわい,yowai,weak,i-adjective,yes,303,both,弱い,weak; frail; delicate,,,,1324520,788,33,303,10
+961,来月,らいげつ,raigetsu,next month,noun,yes,275,both,来月,next month,,,,1547900,556,24,275,9
+962,来週,らいしゅう,raishuu,next week,noun,yes,714,both,来週,next week,,,,1548010,558,24,714,23
+963,来年,らいねん,rainen,next year,noun,yes,128,both,来年,next year,,,,1548220,557,24,128,4
+964,ラジオ,ラジオ,rajio,radio,noun,yes,294,both,ラジオ,radio,,,PDF1 Kanji column blank,1138860,559,24,294,10
+965,ラジオカセット,ラジオカセット,rajiokasetto,radio-cassette; tape recorder,noun,,687,PDF2 only,ラジオカセット,radio-cassette; tape recorder,,,romaji generated from reading; part of speech from JMdict,1138900,,,687,22
+966,ラジカセ,ラジカセ,rajikase,radio-cassette player,noun,,688,PDF2 only,ラジカセ,radio-cassette player,,,romaji generated from reading; part of speech from JMdict,1138960,,,688,22
+967,ラーメン,ラーメン,raamen,ramen,noun,,,PDF1 only,,,,,PDF1 Kanji column blank,1137720,555,24,,
+968,立派,りっぱ,rippa,splendid; fine,na-adjective,yes,430,both,立派,splendid; fine; handsome,,,"PDF2 also lists this word as #728 (リッパー) with a wrong meaning ""ripper""; that row was removed",1551790,567,24,430,14
+969,留学生,りゅうがくせい,ryuugakusei,exchange student,noun,yes,390,both,留学生,overseas student; exchange student,,,,1552750,574,24,390,13
+970,理由,りゆう,riyuu,reason,noun,,,PDF1 only,,,,,,1550140,568,24,,
+971,両親,りょうしん,ryoushin,parents,noun,yes,314,both,両親,parents; both parents,,,,1602710,573,24,314,10
+972,料理,りょうり,ryouri,cooking; cuisine,noun,yes,235,both,料理,cooking; cookery; cuisine,,,,1554310,571,24,235,8
+973,料理する,りょうりする,ryouri suru,to cook,verb,yes,,PDF1 only,,,,,,1554310,572,24,,
+974,旅行,りょこう,ryokou,travel; trip,noun,yes,204,both,旅行,travel; trip,,,,1553170,569,24,204,7
+975,旅行する,りょこうする,ryokou suru,to travel,verb,yes,,PDF1 only,,,,,,1553170,570,24,,
+976,りんご,りんご,ringo,apple,noun,,,PDF1 only,,,,,,1555480,566,24,,
+977,零,れい,rei,zero,noun,yes,334,both,零,zero; nought,,,,1557630,560,24,334,11
+978,冷蔵庫,れいぞうこ,reizouko,refrigerator,noun,yes,481,both,冷蔵庫,refrigerator,,,,1557110,561,24,481,16
+979,レコード,レコード,rekoodo,record (e.g. LP),noun,yes,415,PDF2 only,レコード,record (e.g. LP),,,romaji generated from reading; part of speech from JMdict,1144940,,,415,13
+980,レストラン,レストラン,resutoran,restaurant,noun,yes,362,both,レストラン,restaurant (esp. Western-style),,,PDF1 Kanji column blank,1145310,565,24,362,12
+981,練習,れんしゅう,renshuu,practice,noun,yes,219,both,練習,practice; practise,,,,1559160,563,24,219,7
+982,練習する,れんしゅうする,renshuu suru,to practice,verb,yes,,PDF1 only,,,,,,1559160,564,24,,
+983,連絡,れんらく,renraku,contact; communication,noun,,,PDF1 only,,,,,,1559900,562,24,,
+984,廊下,ろうか,rouka,corridor; hallway; passageway,noun,yes,530,PDF2 only,廊下,corridor; hallway; passageway,,,romaji generated from reading; part of speech from JMdict,1560670,,,530,17
+985,六,ろく,roku,six,noun,yes,450,PDF2 only,六,six,,,romaji generated from reading; part of speech from JMdict,1585310,,,450,15
+986,ワイシャツ,ワイシャツ,waishatsu,shirt; business shirt; dress shirt,noun,yes,613,PDF2 only,Ｙシャツ,shirt; business shirt; dress shirt,,,"romaji generated from reading; word shown in its usual spelling, PDF2 writes Ｙシャツ; part of speech from JMdict",1148640,,,613,20
+987,若い,わかい,wakai,young,i-adjective,yes,149,both,若い,young,,,,1324300,753,32,149,5
+988,分かる,わかる,wakaru,to understand,verb,yes,84,both,分かる,to be understood; to be comprehended; to be grasped,,meanings share no key word,,1606560,754,32,84,3
+989,忘れる,わすれる,wasureru,to forget,verb,yes,241,both,忘れる,to forget; to leave carelessly; to be forgetful of,,,,1519210,757,32,241,8
+990,私,わたし,watashi,I; me,noun,yes,31,both,私,I; me,,,,1311110,759,32,31,1
+991,渡す,わたす,watasu,to hand over,verb,yes,317,both,渡す,"to ferry across (a river, etc.); to carry across; to traverse",,meanings share no key word,,1444610,760,32,317,10
+992,渡る,わたる,wataru,to cross,verb,yes,349,both,渡る,to cross over; to go across,,,,1444680,758,32,349,11
+993,笑う,わらう,warau,to laugh; to smile,verb,,,PDF1 only,,,,,,1351360,755,32,,
+994,悪い,わるい,warui,bad,i-adjective,yes,164,both,悪い,bad; poor; inferior,,,,1151260,756,32,164,6
+995,を,を,o,object marker particle,particle,,,PDF1 only,,,,,,2029010,494,21,,

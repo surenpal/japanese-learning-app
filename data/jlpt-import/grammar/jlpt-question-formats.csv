@@ -1,0 +1,66 @@
+﻿Level,Section,"Section time (min, current)",Mondai,Japanese name,English name,"Questions (current paper, from 2020 2nd session)",Questions (2010-2020 paper),What it tests,How the item looks,Item-writing notes
+N5,Language knowledge (vocabulary),20,1,漢字読み,Kanji reading,7,12,Reading of N5 kanji words,A sentence with one underlined kanji word; choose its reading from 4 kana options,"Distractors: long vs short vowel (こうこう/こうこ), small っ (がっこう/がこう), voiced vs unvoiced (かき/かぎ), on vs kun reading."
+N5,Language knowledge (vocabulary),20,2,表記,Orthography,5,8,Writing a word in kanji or katakana,A sentence with one underlined word in hiragana; choose the right kanji or katakana spelling,"Distractors: look-alike kanji (休/体, 円/田), wrong okurigana, katakana confusables (シ/ツ, ソ/ン, ー missing)."
+N5,Language knowledge (vocabulary),20,3,文脈規定,Contextually-defined expressions,6,10,Choosing the word that fits the sentence,A sentence with a blank ( ); choose the word that fits from 4 words of the same type,"All 4 options should be the same part of speech; only one fits the context (counters, verbs, adjectives, katakana words)."
+N5,Language knowledge (vocabulary),20,4,言い換え類義,Paraphrases,3,5,Finding a sentence with the same meaning,An underlined sentence; choose the sentence that means about the same,Common pairs: 〜ないでください ↔ 〜てはいけません; 上手じゃない ↔ 下手だ; 先月 ↔ 一か月前.
+N5,Language knowledge (grammar) / Reading,40,1,文法形式の判断,Choosing the grammar form,9,16,"Particles, verb forms and set phrases","A sentence with a blank ( ); choose the particle, form or phrase that fits","Test particle pairs (に/で, は/が, を/が), て-forms, ます forms, question words, ましょう/ませんか."
+N5,Language knowledge (grammar) / Reading,40,2,文の組み立て,Sentence composition (★),4,5,Building a correct sentence,A sentence with 4 blanks _ _ ★ _ ; put 4 pieces in order and choose the one that goes in ★,"Pieces should be grammar chunks (〜の, 〜に, verb phrase); exactly one correct order."
+N5,Language knowledge (grammar) / Reading,40,3,文章の文法,Text grammar,4,5,Grammar that links sentences in a short text,"A short text (diary, letter, student essay) with numbered blanks; choose what fits each","Blanks test conjunctions (でも, それから), demonstratives (この/その), and tense or politeness that fits the text."
+N5,Language knowledge (grammar) / Reading,40,4,内容理解（短文）,Comprehension (short passages),2,3,Understanding a short text (about 80 characters),"A note, message or simple text about daily life; one question each","Questions ask what someone will do, what is true, or what they should bring."
+N5,Language knowledge (grammar) / Reading,40,5,内容理解（中文）,Comprehension (mid-size passages),2,2,Understanding a longer text (about 250 characters),A short essay or diary entry; questions on reasons and details,Use simple story structure; ask why someone did something or what they felt.
+N5,Language knowledge (grammar) / Reading,40,6,情報検索,Information retrieval,1,1,Finding information in a notice or table (about 250 characters),"A poster, timetable, menu or price list; one question","Question gives conditions (time, money, day); only one option meets all of them."
+N5,Listening,30,1,課題理解,Task-based comprehension,7,7,Understanding what to do next,Hear a conversation with a task; choose what the person will do first (often with pictures),Give 2-3 changes of plan in the dialogue so the final choice needs attention.
+N5,Listening,30,2,ポイント理解,Comprehension of key points,6,6,Catching the key information,"Hear the question first, then a conversation; choose the answer","Focus on one detail: time, place, number, reason."
+N5,Listening,30,3,発話表現,Verbal expressions,5,5,Choosing what to say in a situation,"Look at a picture with an arrow, hear 3 phrases; choose what the person should say","Greetings, requests, offers, asking permission."
+N5,Listening,30,4,即時応答,Quick response,6,6,Replying to a short phrase,"Hear one line, then 3 replies; choose the best reply (no printed options)","Test set phrases: いってきます/いってらっしゃい, いただきます, おねがいします."
+N4,Language knowledge (vocabulary),25,1,漢字読み,Kanji reading,7,9,Reading of kanji words up to N4,As N5,"Add N4 kanji and special readings (今朝, 大人)."
+N4,Language knowledge (vocabulary),25,2,表記,Orthography,5,6,Writing words in kanji,As N5,Look-alike kanji and wrong okurigana.
+N4,Language knowledge (vocabulary),25,3,文脈規定,Contextually-defined expressions,8,10,Choosing the word that fits,As N5,"Include transitive/intransitive verbs, katakana words, adverbs."
+N4,Language knowledge (vocabulary),25,4,言い換え類義,Paraphrases,4,5,Same meaning,As N5,Use set pairs like 〜てしまった ↔ 全部〜た.
+N4,Language knowledge (vocabulary),25,5,用法,Usage,4,5,Using a word correctly,A word is given; choose the sentence where it is used correctly from 4 sentences,Three wrong sentences use the word in places a similar word belongs.
+N4,Language knowledge (grammar) / Reading,55,1,文法形式の判断,Choosing the grammar form,13,15,Grammar forms,As N5,"Keigo, giving/receiving, conditionals, passive and causative."
+N4,Language knowledge (grammar) / Reading,55,2,文の組み立て,Sentence composition (★),4,5,Word order,As N5,Longer chunks than N5.
+N4,Language knowledge (grammar) / Reading,55,3,文章の文法,Text grammar,4,5,Grammar in a text,As N5,"Test conjunctions and viewpoint (てくる/ていく, てくれる)."
+N4,Language knowledge (grammar) / Reading,55,4,内容理解（短文）,Comprehension (short passages),3,4,Short text (about 100-200 characters),"Notes, e-mails, notices",Questions on what the writer wants or what to do.
+N4,Language knowledge (grammar) / Reading,55,5,内容理解（中文）,Comprehension (mid-size passages),3,4,Text of about 450 characters,Essays on daily topics,Ask about reasons and the writer's feelings.
+N4,Language knowledge (grammar) / Reading,55,6,情報検索,Information retrieval,2,2,Notice or guide (about 400 characters),"Posters, guides, timetables",Two questions with different conditions.
+N4,Listening,35,1,課題理解,Task-based comprehension,8,8,What to do next,As N5,
+N4,Listening,35,2,ポイント理解,Comprehension of key points,7,7,Key information,As N5,Often asks for a reason.
+N4,Listening,35,3,発話表現,Verbal expressions,5,5,What to say,As N5,
+N4,Listening,35,4,即時応答,Quick response,8,8,Quick reply,As N5,
+N3,Language knowledge (vocabulary),30,1,漢字読み,Kanji reading,8,8,Kanji readings up to N3,As N5,
+N3,Language knowledge (vocabulary),30,2,表記,Orthography,6,6,Kanji spelling,As N5,
+N3,Language knowledge (vocabulary),30,3,文脈規定,Contextually-defined expressions,11,11,Word in context,As N5,Include compound verbs and set noun+verb pairs.
+N3,Language knowledge (vocabulary),30,4,言い換え類義,Paraphrases,5,5,Same meaning,As N5,
+N3,Language knowledge (vocabulary),30,5,用法,Usage,5,5,Correct use of a word,As N4,
+N3,Language knowledge (grammar) / Reading,70,1,文法形式の判断,Choosing the grammar form,13,13,Grammar forms,As N5,
+N3,Language knowledge (grammar) / Reading,70,2,文の組み立て,Sentence composition (★),5,5,Word order,As N5,
+N3,Language knowledge (grammar) / Reading,70,3,文章の文法,Text grammar,5,5,Grammar in a text,As N5,Essay style (である) appears.
+N3,Language knowledge (grammar) / Reading,70,4,内容理解（短文）,Comprehension (short passages),4,4,Text of about 150-200 characters,"Notes, e-mails, short essays",
+N3,Language knowledge (grammar) / Reading,70,5,内容理解（中文）,Comprehension (mid-size passages),6,6,Text of about 350 characters,Essays and explanations,"Ask about key words, reasons and the main idea."
+N3,Language knowledge (grammar) / Reading,70,6,内容理解（長文）,Comprehension (long passages),4,4,Text of about 550 characters,Essays and letters,Ask about the writer's opinion.
+N3,Language knowledge (grammar) / Reading,70,7,情報検索,Information retrieval,2,2,Guide or notice (about 600 characters),"Ads, brochures, notices",
+N3,Listening,40,1,課題理解,Task-based comprehension,6,6,What to do next,As N5,
+N3,Listening,40,2,ポイント理解,Comprehension of key points,6,6,Key information,As N5,
+N3,Listening,40,3,概要理解,Comprehension of general outline,3,3,Main idea and speaker's view,Hear a talk with no question printed; choose the main point,The question comes after the audio.
+N3,Listening,40,4,発話表現,Verbal expressions,4,4,What to say,As N5,
+N3,Listening,40,5,即時応答,Quick response,9,9,Quick reply,As N5,
+N2,"Language knowledge (vocabulary, grammar) / Reading",105,1,漢字読み,Kanji reading,5,5,Kanji readings up to N2,As N5,
+N2,"Language knowledge (vocabulary, grammar) / Reading",105,2,表記,Orthography,5,5,Kanji spelling,As N5,
+N2,"Language knowledge (vocabulary, grammar) / Reading",105,3,語形成,Word formation,3,5,Prefixes and suffixes,"A word with a blank prefix or suffix (( )社会, 国際( )); choose the part","Common parts: 不, 未, 非, 無, 再, 全; 〜化, 〜的, 〜性, 〜率, 〜者. Some 2021+ papers dropped or cut this part; check."
+N2,"Language knowledge (vocabulary, grammar) / Reading",105,4,文脈規定,Contextually-defined expressions,7,7,Word in context,As N5,
+N2,"Language knowledge (vocabulary, grammar) / Reading",105,5,言い換え類義,Paraphrases,5,5,Same meaning (word level),An underlined word; choose the word or phrase closest in meaning,
+N2,"Language knowledge (vocabulary, grammar) / Reading",105,6,用法,Usage,5,5,Correct use of a word,As N4,
+N2,"Language knowledge (vocabulary, grammar) / Reading",105,7,文法形式の判断,Choosing the grammar form,12,12,Grammar forms,As N5,"Formal patterns (に際して, をめぐって) and keigo."
+N2,"Language knowledge (vocabulary, grammar) / Reading",105,8,文の組み立て,Sentence composition (★),5,5,Word order,As N5,
+N2,"Language knowledge (vocabulary, grammar) / Reading",105,9,文章の文法,Text grammar,5,5,Grammar in a text,As N5,
+N2,"Language knowledge (vocabulary, grammar) / Reading",105,10,内容理解（短文）,Comprehension (short passages),5,5,Text of about 200 characters,"Essays, business notes",
+N2,"Language knowledge (vocabulary, grammar) / Reading",105,11,内容理解（中文）,Comprehension (mid-size passages),9,9,Text of about 500 characters,"Essays, explanations, columns",
+N2,"Language knowledge (vocabulary, grammar) / Reading",105,12,統合理解,Integrated comprehension,2,2,Comparing two texts (about 600 characters total),Two short opinions on one topic; compare them,
+N2,"Language knowledge (vocabulary, grammar) / Reading",105,13,主張理解（長文）,Thematic comprehension (long passages),3,3,The writer's main argument (about 900 characters),A logical essay,
+N2,"Language knowledge (vocabulary, grammar) / Reading",105,14,情報検索,Information retrieval,2,2,Guide or notice (about 700 characters),"Brochures, rules, job ads",
+N2,Listening,50,1,課題理解,Task-based comprehension,5,5,What to do next,As N5,
+N2,Listening,50,2,ポイント理解,Comprehension of key points,6,6,Key information,As N5,
+N2,Listening,50,3,概要理解,Comprehension of general outline,5,5,Main idea,As N3,
+N2,Listening,50,4,即時応答,Quick response,11,12,Quick reply,As N5,
+N2,Listening,50,5,統合理解,Integrated comprehension,4,4,Comparing information from a long talk,"Hear a longer conversation, compare options",

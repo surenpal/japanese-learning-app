@@ -1,0 +1,229 @@
+﻿Level,Lesson theme,Grammar points,IDs
+N5,Advice,1,N5-070
+N5,Already and still,3,"N5-104, N5-105, N5-106"
+N5,Amounts,4,"N5-096, N5-097, N5-098, N5-101"
+N5,Asking questions,8,"N5-016, N5-017, N5-046, N5-047, N5-048, N5-050, N5-083, N5-112"
+N5,Being polite,1,N5-103
+N5,Change,1,N5-039
+N5,Choosing,1,N5-040
+N5,Comparing,5,"N5-085, N5-086, N5-087, N5-088, N5-089"
+N5,Counting,1,N5-111
+N5,Describing things,5,"N5-035, N5-036, N5-037, N5-038, N5-109"
+N5,Describing with clauses,1,N5-093
+N5,Doing two things,1,N5-067
+N5,Experience,1,N5-069
+N5,Explaining,1,N5-082
+N5,Going and coming,1,N5-056
+N5,Guessing,1,N5-084
+N5,How often,2,"N5-107, N5-108"
+N5,How to,1,N5-080
+N5,Inviting and offering,3,"N5-051, N5-052, N5-053"
+N5,Joining actions,1,N5-034
+N5,Joining sentences,6,"N5-006, N5-025, N5-026, N5-027, N5-028, N5-029"
+N5,Likes and skills,2,"N5-090, N5-091"
+N5,Linking nouns,4,"N5-008, N5-014, N5-015, N5-092"
+N5,Listing actions,1,N5-068
+N5,Must,4,"N5-074, N5-075, N5-076, N5-077"
+N5,Ongoing states,3,"N5-060, N5-061, N5-062"
+N5,Order of actions,3,"N5-063, N5-064, N5-065"
+N5,People,1,N5-102
+N5,Permission and rules,4,"N5-071, N5-072, N5-073, N5-095"
+N5,Plans,1,N5-081
+N5,Pointing words,3,"N5-043, N5-044, N5-045"
+N5,Quoting,1,N5-094
+N5,Reasons,3,"N5-023, N5-024, N5-049"
+N5,Requests,3,"N5-057, N5-058, N5-059"
+N5,Saying what things are,3,"N5-001, N5-002, N5-003"
+N5,Sentence endings,3,"N5-018, N5-019, N5-020"
+N5,Time and place,8,"N5-010, N5-011, N5-012, N5-013, N5-021, N5-022, N5-099, N5-100"
+N5,Time clauses,1,N5-066
+N5,Together,1,N5-110
+N5,Too much,1,N5-079
+N5,Topic and subject,3,"N5-004, N5-005, N5-007"
+N5,Verb basics,4,"N5-030, N5-031, N5-032, N5-033"
+N5,Verbs and objects,1,N5-009
+N5,Wants,2,"N5-054, N5-055"
+N5,Where things are,2,"N5-041, N5-042"
+N5,Without,1,N5-078
+N4,Advice,1,N4-087
+N4,Amounts,3,"N4-053, N4-074, N4-108"
+N4,Apologies and thanks,1,N4-066
+N4,Can and can't,3,"N4-001, N4-002, N4-003"
+N4,Change,5,"N4-029, N4-049, N4-080, N4-111, N4-115"
+N4,Choosing,1,N4-073
+N4,Commands,2,"N4-085, N4-086"
+N4,Comparing,2,"N4-096, N4-105"
+N4,Deciding,2,"N4-032, N4-033"
+N4,Degree,5,"N4-098, N4-099, N4-100, N4-101, N4-102"
+N4,Easy and hard,2,"N4-076, N4-077"
+N4,Even if,2,"N4-024, N4-025"
+N4,Feelings,5,"N4-067, N4-082, N4-083, N4-104, N4-110"
+N4,Finishing and regret,1,N4-048
+N4,Giving and receiving,5,"N4-041, N4-042, N4-043, N4-044, N4-045"
+N4,Guessing,3,"N4-011, N4-012, N4-013"
+N4,Habits and effort,1,N4-030
+N4,How often,2,"N4-035, N4-075"
+N4,How things look,4,"N4-014, N4-016, N4-017, N4-019"
+N4,If,6,"N4-020, N4-021, N4-022, N4-023, N4-088, N4-114"
+N4,Joining sentences,2,"N4-103, N4-113"
+N4,Just now,2,"N4-051, N4-052"
+N4,Listing,2,"N4-070, N4-071"
+N4,Making nouns,2,"N4-034, N4-081"
+N4,Materials,1,N4-095
+N4,Must,1,N4-084
+N4,Ongoing states,1,N4-050
+N4,Passive and causative,3,"N4-036, N4-037, N4-039"
+N4,Permission,1,N4-117
+N4,Plans,3,"N4-004, N4-005, N4-006"
+N4,Polite language,7,"N4-089, N4-090, N4-091, N4-092, N4-093, N4-094, N4-107"
+N4,Preparing,1,N4-047
+N4,Purpose,3,"N4-026, N4-027, N4-028"
+N4,Questions in sentences,2,"N4-057, N4-058"
+N4,Reasons,3,"N4-068, N4-069, N4-112"
+N4,Requests,3,"N4-031, N4-038, N4-065"
+N4,Sentence endings,3,"N4-059, N4-060, N4-061"
+N4,Starting and finishing,2,"N4-078, N4-079"
+N4,States,1,N4-056
+N4,Suggestions,1,N4-072
+N4,Thinking and hearing,7,"N4-007, N4-008, N4-009, N4-010, N4-015, N4-018, N4-106"
+N4,Time and place,1,N4-055
+N4,Time clauses,2,"N4-054, N4-097"
+N4,Topic and subject,1,N4-109
+N4,Trying,1,N4-046
+N4,Verb pairs,1,N4-040
+N4,Wants,3,"N4-062, N4-063, N4-064"
+N4,Wishes,1,N4-116
+N3,Adding,4,"N3-009, N3-095, N3-148, N3-150"
+N3,Advice,1,N3-004
+N3,Again,1,N3-061
+N3,Agreeing,1,N3-110
+N3,Already,1,N3-103
+N3,Amounts,7,"N3-014, N3-015, N3-025, N3-037, N3-098, N3-105, N3-115"
+N3,Can and can't,3,"N3-057, N3-139, N3-159"
+N3,Change,5,"N3-026, N3-071, N3-073, N3-079, N3-170"
+N3,Commands,1,N3-041
+N3,Comparing,4,"N3-055, N3-070, N3-129, N3-158"
+N3,Contrast,8,"N3-066, N3-075, N3-140, N3-149, N3-153, N3-156, N3-171, N3-175"
+N3,Degree,11,"N3-002, N3-006, N3-008, N3-011, N3-017, N3-019, N3-024, N3-046, N3-059, N3-062, N3-141"
+N3,Describing things,2,"N3-151, N3-165"
+N3,Doing two things,1,N3-143
+N3,Easy and hard,1,N3-021
+N3,Emphasis,6,"N3-027, N3-035, N3-040, N3-049, N3-091, N3-172"
+N3,Even if,7,"N3-016, N3-045, N3-047, N3-056, N3-074, N3-112, N3-114"
+N3,Feelings,4,"N3-086, N3-119, N3-160, N3-164"
+N3,Finishing,3,"N3-001, N3-036, N3-137"
+N3,Formal writing,2,"N3-167, N3-168"
+N3,Guessing,4,"N3-052, N3-065, N3-130, N3-154"
+N3,How often,3,"N3-023, N3-050, N3-108"
+N3,How things look,3,"N3-102, N3-136, N3-161"
+N3,If,3,"N3-053, N3-092, N3-131"
+N3,Instead,2,"N3-032, N3-069"
+N3,Intention,1,N3-157
+N3,Joining sentences,4,"N3-096, N3-134, N3-135, N3-169"
+N3,Listing,3,"N3-051, N3-085, N3-113"
+N3,Making light of,1,N3-060
+N3,Making words,2,"N3-122, N3-174"
+N3,Memories,1,N3-106
+N3,Movement,1,N3-039
+N3,Must,7,"N3-044, N3-058, N3-100, N3-120, N3-121, N3-123, N3-155"
+N3,Order of actions,2,"N3-118, N3-147"
+N3,Plans,1,N3-145
+N3,Polite language,1,N3-166
+N3,Purpose,2,"N3-054, N3-080"
+N3,Questions in sentences,1,N3-083
+N3,Reasons,9,"N3-042, N3-063, N3-082, N3-088, N3-097, N3-101, N3-109, N3-152, N3-173"
+N3,Regret,2,"N3-005, N3-007"
+N3,Rephrasing,4,"N3-104, N3-126, N3-128, N3-144"
+N3,Results,3,"N3-033, N3-034, N3-142"
+N3,Rules,1,N3-043
+N3,Seeming,2,"N3-018, N3-048"
+N3,Sentence endings,2,"N3-028, N3-038"
+N3,Should,1,N3-010
+N3,Starting and finishing,1,N3-030
+N3,States,2,"N3-089, N3-111"
+N3,Suggestions,2,"N3-029, N3-116"
+N3,Tendency,3,"N3-020, N3-022, N3-090"
+N3,Thinking and hearing,3,"N3-064, N3-081, N3-127"
+N3,Time,3,"N3-012, N3-013, N3-099"
+N3,Time and place,2,"N3-031, N3-133"
+N3,Time clauses,5,"N3-093, N3-094, N3-107, N3-117, N3-146"
+N3,Together,2,"N3-003, N3-132"
+N3,Topics,10,"N3-067, N3-068, N3-072, N3-076, N3-077, N3-078, N3-084, N3-087, N3-124, N3-138"
+N3,Trying,1,N3-162
+N3,Wishes,1,N3-125
+N3,Without,1,N3-163
+N2,Adding,11,"N2-005, N2-007, N2-072, N2-080, N2-084, N2-092, N2-110, N2-120, N2-132, N2-133, N2-173"
+N2,Advice,2,"N2-051, N2-066"
+N2,Again,1,N2-020
+N2,Already,1,N2-163
+N2,Amounts,6,"N2-003, N2-014, N2-032, N2-102, N2-128, N2-141"
+N2,Attitude,1,N2-018
+N2,Can and can't,4,"N2-019, N2-044, N2-050, N2-077"
+N2,Change,4,"N2-004, N2-103, N2-131, N2-171"
+N2,Choosing,2,"N2-002, N2-186"
+N2,Commands,1,N2-143
+N2,Comparing,2,"N2-029, N2-058"
+N2,Conditions,5,"N2-041, N2-130, N2-147, N2-153, N2-181"
+N2,Contrast,13,"N2-015, N2-016, N2-024, N2-025, N2-028, N2-033, N2-040, N2-049, N2-056, N2-086, N2-117, N2-160, N2-174"
+N2,Degree,12,"N2-008, N2-027, N2-031, N2-061, N2-073, N2-079, N2-124, N2-140, N2-164, N2-168, N2-175, N2-178"
+N2,Doing two things,1,N2-170
+N2,Effort,3,"N2-012, N2-145, N2-149"
+N2,Emphasis,2,"N2-083, N2-148"
+N2,Evaluation,10,"N2-009, N2-010, N2-042, N2-063, N2-065, N2-085, N2-090, N2-152, N2-159, N2-189"
+N2,Even if,7,"N2-057, N2-071, N2-087, N2-098, N2-167, N2-169, N2-193"
+N2,Feelings,8,"N2-053, N2-055, N2-068, N2-074, N2-125, N2-127, N2-150, N2-151"
+N2,Finishing,1,N2-113
+N2,Guessing,8,"N2-017, N2-026, N2-043, N2-089, N2-101, N2-121, N2-122, N2-166"
+N2,How often,1,N2-104
+N2,How things look,4,"N2-021, N2-023, N2-060, N2-157"
+N2,If,3,"N2-070, N2-075, N2-187"
+N2,Inviting and offering,1,N2-182
+N2,Joining sentences,5,"N2-134, N2-135, N2-136, N2-138, N2-188"
+N2,Listing,3,"N2-123, N2-156, N2-177"
+N2,Must,5,"N2-078, N2-081, N2-144, N2-180, N2-185"
+N2,No need,1,N2-196
+N2,Order of actions,1,N2-097
+N2,Permission and rules,1,N2-154
+N2,Plans,3,"N2-059, N2-069, N2-183"
+N2,Polite language,1,N2-119
+N2,Reasons,15,"N2-006, N2-011, N2-013, N2-022, N2-030, N2-046, N2-047, N2-052, N2-064, N2-067, N2-105, N2-114, N2-126, N2-172, N2-194"
+N2,Rephrasing,3,"N2-034, N2-158, N2-184"
+N2,Results,3,"N2-001, N2-139, N2-192"
+N2,Seeming,1,N2-037
+N2,Tendency,1,N2-190
+N2,Thinking and hearing,2,"N2-161, N2-162"
+N2,Time,3,"N2-035, N2-142, N2-176"
+N2,Time and place,5,"N2-076, N2-094, N2-106, N2-107, N2-179"
+N2,Time clauses,9,"N2-038, N2-039, N2-082, N2-096, N2-129, N2-146, N2-155, N2-165, N2-191"
+N2,Topics,16,"N2-036, N2-045, N2-048, N2-088, N2-091, N2-093, N2-095, N2-099, N2-100, N2-108, N2-109, N2-115, N2-116, N2-118, N2-137, N2-195"
+N2,Without,4,"N2-054, N2-062, N2-111, N2-112"
+N1,Adding and listing,6,"N1-089, N1-090, N1-091, N1-092, N1-093, N1-141"
+N1,Amounts and minimum,6,"N1-096, N1-097, N1-098, N1-099, N1-100, N1-101"
+N1,As soon as,5,"N1-014, N1-015, N1-016, N1-017, N1-018"
+N1,At the same time,4,"N1-019, N1-020, N1-021, N1-022"
+N1,Basis and standards,3,"N1-106, N1-107, N1-108"
+N1,Choosing,2,"N1-094, N1-095"
+N1,Conditions and necessity,10,"N1-001, N1-002, N1-003, N1-004, N1-035, N1-082, N1-118, N1-119, N1-120, N1-149"
+N1,Contrast and comparison,3,"N1-134, N1-135, N1-150"
+N1,Degree and extremes,14,"N1-044, N1-045, N1-046, N1-047, N1-048, N1-049, N1-050, N1-051, N1-059, N1-060, N1-061, N1-075, N1-136, N1-137"
+N1,Even if and whatever,12,"N1-078, N1-079, N1-080, N1-081, N1-083, N1-084, N1-085, N1-086, N1-087, N1-088, N1-121, N1-151"
+N1,Feelings,4,"N1-067, N1-068, N1-069, N1-152"
+N1,Ignoring and in spite of,3,"N1-115, N1-116, N1-117"
+N1,Likeness,3,"N1-143, N1-144, N1-145"
+N1,Manner and attitude,11,"N1-023, N1-024, N1-025, N1-026, N1-027, N1-028, N1-029, N1-030, N1-031, N1-032, N1-033"
+N1,Must and can't avoid,7,"N1-062, N1-063, N1-064, N1-065, N1-066, N1-072, N1-073"
+N1,Only and none but,5,"N1-005, N1-006, N1-007, N1-008, N1-009"
+N1,Permission and polite forms,1,N1-071
+N1,Processes and stages,3,"N1-109, N1-110, N1-111"
+N1,Purpose and intention,3,"N1-074, N1-076, N1-077"
+N1,Reasons and situations,11,"N1-034, N1-036, N1-037, N1-038, N1-039, N1-040, N1-041, N1-122, N1-140, N1-142, N1-154"
+N1,Results and endings,4,"N1-102, N1-103, N1-104, N1-105"
+N1,Rules and formal statements,2,"N1-147, N1-148"
+N1,Stages and comparison,1,N1-133
+N1,Tendencies,1,N1-139
+N1,Time limits and starting points,4,"N1-010, N1-011, N1-012, N1-013"
+N1,Topics and judgements,11,"N1-042, N1-043, N1-123, N1-124, N1-125, N1-126, N1-127, N1-128, N1-129, N1-138, N1-146"
+N1,Triggers and occasions,3,"N1-112, N1-113, N1-114"
+N1,Viewpoints,3,"N1-130, N1-131, N1-132"
+N1,Wishes,1,N1-153
+N1,Worth and value,8,"N1-052, N1-053, N1-054, N1-055, N1-056, N1-057, N1-058, N1-070"

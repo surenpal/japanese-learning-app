@@ -1,0 +1,62 @@
+理科|science (school subject)||理科{りか}の授業{じゅぎょう}=science class;理科{りか}の実験{じっけん}=a science experiment;理科{りか}系{けい}=science stream|[[理科]]の授業{じゅぎょう}で、植物{しょくぶつ}の観察{かんさつ}をした。|In science class we observed plants.
+零点|zero (score)||零点{れいてん}を取{と}る=get zero;零点{れいてん}の答案{とうあん}=a zero-mark paper;零点{れいてん}に近{ちか}い=nearly zero|名前{なまえ}を書{か}き忘{わす}れて、[[零点]]になった。|I forgot to write my name and got zero.
+アクセント|accent; stress (in speech)||アクセントが違{ちが}う=the accent is different;関西{かんさい}のアクセント=Kansai pitch accent;アクセントをつける=add an accent|東京{とうきょう}と大阪{おおさか}では、言葉{ことば}の[[アクセント]]が違{ちが}う。|Words have a different pitch accent in Tokyo and Osaka.
+宛名|name and address (on mail)||宛名{あてな}を書{か}く=write the address;宛名{あてな}シール=an address label;宛名{あてな}違{ちが}い=wrong address|封筒{ふうとう}に[[宛名]]を書{か}いて、切手{きって}を貼{は}った。|I wrote the address on the envelope and put a stamp on it.
+あらすじ|plot summary; outline||映画{えいが}のあらすじ=a film's plot;あらすじを書{か}く=write a summary;簡単{かんたん}なあらすじ=a brief outline|本{ほん}を読{よ}む前{まえ}に、[[あらすじ]]を調{しら}べた。|I looked up the plot before reading the book.
+英文|English text; English sentences||英文{えいぶん}を読{よ}む=read English text;英文{えいぶん}科{か}=English literature department;英文{えいぶん}メール=an email in English|この[[英文]]を日本語{にほんご}に訳{やく}してください。|Please translate this English text into Japanese.
+英和|English-Japanese (dictionary)||英和{えいわ}辞典{じてん}=an English-Japanese dictionary;英和{えいわ}と和英{わえい}=English-Japanese and Japanese-English;英和{えいわ}を引{ひ}く=look up in an E-J dictionary|わからない単語{たんご}は[[英和]]辞典{じてん}で調{しら}べた。|I looked up words I didn't know in an English-Japanese dictionary.
+送り仮名|okurigana (kana after a kanji)||送{おく}り仮名{がな}を間違{まちが}える=get the okurigana wrong;送{おく}り仮名{がな}のルール=okurigana rules;送{おく}り仮名{がな}をつける=add okurigana|「少ない」の[[送り仮名]]を間違{まちが}えた。|I got the okurigana for "sukunai" wrong.
+解説|explanation; commentary||ニュースの解説{かいせつ}=news commentary;わかりやすい解説{かいせつ}=a clear explanation;解説{かいせつ}者{しゃ}=a commentator|この問題{もんだい}集{しゅう}は、[[解説]]がわかりやすい。|This workbook has clear explanations.
+書留|registered mail||書留{かきとめ}で送{おく}る=send by registered mail;現金{げんきん}書留{かきとめ}=registered cash mail;書留{かきとめ}郵便{ゆうびん}=registered post|大切{たいせつ}な書類{しょるい}なので、[[書留]]で送{おく}った。|They were important papers, so I sent them by registered mail.
+下線|underline||下線{かせん}を引{ひ}く=underline;下線{かせん}部{ぶ}=the underlined part;赤{あか}い下線{かせん}=a red underline|[[下線]]部{ぶ}の言葉{ことば}の意味{いみ}を答{こた}えなさい。|Give the meaning of the underlined words.
+かっこ|brackets||かっこに入{い}れる=put in brackets;かっこの中{なか}=inside the brackets;かっこいい=cool|答{こた}えを[[かっこ]]の中{なか}に書{か}いてください。|Write your answer inside the brackets.
+活字|print; printed type||活字{かつじ}離{ばな}れ=people reading less;活字{かつじ}が大{おお}きい=large print;活字{かつじ}になる=get printed|最近{さいきん}は[[活字]]離{ばな}れが進{すす}み、本{ほん}を読{よ}まない人{ひと}が増{ふ}えた。|Fewer people read printed books these days.
+仮名|kana (Japanese syllabary)||仮名{かな}で書{か}く=write in kana;平仮名{ひらがな}=hiragana;仮名{かな}と漢字{かんじ}=kana and kanji|子{こ}どもは、まず[[仮名]]を覚{おぼ}える。|Children learn kana first.
+仮名遣い|kana spelling||仮名{かな}遣{づか}いの間違{まちが}い=a kana spelling mistake;歴史的{れきしてき}仮名{かな}遣{づか}い=historical kana spelling;正{ただ}しい仮名{かな}遣{づか}い=correct kana spelling|古{ふる}い本{ほん}は、今{いま}と[[仮名遣い]]が違{ちが}う。|Old books use different kana spelling from today.
+漢和|kanji dictionary (Chinese-Japanese)||漢和{かんわ}辞典{じてん}=a kanji dictionary;漢和{かんわ}で調{しら}べる=look up in a kanji dictionary;漢和{かんわ}を引{ひ}く=use a kanji dictionary|読{よ}めない漢字{かんじ}を[[漢和]]辞典{じてん}で調{しら}べた。|I looked up a kanji I couldn't read in a kanji dictionary.
+記号|symbol; sign; mark||記号{きごう}で答{こた}える=answer with a letter;地図{ちず}の記号{きごう}=map symbols;記号{きごう}を選{えら}ぶ=choose a symbol|正{ただ}しい答{こた}えを[[記号]]で選{えら}びなさい。|Choose the correct answer and write its letter.
+行|line (of text)||三行目{さんぎょうめ}=the third line;行{ぎょう}を変{か}える=start a new line;一行{いちぎょう}あける=leave a line|上{うえ}から五[[行]]目{め}を読{よ}んでください。|Please read the fifth line from the top.
+句読点|punctuation marks||句読点{くとうてん}を打{う}つ=put in punctuation;句読点{くとうてん}の位置{いち}=where the punctuation goes;句読点{くとうてん}がない=no punctuation|作文{さくぶん}では、[[句読点]]を正{ただ}しく使{つか}おう。|Use punctuation correctly in your essays.
+敬語|honorific language; polite language||敬語{けいご}を使{つか}う=use polite language;敬語{けいご}が苦手{にがて}=bad at keigo;正{ただ}しい敬語{けいご}=correct keigo|お客様{きゃくさま}には[[敬語]]で話{はな}してください。|Please speak to customers in polite language.
+形容詞|adjective (い-adjective)||形容詞{けいようし}の活用{かつよう}=conjugating adjectives;い形容詞{けいようし}=an i-adjective;形容詞{けいようし}を使{つか}う=use an adjective|「高{たか}い」や「安{やす}い」は[[形容詞]]だ。|"Takai" and "yasui" are adjectives.
+形容動詞|な-adjective (in grammar books)||形容動詞{けいようどうし}の活用{かつよう}=conjugating na-adjectives;形容動詞{けいようどうし}と形容詞{けいようし}=na- and i-adjectives;形容動詞{けいようどうし}を覚{おぼ}える=learn na-adjectives|「静{しず}かだ」は[[形容動詞]]だと国語{こくご}の時間{じかん}に習{なら}った。|We learned in Japanese class that "shizuka da" is a na-adjective.
+原稿|manuscript; draft (for a speech or article)||原稿{げんこう}を書{か}く=write a draft;原稿{げんこう}用紙{ようし}=squared writing paper;スピーチの原稿{げんこう}=a speech script|結婚式{けっこんしき}のスピーチの[[原稿]]を書{か}いた。|I wrote the script for my wedding speech.
+項目|item; heading||項目{こうもく}に分{わ}ける=divide into items;必要{ひつよう}な項目{こうもく}=the items you need;チェック項目{こうもく}=a checklist item|すべての[[項目]]に記入{きにゅう}してください。|Please fill in every item.
+言葉遣い|way of speaking; choice of words||言葉{ことば}遣{づか}いが丁寧{ていねい}=speak politely;言葉{ことば}遣{づか}いに気{き}をつける=watch your language;乱暴{らんぼう}な言葉{ことば}遣{づか}い=rough language|目上{めうえ}の人{ひと}と話{はな}すときは、[[言葉遣い]]に気{き}をつけよう。|Watch your language when you talk to people above you.
+五十音|the Japanese kana chart||五十音{ごじゅうおん}順{じゅん}=kana order;五十音{ごじゅうおん}表{ひょう}=the kana chart;五十音{ごじゅうおん}を覚{おぼ}える=learn the kana|この本{ほん}の索引{さくいん}は[[五十音]]順{じゅん}に並{なら}んでいる。|The index of this book is in kana order.
+索引|index (of a book)||索引{さくいん}で調{しら}べる=look up in the index;索引{さくいん}を引{ひ}く=use the index;巻末{かんまつ}の索引{さくいん}=the index at the back|わからない言葉{ことば}は、後{うし}ろの[[索引]]で探{さが}してください。|Look up words you don't know in the index at the back.
+作者|author; creator||作品{さくひん}の作者{さくしゃ}=the creator of a work;作者{さくしゃ}不明{ふめい}=author unknown;作者{さくしゃ}の気持{きも}ち=the author's feelings|この絵{え}の[[作者]]はわかっていない。|Nobody knows who painted this picture.
+削除|deleting||データを削除{さくじょ}する=delete data;削除{さくじょ}ボタン=delete button;一部{いちぶ}を削除{さくじょ}する=cut a part|間違{まちが}えて大切{たいせつ}なファイルを[[削除]]してしまった。|I deleted an important file by mistake.
+下書き|rough draft||下書{したが}きをする=write a draft;手紙{てがみ}の下書{したが}き=a draft letter;鉛筆{えんぴつ}で下書{したが}き=sketch in pencil|メールは[[下書き]]をしてから送{おく}るようにしている。|I always write a draft before sending an email.
+執筆|writing (books or articles)|書|小説{しょうせつ}を執筆{しっぴつ}する=write a novel;執筆{しっぴつ}中{ちゅう}=in the middle of writing;執筆{しっぴつ}者{しゃ}=the writer|先生{せんせい}は今{いま}、新{あたら}しい本{ほん}を[[執筆]]中{ちゅう}だ。|The professor is writing a new book now.
+社説|newspaper editorial||新聞{しんぶん}の社説{しゃせつ}=a newspaper editorial;社説{しゃせつ}を読{よ}む=read the editorial;今日{きょう}の社説{しゃせつ}=today's editorial|父{ちち}は毎朝{まいあさ}、新聞{しんぶん}の[[社説]]を読{よ}む。|My father reads the editorial every morning.
+主語|subject (of a sentence)||主語{しゅご}と述語{じゅつご}=subject and predicate;主語{しゅご}を省{はぶ}く=leave out the subject;文{ぶん}の主語{しゅご}=the subject of a sentence|日本語{にほんご}では[[主語]]がよく省略{しょうりゃく}される。|In Japanese the subject is often left out.
+書籍|books; publications|書|書籍{しょせき}売{う}り場{ば}=the books section;電子{でんし}書籍{しょせき}=e-books;書籍{しょせき}化{か}=publication as a book|最近{さいきん}は電子{でんし}[[書籍]]で本{ほん}を読{よ}む人{ひと}が増{ふ}えた。|More people read e-books these days.
+熟語|kanji compound; idiom||四字{よじ}熟語{じゅくご}=four-character idiom;熟語{じゅくご}を覚{おぼ}える=learn compounds;漢字{かんじ}の熟語{じゅくご}=kanji compounds|「一石二鳥{いっせきにちょう}」は有名{ゆうめい}な四字{よじ}[[熟語]]だ。|"Isseki nichō" is a famous four-character idiom.
+述語|predicate||述語{じゅつご}を探{さが}す=find the predicate;主語{しゅご}と述語{じゅつご}=subject and predicate;文{ぶん}の述語{じゅつご}=the predicate of a sentence|この文{ぶん}の[[述語]]はどれですか。|Which word is the predicate in this sentence?
+随筆|essay (personal)|書|随筆{ずいひつ}を書{か}く=write essays;随筆{ずいひつ}集{しゅう}=a collection of essays;有名{ゆうめい}な随筆{ずいひつ}=a famous essay|祖父{そふ}は旅{たび}の思{おも}い出{で}を[[随筆]]にまとめた。|My grandfather wrote up his travel memories as essays.
+図鑑|illustrated guidebook||動物{どうぶつ}図鑑{ずかん}=an animal guide;植物{しょくぶつ}図鑑{ずかん}=a plant guide;図鑑{ずかん}で調{しら}べる=look up in a picture guide|子{こ}どもは昆虫{こんちゅう}の[[図鑑]]を毎日{まいにち}見{み}ている。|My child looks at an insect guidebook every day.
+清書|clean copy; writing out neatly||清書{せいしょ}する=make a fair copy;清書{せいしょ}用{よう}の紙{かみ}=paper for the final copy;下書{したが}きを清書{せいしょ}する=copy out a draft neatly|下書{したが}きをしてから、ペンで[[清書]]した。|After drafting it, I wrote it out neatly in pen.
+全集|complete works||作家{さっか}の全集{ぜんしゅう}=a writer's complete works;全集{ぜんしゅう}をそろえる=collect the complete set;美術{びじゅつ}全集{ぜんしゅう}=a complete art series|祖父{そふ}の本棚{ほんだな}には、作家{さっか}の[[全集]]が並{なら}んでいる。|Complete works of writers line my grandfather's bookshelves.
+送料|postage; delivery charge||送料{そうりょう}無料{むりょう}=free delivery;送料{そうりょう}込{こ}み=delivery included;送料{そうりょう}がかかる=there's a delivery charge|三千円{さんぜんえん}以上{いじょう}買{か}うと、[[送料]]が無料{むりょう}になる。|Delivery is free if you spend over 3,000 yen.
+速達|express mail||速達{そくたつ}で送{おく}る=send by express;速達{そくたつ}料金{りょうきん}=express fee;速達{そくたつ}郵便{ゆうびん}=express post|明日{あした}までに届{とど}けたいので、[[速達]]で送{おく}った。|I want it to arrive by tomorrow, so I sent it express.
+単数|singular (grammar)||単数{たんすう}と複数{ふくすう}=singular and plural;単数{たんすう}形{けい}=singular form;単数{たんすう}の名詞{めいし}=a singular noun|英語{えいご}の名詞{めいし}には[[単数]]と複数{ふくすう}がある。|English nouns have singular and plural forms.
+短編|short (story or film)||短編{たんぺん}小説{しょうせつ}=a short story;短編{たんぺん}映画{えいが}=a short film;短編{たんぺん}集{しゅう}=a short story collection|寝{ね}る前{まえ}に[[短編]]小説{しょうせつ}を一{ひと}つ読{よ}む。|I read one short story before bed.
+代名詞|pronoun; byword||人称{にんしょう}代名詞{だいめいし}=personal pronoun;代名詞{だいめいし}を使{つか}う=use a pronoun;成功{せいこう}の代名詞{だいめいし}=a byword for success|「これ」や「それ」は[[代名詞]]だ。|"Kore" and "sore" are pronouns.
+テーマ|theme; topic||テーマを決{き}める=choose a topic;研究{けんきゅう}テーマ=a research topic;テーマソング=a theme song|作文{さくぶん}の[[テーマ]]は「わたしの夢{ゆめ}」だ。|The essay topic is "My dream".
+伝記|biography||偉人{いじん}の伝記{でんき}=a biography of a great person;伝記{でんき}を読{よ}む=read a biography;伝記{でんき}映画{えいが}=a biopic|子{こ}どものころ、エジソンの[[伝記]]を読{よ}んだ。|As a child I read a biography of Edison.
+投書|letter to a newspaper; complaint letter||新聞{しんぶん}に投書{とうしょ}する=write to a newspaper;投書{とうしょ}欄{らん}=letters page;投書{とうしょ}箱{ばこ}=a suggestion box|祖母{そぼ}の[[投書]]が新聞{しんぶん}に載{の}った。|My grandmother's letter appeared in the newspaper.
+童話|children's story; fairy tale||童話{どうわ}を読{よ}む=read a fairy tale;日本{にほん}の童話{どうわ}=Japanese children's stories;童話{どうわ}作家{さっか}=a children's writer|寝{ね}る前{まえ}に、子{こ}どもに[[童話]]を読{よ}んであげる。|I read my child a story before bed.
+筆者|writer; author (of a text)|書|筆者{ひっしゃ}の意見{いけん}=the writer's opinion;筆者{ひっしゃ}が言{い}いたいこと=what the writer means;筆者{ひっしゃ}の考{かんが}え=the author's view|[[筆者]]が一番{いちばん}言{い}いたいことは何{なん}ですか。|What does the writer most want to say?
+百科事典|encyclopedia||百科{ひゃっか}事典{じてん}で調{しら}べる=look up in an encyclopedia;子{こ}ども向{む}けの百科{ひゃっか}事典{じてん}=a children's encyclopedia;歩{ある}く百科{ひゃっか}事典{じてん}=a walking encyclopedia|昔{むかし}はわからないことを[[百科事典]]で調{しら}べた。|In the past we looked things up in an encyclopedia.
+表紙|cover (of a book or magazine)||本{ほん}の表紙{ひょうし}=a book cover;雑誌{ざっし}の表紙{ひょうし}=a magazine cover;表紙{ひょうし}を飾{かざ}る=be on the cover|この本{ほん}は[[表紙]]の絵{え}がきれいで、買{か}ってしまった。|The cover art was so pretty that I bought this book.
+評論|criticism; review||映画{えいが}評論{ひょうろん}=film criticism;評論{ひょうろん}家{か}=a critic;評論{ひょうろん}を書{か}く=write a review|彼{かれ}は新聞{しんぶん}に音楽{おんがく}の[[評論]]を書{か}いている。|He writes music reviews for a newspaper.
+便箋|letter paper||便箋{びんせん}と封筒{ふうとう}=letter paper and envelopes;かわいい便箋{びんせん}=pretty notepaper;便箋{びんせん}三枚{さんまい}=three sheets of letter paper|祖母{そぼ}に、きれいな[[便箋]]で手紙{てがみ}を書{か}いた。|I wrote a letter to my grandmother on pretty notepaper.
+副詞|adverb||副詞{ふくし}を使{つか}う=use an adverb;程度{ていど}の副詞{ふくし}=adverbs of degree;副詞{ふくし}の位置{いち}=where adverbs go|「とても」や「ゆっくり」は[[副詞]]だ。|"Totemo" and "yukkuri" are adverbs.
+符号|sign; code; symbol|書|プラスの符号{ふごう}=a plus sign;符号{ふごう}をつける=add a mark;符号{ふごう}化{か}=encoding|数学{すうがく}では、マイナスの[[符号]]を忘{わす}れないように。|In maths, don't forget the minus sign.
+#syn 作者 or 筆者?|作者{さくしゃ}=the creator of a work: a novel, picture or song.|筆者{ひっしゃ}=the writer of the text you are reading (essays, articles, test passages).|この小説{しょうせつ}の作者{さくしゃ}は有名{ゆうめい}だ。=The author of this novel is famous.=1|筆者{ひっしゃ}の意見{いけん}に賛成{さんせい}だ。=I agree with the writer's view.=1|この絵{え}の筆者{ひっしゃ}はだれ？=For pictures and art: use 作者.=0
+#syn 書留 or 速達?|書留{かきとめ}=registered mail: it's tracked and signed for, so it's safe.|速達{そくたつ}=express mail: it arrives faster.|現金{げんきん}を書留{かきとめ}で送{おく}った。=I sent cash by registered mail.=1|急{いそ}ぎの手紙{てがみ}を速達{そくたつ}で出{だ}した。=I sent an urgent letter by express.=1|急{いそ}ぐので書留{かきとめ}で出{だ}した。=For speed: use 速達.=0
+#reg 書籍{しょせき}|本{ほん}|book
+#reg 筆者{ひっしゃ}|書{か}いた人{ひと}|writer
+#reg 執筆{しっぴつ}する|書{か}く|write
+#use 原稿 言葉遣い 削除

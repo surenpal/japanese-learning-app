@@ -1,0 +1,307 @@
+﻿Stem,Answer,Wrong 1,Wrong 2,Wrong 3,English,From example,Grammar point,Status
+わたし（　　）学生です。,は,が,を,に,I am a student.,N5-001-1,です,draft - check that no wrong option also makes a correct sentence
+きょう（　　）日曜日です。,は,が,を,に,Today is Sunday.,N5-001-2,です,draft - check that no wrong option also makes a correct sentence
+この本（　　）三百円です。,は,が,を,に,This book is 300 yen.,N5-001-3,です,draft - check that no wrong option also makes a correct sentence
+あした（　　）休みだ。,は,が,を,に,Tomorrow is a day off.,N5-002-1,だ,draft - check that no wrong option also makes a correct sentence
+あの人（　　）先生だ。,は,が,を,に,That person is a teacher.,N5-002-2,だ,draft - check that no wrong option also makes a correct sentence
+きのう（　　）雨だった。,は,が,を,に,It was rainy yesterday.,N5-002-3,だ,draft - check that no wrong option also makes a correct sentence
+これはわたし（　　）かさじゃない。,の,が,に,を,This isn't my umbrella.,N5-003-1,じゃない・ではない,draft - check that no wrong option also makes a correct sentence
+田中さんは学生（　　）はありません。,で,に,を,へ,Mr Tanaka is not a student.,N5-003-2,じゃない・ではない,draft - check that no wrong option also makes a correct sentence
+その店（　　）しずかじゃなかった。,は,が,を,に,That shop wasn't quiet.,N5-003-3,じゃない・ではない,draft - check that no wrong option also makes a correct sentence
+わたし（　　）マリアです。,は,が,を,に,I'm Maria.,N5-004-1,は,draft - check that no wrong option also makes a correct sentence
+肉は食べますが、魚（　　）食べません。,は,が,を,に,"I eat meat, but I don't eat fish.",N5-004-2,は,draft - check that no wrong option also makes a correct sentence
+きょう（　　）暑いですね。,は,が,を,に,"It's hot today, isn't it?",N5-004-3,は,draft - check that no wrong option also makes a correct sentence
+だれ（　　）来ましたか。,が,は,を,で,Who came?,N5-005-1,が,draft - check that no wrong option also makes a correct sentence
+田中さん（　　）来ました。,が,は,を,で,Mr Tanaka came.,N5-005-2,が,draft - check that no wrong option also makes a correct sentence
+あそこに大きい犬（　　）います。,が,は,を,で,There is a big dog over there.,N5-005-3,が,draft - check that no wrong option also makes a correct sentence
+この店（　　）安いですが、おいしいです。,は,が,を,に,This shop is cheap but tasty.,N5-006-1,が (but),draft - check that no wrong option also makes a correct sentence
+行きたいですが、時間（　　）ありません。,が,は,を,で,"I want to go, but I don't have time.",N5-006-2,が (but),draft - check that no wrong option also makes a correct sentence
+すみませんが、駅（　　）どこですか。,は,が,を,に,"Excuse me, but where is the station?",N5-006-3,が (but),draft - check that no wrong option also makes a correct sentence
+わたし（　　）学生です。,も,は,が,を,I'm a student too.,N5-007-1,も,draft - check that no wrong option also makes a correct sentence
+田中さんは肉（　　）魚も食べます。,も,は,が,を,Mr Tanaka eats both meat and fish.,N5-007-2,も,draft - check that no wrong option also makes a correct sentence
+きのうはどこ（　　）も行きませんでした。,へ,を,で,の,I didn't go anywhere yesterday.,N5-007-3,も,draft - check that no wrong option also makes a correct sentence
+これはわたし（　　）かばんです。,の,が,に,を,This is my bag.,N5-008-1,の,draft - check that no wrong option also makes a correct sentence
+日本語の先生（　　）やさしいです。,は,が,を,に,The Japanese teacher is kind.,N5-008-2,の,draft - check that no wrong option also makes a correct sentence
+あれは日本（　　）車です。,の,が,に,を,That is a Japanese car.,N5-008-3,の,draft - check that no wrong option also makes a correct sentence
+毎朝パン（　　）食べます。,を,が,に,で,I eat bread every morning.,N5-009-1,を,draft - check that no wrong option also makes a correct sentence
+手紙（　　）書きました。,を,が,に,で,I wrote a letter.,N5-009-2,を,draft - check that no wrong option also makes a correct sentence
+この道（　　）まっすぐ行ってください。,を,が,に,で,Please go straight along this road.,N5-009-3,を,draft - check that no wrong option also makes a correct sentence
+七時（　　）起きます。,に,で,を,へ,I get up at seven.,N5-010-1,"に (time, place, target)",draft - check that no wrong option also makes a correct sentence
+ねこはいす（　　）下にいます。,の,が,に,を,The cat is under the chair.,N5-010-2,"に (time, place, target)",draft - check that no wrong option also makes a correct sentence
+母に花（　　）あげました。,を,が,に,で,I gave flowers to my mother.,N5-010-3,"に (time, place, target)",draft - check that no wrong option also makes a correct sentence
+あした東京（　　）行きます。,へ,を,で,の,I'm going to Tokyo tomorrow.,N5-011-1,へ,draft - check that no wrong option also makes a correct sentence
+何時にうち（　　）帰りますか。,へ,を,で,の,What time will you go home?,N5-011-2,へ,draft - check that no wrong option also makes a correct sentence
+母へ（　　）手紙を書きました。,の,が,に,を,I wrote a letter to my mother.,N5-011-3,へ,draft - check that no wrong option also makes a correct sentence
+図書館（　　）勉強します。,で,に,を,へ,I study at the library.,N5-012-1,で (place of action),draft - check that no wrong option also makes a correct sentence
+きのうデパートでくつ（　　）買いました。,を,が,に,で,Yesterday I bought shoes at a department store.,N5-012-2,で (place of action),draft - check that no wrong option also makes a correct sentence
+駅の前（　　）友だちに会います。,で,に,を,へ,I'll meet my friend in front of the station.,N5-012-3,で (place of action),draft - check that no wrong option also makes a correct sentence
+バスで学校（　　）行きます。,へ,を,で,の,I go to school by bus.,N5-013-1,"で (means, material, scope)",draft - check that no wrong option also makes a correct sentence
+はしでごはん（　　）食べます。,を,が,に,で,I eat rice with chopsticks.,N5-013-2,"で (means, material, scope)",draft - check that no wrong option also makes a correct sentence
+りんごは三つ（　　）二百円です。,で,に,を,へ,Apples are 200 yen for three.,N5-013-3,"で (means, material, scope)",draft - check that no wrong option also makes a correct sentence
+パンと牛乳（　　）買いました。,を,が,に,で,I bought bread and milk.,N5-014-1,"と (and, with)",draft - check that no wrong option also makes a correct sentence
+友だちと映画（　　）見ました。,を,が,に,で,I watched a film with a friend.,N5-014-2,"と (and, with)",draft - check that no wrong option also makes a correct sentence
+兄と弟（　　）います。,が,は,を,で,I have an older brother and a younger brother.,N5-014-3,"と (and, with)",draft - check that no wrong option also makes a correct sentence
+かばんの中に本（　　）ノートがあります。,や,と,も,の,"There are books, notebooks and so on in my bag.",N5-015-1,や,draft - check that no wrong option also makes a correct sentence
+休みの日はテレビ（　　）見たり、本や新聞を読んだりします。,を,が,に,で,"On my days off I watch TV and read books, newspapers and such.",N5-015-2,や,draft - check that no wrong option also makes a correct sentence
+店でりんご（　　）バナナなどを買いました。,や,と,も,の,At the shop I bought things like apples and bananas.,N5-015-3,や,draft - check that no wrong option also makes a correct sentence
+これ（　　）何ですか。,は,が,を,に,What is this?,N5-016-1,か (question),draft - check that no wrong option also makes a correct sentence
+あした学校（　　）行きますか。,へ,を,で,の,Are you going to school tomorrow?,N5-016-2,か (question),draft - check that no wrong option also makes a correct sentence
+コーヒー（　　）いかがですか。,は,が,を,に,Would you like some coffee?,N5-016-3,か (question),draft - check that no wrong option also makes a correct sentence
+コーヒーか紅茶（　　）飲みます。,を,が,に,で,I'll drink coffee or tea.,N5-017-1,〜か〜か,draft - check that no wrong option also makes a correct sentence
+月曜日か火曜日（　　）行きます。,に,で,を,へ,I'll go on Monday or Tuesday.,N5-017-2,〜か〜か,draft - check that no wrong option also makes a correct sentence
+何（　　）飲みませんか。,か,よ,ね,の,Won't you have something to drink?,N5-017-3,〜か〜か,draft - check that no wrong option also makes a correct sentence
+あした（　　）九時ですね。,は,が,を,に,"Tomorrow is at nine, right?",N5-018-3,ね,draft - check that no wrong option also makes a correct sentence
+駅（　　）あそこですよ。,は,が,を,に,The station is over there.,N5-019-3,よ,draft - check that no wrong option also makes a correct sentence
+日本（　　）行きたいなあ。,へ,を,で,の,I really wish I could go to Japan.,N5-020-2,なあ,draft - check that no wrong option also makes a correct sentence
+きょう（　　）寒いなあ。,は,が,を,に,"Boy, it's cold today.",N5-020-3,なあ,draft - check that no wrong option also makes a correct sentence
+学校は八時（　　）です。,から,まで,に,で,School starts at eight.,N5-021-1,から (from),draft - check that no wrong option also makes a correct sentence
+駅から家（　　）歩きます。,まで,から,に,で,I walk from the station to my house.,N5-021-2,から (from),draft - check that no wrong option also makes a correct sentence
+友だちから手紙（　　）来ました。,が,は,を,で,A letter came from a friend.,N5-021-3,から (from),draft - check that no wrong option also makes a correct sentence
+九時から五時（　　）働きます。,まで,から,に,で,I work from nine to five.,N5-022-1,まで,draft - check that no wrong option also makes a correct sentence
+駅までいっしょ（　　）行きましょう。,に,で,を,へ,Let's go together as far as the station.,N5-022-2,まで,draft - check that no wrong option also makes a correct sentence
+きのうは夜おそく（　　）勉強しました。,まで,から,に,で,Yesterday I studied until late at night.,N5-022-3,まで,draft - check that no wrong option also makes a correct sentence
+雨が降っているから、かさ（　　）持って行きます。,を,が,に,で,"It's raining, so I'll take an umbrella.",N5-023-1,から (because),draft - check that no wrong option also makes a correct sentence
+あしたはテストですから、きょう（　　）勉強します。,は,が,を,に,"I have a test tomorrow, so I'll study today.",N5-023-2,から (because),draft - check that no wrong option also makes a correct sentence
+ひまだから、映画を見（　　）行こう。,に,で,を,へ,"I'm free, so let's go and see a film.",N5-023-3,から (because),draft - check that no wrong option also makes a correct sentence
+頭が痛いので、きょう（　　）休みます。,は,が,を,に,"I have a headache, so I'll take today off.",N5-024-1,ので,draft - check that no wrong option also makes a correct sentence
+日曜日なので、銀行（　　）休みです。,は,が,を,に,"It's Sunday, so the bank is closed.",N5-024-2,ので,draft - check that no wrong option also makes a correct sentence
+電車がおそかったので、学校（　　）おくれました。,に,で,を,へ,"The train was slow, so I was late for school.",N5-024-3,ので,draft - check that no wrong option also makes a correct sentence
+この服（　　）高いけど、かわいい。,は,が,を,に,"These clothes are expensive, but cute.",N5-025-1,けど・けれども,draft - check that no wrong option also makes a correct sentence
+行きたいけれども、時間（　　）ありません。,が,は,を,で,"I want to go, but I don't have time.",N5-025-2,けど・けれども,draft - check that no wrong option also makes a correct sentence
+すみません、駅（　　）行きたいんですけど…。,に,で,を,へ,"Excuse me, I'd like to go to the station...",N5-025-3,けど・けれども,draft - check that no wrong option also makes a correct sentence
+きのうは雨でした。（　　）も、楽しかったです。,で,に,を,へ,It rained yesterday. But it was fun.,N5-026-1,でも,draft - check that no wrong option also makes a correct sentence
+日本語はむずかしいです。（　　）も、おもしろいです。,で,に,を,へ,Japanese is hard. But it's interesting.,N5-026-2,でも,draft - check that no wrong option also makes a correct sentence
+行きたい。で（　　）、お金がない。,も,は,が,を,I want to go. But I have no money.,N5-026-3,でも,draft - check that no wrong option also makes a correct sentence
+この町（　　）小さいです。しかし、とても有名です。,は,が,を,に,"This town is small. However, it is very famous.",N5-027-1,しかし,draft - check that no wrong option also makes a correct sentence
+薬を飲みました。しかし、まだ頭（　　）痛いです。,が,は,を,で,"I took medicine. However, my head still hurts.",N5-027-3,しかし,draft - check that no wrong option also makes a correct sentence
+朝ごはんを食べました。そして、学校（　　）行きました。,へ,を,で,の,I ate breakfast. And then I went to school.,N5-028-1,そして,draft - check that no wrong option also makes a correct sentence
+この部屋（　　）広いです。そして、明るいです。,は,が,を,に,This room is spacious. And it's bright.,N5-028-2,そして,draft - check that no wrong option also makes a correct sentence
+日曜日はそうじ（　　）しました。そして、買い物に行きました。,を,が,に,で,On Sunday I cleaned. Then I went shopping.,N5-028-3,そして,draft - check that no wrong option also makes a correct sentence
+宿題をしました。それ（　　）、テレビを見ました。,から,まで,に,で,"I did my homework. After that, I watched TV.",N5-029-1,それから,draft - check that no wrong option also makes a correct sentence
+牛乳を買ってください。それ（　　）、パンもお願いします。,から,まで,に,で,"Please buy milk. And bread too, please.",N5-029-2,それから,draft - check that no wrong option also makes a correct sentence
+駅まで歩いて、それ（　　）バスに乗ります。,から,まで,に,で,"I walk to the station, and then take a bus.",N5-029-3,それから,draft - check that no wrong option also makes a correct sentence
+毎日日本語（　　）勉強します。,を,が,に,で,I study Japanese every day.,N5-030-1,ます,draft - check that no wrong option also makes a correct sentence
+あした友だち（　　）会います。,に,で,を,へ,I'll meet a friend tomorrow.,N5-030-2,ます,draft - check that no wrong option also makes a correct sentence
+きのうは何（　　）食べませんでした。,も,は,が,を,I didn't eat anything yesterday.,N5-030-3,ます,draft - check that no wrong option also makes a correct sentence
+毎日ジュース（　　）飲む。,を,が,に,で,I drink juice every day.,N5-031-1,辞書形 (dictionary form),draft - check that no wrong option also makes a correct sentence
+あした七時（　　）起きる。,に,で,を,へ,I'll get up at seven tomorrow.,N5-031-2,辞書形 (dictionary form),draft - check that no wrong option also makes a correct sentence
+寝る前に本（　　）読む。,を,が,に,で,I read before I go to bed.,N5-031-3,辞書形 (dictionary form),draft - check that no wrong option also makes a correct sentence
+きょうは学校（　　）行かない。,へ,を,で,の,I'm not going to school today.,N5-032-1,ない形 (negative form),draft - check that no wrong option also makes a correct sentence
+肉（　　）食べない。,は,が,を,に,I don't eat meat.,N5-032-2,ない形 (negative form),draft - check that no wrong option also makes a correct sentence
+お金（　　）ない。,が,は,を,で,I have no money.,N5-032-3,ない形 (negative form),draft - check that no wrong option also makes a correct sentence
+きのう友だちと映画（　　）見た。,を,が,に,で,I saw a film with a friend yesterday.,N5-033-1,た形 (past form),draft - check that no wrong option also makes a correct sentence
+もう宿題（　　）した。,を,が,に,で,I already did my homework.,N5-033-2,た形 (past form),draft - check that no wrong option also makes a correct sentence
+けさは朝ごはん（　　）食べなかった。,を,が,に,で,I didn't eat breakfast this morning.,N5-033-3,た形 (past form),draft - check that no wrong option also makes a correct sentence
+朝起きて、顔（　　）洗います。,を,が,に,で,I get up in the morning and wash my face.,N5-034-1,て形 (te-form linking),draft - check that no wrong option also makes a correct sentence
+デパートへ行って、くつ（　　）買いました。,を,が,に,で,I went to a department store and bought shoes.,N5-034-2,て形 (te-form linking),draft - check that no wrong option also makes a correct sentence
+毎日歩いて学校（　　）行きます。,へ,を,で,の,I walk to school every day.,N5-034-3,て形 (te-form linking),draft - check that no wrong option also makes a correct sentence
+この本（　　）おもしろいです。,は,が,を,に,This book is interesting.,N5-035-1,い-adjectives,draft - check that no wrong option also makes a correct sentence
+きのう（　　）とても寒かったです。,は,が,を,に,It was very cold yesterday.,N5-035-2,い-adjectives,draft - check that no wrong option also makes a correct sentence
+このかばん（　　）あまり高くないです。,は,が,を,に,This bag isn't very expensive.,N5-035-3,い-adjectives,draft - check that no wrong option also makes a correct sentence
+この町（　　）しずかです。,は,が,を,に,This town is quiet.,N5-036-1,な-adjectives,draft - check that no wrong option also makes a correct sentence
+ここ（　　）ゆうめいなレストランです。,は,が,を,に,This is a famous restaurant.,N5-036-2,な-adjectives,draft - check that no wrong option also makes a correct sentence
+部屋（　　）きれいじゃありませんでした。,は,が,を,に,The room wasn't clean.,N5-036-3,な-adjectives,draft - check that no wrong option also makes a correct sentence
+この店（　　）安くて、おいしいです。,は,が,を,に,This shop is cheap and tasty.,N5-037-1,〜くて・〜で (linking adjectives),draft - check that no wrong option also makes a correct sentence
+先生（　　）しんせつで、おもしろいです。,は,が,を,に,The teacher is kind and funny.,N5-037-2,〜くて・〜で (linking adjectives),draft - check that no wrong option also makes a correct sentence
+この部屋（　　）広くて明るいです。,は,が,を,に,This room is large and bright.,N5-037-3,〜くて・〜で (linking adjectives),draft - check that no wrong option also makes a correct sentence
+図書館で（　　）しずかに話してください。,は,が,を,に,Please talk quietly in the library.,N5-038-2,〜く・〜に (adverbs from adjectives),draft - check that no wrong option also makes a correct sentence
+字（　　）きれいに書きましょう。,を,が,に,で,Let's write the letters neatly.,N5-038-3,〜く・〜に (adverbs from adjectives),draft - check that no wrong option also makes a correct sentence
+春（　　）なって、暖かくなりました。,に,で,を,へ,Spring has come and it's got warm.,N5-039-1,なる,draft - check that no wrong option also makes a correct sentence
+弟は医者（　　）なりました。,に,で,を,へ,My younger brother became a doctor.,N5-039-2,なる,draft - check that no wrong option also makes a correct sentence
+部屋（　　）きれいになりました。,が,は,を,で,The room got clean.,N5-039-3,なる,draft - check that no wrong option also makes a correct sentence
+わたしはコーヒー（　　）します。,に,で,を,へ,I'll have coffee.,N5-040-1,〜にする,draft - check that no wrong option also makes a correct sentence
+旅行は北海道（　　）しましょう。,に,で,を,へ,Let's make the trip to Hokkaido.,N5-040-2,〜にする,draft - check that no wrong option also makes a correct sentence
+誕生日のプレゼント（　　）何にしますか。,は,が,を,に,What will you choose for the birthday present?,N5-040-3,〜にする,draft - check that no wrong option also makes a correct sentence
+机の上（　　）ペンがあります。,に,で,を,へ,There is a pen on the desk.,N5-041-1,がある・がいる,draft - check that no wrong option also makes a correct sentence
+公園に子ども（　　）たくさんいます。,が,は,を,で,There are lots of children in the park.,N5-041-2,がある・がいる,draft - check that no wrong option also makes a correct sentence
+わたしは兄（　　）二人います。,が,は,を,で,I have two older brothers.,N5-041-3,がある・がいる,draft - check that no wrong option also makes a correct sentence
+トイレはあそこ（　　）あります。,に,で,を,へ,The toilet is over there.,N5-042-1,〜は〜にある・いる,draft - check that no wrong option also makes a correct sentence
+母は台所（　　）います。,に,で,を,へ,My mother is in the kitchen.,N5-042-2,〜は〜にある・いる,draft - check that no wrong option also makes a correct sentence
+わたしのかぎ（　　）どこにありますか。,は,が,を,に,Where is my key?,N5-042-3,〜は〜にある・いる,draft - check that no wrong option also makes a correct sentence
+これ（　　）何ですか。,は,が,を,に,What is this?,N5-043-1,これ・それ・あれ・どれ,draft - check that no wrong option also makes a correct sentence
+それはわたし（　　）かさです。,の,が,に,を,That is my umbrella.,N5-043-2,これ・それ・あれ・どれ,draft - check that no wrong option also makes a correct sentence
+どれがあなた（　　）かばんですか。,の,が,に,を,Which one is your bag?,N5-043-3,これ・それ・あれ・どれ,draft - check that no wrong option also makes a correct sentence
+この本（　　）おもしろいです。,は,が,を,に,This book is interesting.,N5-044-1,この・その・あの・どの,draft - check that no wrong option also makes a correct sentence
+あの人（　　）だれですか。,は,が,を,に,Who is that person?,N5-044-2,この・その・あの・どの,draft - check that no wrong option also makes a correct sentence
+どの電車（　　）乗りますか。,に,で,を,へ,Which train will you take?,N5-044-3,この・その・あの・どの,draft - check that no wrong option also makes a correct sentence
+ここはわたし（　　）学校です。,の,が,に,を,This is my school.,N5-045-1,ここ・そこ・あそこ・どこ,draft - check that no wrong option also makes a correct sentence
+トイレ（　　）あそこです。,は,が,を,に,The toilet is over there.,N5-045-2,ここ・そこ・あそこ・どこ,draft - check that no wrong option also makes a correct sentence
+すみません、駅（　　）どこですか。,は,が,を,に,"Excuse me, where is the station?",N5-045-3,ここ・そこ・あそこ・どこ,draft - check that no wrong option also makes a correct sentence
+それ（　　）何ですか。,は,が,を,に,What is that?,N5-046-1,何・だれ・いつ・どこ (question words),draft - check that no wrong option also makes a correct sentence
+誕生日（　　）いつですか。,は,が,を,に,When is your birthday?,N5-046-2,何・だれ・いつ・どこ (question words),draft - check that no wrong option also makes a correct sentence
+このりんご（　　）いくらですか。,は,が,を,に,How much is this apple?,N5-046-3,何・だれ・いつ・どこ (question words),draft - check that no wrong option also makes a correct sentence
+どんな音楽（　　）好きですか。,が,は,を,で,What kind of music do you like?,N5-047-1,どんな,draft - check that no wrong option also makes a correct sentence
+先生（　　）どんな人ですか。,は,が,を,に,What kind of person is the teacher?,N5-047-2,どんな,draft - check that no wrong option also makes a correct sentence
+どんな料理（　　）作りましたか。,を,が,に,で,What kind of food did you make?,N5-047-3,どんな,draft - check that no wrong option also makes a correct sentence
+日本の生活（　　）どうですか。,は,が,を,に,How is life in Japan?,N5-048-1,どう・いかが,draft - check that no wrong option also makes a correct sentence
+お茶（　　）いかがですか。,は,が,を,に,Would you like some tea?,N5-048-2,どう・いかが,draft - check that no wrong option also makes a correct sentence
+あした（　　）どうですか。,は,が,を,に,How about tomorrow?,N5-048-3,どう・いかが,draft - check that no wrong option also makes a correct sentence
+なぜ日本語（　　）勉強していますか。,を,が,に,で,Why are you studying Japanese?,N5-049-2,どうして・なぜ,draft - check that no wrong option also makes a correct sentence
+駅（　　）どうやって行きますか。,まで,から,に,で,How do you get to the station?,N5-050-1,どうやって,draft - check that no wrong option also makes a correct sentence
+これ（　　）どうやって食べますか。,は,が,を,に,How do you eat this?,N5-050-2,どうやって,draft - check that no wrong option also makes a correct sentence
+どうやって日本語（　　）勉強しましたか。,を,が,に,で,How did you study Japanese?,N5-050-3,どうやって,draft - check that no wrong option also makes a correct sentence
+いっしょ（　　）帰りましょう。,に,で,を,へ,Let's go home together.,N5-051-1,ましょう,draft - check that no wrong option also makes a correct sentence
+駅の前（　　）会いましょう。,で,に,を,へ,Let's meet in front of the station.,N5-051-3,ましょう,draft - check that no wrong option also makes a correct sentence
+窓（　　）開けましょうか。,を,が,に,で,Shall I open the window?,N5-052-1,ましょうか,draft - check that no wrong option also makes a correct sentence
+かばん（　　）持ちましょうか。,を,が,に,で,Shall I carry your bag?,N5-052-2,ましょうか,draft - check that no wrong option also makes a correct sentence
+どこ（　　）食べましょうか。,で,に,を,へ,Where shall we eat?,N5-052-3,ましょうか,draft - check that no wrong option also makes a correct sentence
+いっしょに映画（　　）見ませんか。,を,が,に,で,Would you like to see a film together?,N5-053-1,ませんか,draft - check that no wrong option also makes a correct sentence
+日曜日にいっしょ（　　）散歩しませんか。,に,で,を,へ,Won't you go for a walk with me on Sunday?,N5-053-2,ませんか,draft - check that no wrong option also makes a correct sentence
+ちょっとお茶（　　）飲みませんか。,を,が,に,で,Shall we have some tea?,N5-053-3,ませんか,draft - check that no wrong option also makes a correct sentence
+日本（　　）行きたいです。,へ,を,で,の,I want to go to Japan.,N5-054-1,たい,draft - check that no wrong option also makes a correct sentence
+冷たい水（　　）飲みたい。,が,は,を,で,I want to drink some cold water.,N5-054-2,たい,draft - check that no wrong option also makes a correct sentence
+きょうは何（　　）食べたくないです。,も,は,が,を,I don't want to eat anything today.,N5-054-3,たい,draft - check that no wrong option also makes a correct sentence
+新しいくつ（　　）ほしいです。,が,は,を,で,I want new shoes.,N5-055-1,がほしい,draft - check that no wrong option also makes a correct sentence
+誕生日に何（　　）ほしいですか。,が,は,を,で,What do you want for your birthday?,N5-055-2,がほしい,draft - check that no wrong option also makes a correct sentence
+今は何（　　）ほしくないです。,も,は,が,を,I don't want anything now.,N5-055-3,がほしい,draft - check that no wrong option also makes a correct sentence
+友だちと昼ごはん（　　）食べに行きます。,を,が,に,で,I'm going to eat lunch with a friend.,N5-056-1,〜に行く・来る (purpose),draft - check that no wrong option also makes a correct sentence
+図書館へ本（　　）返しに行きます。,を,が,に,で,I'm going to the library to return a book.,N5-056-2,〜に行く・来る (purpose),draft - check that no wrong option also makes a correct sentence
+日本へ日本語（　　）勉強に来ました。,の,が,に,を,I came to Japan to study Japanese.,N5-056-3,〜に行く・来る (purpose),draft - check that no wrong option also makes a correct sentence
+ここに名前（　　）書いてください。,を,が,に,で,Please write your name here.,N5-057-1,てください,draft - check that no wrong option also makes a correct sentence
+ここで写真（　　）とらないでください。,を,が,に,で,Please don't take photos here.,N5-058-1,ないでください,draft - check that no wrong option also makes a correct sentence
+授業（　　）おくれないでください。,に,で,を,へ,Please don't be late for class.,N5-058-2,ないでください,draft - check that no wrong option also makes a correct sentence
+かさ（　　）わすれないでください。,を,が,に,で,Please don't forget your umbrella.,N5-058-3,ないでください,draft - check that no wrong option also makes a correct sentence
+水（　　）ください。,を,が,に,で,"Water, please.",N5-059-1,をください,draft - check that no wrong option also makes a correct sentence
+このりんご（　　）三つください。,を,が,に,で,"Three of these apples, please.",N5-059-2,をください,draft - check that no wrong option also makes a correct sentence
+切手（　　）二枚ください。,を,が,に,で,"Two stamps, please.",N5-059-3,をください,draft - check that no wrong option also makes a correct sentence
+今、雨（　　）降っています。,が,は,を,で,It's raining now.,N5-060-1,ている (ongoing action),draft - check that no wrong option also makes a correct sentence
+弟は部屋（　　）本を読んでいる。,で,に,を,へ,My younger brother is reading in his room.,N5-060-2,ている (ongoing action),draft - check that no wrong option also makes a correct sentence
+毎朝、公園（　　）走っています。,を,が,に,で,I run in the park every morning.,N5-060-3,ている (ongoing action),draft - check that no wrong option also makes a correct sentence
+姉（　　）結婚しています。,は,が,を,に,My older sister is married.,N5-061-1,ている (resulting state),draft - check that no wrong option also makes a correct sentence
+山田さん（　　）知っていますか。,を,が,に,で,Do you know Mr Yamada?,N5-061-2,ている (resulting state),draft - check that no wrong option also makes a correct sentence
+父は今、大阪（　　）行っています。,に,で,を,へ,My father is in Osaka now (he went and is there).,N5-061-3,ている (resulting state),draft - check that no wrong option also makes a correct sentence
+窓（　　）開けてあります。,が,は,を,で,The window has been left open.,N5-062-1,てある,draft - check that no wrong option also makes a correct sentence
+黒板に名前（　　）書いてあります。,が,は,を,で,A name is written on the blackboard.,N5-062-2,てある,draft - check that no wrong option also makes a correct sentence
+机の上（　　）花がおいてあります。,に,で,を,へ,Flowers have been put on the desk.,N5-062-3,てある,draft - check that no wrong option also makes a correct sentence
+手を洗って（　　）、ごはんを食べます。,から,まで,に,で,I eat after washing my hands.,N5-063-1,てから,draft - check that no wrong option also makes a correct sentence
+宿題をして（　　）、遊びに行きます。,から,まで,に,で,I'll go out to play after doing my homework.,N5-063-2,てから,draft - check that no wrong option also makes a correct sentence
+日本に来て（　　）、すしが好きになりました。,から,まで,に,で,Since coming to Japan I've come to like sushi.,N5-063-3,てから,draft - check that no wrong option also makes a correct sentence
+寝る前に歯（　　）みがきます。,を,が,に,で,I brush my teeth before going to bed.,N5-064-1,前に,draft - check that no wrong option also makes a correct sentence
+ごはんの前（　　）手を洗いましょう。,に,で,を,へ,Let's wash our hands before the meal.,N5-064-2,前に,draft - check that no wrong option also makes a correct sentence
+三年前に日本（　　）来ました。,へ,を,で,の,I came to Japan three years ago.,N5-064-3,前に,draft - check that no wrong option also makes a correct sentence
+授業のあと（　　）、図書館へ行きます。,で,に,を,へ,"After class, I'll go to the library.",N5-065-1,あとで,draft - check that no wrong option also makes a correct sentence
+ごはんを食べたあと（　　）、散歩します。,で,に,を,へ,I take a walk after eating.,N5-065-2,あとで,draft - check that no wrong option also makes a correct sentence
+あと（　　）電話します。,で,に,を,へ,I'll call you later.,N5-065-3,あとで,draft - check that no wrong option also makes a correct sentence
+ひまなとき、何（　　）しますか。,を,が,に,で,What do you do when you're free?,N5-066-1,とき,draft - check that no wrong option also makes a correct sentence
+子どものとき、よく川（　　）遊びました。,で,に,を,へ,"When I was a child, I often played in the river.",N5-066-2,とき,draft - check that no wrong option also makes a correct sentence
+日本へ行ったとき、カメラ（　　）買いました。,を,が,に,で,"When I went to Japan, I bought a camera (there).",N5-066-3,とき,draft - check that no wrong option also makes a correct sentence
+音楽（　　）聞きながら勉強します。,を,が,に,で,I study while listening to music.,N5-067-1,ながら,draft - check that no wrong option also makes a correct sentence
+歩きながら電話（　　）しないでください。,を,が,に,で,Please don't talk on the phone while walking.,N5-067-2,ながら,draft - check that no wrong option also makes a correct sentence
+コーヒーを飲みながら新聞（　　）読みます。,を,が,に,で,I read the newspaper while drinking coffee.,N5-067-3,ながら,draft - check that no wrong option also makes a correct sentence
+日曜日は掃除（　　）したり、洗濯をしたりします。,を,が,に,で,On Sundays I do things like cleaning and laundry.,N5-068-1,たり〜たりする,draft - check that no wrong option also makes a correct sentence
+休みの日は本（　　）読んだり、音楽を聞いたりします。,を,が,に,で,"On days off I read books, listen to music and so on.",N5-068-2,たり〜たりする,draft - check that no wrong option also makes a correct sentence
+きのうは友だち（　　）話したり、テレビを見たりしました。,と,や,に,を,"Yesterday I chatted with friends, watched TV and such.",N5-068-3,たり〜たりする,draft - check that no wrong option also makes a correct sentence
+すしを食べたこと（　　）あります。,が,は,を,で,I have eaten sushi.,N5-069-1,たことがある,draft - check that no wrong option also makes a correct sentence
+富士山に登ったこと（　　）ありますか。,が,は,を,で,Have you ever climbed Mt Fuji?,N5-069-2,たことがある,draft - check that no wrong option also makes a correct sentence
+一度も外国（　　）行ったことがありません。,へ,を,で,の,I have never been abroad.,N5-069-3,たことがある,draft - check that no wrong option also makes a correct sentence
+早く寝たほう（　　）いいですよ。,が,は,を,で,You'd better go to bed early.,N5-070-1,ほうがいい,draft - check that no wrong option also makes a correct sentence
+病院へ行ったほう（　　）いいです。,が,は,を,で,You should go to the hospital.,N5-070-2,ほうがいい,draft - check that no wrong option also makes a correct sentence
+あまりお酒を飲まないほう（　　）いいです。,が,は,を,で,You'd better not drink too much alcohol.,N5-070-3,ほうがいい,draft - check that no wrong option also makes a correct sentence
+ここにすわって（　　）いいですか。,も,は,が,を,May I sit here?,N5-071-1,てもいい,draft - check that no wrong option also makes a correct sentence
+写真をとって（　　）いいです。,も,は,が,を,You may take photos.,N5-071-2,てもいい,draft - check that no wrong option also makes a correct sentence
+窓を開けて（　　）いいですか。,も,は,が,を,Is it OK to open the window?,N5-071-3,てもいい,draft - check that no wrong option also makes a correct sentence
+ここでたばこ（　　）すってはいけません。,を,が,に,で,You must not smoke here.,N5-072-1,てはいけない,draft - check that no wrong option also makes a correct sentence
+授業中に話して（　　）いけません。,は,が,を,に,You must not talk during class.,N5-072-2,てはいけない,draft - check that no wrong option also makes a correct sentence
+このペンを使って（　　）いけませんか。,は,が,を,に,Can't I use this pen?,N5-072-3,てはいけない,draft - check that no wrong option also makes a correct sentence
+ここ（　　）遊んじゃいけないよ。,で,に,を,へ,You can't play here.,N5-073-1,ちゃいけない・じゃいけない,draft - check that no wrong option also makes a correct sentence
+夜おそく（　　）起きてちゃいけないよ。,まで,から,に,で,You shouldn't stay up so late.,N5-073-3,ちゃいけない・じゃいけない,draft - check that no wrong option also makes a correct sentence
+あした（　　）早く起きなければなりません。,は,が,を,に,I have to get up early tomorrow.,N5-074-1,なければならない・なくてはいけない,draft - check that no wrong option also makes a correct sentence
+毎日薬を飲まなくて（　　）いけません。,は,が,を,に,I must take medicine every day.,N5-074-2,なければならない・なくてはいけない,draft - check that no wrong option also makes a correct sentence
+宿題（　　）出さなければいけない。,を,が,に,で,I have to hand in my homework.,N5-074-3,なければならない・なくてはいけない,draft - check that no wrong option also makes a correct sentence
+九時まで（　　）駅に行かないといけない。,に,で,を,へ,I have to be at the station by nine.,N5-075-2,ないといけない,draft - check that no wrong option also makes a correct sentence
+早く寝ない（　　）。,と,や,に,を,I'd better go to bed soon.,N5-075-3,ないといけない,draft - check that no wrong option also makes a correct sentence
+宿題（　　）しなきゃ。,を,が,に,で,I have to do my homework.,N5-076-2,なくちゃ・なきゃ,draft - check that no wrong option also makes a correct sentence
+あした（　　）早く起きなくちゃいけない。,は,が,を,に,I have to get up early tomorrow.,N5-076-3,なくちゃ・なきゃ,draft - check that no wrong option also makes a correct sentence
+あしたは学校（　　）来なくてもいいです。,へ,を,で,の,You don't have to come to school tomorrow.,N5-077-1,なくてもいい,draft - check that no wrong option also makes a correct sentence
+名前を書かなくて（　　）いいですか。,も,は,が,を,Is it OK if I don't write my name?,N5-077-2,なくてもいい,draft - check that no wrong option also makes a correct sentence
+くつをぬがなくて（　　）いいです。,も,は,が,を,You don't need to take off your shoes.,N5-077-3,なくてもいい,draft - check that no wrong option also makes a correct sentence
+朝ごはんを食べないで学校（　　）行きました。,へ,を,で,の,I went to school without eating breakfast.,N5-078-1,ないで,draft - check that no wrong option also makes a correct sentence
+かさ（　　）持たないで出かけました。,を,が,に,で,I went out without an umbrella.,N5-078-2,ないで,draft - check that no wrong option also makes a correct sentence
+きのうはおふろ（　　）入らないで寝ました。,に,で,を,へ,Yesterday I went to bed without taking a bath.,N5-078-3,ないで,draft - check that no wrong option also makes a correct sentence
+きのう（　　）飲みすぎました。,は,が,を,に,I drank too much yesterday.,N5-079-1,すぎる,draft - check that no wrong option also makes a correct sentence
+このかばん（　　）高すぎます。,は,が,を,に,This bag is too expensive.,N5-079-2,すぎる,draft - check that no wrong option also makes a correct sentence
+この問題は、わたし（　　）はむずかしすぎる。,に,で,を,へ,This question is too hard for me.,N5-079-3,すぎる,draft - check that no wrong option also makes a correct sentence
+この漢字の読み方（　　）教えてください。,を,が,に,で,Please tell me how to read this kanji.,N5-080-1,方 (〜かた),draft - check that no wrong option also makes a correct sentence
+駅へ（　　）行き方が分かりません。,の,が,に,を,I don't know how to get to the station.,N5-080-2,方 (〜かた),draft - check that no wrong option also makes a correct sentence
+はしの使い方（　　）むずかしいです。,は,が,を,に,Using chopsticks is difficult.,N5-080-3,方 (〜かた),draft - check that no wrong option also makes a correct sentence
+夏休みに国（　　）帰るつもりです。,へ,を,で,の,I plan to go home to my country in the summer holidays.,N5-081-1,つもり,draft - check that no wrong option also makes a correct sentence
+来年、日本の大学（　　）入るつもりです。,に,で,を,へ,I intend to enter a Japanese university next year.,N5-081-2,つもり,draft - check that no wrong option also makes a correct sentence
+きょうはどこ（　　）も行かないつもりです。,へ,を,で,の,I'm not planning to go anywhere today.,N5-081-3,つもり,draft - check that no wrong option also makes a correct sentence
+頭（　　）痛いんです。,が,は,を,で,"I have a headache, you see.",N5-082-2,〜んです・〜のです,draft - check that no wrong option also makes a correct sentence
+どこ（　　）行くの?,へ,を,で,の,Where are you going?,N5-083-1,の (casual question),draft - check that no wrong option also makes a correct sentence
+きょう（　　）休みなの?,は,が,を,に,Is today your day off?,N5-083-3,の (casual question),draft - check that no wrong option also makes a correct sentence
+あしたは雨（　　）降るでしょう。,が,は,を,で,It will probably rain tomorrow.,N5-084-1,だろう・でしょう,draft - check that no wrong option also makes a correct sentence
+田中さん（　　）来るだろう。,も,は,が,を,Tanaka will probably come too.,N5-084-2,だろう・でしょう,draft - check that no wrong option also makes a correct sentence
+東京（　　）大阪より大きいです。,は,が,を,に,Tokyo is bigger than Osaka.,N5-085-1,〜は〜より〜,draft - check that no wrong option also makes a correct sentence
+電車（　　）バスより速いです。,は,が,を,に,The train is faster than the bus.,N5-085-2,〜は〜より〜,draft - check that no wrong option also makes a correct sentence
+きょう（　　）きのうより寒いです。,は,が,を,に,Today is colder than yesterday.,N5-085-3,〜は〜より〜,draft - check that no wrong option also makes a correct sentence
+犬とねこ（　　）、どちらが好きですか。,と,や,に,を,"Which do you like better, dogs or cats?",N5-086-1,〜と〜とどちらが,draft - check that no wrong option also makes a correct sentence
+夏と冬（　　）どっちがいい?,と,や,に,を,"Which is better, summer or winter?",N5-086-2,〜と〜とどちらが,draft - check that no wrong option also makes a correct sentence
+肉と魚（　　）、どちらがいいですか。,と,や,に,を,"Which would you prefer, meat or fish?",N5-086-3,〜と〜とどちらが,draft - check that no wrong option also makes a correct sentence
+犬よりねこのほう（　　）好きです。,が,は,を,で,I like cats more than dogs.,N5-087-1,〜より〜ほうが,draft - check that no wrong option also makes a correct sentence
+バスより電車のほう（　　）速いです。,が,は,を,で,The train is faster than the bus.,N5-087-2,〜より〜ほうが,draft - check that no wrong option also makes a correct sentence
+夏より冬のほう（　　）好きです。,が,は,を,で,I like winter more than summer.,N5-087-3,〜より〜ほうが,draft - check that no wrong option also makes a correct sentence
+くだものの中（　　）何が一番好きですか。,で,に,を,へ,"Of all fruits, which do you like best?",N5-088-1,〜の中で〜が一番,draft - check that no wrong option also makes a correct sentence
+クラスの中で田中さん（　　）一番背が高いです。,が,は,を,で,Tanaka is the tallest in the class.,N5-088-2,〜の中で〜が一番,draft - check that no wrong option also makes a correct sentence
+一年で八月（　　）一番暑いです。,が,は,を,で,August is the hottest month of the year.,N5-088-3,〜の中で〜が一番,draft - check that no wrong option also makes a correct sentence
+この店のケーキ（　　）一番おいしいです。,が,は,を,で,This shop's cakes are the most delicious.,N5-089-1,一番,draft - check that no wrong option also makes a correct sentence
+朝（　　）一番いそがしいです。,が,は,を,で,Mornings are the busiest.,N5-089-2,一番,draft - check that no wrong option also makes a correct sentence
+一番好きな食べ物（　　）何ですか。,は,が,を,に,What's your favourite food?,N5-089-3,一番,draft - check that no wrong option also makes a correct sentence
+わたしは音楽（　　）好きです。,が,は,を,で,I like music.,N5-090-1,〜が好き・きらい,draft - check that no wrong option also makes a correct sentence
+弟は野菜（　　）きらいです。,が,は,を,で,My younger brother hates vegetables.,N5-090-2,〜が好き・きらい,draft - check that no wrong option also makes a correct sentence
+どんなスポーツ（　　）好きですか。,が,は,を,で,What sports do you like?,N5-090-3,〜が好き・きらい,draft - check that no wrong option also makes a correct sentence
+本を読むの（　　）好きです。,が,は,を,で,I like reading.,N5-091-1,のが好き・上手・下手,draft - check that no wrong option also makes a correct sentence
+母は料理（　　）作るのが上手です。,を,が,に,で,My mother is good at cooking.,N5-091-2,のが好き・上手・下手,draft - check that no wrong option also makes a correct sentence
+わたしは歌うの（　　）下手です。,が,は,を,で,I'm bad at singing.,N5-091-3,のが好き・上手・下手,draft - check that no wrong option also makes a correct sentence
+もっと安いの（　　）ありませんか。,は,が,を,に,Don't you have a cheaper one?,N5-092-1,の (one),draft - check that no wrong option also makes a correct sentence
+この赤いの（　　）いくらですか。,は,が,を,に,How much is this red one?,N5-092-2,の (one),draft - check that no wrong option also makes a correct sentence
+朝早く起きるの（　　）たいへんです。,は,が,を,に,Getting up early is hard.,N5-092-3,の (one),draft - check that no wrong option also makes a correct sentence
+これ（　　）きのう買った本です。,は,が,を,に,This is the book I bought yesterday.,N5-093-1,Noun-modifying clause,draft - check that no wrong option also makes a correct sentence
+めがねをかけている人（　　）田中さんです。,が,は,を,で,The person wearing glasses is Mr Tanaka.,N5-093-2,Noun-modifying clause,draft - check that no wrong option also makes a correct sentence
+母が作った料理（　　）おいしいです。,は,が,を,に,The food my mother made is tasty.,N5-093-3,Noun-modifying clause,draft - check that no wrong option also makes a correct sentence
+先生は「あした休みです」（　　）言いました。,と,や,に,を,"The teacher said, ""Tomorrow is a holiday.""",N5-094-1,〜って・と (quotes),draft - check that no wrong option also makes a correct sentence
+田中さん（　　）すぐ来るって。,は,が,を,に,Tanaka says he'll come soon.,N5-094-2,〜って・と (quotes),draft - check that no wrong option also makes a correct sentence
+日本語で「ありがとう」（　　）何と言いますか。,は,が,を,に,"How do you say ""thank you"" in Japanese?",N5-094-3,〜って・と (quotes),draft - check that no wrong option also makes a correct sentence
+ここ（　　）入るな。,に,で,を,へ,Don't come in here!,N5-095-1,な (prohibitive),draft - check that no wrong option also makes a correct sentence
+朝（　　）コーヒーだけ飲みます。,は,が,を,に,In the morning I only drink coffee.,N5-096-1,だけ,draft - check that no wrong option also makes a correct sentence
+財布（　　）千円しかありません。,に,で,を,へ,"I only have 1,000 yen in my wallet.",N5-097-1,しか〜ない,draft - check that no wrong option also makes a correct sentence
+きのう（　　）三時間しか寝ませんでした。,は,が,を,に,I only slept three hours yesterday.,N5-097-2,しか〜ない,draft - check that no wrong option also makes a correct sentence
+駅（　　）十分ぐらいかかります。,まで,から,に,で,It takes about ten minutes to the station.,N5-098-1,ぐらい・くらい,draft - check that no wrong option also makes a correct sentence
+三月ごろ日本（　　）行きます。,へ,を,で,の,I'll go to Japan around March.,N5-099-2,ごろ,draft - check that no wrong option also makes a correct sentence
+きのう（　　）一日中雨でした。,は,が,を,に,It rained all day yesterday.,N5-100-2,〜中・〜じゅう,draft - check that no wrong option also makes a correct sentence
+田中さん（　　）今、電話中です。,は,が,を,に,Mr Tanaka is on the phone now.,N5-100-3,〜中・〜じゅう,draft - check that no wrong option also makes a correct sentence
+りんごを一人（　　）二つずつあげます。,に,で,を,へ,I'll give each person two apples.,N5-101-1,ずつ,draft - check that no wrong option also makes a correct sentence
+毎日少しずつ漢字（　　）覚えます。,を,が,に,で,I learn kanji little by little every day.,N5-101-2,ずつ,draft - check that no wrong option also makes a correct sentence
+一人ずつ部屋（　　）入ってください。,に,で,を,へ,Please enter the room one at a time.,N5-101-3,ずつ,draft - check that no wrong option also makes a correct sentence
+わたしたち（　　）学生です。,は,が,を,に,We are students.,N5-102-1,たち・〜ら,draft - check that no wrong option also makes a correct sentence
+子どもたちが公園（　　）遊んでいます。,で,に,を,へ,The children are playing in the park.,N5-102-2,たち・〜ら,draft - check that no wrong option also makes a correct sentence
+田中さんたち（　　）もう帰りました。,は,が,を,に,Tanaka and the others have gone home.,N5-102-3,たち・〜ら,draft - check that no wrong option also makes a correct sentence
+お名前（　　）何ですか。,は,が,を,に,What's your name?,N5-103-1,お〜・ご〜 (polite prefix),draft - check that no wrong option also makes a correct sentence
+お茶（　　）どうぞ。,を,が,に,で,Please have some tea.,N5-103-2,お〜・ご〜 (polite prefix),draft - check that no wrong option also makes a correct sentence
+ご家族（　　）お元気ですか。,は,が,を,に,Is your family well?,N5-103-3,お〜・ご〜 (polite prefix),draft - check that no wrong option also makes a correct sentence
+もう宿題（　　）しました。,を,が,に,で,I've already done my homework.,N5-104-1,もう,draft - check that no wrong option also makes a correct sentence
+もうお金（　　）ありません。,が,は,を,で,I don't have any more money.,N5-104-2,もう,draft - check that no wrong option also makes a correct sentence
+まだ雨（　　）降っています。,が,は,を,で,It's still raining.,N5-105-1,まだ,draft - check that no wrong option also makes a correct sentence
+父（　　）まだ帰りません。,は,が,を,に,My father isn't home yet.,N5-105-2,まだ,draft - check that no wrong option also makes a correct sentence
+まだ時間（　　）ありますよ。,が,は,を,で,There's still time.,N5-105-3,まだ,draft - check that no wrong option also makes a correct sentence
+まだ昼ごはん（　　）食べていません。,を,が,に,で,I haven't eaten lunch yet.,N5-106-1,まだ〜ていない,draft - check that no wrong option also makes a correct sentence
+宿題（　　）まだしていない。,は,が,を,に,I haven't done my homework yet.,N5-106-2,まだ〜ていない,draft - check that no wrong option also makes a correct sentence
+手紙（　　）まだ来ていません。,は,が,を,に,The letter hasn't come yet.,N5-106-3,まだ〜ていない,draft - check that no wrong option also makes a correct sentence
+朝はいつもパン（　　）食べます。,を,が,に,で,I always eat bread in the morning.,N5-107-1,いつも・よく・ときどき (frequency),draft - check that no wrong option also makes a correct sentence
+日曜日はよく映画（　　）見ます。,を,が,に,で,I often watch films on Sundays.,N5-107-2,いつも・よく・ときどき (frequency),draft - check that no wrong option also makes a correct sentence
+ときどき友だちと料理（　　）作ります。,を,が,に,で,I sometimes cook with friends.,N5-107-3,いつも・よく・ときどき (frequency),draft - check that no wrong option also makes a correct sentence
+この映画（　　）あまりおもしろくないです。,は,が,を,に,This film isn't very interesting.,N5-108-1,あまり〜ない,draft - check that no wrong option also makes a correct sentence
+肉（　　）あまり食べません。,は,が,を,に,I don't eat much meat.,N5-108-2,あまり〜ない,draft - check that no wrong option also makes a correct sentence
+きょう（　　）あまり寒くないですね。,は,が,を,に,"It isn't very cold today, is it?",N5-108-3,あまり〜ない,draft - check that no wrong option also makes a correct sentence
+この料理（　　）とてもおいしいです。,は,が,を,に,This food is very tasty.,N5-109-1,とても,draft - check that no wrong option also makes a correct sentence
+きょう（　　）とても暑いですね。,は,が,を,に,"It's very hot today, isn't it?",N5-109-2,とても,draft - check that no wrong option also makes a correct sentence
+田中さん（　　）とてもしんせつです。,は,が,を,に,Mr Tanaka is very kind.,N5-109-3,とても,draft - check that no wrong option also makes a correct sentence
+いっしょに昼ごはん（　　）食べませんか。,を,が,に,で,Won't you have lunch with me?,N5-110-1,いっしょに,draft - check that no wrong option also makes a correct sentence
+友だちといっしょ（　　）勉強しました。,に,で,を,へ,I studied together with a friend.,N5-110-2,いっしょに,draft - check that no wrong option also makes a correct sentence
+家族といっしょ（　　）住んでいます。,に,で,を,へ,I live with my family.,N5-110-3,いっしょに,draft - check that no wrong option also makes a correct sentence
+学生（　　）五人います。,が,は,を,で,There are five students.,N5-111-1,Counters,draft - check that no wrong option also makes a correct sentence
+えんぴつ（　　）三本買いました。,を,が,に,で,I bought three pencils.,N5-111-2,Counters,draft - check that no wrong option also makes a correct sentence
+写真（　　）一枚とりましょう。,を,が,に,で,Let's take one photo.,N5-111-3,Counters,draft - check that no wrong option also makes a correct sentence
+何（　　）食べたいです。,か,よ,ね,の,I want to eat something.,N5-112-1,何か・だれか・どこか / 何も・だれも・どこも,draft - check that no wrong option also makes a correct sentence
+教室に（　　）だれもいません。,は,が,を,に,There's nobody in the classroom.,N5-112-2,何か・だれか・どこか / 何も・だれも・どこも,draft - check that no wrong option also makes a correct sentence
+きのうはどこ（　　）も行きませんでした。,へ,を,で,の,I didn't go anywhere yesterday.,N5-112-3,何か・だれか・どこか / 何も・だれも・どこも,draft - check that no wrong option also makes a correct sentence

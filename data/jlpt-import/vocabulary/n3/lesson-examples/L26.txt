@@ -1,0 +1,62 @@
+余分|extra; spare||余分{よぶん}な物{もの}=unneeded things;余分{よぶん}に買{か}う=buy extra;余分{よぶん}なお金{かね}=spare money|念{ねん}のため、紙{かみ}を[[余分]]に持{も}って行{い}こう。|Let's take some extra paper, just in case.
+余裕|room; time or money to spare||時間{じかん}の余裕{よゆう}=time to spare;余裕{よゆう}がない=can't afford it;余裕{よゆう}を持{も}って=allowing time|今月{こんげつ}は、旅行{りょこう}に行{い}く[[余裕]]がない。|I can't afford to go travelling this month.
+率|rate; ratio||合格{ごうかく}率{りつ}=pass rate;確率{かくりつ}=probability;率{りつ}が高{たか}い=the rate is high|この試験{しけん}の合格{ごうかく}[[率]]は、五十{ごじゅう}パーセントぐらいだ。|The pass rate for this exam is about fifty percent.
+量|amount; quantity||量{りょう}が多{おお}い=a lot (of it);食{た}べる量{りょう}=how much one eats;量{りょう}を減{へ}らす=reduce the amount|この店{みせ}は、料理{りょうり}の[[量]]が多{おお}くて安{やす}い。|This restaurant gives big portions and is cheap.
+列|line; queue; row||列{れつ}に並{なら}ぶ=stand in line;長{なが}い列{れつ}=a long queue;列{れつ}を作{つく}る=form a queue|ラーメン屋{や}の前{まえ}に、長{なが}い[[列]]ができていた。|There was a long queue outside the ramen shop.
+輪|ring; circle; wheel||輪{わ}になる=form a circle;指輪{ゆびわ}=a ring (for a finger);輪{わ}を広{ひろ}げる=widen the circle|子{こ}どもたちは[[輪]]になって、歌{うた}を歌{うた}った。|The children stood in a circle and sang.
+わずか|only; a few; slight||わずかな差{さ}=a slight difference;わずか三日{みっか}=only three days;わずかに残{のこ}る=only a little is left|試合{しあい}は、[[わずか]]一点{いってん}の差{さ}で負{ま}けた。|We lost the match by just one point.
+温まる|to warm up (food, body)||体{からだ}が温{あたた}まる=get warm;スープが温{あたた}まる=the soup warms up;心{こころ}が温{あたた}まる=be heart-warming|お風呂{ふろ}に入{はい}って、体{からだ}が[[温まっ]]た。|I had a bath and warmed up.
+暖まる|to get warm (a room, air)||部屋{へや}が暖{あたた}まる=the room warms up;空気{くうき}が暖{あたた}まる=the air warms;車{くるま}の中{なか}が暖{あたた}まる=the car warms up|ストーブをつけたので、部屋{へや}がすぐ[[暖まっ]]た。|I turned the heater on, so the room soon warmed up.
+暖める|to warm (a room, air)||部屋{へや}を暖{あたた}める=heat a room;手{て}を暖{あたた}める=warm one's hands;ストーブで暖{あたた}める=heat with a stove|寒{さむ}いので、部屋{へや}を[[暖め]]ておいた。|It was cold, so I warmed the room up beforehand.
+維持|keeping up; maintenance|書|健康{けんこう}を維持{いじ}する=stay healthy;維持費{いじひ}=upkeep costs;現状{げんじょう}維持{いじ}=keeping things as they are|健康{けんこう}を[[維持]]するために、毎日{まいにち}歩{ある}いている。|I walk every day to stay healthy.
+影響|influence; effect||影響{えいきょう}を受{う}ける=be influenced;悪{わる}い影響{えいきょう}=a bad influence;影響{えいきょう}を与{あた}える=influence|台風{たいふう}の[[影響]]で、電車{でんしゃ}が止{と}まった。|The trains stopped because of the typhoon.
+終える|to finish (something)||仕事{しごと}を終{お}える=finish work;食事{しょくじ}を終{お}える=finish a meal;一生{いっしょう}を終{お}える=end one's life|仕事{しごと}を[[終え]]てから、ジムに行{い}った。|After finishing work, I went to the gym.
+起こる|to happen; to occur||事故{じこ}が起{お}こる=an accident happens;問題{もんだい}が起{お}こる=a problem arises;地震{じしん}が起{お}こる=an earthquake happens|この交差点{こうさてん}では、よく事故{じこ}が[[起こる]]。|Accidents often happen at this crossing.
+及ぼす|to have (an effect) on|書|影響{えいきょう}を及{およ}ぼす=affect;害{がい}を及{およ}ぼす=do harm;被害{ひがい}を及{およ}ぼす=cause damage|たばこは、周{まわ}りの人{ひと}にも悪{わる}い影響{えいきょう}を[[及ぼす]]。|Smoking has a bad effect on the people around you too.
+開始|start; beginning|書|開始{かいし}する=begin;試合{しあい}開始{かいし}=start of the match;開始{かいし}時刻{じこく}=start time|試験{しけん}は、九時{くじ}に[[開始]]します。|The exam will begin at nine.
+改善|improvement||改善{かいぜん}する=improve;生活{せいかつ}の改善{かいぜん}=improving one's lifestyle;改善{かいぜん}点{てん}=points to improve|会社{かいしゃ}は、働{はたら}く環境{かんきょう}を[[改善]]した。|The company improved the working environment.
+拡大|expansion; enlargement||拡大{かくだい}する=expand;拡大{かくだい}コピー=an enlarged copy;事業{じぎょう}を拡大{かくだい}する=expand a business|この地図{ちず}は小{ちい}さいので、[[拡大]]して見{み}てください。|This map is small, so please zoom in to look at it.
+過程|process; course|書|成長{せいちょう}の過程{かてい}=the process of growing up;製造{せいぞう}過程{かてい}=manufacturing process;学習{がくしゅう}の過程{かてい}=the learning process|結果{けっか}だけでなく、[[過程]]も大切{たいせつ}だ。|Not just the result but the process matters too.
+完成|completion||完成{かんせい}する=be completed;完成品{かんせいひん}=finished product;完成{かんせい}度{ど}=degree of completion|新{あたら}しい図書館{としょかん}が、来年{らいねん}[[完成]]する。|The new library will be completed next year.
+完了|completion; done||完了{かんりょう}する=be completed;準備{じゅんび}完了{かんりょう}=all ready;作業{さぎょう}完了{かんりょう}=work done|登録{とうろく}が[[完了]]したら、メールが届{とど}きます。|When registration is complete, you'll get an email.
+急激|sudden; sharp|書|急激{きゅうげき}な変化{へんか}=a sudden change;急激{きゅうげき}に増{ふ}える=increase sharply;急激{きゅうげき}に減{へ}る=fall sharply|夜{よる}になって、気温{きおん}が[[急激]]に下{さ}がった。|At night, the temperature dropped sharply.
+急速|rapid; fast||急速{きゅうそく}に=rapidly;急速{きゅうそく}な発展{はってん}=rapid development;急速{きゅうそく}に広{ひろ}がる=spread fast|スマートフォンは、[[急速]]に広{ひろ}まった。|Smartphones spread rapidly.
+加える|to add||塩{しお}を加{くわ}える=add salt;仲間{なかま}に加{くわ}える=let someone join;手{て}を加{くわ}える=make changes|スープに、少{すこ}し塩{しお}を[[加え]]てください。|Please add a little salt to the soup.
+加わる|to join; to be added||仲間{なかま}に加{くわ}わる=join the group;〜が加{くわ}わる=be added;力{ちから}が加{くわ}わる=force is applied|新{あたら}しいメンバーが、チームに[[加わっ]]た。|A new member joined the team.
+契機|chance; turning point|書|〜を契機{けいき}に=taking ~ as a chance;大{おお}きな契機{けいき}=a major turning point;事故{じこ}を契機{けいき}に=after the accident|留学{りゅうがく}を[[契機]]に、将来{しょうらい}について考{かんが}え始{はじ}めた。|Studying abroad got me thinking about my future.
+傾向|tendency; trend||〜する傾向{けいこう}がある=tend to;最近{さいきん}の傾向{けいこう}=recent trends;増加{ぞうか}傾向{けいこう}=an upward trend|最近{さいきん}、結婚{けっこん}する年{とし}が遅{おそ}くなる[[傾向]]がある。|Lately, people tend to get married later.
+減少|decrease; fall|書|減少{げんしょう}する=decrease;人口{じんこう}の減少{げんしょう}=population decline;減少{げんしょう}傾向{けいこう}=a downward trend|この町{まち}の人口{じんこう}は、年々{ねんねん}[[減少]]している。|This town's population is falling year by year.
+効果|effect; result||効果{こうか}がある=be effective;効果的{こうかてき}=effective;効果{こうか}が出{で}る=show results|この薬{くすり}は、かぜによく[[効果]]がある。|This medicine works well for colds.
+克服|overcoming|書|克服{こくふく}する=overcome;病気{びょうき}を克服{こくふく}する=beat an illness;弱点{じゃくてん}を克服{こくふく}する=overcome a weakness|彼女{かのじょ}は、苦手{にがて}な水泳{すいえい}を[[克服]]した。|She overcame her weakness at swimming.
+修正|correction; revision||修正{しゅうせい}する=correct;修正液{しゅうせいえき}=correction fluid;修正{しゅうせい}テープ=correction tape|先生{せんせい}に言{い}われたところを[[修正]]した。|I corrected the parts my teacher pointed out.
+生じる|to arise; to occur|書|問題{もんだい}が生{しょう}じる=a problem arises;差{さ}が生{しょう}じる=a gap appears;誤解{ごかい}が生{しょう}じる=a misunderstanding arises|計画{けいかく}に、いくつか問題{もんだい}が[[生じ]]た。|A few problems arose with the plan.
+進歩|progress; advance||進歩{しんぽ}する=make progress;科学{かがく}の進歩{しんぽ}=scientific progress;進歩{しんぽ}的{てき}=progressive|彼{かれ}の日本語{にほんご}は、この一年{いちねん}でずいぶん[[進歩]]した。|His Japanese has come a long way this year.
+実行|carrying out; action||実行{じっこう}する=carry out;計画{けいかく}を実行{じっこう}する=put a plan into action;実行{じっこう}力{りょく}=the ability to get things done|言{い}うのは簡単{かんたん}だが、[[実行]]するのは難{むずか}しい。|It's easy to say but hard to do.
+実施|carrying out; holding (an event)|書|実施{じっし}する=implement;調査{ちょうさ}を実施{じっし}する=conduct a survey;実施{じっし}中{ちゅう}=being carried out|来月{らいげつ}、避難{ひなん}訓練{くんれん}を[[実施]]します。|We will hold an evacuation drill next month.
+実現|realisation; making real||実現{じつげん}する=come true;夢{ゆめ}を実現{じつげん}する=make a dream come true;実現{じつげん}可能{かのう}=achievable|子{こ}どものころの夢{ゆめ}が、やっと[[実現]]した。|My childhood dream finally came true.
+進める|to move forward; to proceed with||話{はなし}を進{すす}める=go ahead with talks;時計{とけい}を進{すす}める=put a clock forward;準備{じゅんび}を進{すす}める=get on with preparations|この計画{けいかく}を、予定{よてい}どおり[[進め]]ましょう。|Let's go ahead with this plan as scheduled.
+済ませる|to finish; to get done||用事{ようじ}を済{す}ませる=get errands done;食事{しょくじ}を済{す}ませる=finish eating;支払{しはら}いを済{す}ませる=settle a payment|出{で}かける前{まえ}に、宿題{しゅくだい}を[[済ませ]]なさい。|Get your homework done before you go out.
+成功|success||成功{せいこう}する=succeed;大成功{だいせいこう}=a big success;成功{せいこう}を祈{いの}る=wish someone success|パーティーは大{だい}[[成功]]だった。|The party was a huge success.
+成長|growth; growing up||成長{せいちょう}する=grow;経済{けいざい}成長{せいちょう}=economic growth;成長{せいちょう}期{き}=a growth period|子{こ}どもの[[成長]]は、本当{ほんとう}に早{はや}い。|Children really grow up fast.
+備える|to prepare (for); to be equipped with||地震{じしん}に備{そな}える=prepare for earthquakes;〜を備{そな}えた=equipped with;老後{ろうご}に備{そな}える=save for old age|地震{じしん}に[[備え]]て、水{みず}を買{か}っておいた。|I bought water to be ready for an earthquake.
+増加|increase; rise|書|増加{ぞうか}する=increase;人口{じんこう}の増加{ぞうか}=population growth;増加{ぞうか}率{りつ}=rate of increase|外国人{がいこくじん}の観光客{かんこうきゃく}が[[増加]]している。|The number of foreign tourists is rising.
+高める|to raise; to improve||能力{のうりょく}を高{たか}める=improve one's abilities;関心{かんしん}を高{たか}める=raise interest;意識{いしき}を高{たか}める=raise awareness|英語{えいご}の力{ちから}を[[高める]]ために、毎日{まいにち}ニュースを聞{き}いている。|I listen to the news every day to improve my English.
+達する|to reach|書|目標{もくひょう}に達{たっ}する=reach a goal;頂上{ちょうじょう}に達{たっ}する=reach the top;限界{げんかい}に達{たっ}する=reach the limit|参加者{さんかしゃ}の数{かず}は、百人{ひゃくにん}に[[達し]]た。|The number of participants reached a hundred.
+中止|cancellation; calling off||中止{ちゅうし}する=cancel;雨天{うてん}中止{ちゅうし}=cancelled if it rains;中止{ちゅうし}になる=be called off|雨{あめ}のため、運動会{うんどうかい}は[[中止]]になった。|The sports day was cancelled because of rain.
+強まる|to get stronger||風{かぜ}が強{つよ}まる=the wind picks up;不安{ふあん}が強{つよ}まる=worries grow;雨{あめ}が強{つよ}まる=the rain gets heavier|夕方{ゆうがた}から、雨{あめ}が[[強まる]]そうだ。|They say the rain will get heavier from the evening.
+伸びる|to grow; to stretch; to improve||背{せ}が伸{の}びる=grow taller;成績{せいせき}が伸{の}びる=grades improve;売{う}り上{あ}げが伸{の}びる=sales grow|この一年{いちねん}で、息子{むすこ}の背{せ}が五{ご}センチ[[伸び]]た。|My son grew five centimetres this year.
+始まり|beginning; start||始{はじ}まりと終{お}わり=beginning and end;一日{いちにち}の始{はじ}まり=the start of the day;物語{ものがたり}の始{はじ}まり=the start of a story|朝{あさ}のコーヒーで、一日{いちにち}の[[始まり]]を楽{たの}しむ。|I enjoy starting the day with a morning coffee.
+発達|development; growth||発達{はったつ}する=develop;交通{こうつう}の発達{はったつ}=better transport;発達{はったつ}した=advanced|インターネットの[[発達]]で、生活{せいかつ}が便利{べんり}になった。|Life has become easier with the growth of the internet.
+発展|development; growth||発展{はってん}する=develop;経済{けいざい}の発展{はってん}=economic development;発展{はってん}途上{とじょう}国{こく}=a developing country|この町{まち}は、新{あたら}しい駅{えき}ができてから[[発展]]した。|This town grew after the new station was built.
+広がる|to spread; to widen||うわさが広{ひろ}がる=a rumour spreads;火{ひ}が広{ひろ}がる=a fire spreads;景色{けしき}が広{ひろ}がる=a view opens up|そのニュースは、すぐに町{まち}中{じゅう}に[[広がっ]]た。|The news soon spread all over town.
+広める|to spread (something)||うわさを広{ひろ}める=spread a rumour;知識{ちしき}を広{ひろ}める=spread knowledge;名{な}を広{ひろ}める=spread one's name|日本{にほん}の文化{ぶんか}を、世界{せかい}に[[広め]]たい。|I want to spread Japanese culture around the world.
+深まる|to deepen||理解{りかい}が深{ふか}まる=understand better;秋{あき}が深{ふか}まる=autumn deepens;謎{なぞ}が深{ふか}まる=the mystery deepens|話{はな}し合{あ}いを通{つう}じて、お互{たが}いの理解{りかい}が[[深まっ]]た。|Through talking, we understood each other better.
+深める|to deepen (something)||理解{りかい}を深{ふか}める=deepen understanding;交流{こうりゅう}を深{ふか}める=build closer ties;知識{ちしき}を深{ふか}める=deepen one's knowledge|留学{りゅうがく}して、日本{にほん}文化{ぶんか}への理解{りかい}を[[深め]]たい。|I want to study abroad and deepen my understanding of Japanese culture.
+増やす|to increase (something)||人{ひと}を増{ふ}やす=take on more people;貯金{ちょきん}を増{ふ}やす=save more;数{かず}を増{ふ}やす=increase the number|来年{らいねん}は、本{ほん}を読{よ}む時間{じかん}を[[増やし]]たい。|Next year I want to spend more time reading.
+減らす|to reduce; to cut down||体重{たいじゅう}を減{へ}らす=lose weight;ごみを減{へ}らす=cut waste;量{りょう}を減{へ}らす=reduce the amount|健康{けんこう}のために、お酒{さけ}の量{りょう}を[[減らし]]た。|I cut down on drinking for my health.
+#syn 温まる or 暖まる?|温{あたた}まる・温{あたた}める=For food, drinks, water and the body.|暖{あたた}まる・暖{あたた}める=For rooms, air and the weather.|スープを温{あたた}める。=Warm up the soup.=1|部屋{へや}を暖{あたた}める。=Heat the room.=1|ミルクを暖{あたた}める。=For drinks, use 温める.=0
+#syn 実行 or 実施?|実行{じっこう}=do what you planned or said; personal or general.|実施{じっし}=formal: an organisation holds or carries out (tests, surveys, rules).|計画{けいかく}を実行{じっこう}する。=Put the plan into action.=1|学校{がっこう}が試験{しけん}を実施{じっし}する。=The school holds an exam.=1|毎朝{まいあさ}ジョギングを実施{じっし}している。=For personal habits, use 実行 or just する.=0
+#reg 開始{かいし}する|始{はじ}める|start
+#reg 増加{ぞうか}する|増{ふ}える|increase
+#reg 減少{げんしょう}する|減{へ}る|decrease
+#use 影響 効果 傾向

@@ -1,0 +1,62 @@
+読み|reading (of a kanji or word)||漢字{かんじ}の読{よ}み=a kanji reading;読{よ}みが浅{あさ}い=not think far enough ahead;読{よ}みが当{あ}たる=guess right|この漢字{かんじ}の[[読み]]を教{おし}えてください。|Please tell me how to read this kanji.
+例|example||例{れい}を挙{あ}げる=give an example;例{れい}文{ぶん}=example sentence;例{れい}の件{けん}=that matter (we talked about)|先生{せんせい}は、分{わ}かりやすい[[例]]を挙{あ}げて説明{せつめい}した。|The teacher explained with easy examples.
+合図|signal; sign||合図{あいず}する=signal;手{て}で合図{あいず}する=signal with one's hand;合図{あいず}を送{おく}る=give a signal|わたしが手{て}を上{あ}げたら、それが[[合図]]です。|When I raise my hand, that's the signal.
+握手|handshake||握手{あくしゅ}する=shake hands;握手{あくしゅ}を求{もと}める=offer one's hand;固{かた}い握手{あくしゅ}=a firm handshake|試合{しあい}のあと、両{りょう}チームの選手{せんしゅ}が[[握手]]した。|After the match, the players of both teams shook hands.
+集まり|gathering; meeting||集{あつ}まりに出{で}る=go to a gathering;集{あつ}まりが悪{わる}い=few people turn up;家族{かぞく}の集{あつ}まり=a family gathering|今夜{こんや}、町内{ちょうない}の[[集まり]]がある。|There is a neighbourhood meeting tonight.
+表す|to show; to express||気持{きも}ちを表{あらわ}す=express one's feelings;数字{すうじ}で表{あらわ}す=show in numbers;感謝{かんしゃ}を表{あらわ}す=show one's thanks|このグラフは、一年間{いちねんかん}の気温{きおん}の変化{へんか}を[[表し]]ている。|This graph shows how the temperature changed over a year.
+祝い|celebration; congratulations; gift||お祝{いわ}い=celebration; gift;誕生日{たんじょうび}祝{いわ}い=birthday present;祝{いわ}いの席{せき}=a celebration|友だちの結婚{けっこん}のお[[祝い]]に、時計{とけい}を贈{おく}った。|I gave my friend a clock as a wedding present.
+祝う|to celebrate||誕生日{たんじょうび}を祝{いわ}う=celebrate a birthday;合格{ごうかく}を祝{いわ}う=celebrate passing;新年{しんねん}を祝{いわ}う=celebrate the New Year|家族{かぞく}みんなで、祖父{そふ}の八十{はちじゅっ}歳{さい}の誕生日{たんじょうび}を[[祝っ]]た。|The whole family celebrated my grandfather's eightieth birthday.
+裏切る|to betray; to let down||友{とも}を裏切{うらぎ}る=betray a friend;期待{きたい}を裏切{うらぎ}る=fail to live up to expectations;裏切{うらぎ}り者{もの}=a traitor|信{しん}じていた友だちに[[裏切ら]]れて、悲{かな}しかった。|I was sad to be betrayed by a friend I trusted.
+噂|rumour; gossip||噂{うわさ}を聞{き}く=hear a rumour;噂{うわさ}が広{ひろ}がる=a rumour spreads;噂{うわさ}になる=be talked about|駅前{えきまえ}に大{おお}きな店{みせ}ができるという[[噂]]がある。|There's a rumour that a big shop is opening by the station.
+応じる|to respond to; to accept||質問{しつもん}に応{おう}じる=answer questions;必要{ひつよう}に応{おう}じて=as needed;注文{ちゅうもん}に応{おう}じる=take an order|社長{しゃちょう}は、雑誌{ざっし}のインタビューに[[応じ]]た。|The president agreed to an interview with the magazine.
+贈る|to give (as a present); to award||花{はな}を贈{おく}る=give flowers;賞{しょう}を贈{おく}る=award a prize;贈{おく}り物{もの}=a gift|母{はは}の日{ひ}に、カーネーションを[[贈っ]]た。|I gave my mother carnations on Mother's Day.
+おしゃべり|chatting; talkative||おしゃべりする=chat;おしゃべりな人=a chatterbox;おしゃべりが好{す}き=love chatting|友だちとカフェで二時間{にじかん}も[[おしゃべり]]した。|I chatted with a friend in a café for two whole hours.
+お辞儀|bow (bowing)||お辞儀{じぎ}をする=bow;深{ふか}いお辞儀{じぎ}=a deep bow;軽{かる}くお辞儀{じぎ}する=give a slight bow|日本{にほん}では、あいさつのときに[[お辞儀]]をする。|In Japan, people bow when they greet each other.
+恩|kindness; debt of gratitude||恩{おん}を返{かえ}す=repay a kindness;恩{おん}人{じん}=benefactor;恩{おん}を忘{わす}れる=forget a kindness|先生{せんせい}には大{おお}きな[[恩]]があるので、いつか返{かえ}したい。|I owe my teacher a great deal and want to repay it one day.
+会員|member||会員{かいいん}になる=become a member;会員{かいいん}カード=membership card;会員{かいいん}登録{とうろく}=membership registration|この店{みせ}の[[会員]]になると、いつも一割{いちわり}安{やす}くなる。|If you join this shop as a member, you always get 10% off.
+会合|meeting; gathering|書|会合{かいごう}を開{ひら}く=hold a meeting;定例{ていれい}の会合{かいごう}=regular meeting;会合{かいごう}に出{で}る=attend a meeting|毎月{まいつき}第一{だいいち}月曜日{げつようび}に、町{まち}の[[会合]]がある。|There is a town meeting on the first Monday of every month.
+語る|to talk about; to tell||夢{ゆめ}を語{かた}る=talk about one's dreams;経験{けいけん}を語{かた}る=share one's experience;語{かた}り合{あ}う=talk together|祖父{そふ}は、戦争{せんそう}のことをあまり[[語ら]]なかった。|My grandfather didn't talk much about the war.
+歓迎|welcome||歓迎{かんげい}する=welcome;歓迎{かんげい}会{かい}=welcome party;歓迎{かんげい}を受{う}ける=be welcomed|新{あたら}しい社員{しゃいん}のために、[[歓迎]]会{かい}を開{ひら}いた。|We held a welcome party for the new staff.
+記念|commemoration; souvenir||記念{きねん}写真{しゃしん}=commemorative photo;記念{きねん}日{び}=anniversary;記念{きねん}品{ひん}=a souvenir|卒業{そつぎょう}の[[記念]]に、みんなで写真{しゃしん}をとった。|We all took a photo to remember our graduation.
+強調|emphasis; stressing||強調{きょうちょう}する=emphasise;特{とく}に強調{きょうちょう}する=stress in particular;強調{きょうちょう}したい=want to stress|先生{せんせい}は、毎日{まいにち}の復習{ふくしゅう}が大切{たいせつ}だと[[強調]]した。|The teacher stressed that daily review is important.
+行儀|manners||行儀{ぎょうぎ}がいい=well-mannered;行儀{ぎょうぎ}が悪{わる}い=bad-mannered;行儀{ぎょうぎ}よく座{すわ}る=sit properly|食事{しょくじ}のときは、[[行儀]]よくしなさい。|Mind your manners at the table.
+議論|discussion; debate||議論{ぎろん}する=discuss;議論{ぎろん}が続{つづ}く=a debate goes on;議論{ぎろん}を呼{よ}ぶ=cause debate|会議{かいぎ}では、新{あたら}しい計画{けいかく}について[[議論]]した。|At the meeting we discussed the new plan.
+敬意|respect|書|敬意{けいい}を払{はら}う=show respect;敬意{けいい}を表{あらわ}す=express respect;敬意{けいい}を込{こ}めて=with respect|お年寄{としよ}りには[[敬意]]を払{はら}うべきだ。|We should show respect to elderly people.
+講演|lecture; talk (to an audience)||講演{こうえん}する=give a talk;講演{こうえん}会{かい}=lecture meeting;講演{こうえん}を聞{き}く=listen to a lecture|有名{ゆうめい}な作家{さっか}の[[講演]]を聞{き}きに行{い}った。|I went to hear a talk by a famous writer.
+小包|parcel||小包{こづつみ}を送{おく}る=send a parcel;小包{こづつみ}が届{とど}く=a parcel arrives;小包{こづつみ}を受{う}け取{と}る=receive a parcel|国{くに}の母{はは}から[[小包]]が届{とど}いた。|A parcel arrived from my mother back home.
+断る|to refuse; to say no||誘{さそ}いを断{ことわ}る=turn down an invitation;はっきり断{ことわ}る=refuse clearly;断{ことわ}りもなく=without asking|忙{いそが}しかったので、パーティーの誘{さそ}いを[[断っ]]た。|I was busy, so I turned down the party invitation.
+誤解|misunderstanding||誤解{ごかい}する=misunderstand;誤解{ごかい}を解{と}く=clear up a misunderstanding;誤解{ごかい}を招{まね}く=cause a misunderstanding|わたしの言{い}い方{かた}が悪{わる}くて、[[誤解]]されてしまった。|I put it badly and was misunderstood.
+逆らう|to go against; to disobey||親{おや}に逆{さか}らう=disobey one's parents;流{なが}れに逆{さか}らう=go against the flow;風{かぜ}に逆{さか}らう=go against the wind|子どものころ、よく親{おや}に[[逆らっ]]た。|I often disobeyed my parents as a child.
+叫ぶ|to shout; to scream||大{おお}きな声{こえ}で叫{さけ}ぶ=shout loudly;助{たす}けを求{もと}めて叫{さけ}ぶ=scream for help;叫{さけ}び声{ごえ}=a scream|子どもが「助{たす}けて！」と[[叫ん]]だ。|A child screamed, "Help!"
+誘う|to invite; to ask (someone to join)||食事{しょくじ}に誘{さそ}う=invite someone to dinner;映画{えいが}に誘{さそ}う=ask someone to a film;友{とも}だちを誘{さそ}う=invite a friend|同僚{どうりょう}を週末{しゅうまつ}のバーベキューに[[誘っ]]た。|I invited my colleagues to a barbecue at the weekend.
+作法|manners; etiquette||お茶{ちゃ}の作法{さほう}=tea ceremony etiquette;食事{しょくじ}の作法{さほう}=table manners;作法{さほう}を学{まな}ぶ=learn manners|茶道{さどう}の[[作法]]を、先生{せんせい}に教{おそ}わった。|I learned tea ceremony etiquette from a teacher.
+参加|taking part; joining||参加{さんか}する=take part;参加{さんか}者{しゃ}=participant;参加{さんか}費{ひ}=a participation fee|来週{らいしゅう}のマラソン大会{たいかい}に[[参加]]する。|I'm taking part in a marathon next week.
+従う|to follow; to obey||指示{しじ}に従{したが}う=follow instructions;規則{きそく}に従{したが}う=obey the rules;命令{めいれい}に従{したが}う=obey an order|地震{じしん}のときは、係{かかり}の人{ひと}の指示{しじ}に[[従っ]]てください。|In an earthquake, please follow the staff's instructions.
+示す|to show; to point out||例{れい}を示{しめ}す=give an example;興味{きょうみ}を示{しめ}す=show interest;方向{ほうこう}を示{しめ}す=point the way|この地図{ちず}は、駅{えき}から会場{かいじょう}までの道{みち}を[[示し]]ている。|This map shows the way from the station to the venue.
+しゃべる|to talk; to chat|話|よくしゃべる=talk a lot;英語{えいご}をしゃべる=speak English;しゃべりすぎる=talk too much|弟{おとうと}は電話{でんわ}で一時間{いちじかん}も[[しゃべっ]]ていた。|My brother was chatting on the phone for a whole hour.
+主張|claim; insisting; one's view||主張{しゅちょう}する=claim; insist;自分{じぶん}の主張{しゅちょう}=one's own position;主張{しゅちょう}を通{とお}す=get one's way|彼{かれ}は、自分{じぶん}は悪{わる}くないと[[主張]]した。|He insisted that he had done nothing wrong.
+知らせ|news; notice||いい知{し}らせ=good news;知{し}らせが届{とど}く=news arrives;悲{かな}しい知{し}らせ=sad news|合格{ごうかく}の[[知らせ]]を聞{き}いて、母{はは}は泣{な}いて喜{よろこ}んだ。|My mother cried with joy when she heard the news that I'd passed.
+信用|trust; credit||信用{しんよう}する=trust;信用{しんよう}を失{うしな}う=lose trust;信用{しんよう}できる=trustworthy|一度{いちど}うそをつくと、[[信用]]をなくしてしまう。|Once you lie, you lose people's trust.
+信頼|trust; faith (in someone)||信頼{しんらい}する=trust;信頼{しんらい}関係{かんけい}=relationship of trust;信頼{しんらい}を得{え}る=gain trust|わたしは、あの医者{いしゃ}を心{こころ}から[[信頼]]している。|I trust that doctor completely.
+冗談|joke||冗談{じょうだん}を言{い}う=tell a joke;冗談{じょうだん}でしょう=you're kidding;冗談{じょうだん}が通{つう}じない=can't take a joke|「会社{かいしゃ}を辞{や}める」というのは[[冗談]]だよ。|I was joking about quitting my job.
+勧める|to recommend; to advise||本{ほん}を勧{すす}める=recommend a book;医者{いしゃ}に勧{すす}められる=be advised by a doctor;入会{にゅうかい}を勧{すす}める=encourage someone to join|医者{いしゃ}に、もっと歩{ある}くように[[勧め]]られた。|My doctor advised me to walk more.
+責める|to blame; to criticise||自分{じぶん}を責{せ}める=blame oneself;失敗{しっぱい}を責{せ}める=blame someone for a mistake;人{ひと}を責{せ}める=blame someone|あなたのせいじゃないから、自分{じぶん}を[[責め]]ないで。|It's not your fault, so don't blame yourself.
+尊敬|respect; looking up to||尊敬{そんけい}する=respect;尊敬{そんけい}語{ご}=honorific language;尊敬{そんけい}する人{ひと}=someone one respects|わたしがいちばん[[尊敬]]している人{ひと}は、父{ちち}です。|The person I respect most is my father.
+尊重|respect (for an opinion or right)|書|意見{いけん}を尊重{そんちょう}する=respect an opinion;人権{じんけん}の尊重{そんちょう}=respect for human rights;相手{あいて}を尊重{そんちょう}する=respect the other person|会社{かいしゃ}は社員{しゃいん}の意見{いけん}を[[尊重]]するべきだ。|A company should respect its staff's opinions.
+便り|news; letter (from someone)||お便{たよ}り=a letter;風{かぜ}の便{たよ}り=hearsay;便{たよ}りがない=hear nothing from|田舎{いなか}の両親{りょうしん}から、元気{げんき}だという[[便り]]が届{とど}いた。|A letter came from my parents in the country saying they're well.
+頼る|to rely on; to depend on||親{おや}に頼{たよ}る=depend on one's parents;地図{ちず}に頼{たよ}る=rely on a map;頼{たよ}りになる=reliable|困{こま}ったときは、いつでもわたしを[[頼っ]]てください。|If you're ever in trouble, you can always rely on me.
+黙る|to be quiet; to say nothing||黙{だま}って聞{き}く=listen in silence;黙{だま}っていられない=can't stay silent;黙{だま}り込{こ}む=fall silent|彼{かれ}は何{なに}を聞{き}かれても[[黙っ]]ていた。|Whatever he was asked, he said nothing.
+通じる|to be understood; to get through (by phone)||言葉{ことば}が通{つう}じる=be understood;電話{でんわ}が通{つう}じない=can't get through;心{こころ}が通{つう}じる=understand each other|日本語{にほんご}が[[通じ]]て、うれしかった。|I was happy that people understood my Japanese.
+伝わる|to be passed on; to get across||気持{きも}ちが伝{つた}わる=feelings get across;昔{むかし}から伝{つた}わる=be handed down;うわさが伝{つた}わる=a rumour spreads|この町{まち}には、古{ふる}い祭{まつ}りが[[伝わっ]]ている。|An old festival has been handed down in this town.
+述べる|to state; to express (formally)|書|意見{いけん}を述{の}べる=state one's opinion;理由{りゆう}を述{の}べる=give reasons;感想{かんそう}を述{の}べる=give one's thoughts|会議{かいぎ}で、自分{じぶん}の意見{いけん}をはっきり[[述べ]]た。|At the meeting I stated my opinion clearly.
+発表|announcement; presentation||発表{はっぴょう}する=announce; present;研究{けんきゅう}発表{はっぴょう}=research presentation;発表{はっぴょう}会{かい}=a recital|明日{あした}、授業{じゅぎょう}でグループの[[発表]]がある。|Tomorrow we have a group presentation in class.
+話し合う|to talk over; to discuss||家族{かぞく}と話{はな}し合{あ}う=talk it over with one's family;よく話{はな}し合{あ}う=discuss thoroughly;話{はな}し合{あ}いで決{き}める=decide by talking|旅行{りょこう}の行{い}き先{さき}を、家族{かぞく}で[[話し合っ]]た。|We talked as a family about where to go on holiday.
+反抗|rebelling; resistance||反抗{はんこう}する=rebel;反抗{はんこう}期{き}=rebellious phase;反抗{はんこう}的{てき}=rebellious|中学生{ちゅうがくせい}のころ、父{ちち}にずっと[[反抗]]していた。|In junior high I rebelled against my father all the time.
+一言|a word; a few words||一言{ひとこと}言{い}う=say a word;一言{ひとこと}もない=not a word;一言{ひとこと}多{おお}い=say one word too many|最後{さいご}に、皆{みな}さんから[[一言]]ずつお願{ねが}いします。|To finish, could each of you say a few words?
+秘密|secret||秘密{ひみつ}を守{まも}る=keep a secret;秘密{ひみつ}にする=keep it secret;秘密{ひみつ}を明{あ}かす=reveal a secret|これは二人{ふたり}だけの[[秘密]]だよ。|This is a secret just between the two of us.
+#syn 信用 or 信頼?|信用{しんよう}=trust that someone tells the truth or will pay; credit.|信頼{しんらい}=deep trust; you can rely on and depend on the person.|彼{かれ}の話{はなし}は信用{しんよう}できない。=I can't believe what he says.=1|わたしは先生{せんせい}を信頼{しんらい}している。=I put my trust in my teacher.=1|信頼{しんらい}金庫{きんこ}にお金{かね}を預{あず}ける。=A credit union is 信用金庫: use 信用.=0
+#syn 誘う or 招く?|誘{さそ}う=ask someone to come along with you. Everyday word.|招{まね}く=invite someone formally, as a guest.|友だちを映画{えいが}に誘{さそ}った。=I asked a friend to a film.=1|先生{せんせい}を結婚式{けっこんしき}に招{まね}いた。=We invited our teacher to the wedding.=1|ねえ、今夜{こんや}カラオケに招{まね}くよ！=Too formal with friends: use 誘う.=0
+#reg 述{の}べる|言{い}う|say; state
+#reg 会合{かいごう}|集{あつ}まり|meeting
+#reg 会員{かいいん}|メンバー|member
+#use 誤解 断る 秘密
