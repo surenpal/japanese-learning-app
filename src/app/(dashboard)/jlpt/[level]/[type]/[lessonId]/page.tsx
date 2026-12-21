@@ -189,6 +189,13 @@ export default async function LessonDetailPage({
               </Card>
             );
           })}
+          <p className="text-xs text-gray-400 dark:text-gray-500">
+            Stroke order from{" "}
+            <a href="https://kanjivg.tagaini.net" target="_blank" rel="noopener noreferrer" className="underline">KanjiVG</a>
+            {" "}(
+            <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer" className="underline">CC BY-SA 3.0</a>
+            )
+          </p>
         </div>
       )}
 

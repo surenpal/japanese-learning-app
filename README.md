@@ -53,6 +53,7 @@ Then open [http://localhost:3000](http://localhost:3000) and register an account
 | `npm run db:studio` | Open Prisma Studio to browse the data |
 | `npm run i18n:build-en` | Rebuild `messages/en.json` from the database |
 | `npm run i18n:translate` | Translate the English messages into the other languages |
+| `npm run data:kanji-strokes -- <kanjivg folder>` | Rebuild the kanji stroke order files in `public/kanji` from a KanjiVG checkout |
 
 ## Project layout
 
@@ -61,3 +62,4 @@ Then open [http://localhost:3000](http://localhost:3000) and register an account
 - `prisma` holds the schema, migrations, seed script and seed data.
 - `messages` holds interface translations.
 - `data/jlpt-import` holds raw JLPT N5 to N1 data for future levels (see its README).
+- `public/kanji` holds the stroke order of every N5 to N2 kanji, made from [KanjiVG](https://kanjivg.tagaini.net) (CC BY-SA 3.0, see `public/kanji/LICENSE.txt`).
