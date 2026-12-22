@@ -15,6 +15,7 @@ import { pick, resultLine, RIGHT, RIGHT_ROW, WRONG } from "@/lib/learn/poko-line
 import { isSkill, parseGenerated, skillOfStored } from "@/lib/learn/skills";
 import { trapInfo, whyWrong } from "@/lib/learn/traps";
 import { givenAnswer, LETTERS, optionText, type GivenAnswer, type QuizQ } from "@/lib/quiz";
+import { useScrollBack } from "@/lib/use-scroll-back";
 
 interface Props {
   questions: QuizQ[];
@@ -62,6 +63,7 @@ export function QuizClient({
   const shownAt = useRef(0);
   const [ms, setMs] = useState(0);
   const router = useRouter();
+  const top = useScrollBack<HTMLDivElement>(done ? "result" : index);
 
   if (wantsNew && fromServer !== questions) {
     setWantsNew(false);
@@ -148,7 +150,7 @@ export function QuizClient({
     const missed = answers.map((a, i) => ({ a, q: questions[i] })).filter(({ a }) => !a.correct);
     const traps = [...new Set(missed.map(({ a, q }) => trapFor(q, a.selected, a.ms ?? 0)).filter((t) => t && trapInfo(t)))] as string[];
     return (
-      <div className="animate-rise space-y-4">
+      <div ref={top} className="animate-rise scroll-mt-20 space-y-4">
         <Card>
           <CardContent className="flex flex-col items-center gap-4 pt-8 text-center">
             <Poko mood={line.mood} className="w-28" />
@@ -196,7 +198,7 @@ export function QuizClient({
   const trap = revealed ? trapFor(q, selected, ms) : null;
 
   return (
-    <div className="space-y-4">
+    <div ref={top} className="scroll-mt-20 space-y-4">
       <div className="space-y-1.5">
         <div className="flex justify-between text-sm text-ink-mute">
           <span>{secondTry ? `Second try, ${index - total + 1} of ${again.length}` : `Question ${index + 1} of ${total}`}</span>

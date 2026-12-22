@@ -88,7 +88,7 @@ export type Word = { id: string; word: string; reading: string; meaning: string;
 export type Kanji = { id: string; character: string; meaning: string; onyomi: string | null; kunyomi: string | null };
 
 const sayWord = (w: Word) => ({ text: w.word, reading: w.reading });
-const explainWord = (w: Word) => `${w.word} (${w.reading}) = ${w.meaning}`;
+const explainWord = (w: Word) => `${w.word}${w.reading === w.word ? "" : ` (${w.reading})`} = ${w.meaning}`;
 
 /** A few random words from the pool that could stand in for this one: verbs for a verb, and so on. */
 function similarWords(w: Word, pool: Word[], n: number): Word[] {
