@@ -16,6 +16,9 @@
     "data:n1": "tsx scripts/build-n1-data.ts",
     "data:kanji-strokes": "tsx scripts/build-kanji-strokes.ts",
     "db:studio": "prisma studio",
+    "audio:build": "tsx scripts/build-audio.ts",
+    "audio:mock": "tsx scripts/build-mock-audio.ts",
+    "audio:check": "tsx scripts/build-audio.ts --check",
     "i18n:build-en": "tsx scripts/build-en-messages.ts",
     "i18n:translate": "tsx scripts/translate-messages.ts"
   },
