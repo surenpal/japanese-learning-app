@@ -1,137 +1,90 @@
-import { notFound } from "next/navigation";
+import type { Metadata } from "next";
 import Link from "next/link";
-import { prisma } from "@/lib/db";
-import { auth } from "@/lib/auth";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
+import { notFound } from "next/navigation";
+import { ArrowLeft } from "lucide-react";
+import { RouteList } from "@/components/brand/station";
 import { Button } from "@/components/ui/button";
-import { CheckCircle } from "lucide-react";
-import { JLPT_LEVELS } from "@/lib/utils";
+import { EmptyState } from "@/components/ui/empty-state";
+import { PageHeader } from "@/components/ui/page-header";
+import { auth } from "@/lib/auth";
+import { prisma } from "@/lib/db";
 import { PATH_STEPS } from "@/lib/learning-path";
+import { lineOf } from "@/lib/levels";
+import { countLabel } from "@/lib/next-station";
+import { JLPT_LEVELS, type JLPTLevel } from "@/lib/utils";
 
-const VALID_TYPES = ["grammar", "vocabulary", "kanji"];
+type Props = { params: Promise<{ level: string; type: string }> };
 
-export default async function JLPTContentPage({
-  params,
-}: {
-  params: Promise<{ level: string; type: string }>;
-}) {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { level, type } = await params;
+  return { title: `${level.toUpperCase()} ${PATH_STEPS.find((s) => s.type === type)?.short ?? type}` };
+}
+
+export default async function TrackPage({ params }: Props) {
   const { level: levelParam, type } = await params;
-  const level = levelParam.toUpperCase() as "N5" | "N4" | "N3" | "N2" | "N1";
+  const level = levelParam.toUpperCase() as JLPTLevel;
+  const track = PATH_STEPS.find((s) => s.type === type);
+  if (!JLPT_LEVELS.includes(level) || !track) notFound();
 
-  if (!JLPT_LEVELS.includes(level) || !VALID_TYPES.includes(type)) notFound();
-
-  const contentType = type.toUpperCase() as "GRAMMAR" | "VOCABULARY" | "KANJI";
   const session = await auth();
   const userId = session!.user!.id as string;
+  const line = lineOf(level);
 
   const lessons = await prisma.lesson.findMany({
-    where: { examType: "JLPT", level, contentType },
+    where: { examType: "JLPT", level, contentType: track.contentType },
     orderBy: { order: "asc" },
-    include: {
-      userProgress: { where: { userId } },
-      grammarItems: contentType === "GRAMMAR" ? { orderBy: { sortOrder: "asc" } } : false,
-      vocabularyItems: contentType === "VOCABULARY" ? { orderBy: { sortOrder: "asc" } } : false,
-      kanjiItems: contentType === "KANJI" ? { orderBy: { sortOrder: "asc" } } : false,
+    select: {
+      id: true, title: true,
+      userProgress: { where: { userId }, select: { completed: true, score: true } },
+      // A few items, so each stop shows what is in it.
+      vocabularyItems: { orderBy: { sortOrder: "asc" }, take: 5, select: { word: true } },
+      kanjiItems: { orderBy: { sortOrder: "asc" }, take: 8, select: { character: true } },
+      grammarItems: { orderBy: { sortOrder: "asc" }, take: 3, select: { pattern: true } },
+      _count: { select: { vocabularyItems: true, kanjiItems: true, grammarItems: true } },
     },
   });
+  const nextId = lessons.find((l) => !l.userProgress[0]?.completed)?.id;
 
   return (
-    <div className="max-w-4xl mx-auto space-y-6">
-      <div className="flex items-center gap-3">
-        <Badge variant={level}>{level}</Badge>
-        <div>
-          <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-100 capitalize">
-            {level} {type}
-          </h1>
-          <p className="text-sm text-gray-500">
-            Step {PATH_STEPS.findIndex((s) => s.type === type) + 1} of 4 · {lessons.length} lessons ·{" "}
-            <Link href={`/jlpt/${levelParam}`} className="underline">See the whole {level} path</Link>
-          </p>
-        </div>
-      </div>
-
-      {/* Quiz shortcut */}
-      <div className="flex gap-2">
-        <Button asChild>
-          <Link href={`/quizzes?examType=JLPT&level=${level}&contentType=${contentType}`}>
-            Take a quiz
-          </Link>
-        </Button>
-        <Button variant="secondary" asChild>
-          <Link href="/flashcards">Study flashcards</Link>
-        </Button>
-      </div>
+    <div className="mx-auto max-w-3xl space-y-6">
+      <Link href={`/jlpt/${line.id}`} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-ink-soft hover:text-ink">
+        <ArrowLeft aria-hidden className="h-4 w-4" /> {line.name}
+      </Link>
+      <PageHeader
+        title={`${level} ${track.short}`}
+        actions={
+          lessons.length > 0 && (
+            <Button variant="secondary" asChild>
+              <Link href={`/quizzes?examType=JLPT&level=${level}&contentType=${track.contentType}`}>Quiz on all {track.short}</Link>
+            </Button>
+          )
+        }
+      >
+        {lessons.length} lessons, in the order we suggest
+      </PageHeader>
 
       {lessons.length === 0 ? (
-        <Card>
-          <CardContent className="py-16 text-center">
-            <p className="text-gray-400">Lessons coming soon. Check back later!</p>
-          </CardContent>
-        </Card>
+        <EmptyState title="This track is still being built" text="Try another track on this line.">
+          <Button asChild><Link href={`/jlpt/${line.id}`}>Back to the line</Link></Button>
+        </EmptyState>
       ) : (
-        <div className="space-y-4">
-          {lessons.map((lesson) => {
-            const done = lesson.userProgress[0]?.completed ?? false;
-            const itemCount =
-              contentType === "GRAMMAR"
-                ? lesson.grammarItems.length
-                : contentType === "VOCABULARY"
-                ? lesson.vocabularyItems.length
-                : lesson.kanjiItems.length;
-
-            return (
-              <Card key={lesson.id} className="hover:shadow-md transition-shadow">
-                <CardHeader className="pb-2">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-2">
-                      {done && <CheckCircle className="w-4 h-4 text-green-500" />}
-                      <CardTitle className="text-base">{lesson.title}</CardTitle>
-                    </div>
-                    <Badge variant="secondary">{itemCount} items</Badge>
-                  </div>
-                  {lesson.description && (
-                    <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">{lesson.description}</p>
-                  )}
-                </CardHeader>
-                <CardContent className="pt-0">
-                  {/* Preview items */}
-                  {contentType === "VOCABULARY" && lesson.vocabularyItems.length > 0 && (
-                    <div className="flex flex-wrap gap-2 mb-3">
-                      {lesson.vocabularyItems.slice(0, 6).map((v) => (
-                        <span key={v.id} className="text-xs bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300 px-2 py-0.5 rounded-full border border-blue-100 dark:border-blue-800">
-                          {v.word} ({v.reading})
-                        </span>
-                      ))}
-                    </div>
-                  )}
-                  {contentType === "KANJI" && lesson.kanjiItems.length > 0 && (
-                    <div className="flex flex-wrap gap-2 mb-3">
-                      {lesson.kanjiItems.slice(0, 8).map((k) => (
-                        <span key={k.id} className="text-lg font-bold bg-gray-50 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-2 py-0.5 rounded border border-gray-200 dark:border-gray-600">
-                          {k.character}
-                        </span>
-                      ))}
-                    </div>
-                  )}
-                  {contentType === "GRAMMAR" && lesson.grammarItems.length > 0 && (
-                    <div className="flex flex-wrap gap-2 mb-3">
-                      {lesson.grammarItems.slice(0, 4).map((g) => (
-                        <span key={g.id} className="text-xs bg-red-50 dark:bg-red-950 text-red-700 dark:text-red-300 px-2 py-0.5 rounded-full border border-red-100 dark:border-red-800">
-                          {g.pattern}
-                        </span>
-                      ))}
-                    </div>
-                  )}
-                  <Button size="sm" asChild>
-                    <Link href={`/jlpt/${levelParam}/${type}/${lesson.id}`}>
-                      {done ? "Review lesson" : "Start lesson"}
-                    </Link>
-                  </Button>
-                </CardContent>
-              </Card>
-            );
-          })}
+        <div className="rounded-2xl border border-line bg-surface p-2 sm:p-4">
+          <RouteList
+            line={line.id}
+            stops={lessons.map((l) => {
+              const sample = [...l.vocabularyItems.map((v) => v.word), ...l.kanjiItems.map((k) => k.character), ...l.grammarItems.map((g) => g.pattern)];
+              const count = l._count.vocabularyItems + l._count.kanjiItems + l._count.grammarItems;
+              const score = l.userProgress[0]?.score;
+              return {
+                id: l.id,
+                href: `/jlpt/${line.id}/${type}/${l.id}`,
+                title: l.title,
+                detail: <span lang="ja" className="line-clamp-1">{sample.join("、")}</span>,
+                state: l.userProgress[0]?.completed ? "done" as const : l.id === nextId ? "next" as const : "ahead" as const,
+                aside: <span className="hidden shrink-0 text-sm tabular-nums text-ink-mute sm:block">{score != null ? `Quiz ${score}%` : countLabel(type, count)}</span>,
+              };
+            })}
+          />
         </div>
       )}
     </div>

@@ -1,10 +1,13 @@
+import type { Metadata } from "next";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { FlashcardReviewer } from "@/components/flashcards/flashcard-reviewer";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { EmptyState } from "@/components/ui/empty-state";
+import { PageHeader } from "@/components/ui/page-header";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { Brain, Plus } from "lucide-react";
+
+export const metadata: Metadata = { title: "Review" };
 
 export default async function FlashcardsPage() {
   const session = await auth();
@@ -23,66 +26,23 @@ export default async function FlashcardsPage() {
   });
 
   return (
-    <div className="max-w-3xl mx-auto space-y-6">
-      <div className="flex items-start justify-between">
-        <div>
-          <h1 className="text-2xl font-bold text-gray-900">Flashcards</h1>
-          <p className="text-sm text-gray-500 mt-1">
-            Spaced repetition (SM-2) — inspired by{" "}
-            <a href="https://apps.ankiweb.net" target="_blank" rel="noopener noreferrer" className="text-red-600 hover:underline">
-              Anki
-            </a>
-          </p>
-        </div>
-        <Button asChild variant="secondary">
-          <Link href="/jlpt">
-            <Plus className="w-4 h-4" />
-            Add cards
-          </Link>
-        </Button>
-      </div>
+    <div className="mx-auto max-w-3xl space-y-6">
+      <PageHeader title="Review">
+        {totalCards === 0
+          ? "Words and kanji from finished lessons come back here just before you would forget them."
+          : `${dueCards.length === 20 ? "20 or more" : dueCards.length} due now, ${upcomingCount} resting until later`}
+      </PageHeader>
 
-      {/* Stats */}
-      <div className="grid grid-cols-3 gap-4">
-        <Card>
-          <CardContent className="pt-5 text-center">
-            <p className="text-3xl font-bold text-red-600">{dueCards.length}</p>
-            <p className="text-xs text-gray-500 mt-1">Due now</p>
-          </CardContent>
-        </Card>
-        <Card>
-          <CardContent className="pt-5 text-center">
-            <p className="text-3xl font-bold text-gray-700">{upcomingCount}</p>
-            <p className="text-xs text-gray-500 mt-1">Upcoming</p>
-          </CardContent>
-        </Card>
-        <Card>
-          <CardContent className="pt-5 text-center">
-            <p className="text-3xl font-bold text-gray-700">{totalCards}</p>
-            <p className="text-xs text-gray-500 mt-1">Total cards</p>
-          </CardContent>
-        </Card>
-      </div>
-
-      {dueCards.length === 0 ? (
-        <Card>
-          <CardContent className="py-16 text-center">
-            <Brain className="w-12 h-12 mx-auto text-gray-200 mb-3" />
-            <p className="text-gray-500 font-medium">No cards due right now!</p>
-            <p className="text-sm text-gray-400 mt-1">
-              {totalCards === 0
-                ? "Finish a words or kanji lesson (press \"Mark as complete\") and its cards appear here."
-                : "Come back later — your next review will be scheduled automatically."}
-            </p>
-            {totalCards === 0 && (
-              <Button className="mt-4" asChild>
-                <Link href="/jlpt">Browse JLPT lessons</Link>
-              </Button>
-            )}
-          </CardContent>
-        </Card>
-      ) : (
+      {dueCards.length > 0 ? (
         <FlashcardReviewer cards={dueCards} />
+      ) : totalCards === 0 ? (
+        <EmptyState title="Your deck is empty" text="Finish a words or kanji lesson and its cards appear here by themselves.">
+          <Button asChild><Link href="/dashboard">Go to your next lesson</Link></Button>
+        </EmptyState>
+      ) : (
+        <EmptyState mood="sleep" title="Nothing due right now" text="Resting is part of remembering. The next cards arrive when it is time.">
+          <Button asChild><Link href="/dashboard">Go to your next lesson</Link></Button>
+        </EmptyState>
       )}
     </div>
   );

@@ -1,159 +1,158 @@
 "use client";
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { PokoSays, type PokoMood } from "@/components/brand/poko";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Progress } from "@/components/ui/progress";
+import { shuffle } from "@/lib/quiz";
 import { cn } from "@/lib/utils";
 
 type KanaItem = { id: string; character: string; romaji: string; group: string; type: string };
+type Script = "hiragana" | "katakana";
 
-interface Props {
-  hiragana: KanaItem[];
-  katakana: KanaItem[];
-}
+/** Other common ways to type the same sound. */
+const ALSO: Record<string, string[]> = {
+  shi: ["si"], chi: ["ti"], tsu: ["tu"], fu: ["hu"], ji: ["zi", "di"], zu: ["du"], wo: ["o"], n: ["nn"],
+  sha: ["sya"], shu: ["syu"], sho: ["syo"], cha: ["tya"], chu: ["tyu"], cho: ["tyo"], ja: ["zya", "jya"], ju: ["zyu", "jyu"], jo: ["zyo", "jyo"],
+};
+const isRight = (typed: string, romaji: string) => {
+  const t = typed.trim().toLowerCase();
+  const r = romaji.toLowerCase();
+  return t === r || !!ALSO[r]?.includes(t);
+};
 
-type Mode = "learn" | "quiz";
+const groupName = (group: string) => (group === "n" ? "N" : group.replace(/-row$/, "").replace(/^./, (c) => c.toUpperCase()) + (group.endsWith("-row") ? " row" : ""));
 
-export function KanaTrainer({ hiragana, katakana }: Props) {
-  const [tab, setTab] = useState<"hiragana" | "katakana">("hiragana");
-  const [mode, setMode] = useState<Mode>("learn");
-  const [quizIndex, setQuizIndex] = useState(0);
-  const [input, setInput] = useState("");
-  const [result, setResult] = useState<"correct" | "wrong" | null>(null);
-  const [score, setScore] = useState(0);
-  const [quizDone, setQuizDone] = useState(false);
+export function KanaTrainer({ hiragana, katakana }: { hiragana: KanaItem[]; katakana: KanaItem[] }) {
+  const [script, setScript] = useState<Script>("hiragana");
+  const [quiz, setQuiz] = useState<KanaItem[] | null>(null);
 
-  const items = tab === "hiragana" ? hiragana : katakana;
+  const items = script === "hiragana" ? hiragana : katakana;
+  const groups = [...new Set(items.map((k) => k.group))].map((group) => ({ group, chars: items.filter((k) => k.group === group) }));
 
-  // Group by "group" field
-  const groups = items.reduce<Record<string, KanaItem[]>>((acc, k) => {
-    if (!acc[k.group]) acc[k.group] = [];
-    acc[k.group].push(k);
-    return acc;
-  }, {});
-
-  function startQuiz() {
-    setMode("quiz");
-    setQuizIndex(0);
-    setInput("");
-    setResult(null);
-    setScore(0);
-    setQuizDone(false);
-  }
-
-  function checkAnswer() {
-    if (!items[quizIndex]) return;
-    const correct = input.trim().toLowerCase() === items[quizIndex].romaji.toLowerCase();
-    setResult(correct ? "correct" : "wrong");
-    if (correct) setScore((s) => s + 1);
-    setTimeout(() => {
-      setResult(null);
-      setInput("");
-      if (quizIndex + 1 >= items.length) {
-        setQuizDone(true);
-      } else {
-        setQuizIndex((i) => i + 1);
-      }
-    }, 800);
-  }
+  if (quiz) return <KanaQuiz key={quiz.map((k) => k.id).join()} items={quiz} onRestart={setQuiz} onClose={() => setQuiz(null)} />;
 
   return (
     <div className="space-y-5">
-      {/* Tabs */}
-      <div className="flex gap-2">
-        <Button
-          variant={tab === "hiragana" ? "default" : "secondary"}
-          onClick={() => { setTab("hiragana"); setMode("learn"); }}
-        >
-          Hiragana (ひらがな)
-        </Button>
-        <Button
-          variant={tab === "katakana" ? "default" : "secondary"}
-          onClick={() => { setTab("katakana"); setMode("learn"); }}
-        >
-          Katakana (カタカナ)
-        </Button>
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div role="group" aria-label="Alphabet" className="inline-flex rounded-xl bg-sunk p-1">
+          {(["hiragana", "katakana"] as const).map((s) => (
+            <button
+              key={s}
+              type="button"
+              aria-pressed={script === s}
+              onClick={() => setScript(s)}
+              className={cn("h-11 rounded-lg px-4 font-bold", script === s ? "bg-surface text-ink" : "text-ink-mute hover:text-ink")}
+            >
+              {s === "hiragana" ? "Hiragana" : "Katakana"}
+            </button>
+          ))}
+        </div>
+        <Button onClick={() => setQuiz(shuffle(items))}>Quiz on all {items.length}</Button>
       </div>
 
-      {mode === "learn" ? (
-        <>
-          <div className="flex justify-between items-center">
-            <p className="text-sm text-gray-500">{items.length} characters</p>
-            <Button onClick={startQuiz} variant="outline">
-              Quiz yourself →
-            </Button>
-          </div>
-
-          {Object.entries(groups).map(([group, chars]) => (
-            <div key={group}>
-              <h3 className="text-xs font-semibold uppercase tracking-wide text-gray-400 mb-2">
-                {group}
-              </h3>
-              <div className="grid grid-cols-5 sm:grid-cols-8 md:grid-cols-10 gap-2">
-                {chars.map((k) => (
-                  <div
-                    key={k.id}
-                    className="flex flex-col items-center p-2 rounded-xl border border-gray-100 bg-white shadow-sm hover:shadow-md transition-shadow cursor-default"
-                  >
-                    <span className="text-2xl font-bold text-gray-900">{k.character}</span>
-                    <span className="text-xs text-gray-400 mt-0.5">{k.romaji}</span>
-                  </div>
-                ))}
-              </div>
+      <div className="grid gap-4 md:grid-cols-2">
+        {groups.map(({ group, chars }) => (
+          <section key={group} className="rounded-2xl border border-line bg-surface p-4">
+            <div className="mb-2 flex items-center justify-between">
+              <h2 className="font-display font-black">{groupName(group)}</h2>
+              {chars.length > 1 && (
+                <Button variant="ghost" size="sm" onClick={() => setQuiz(shuffle(chars))} aria-label={`Quiz on the ${groupName(group)}`}>Quiz</Button>
+              )}
             </div>
-          ))}
-        </>
-      ) : (
-        <Card className="max-w-md mx-auto">
-          <CardContent className="pt-8 pb-8 text-center space-y-6">
-            {quizDone ? (
-              <>
-                <p className="text-4xl font-bold text-gray-900">
-                  {score} / {items.length}
-                </p>
-                <p className="text-gray-500">
-                  {score === items.length
-                    ? "Perfect! 🎉"
-                    : score >= items.length * 0.8
-                    ? "Great job!"
-                    : "Keep practising!"}
-                </p>
-                <Button onClick={() => setMode("learn")}>Back to study</Button>
-              </>
-            ) : (
-              <>
-                <p className="text-xs text-gray-400 uppercase tracking-wide">
-                  {tab} quiz — {quizIndex + 1} / {items.length}
-                </p>
-                <p className="text-8xl font-bold text-gray-900">{items[quizIndex]?.character}</p>
-                <div className="flex gap-2">
-                  <input
-                    className={cn(
-                      "flex-1 px-4 py-2 border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-red-500 text-center",
-                      result === "correct" && "border-green-400 bg-green-50",
-                      result === "wrong" && "border-red-400 bg-red-50"
-                    )}
-                    value={input}
-                    onChange={(e) => setInput(e.target.value)}
-                    onKeyDown={(e) => e.key === "Enter" && !result && checkAnswer()}
-                    placeholder="Type romaji..."
-                    autoFocus
-                    disabled={!!result}
-                  />
-                  <Button onClick={checkAnswer} disabled={!!result || !input}>
-                    Check
-                  </Button>
-                </div>
-                {result === "wrong" && (
-                  <p className="text-sm text-red-600">
-                    Correct: <strong>{items[quizIndex]?.romaji}</strong>
-                  </p>
-                )}
-                <p className="text-xs text-gray-400">Score: {score}</p>
-              </>
-            )}
-          </CardContent>
-        </Card>
-      )}
+            <ul className="grid grid-cols-5 gap-1.5">
+              {chars.map((k) => (
+                <li key={k.id} className="flex flex-col items-center rounded-xl bg-paper py-2.5">
+                  <span lang="ja" className="font-study text-3xl leading-tight sm:text-4xl">{k.character}</span>
+                  <span className="mt-0.5 text-sm text-ink-mute">{k.romaji}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
     </div>
+  );
+}
+
+function KanaQuiz({ items, onRestart, onClose }: { items: KanaItem[]; onRestart: (items: KanaItem[]) => void; onClose: () => void }) {
+  const [index, setIndex] = useState(0);
+  const [typed, setTyped] = useState("");
+  const [result, setResult] = useState<"right" | "wrong" | null>(null);
+  const [missed, setMissed] = useState<KanaItem[]>([]);
+  const input = useRef<HTMLInputElement>(null);
+
+  const item = items[index];
+
+  function submit(e: React.BaseSyntheticEvent) {
+    e.preventDefault();
+    if (result) {
+      setResult(null);
+      setTyped("");
+      setIndex(index + 1);
+      input.current?.focus();
+    } else if (typed.trim()) {
+      const right = isRight(typed, item.romaji);
+      setResult(right ? "right" : "wrong");
+      if (!right) setMissed([...missed, item]);
+    }
+  }
+
+  if (!item) {
+    const right = items.length - missed.length;
+    const mood: PokoMood = missed.length === 0 ? "cheer" : right >= items.length / 2 ? "happy" : "think";
+    return (
+      <div className="mx-auto max-w-md space-y-5 rounded-2xl border border-line bg-surface p-6">
+        <PokoSays mood={mood}>
+          {missed.length === 0 ? "Every single one. The inspector would like a word, he suspects a cheat sheet." : `${right} of ${items.length}. Look at the ones below for a minute, then try only those.`}
+        </PokoSays>
+        {missed.length > 0 && (
+          <ul className="grid grid-cols-5 gap-1.5">
+            {missed.map((k) => (
+              <li key={k.id} className="flex flex-col items-center rounded-xl bg-paper py-2">
+                <span lang="ja" className="font-study text-3xl">{k.character}</span>
+                <span className="text-sm text-ink-mute">{k.romaji}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+        <div className="flex flex-wrap gap-2">
+          {missed.length > 0 && <Button onClick={() => onRestart(shuffle(missed))}>Try these again</Button>}
+          <Button variant={missed.length > 0 ? "secondary" : "default"} onClick={onClose}>Back to the chart</Button>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <form onSubmit={submit} className="mx-auto max-w-md space-y-5 rounded-2xl border border-line bg-surface p-6">
+      <div className="flex items-center gap-3">
+        <Progress value={index} max={items.length} label="Characters done" />
+        <span className="shrink-0 text-sm tabular-nums text-ink-mute">{index + 1} of {items.length}</span>
+        <Button type="button" variant="ghost" size="sm" onClick={onClose}>Stop</Button>
+      </div>
+      <p key={item.id} lang="ja" className="animate-pop py-3 text-center font-study text-9xl leading-none">{item.character}</p>
+      <div className="flex gap-2">
+        <Input
+          ref={input}
+          value={typed}
+          onChange={(e) => setTyped(e.target.value)}
+          readOnly={!!result}
+          autoFocus
+          autoComplete="off"
+          autoCapitalize="none"
+          autoCorrect="off"
+          spellCheck={false}
+          aria-label="How do you read it? Type it in English letters"
+          placeholder="Type the sound, like ka"
+          className={cn("text-center", result === "right" && "border-ok bg-ok-tint", result === "wrong" && "animate-shake border-bad bg-bad-tint")}
+        />
+        <Button type="submit" className="h-12 min-w-24" disabled={!result && !typed.trim()}>{result ? "Next" : "Check"}</Button>
+      </div>
+      <p aria-live="polite" className="min-h-6 text-center font-semibold">
+        {result === "right" && <span className="text-ok">Right, {item.romaji}.</span>}
+        {result === "wrong" && <span className="text-bad">This one is {item.romaji}.</span>}
+      </p>
+    </form>
   );
 }
