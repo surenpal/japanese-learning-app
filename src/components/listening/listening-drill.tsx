@@ -14,6 +14,7 @@ import { plainText } from "@/lib/audio/key";
 import { playJapanese, stop, useJapaneseStatus } from "@/lib/audio/player";
 import { toHiragana } from "@/lib/audio/romaji";
 import { compareDictation, type DictationMark } from "@/lib/dictation";
+import { postLearn } from "@/lib/learn/client";
 import type { ListeningItem } from "@/lib/listening";
 import { cn } from "@/lib/utils";
 
@@ -88,11 +89,7 @@ export function ListeningDrill({ drill, items, level, backHref }: Props) {
     stop();
     setDone(true);
     // Counts towards XP, the streak and weak points. The result on screen does not wait for it.
-    void fetch("/api/learn/answers", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ source: "listening", level, finished: true, answers: given }),
-    }).catch(() => {});
+    void postLearn("/api/learn/answers", { source: "listening", level, finished: true, answers: given });
   }
 
   // Number keys choose an answer.

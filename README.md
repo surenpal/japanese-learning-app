@@ -4,8 +4,10 @@ A web app for learning Japanese and preparing for the JLPT. Learners can:
 
 - Study hiragana and katakana.
 - Work through JLPT lessons by level, covering vocabulary, kanji (with stroke order) and grammar.
-- Review words with flashcards and test themselves with quizzes.
-- See the next lesson, due reviews and progress on a personal dashboard.
+- Review words with flashcards that return just before they are forgotten, and win rematches against old mistakes.
+- Take timed N5 mock tests or a level check, see why each point was lost, and practise exactly that with the exam coach.
+- Play four short games, a daily word puzzle and six story conversations.
+- See the next lesson, three daily missions, a streak and due reviews on the Today page, and stamps, skills and weekly progress on the Progress page.
 - Search words, kanji and grammar in English, romaji, kana or kanji.
 - Ask an AI assistant questions about Japanese.
 - Use the interface in many languages.
@@ -50,6 +52,7 @@ Then open [http://localhost:3000](http://localhost:3000) and register an account
 | `npm run dev` | Start the development server |
 | `npm run build` | Generate the Prisma client and build for production |
 | `npm run lint` | Run ESLint |
+| `npm test` | Check the learning rules: streaks, scheduling, traps, puzzle, reports |
 | `npm run db:seed` | Load study content into the database |
 | `npm run db:deploy` | Migrate and seed, on Vercel production builds only. Pull request previews never change a database |
 | `npm run db:studio` | Open Prisma Studio to browse the data |

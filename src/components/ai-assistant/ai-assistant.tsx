@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { useState, useRef, useEffect, useCallback } from "react";
 import { X, Mic, MicOff, Send, Volume2, VolumeX, Languages, BookOpen, CheckSquare } from "lucide-react";
 import { Poko } from "@/components/brand/poko";
@@ -22,7 +23,14 @@ const WELCOME_MESSAGE: Message = {
     "こんにちは. I am Poko. Ask me about a word, a sentence or a grammar point, or write to me in Japanese and I will answer.\n\nI am an AI, so I can be wrong. For anything important, check a lesson too.",
 };
 
+/** Pages where the chat button would lie on top of the answers, or give them away in a test. */
+const HIDDEN_ON = /^\/(play|story|coach\/(test|practice))\/|^\/coach\/practice/;
+
 export function AIAssistant() {
+  return HIDDEN_ON.test(usePathname()) ? null : <Assistant />;
+}
+
+function Assistant() {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<Message[]>([WELCOME_MESSAGE]);
   const [input, setInput] = useState("");

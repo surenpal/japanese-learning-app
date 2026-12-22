@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation";
 import { ArrowRight, Check } from "lucide-react";
 import { Stamp } from "@/components/brand/stamp";
 import { Button } from "@/components/ui/button";
+import { postLearn } from "@/lib/learn/client";
+import type { Reward } from "@/lib/learn/record";
 import type { LineId } from "@/lib/levels";
 
 /** The end of a lesson: finish it, get the stamp, and see the next station. */
@@ -34,19 +36,13 @@ export function CompleteLessonButton({
   async function handleComplete() {
     setSaving(true);
     setFailed(false);
-    try {
-      const res = await fetch("/api/progress", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ lessonId, completed: true }),
-      });
-      if (!res.ok) throw new Error(String(res.status));
-      const data = await res.json();
+    const data = await postLearn<{ cardsAdded?: number; reward?: Reward }>("/api/progress", { lessonId, completed: true });
+    if (data) {
       setCardsAdded(data.cardsAdded ?? 0);
       setCompleted(true);
       setJustNow(true);
       router.refresh();
-    } catch {
+    } else {
       setFailed(true);
     }
     setSaving(false);

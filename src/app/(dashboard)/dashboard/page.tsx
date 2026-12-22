@@ -1,14 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { ArrowRight, Layers } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Stamp } from "@/components/brand/stamp";
 import { StationSign } from "@/components/brand/station";
 import { PokoSays } from "@/components/brand/poko";
+import { TodayPanel } from "@/components/learn/today-panel";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
+import { reviewLoad } from "@/lib/flashcards";
 import { LINES, lineOf } from "@/lib/levels";
 import { countLabel, nextStation } from "@/lib/next-station";
 
@@ -18,10 +20,10 @@ export default async function DashboardPage() {
   const session = await auth();
   const userId = session!.user!.id as string;
 
-  const [user, stop, due, recent] = await Promise.all([
+  const [user, stop, { due }, recent] = await Promise.all([
     prisma.user.findUnique({ where: { id: userId }, select: { name: true, onboardedAt: true, startLevel: true, dailyMinutes: true } }),
     nextStation(userId),
-    prisma.flashcardSRS.count({ where: { userId, nextReviewAt: { lte: new Date() } } }),
+    reviewLoad(userId),
     prisma.userProgress.findMany({
       where: { userId, completed: true },
       select: { id: true, lesson: { select: { id: true, title: true, level: true, contentType: true } } },
@@ -50,6 +52,8 @@ export default async function DashboardPage() {
       <h1 className="sr-only">Today</h1>
       <PokoSays mood={isNew ? "hello" : due > 0 ? "think" : "happy"}>{says}</PokoSays>
 
+      {!isNew && <TodayPanel userId={userId} />}
+
       <div className="grid gap-5 lg:grid-cols-[1.7fr_1fr]">
         {stop.next ? (
           <StationSign
@@ -76,7 +80,7 @@ export default async function DashboardPage() {
         )}
 
         <div className="flex flex-col gap-5">
-          {isNew && !user.startLevel ? (
+          {isNew && !user.startLevel && (
             <Link href="/hiragana-katakana" data-line="kana" className="flex flex-1 flex-col justify-between gap-4 rounded-2xl border-2 border-(--line-color) bg-surface p-5 hover:bg-ink/3">
               <div>
                 <h2 className="font-display text-lg font-black">{LINES.kana.name}</h2>
@@ -84,16 +88,6 @@ export default async function DashboardPage() {
               </div>
               <span className="flex items-center gap-1.5 font-bold">Learn hiragana <ArrowRight aria-hidden className="h-4 w-4" /></span>
             </Link>
-          ) : (
-            <section className="flex flex-1 flex-col justify-between gap-4 rounded-2xl border border-line bg-surface p-5">
-              <div>
-                <h2 className="flex items-center gap-2 font-display text-lg font-black"><Layers aria-hidden className="h-5 w-5" /> Review</h2>
-                <p className="mt-1 text-sm text-ink-mute">
-                  {due > 0 ? `${due} ${due === 1 ? "card" : "cards"} due now` : "Finish a words or kanji lesson and its cards come back here when it is time."}
-                </p>
-              </div>
-              {due > 0 && <Button variant="ink" asChild><Link href="/flashcards">Review {due > 20 ? "20 cards" : "now"}</Link></Button>}
-            </section>
           )}
 
           <section data-line={line.id} className="rounded-2xl border border-line bg-surface p-5">
@@ -111,6 +105,8 @@ export default async function DashboardPage() {
           </section>
         </div>
       </div>
+
+      {isNew && <TodayPanel userId={userId} />}
 
       {recent.length > 0 && (
         <section>

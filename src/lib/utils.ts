@@ -23,21 +23,3 @@ export const LEVEL_DESCRIPTIONS: Record<JLPTLevel, string> = {
   N2: "Upper-Intermediate – ~6,000 vocab, ~1,000 kanji",
   N1: "Advanced – ~10,000 vocab, ~2,000 kanji",
 };
-
-// SM-2 spaced repetition algorithm
-export function sm2(quality: number, repetitions: number, easeFactor: number, interval: number) {
-  if (quality < 3) {
-    return { repetitions: 0, interval: 1, easeFactor };
-  }
-  const newEaseFactor = Math.max(
-    1.3,
-    easeFactor + 0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02)
-  );
-  const newRepetitions = repetitions + 1;
-  let newInterval: number;
-  if (newRepetitions === 1) newInterval = 1;
-  else if (newRepetitions === 2) newInterval = 6;
-  else newInterval = Math.round(interval * newEaseFactor);
-
-  return { repetitions: newRepetitions, interval: newInterval, easeFactor: newEaseFactor };
-}

@@ -9,6 +9,7 @@
     "db:deploy": "if [ \"$VERCEL_ENV\" = production ]; then prisma migrate deploy && tsx prisma/seed.ts; else echo 'Not a production build: the database is left alone.'; fi",
     "start": "next start",
     "lint": "eslint",
+    "test": "tsx --test tests/*.test.ts",
     "db:push": "prisma db push",
     "db:migrate": "prisma migrate dev",
     "db:extract": "tsx prisma/extract.ts",
