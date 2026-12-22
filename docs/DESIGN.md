@@ -49,3 +49,9 @@ Plain English, for people whose first language may not be English. Say what a bu
 ## Motion
 
 `animate-pop`, `animate-rise`, `animate-shake` and `animate-stamp`. Use motion as an answer to something the learner did. It is switched off for people who ask their device for less motion.
+
+The one exception is the winter background: slow snow behind the home pages and menus, with Mt. Fuji on the home pages. Lessons, reviews, games and tests stay calm. The list of pages is in `src/lib/winter.ts`.
+
+## Sound
+
+Buttons and links make a soft water drop, from `components/effects/click-sound`. It never plays over Japanese audio. Put `data-quiet` on a button that opens the microphone. Learners switch the snow and the sound off with `EffectToggles`, next to the light and dark switch.

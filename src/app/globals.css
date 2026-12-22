@@ -39,6 +39,15 @@
   --line-jft: #0f9d94;
   --line-skills: #93703a;
 
+  /* The winter background. Pale enough for quiet text to stay readable on top. */
+  --winter-sky: #dce8f6;
+  --winter-far: #e3ebf4;
+  --winter-fuji: #dbe7f3;
+  --winter-snow: #ffffff;
+  --winter-ground: #fafcfe;
+  --winter-flake: #ffffff;
+  --winter-flake-edge: #a9c4e2;
+
   /* Neutrals behind the gray-* classes, tinted towards the ink. */
   --g50: #f5f7fa;
   --g100: #e9edf2;
@@ -77,6 +86,14 @@
   --line-n1: #a57be0;
   --line-jft: #2fbdb3;
   --line-skills: #bd9658;
+
+  --winter-sky: #16203c;
+  --winter-far: #141c33;
+  --winter-fuji: #1d294a;
+  --winter-snow: #2b385c;
+  --winter-ground: #182240;
+  --winter-flake: #dfe9f8;
+  --winter-flake-edge: transparent;
 
   --g400: #a3aec5;
   --g500: #929eb7;
@@ -129,6 +146,11 @@
   /* Starts late, so quick page changes show nothing, and never claims to be finished. */
   --animate-page-load: page-load 8s 150ms cubic-bezier(0.1, 0.7, 0.2, 1) both;
 
+  --animate-winter-in: winter-in 700ms ease-out both;
+
+  @keyframes winter-in {
+    from { opacity: 0; }
+  }
   @keyframes page-load {
     from { transform: scaleX(0); }
     to { transform: scaleX(0.92); }

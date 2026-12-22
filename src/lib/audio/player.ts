@@ -113,6 +113,9 @@ export function playUrl(url: string, { rate = 1, from = 0 }: { rate?: number; fr
   return start(url, (end) => playFile(url, url, rate, from, () => end("unavailable"), end));
 }
 
+/** Whether Japanese is playing or about to. */
+export const isPlaying = () => state.key !== null;
+
 /** The shared audio element, to show how far a sound has played. */
 export const currentAudio = () => audio;
 
