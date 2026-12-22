@@ -27,6 +27,7 @@ export function AIAssistant() {
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
   const [isListening, setIsListening] = useState(false);
+  const [voiceInputLang, setVoiceInputLang] = useState<"en-US" | "ja-JP">("en-US");
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [voiceEnabled, setVoiceEnabled] = useState(false);
   const [isPulsing, setIsPulsing] = useState(false);
@@ -77,7 +78,7 @@ export function AIAssistant() {
         const msg = err instanceof Error ? err.message : "Unknown error";
         setMessages((prev) => [
           ...prev,
-          { role: "assistant", content: `Error: ${msg}` },
+          { role: "assistant", content: msg },
         ]);
       } finally {
         setIsLoading(false);
@@ -120,7 +121,7 @@ export function AIAssistant() {
     const recognition = new SpeechRecognition();
     recognition.continuous = false;
     recognition.interimResults = false;
-    recognition.lang = "en-US";
+    recognition.lang = voiceInputLang;
 
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     recognition.onresult = (e: any) => {
@@ -151,7 +152,16 @@ export function AIAssistant() {
           </span>
         );
       }
-      return <span key={i}>{part}</span>;
+      // The AI sometimes uses Markdown bold even when asked for plain text.
+      return part
+        .split(/(\*\*[^*]+\*\*)/g)
+        .map((piece, j) =>
+          /^\*\*[^*]+\*\*$/.test(piece) ? (
+            <strong key={`${i}-${j}`}>{piece.slice(2, -2)}</strong>
+          ) : (
+            <span key={`${i}-${j}`}>{piece}</span>
+          )
+        );
     });
   };
 
@@ -277,8 +287,26 @@ export function AIAssistant() {
                 }}
                 placeholder={isListening ? "Listening..." : "Ask in any language..."}
                 disabled={isListening}
-                className="flex-1 text-sm bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-600 rounded-xl px-3 py-2 text-gray-800 dark:text-gray-200 placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-purple-400 focus:border-transparent disabled:opacity-60"
+                className="min-w-0 flex-1 text-sm bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-600 rounded-xl px-3 py-2 text-gray-800 dark:text-gray-200 placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-purple-400 focus:border-transparent disabled:opacity-60"
               />
+              <button
+                type="button"
+                onClick={() => setVoiceInputLang((lang) => (lang === "en-US" ? "ja-JP" : "en-US"))}
+                disabled={isListening}
+                className="flex-shrink-0 rounded-lg px-1.5 py-1 text-xs font-medium text-gray-500 dark:text-gray-400 hover:text-purple-600 hover:bg-purple-50 dark:hover:bg-purple-950 transition-colors disabled:opacity-60"
+                title={
+                  voiceInputLang === "en-US"
+                    ? "Microphone listens for English. Click for Japanese"
+                    : "Microphone listens for Japanese. Click for English"
+                }
+                aria-label={
+                  voiceInputLang === "en-US"
+                    ? "Microphone language: English. Switch to Japanese"
+                    : "Microphone language: Japanese. Switch to English"
+                }
+              >
+                {voiceInputLang === "en-US" ? "EN" : "日本語"}
+              </button>
               <Button
                 variant="ghost"
                 size="icon"
