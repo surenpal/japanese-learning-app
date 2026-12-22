@@ -5,6 +5,7 @@ import { Contact, LegalPage, Section } from "@/components/legal/legal-page";
 export const metadata: Metadata = {
   title: "Terms of use",
   description: "The rules for using Watashi No Nihongo.",
+  alternates: { canonical: "/terms" },
 };
 
 export default function TermsPage() {

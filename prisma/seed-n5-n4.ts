@@ -3,7 +3,7 @@
  *   - vocabulary, grouped by topic (prisma/data/vocab-topics.json)
  *   - kanji, grouped by theme (prisma/data/kanji-themes.json)
  *   - grammar, the 27 + 27 lessons of the N5 and N4 grammar books (prisma/data/grammar-book-*.json)
- *   - quiz questions: grammar quick checks (linked to their lesson), review tests and the N5 mock test
+ *   - quiz questions: grammar quick checks (linked to their lesson), review tests and the N5 and N4 mock tests
  *
  * Safe to run on every deploy: everything is an upsert keyed by a fixed id. Vocabulary and kanji
  * keep the ids they had before, so flashcards stay attached when a word moves to another lesson.
@@ -329,36 +329,37 @@ type ListeningQuestion = {
   audioUrl: string; transcript: Prisma.InputJsonValue;
 };
 
-async function seedMockTest(prisma: PrismaClient) {
-  const { tests } = readData<MockTest>("n5-mock-test.json");
+async function seedMockTest(prisma: PrismaClient, level: Level) {
+  const lv = level.toLowerCase();
+  const { tests } = readData<MockTest>(`${lv}-mock-test.json`);
   const rows: QuizRow[] = tests.flatMap((t) =>
     t.questions.map((q, i) => ({
-      id: `n5-mock-${q.id}`,
+      id: `${lv}-mock-${q.id}`,
       question: q.question,
       passage: q.passage,
       optionA: q.options[0], optionB: q.options[1], optionC: q.options[2], optionD: q.options[3],
       correctAnswer: LETTERS[q.answer - 1],
       explanation: [q.type, q.explanation].filter(Boolean).join(" · "),
-      examType: "JLPT" as const, level: "N5" as const,
+      examType: "JLPT" as const, level,
       contentType: q.section === "vocab" ? ("VOCABULARY" as const) : ("GRAMMAR" as const),
-      isPracticeExam: true, setNumber: t.no, quizSet: `n5-mock-${t.no}`, sortOrder: i,
+      isPracticeExam: true, setNumber: t.no, quizSet: `${lv}-mock-${t.no}`, sortOrder: i,
     })),
   );
   // Listening comes last in each test, as on the exam day. Made by `npm run audio:mock`.
   // Parts 3 and 4 have three answers, so optionD is empty there.
-  const listening = readData<ListeningQuestion[]>("n5-mock-listening.json").map((q, i): QuizRow => ({
-    id: `n5-mock-${q.id}`,
+  const listening = readData<ListeningQuestion[]>(`${lv}-mock-listening.json`).map((q, i): QuizRow => ({
+    id: `${lv}-mock-${q.id}`,
     question: q.question,
     optionA: q.options[0], optionB: q.options[1], optionC: q.options[2], optionD: q.options[3] ?? "",
     correctAnswer: LETTERS[q.answer - 1],
     explanation: `${q.type} · ${q.explanation}`,
     audioUrl: q.audioUrl,
     transcript: q.transcript,
-    examType: "JLPT", level: "N5", contentType: "GRAMMAR",
-    isPracticeExam: true, setNumber: q.test, quizSet: `n5-mock-${q.test}`, sortOrder: 1000 + i,
+    examType: "JLPT", level, contentType: "GRAMMAR",
+    isPracticeExam: true, setNumber: q.test, quizSet: `${lv}-mock-${q.test}`, sortOrder: 1000 + i,
   }));
   await upsertQuestions(prisma, [...rows, ...listening]);
-  console.log(`  ✓ N5 mock tests — ${tests.length} tests, ${rows.length} questions and ${listening.length} listening questions`);
+  console.log(`  ✓ ${level} mock tests — ${tests.length} tests, ${rows.length} questions and ${listening.length} listening questions`);
 }
 
 /** The guide of each lesson. A topic split into parts shows its guide in the first part. */
@@ -382,5 +383,6 @@ export async function seedN5N4(prisma: PrismaClient) {
   await seedGrammar(prisma, "N5");
   await seedGrammar(prisma, "N4");
   await seedGuides(prisma);
-  await seedMockTest(prisma);
+  await seedMockTest(prisma, "N5");
+  await seedMockTest(prisma, "N4");
 }

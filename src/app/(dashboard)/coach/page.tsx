@@ -130,7 +130,7 @@ export default async function CoachPage({ searchParams }: { searchParams: Promis
               })}
             </div>
           ) : (
-            <p className="text-sm text-ink-mute">Full mock tests exist for N5 so far. For {level}, the level check asks the same kinds of vocabulary and grammar questions in a shorter test.</p>
+            <p className="text-sm text-ink-mute">Full mock tests exist for N5 and N4 so far. For {level}, the level check asks the same kinds of vocabulary and grammar questions in a shorter test.</p>
           )}
         </CardContent>
       </Card>

@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { Play, Square } from "lucide-react";
+import { JpText } from "@/components/ui/jp-text";
 import { currentAudio, playUrl, stop, useUrlStatus } from "@/lib/audio/player";
 import { cn } from "@/lib/utils";
 
@@ -60,7 +61,7 @@ export function AudioQuestion({ url, transcript, showTranscript }: { url: string
                     className={cn("flex w-full gap-3 rounded-lg px-2 py-1.5 text-left hover:bg-sunk", now && "bg-info-tint")}
                   >
                     <span className="w-16 shrink-0 pt-0.5 text-xs text-ink-mute">{line.option ? `Answer ${line.option}` : SPEAKERS[line.speaker]}</span>
-                    <span lang="ja" className="text-ink">{line.text}</span>
+                    <JpText text={line.text} className="text-ink" />
                   </button>
                 </li>
               );

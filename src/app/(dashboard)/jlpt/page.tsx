@@ -6,26 +6,32 @@ import { Badge } from "@/components/ui/badge";
 import { PageHeader } from "@/components/ui/page-header";
 import { Progress } from "@/components/ui/progress";
 import { LinkPending } from "@/components/ui/link-pending";
-import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { PATH_STEPS } from "@/lib/learning-path";
+import { SignUpInvite } from "@/components/public/sign-up-invite";
+import { pageMeta } from "@/lib/lesson-seo";
 import { LINES, lineOf } from "@/lib/levels";
 import { currentLevel } from "@/lib/next-station";
+import { isOpenLevel, SAMPLES_PER_TRACK } from "@/lib/public-access";
+import { getUserId } from "@/lib/session";
 import { JLPT_LEVELS } from "@/lib/utils";
 
-export const metadata: Metadata = { title: "Learn" };
+export const metadata: Metadata = pageMeta(
+  "JLPT lessons from N5 to N1",
+  "Japanese lessons for every JLPT level: vocabulary, kanji with stroke order, and grammar with examples and audio. All N5 lessons are free to read.",
+  "/jlpt",
+);
 
 export default async function LearnPage() {
-  const session = await auth();
-  const userId = session!.user!.id as string;
+  const userId = await getUserId();
 
   const [totals, finished, here] = await Promise.all([
     prisma.lesson.groupBy({ by: ["level", "contentType"], where: { examType: "JLPT" }, _count: true }),
-    prisma.userProgress.findMany({
+    userId === null ? [] : prisma.userProgress.findMany({
       where: { userId, completed: true, lesson: { examType: "JLPT" } },
       select: { lesson: { select: { level: true } } },
     }),
-    currentLevel(userId),
+    userId === null ? null : currentLevel(userId),
   ]);
 
   const lines = JLPT_LEVELS.map((level) => ({
@@ -38,7 +44,11 @@ export default async function LearnPage() {
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
-      <PageHeader title="Choose a level">Open a level to see its full course, or go straight to its vocabulary, kanji or grammar. Every level is open.</PageHeader>
+      <PageHeader title={userId ? "Choose a level" : "Japanese lessons, N5 to N1"}>
+        {userId
+          ? "Open a level to see its full course, or go straight to its vocabulary, kanji or grammar. Every level is open."
+          : `Read every N5 lesson without an account, and the first ${SAMPLES_PER_TRACK} vocabulary, kanji and grammar lessons of each other level.`}
+      </PageHeader>
 
       <Link href="/hiragana-katakana" data-line="kana" className="flex items-center gap-4 rounded-2xl border border-line bg-surface p-4 hover:border-ink-mute sm:p-5">
         <StationCode line="kana" />
@@ -63,8 +73,14 @@ export default async function LearnPage() {
                   </span>
                   <span className="mt-1 block text-sm text-ink-mute">{line.name}. {line.desc}</span>
                   <span className="mt-3 flex items-center gap-3">
-                    <Progress value={done} max={total} label={`${level} lessons done`} className="h-2" />
-                    <span className="shrink-0 text-sm tabular-nums text-ink-mute">{done} of {total}</span>
+                    {userId ? (
+                      <>
+                        <Progress value={done} max={total} label={`${level} lessons done`} className="h-2" />
+                        <span className="shrink-0 text-sm tabular-nums text-ink-mute">{done} of {total}</span>
+                      </>
+                    ) : (
+                      <span className="text-sm font-bold">{isOpenLevel(level) ? `All ${total} lessons open` : `${total} lessons, ${SAMPLES_PER_TRACK * PATH_STEPS.length} open as samples`}</span>
+                    )}
                   </span>
                 </span>
                 <ChevronRight aria-hidden className="h-5 w-5 shrink-0 text-ink-mute" />
@@ -86,6 +102,10 @@ export default async function LearnPage() {
           </li>
         ))}
       </ul>
+
+      {!userId && (
+        <SignUpInvite title="Keep your place" text="A free account opens the other lessons, remembers what you finished, and brings words back for review before you forget them." />
+      )}
     </div>
   );
 }

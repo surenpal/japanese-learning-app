@@ -75,6 +75,7 @@ function StartScreen({ exam, saved, onStart }: { exam: Exam; saved: Run | null; 
             <li>When a section&apos;s time is up, the next one starts. You can&apos;t go back.</li>
             <li>Wrong answers cost nothing. Never leave one empty.</li>
             {exam.kind === "mock" && !exam.sections.some((s) => s.id === "listening") && <li>This test has no listening part, so the report only covers language and reading.</li>}
+            {exam.kind === "mock" && exam.level === "N4" && <li>These questions were written for this app in the style of the real test. No native speaker has checked them yet.</li>}
           </ul>
           <PokoSays mood="hello">All {total} questions, one sitting. Phone face down, unless this is your phone.</PokoSays>
           <div className="flex flex-wrap gap-3">

@@ -16,9 +16,10 @@ from them by the scripts in `scripts/`.
 | `vocabulary/n1`, `kanji/n1`, `grammar/n1-quiz` | N1 words, kanji and grammar quiz (see "N1" below) | N1 |
 | `kana/` | Kana table, lookalikes and N5 kana word lists | — |
 | `practice/n5-mock-test` | N5 mock test: questions (vocab, grammar, reading, listening), answer key, test structure | N5 |
+| `practice/n4-mock-test` | N4 mock test: 340 original questions (vocab, grammar, reading, listening). Not checked by a native speaker yet | N4 |
 | `practice/n5-mock-test/drafts` | Draft N5 question items (particles, kanji reading, orthography, paraphrase) | N5 |
 
-Practice questions exist for N5 (mock test), N5–N2 (grammar quick checks and review tests) and N1 (grammar quiz).
+Practice questions exist for N5 and N4 (mock tests), N5–N2 (grammar quick checks and review tests) and N1 (grammar quiz).
 
 ## N1
 

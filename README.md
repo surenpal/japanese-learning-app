@@ -5,7 +5,7 @@ A web app for learning Japanese and preparing for the JLPT. Learners can:
 - Study hiragana and katakana.
 - Work through JLPT lessons by level, covering vocabulary, kanji (with stroke order) and grammar.
 - Review words with flashcards that return just before they are forgotten, and win rematches against old mistakes.
-- Take timed N5 mock tests or a level check, see why each point was lost, and practise exactly that with the exam coach.
+- Take timed N5 and N4 mock tests or a level check, see why each point was lost, and practise exactly that with the exam coach.
 - Play four short games, a daily word puzzle and six story conversations.
 - See the next lesson, three daily missions, a streak and due reviews on the Today page, and stamps, skills and weekly progress on the Progress page.
 - Search words, kanji and grammar in English, romaji, kana or kanji.
@@ -42,6 +42,12 @@ EMAIL_PASSWORD="..."
 Gmail allows 500 emails a day. Once the app has its own domain, any email service with an SMTP login can take over: set `EMAIL_HOST`, `EMAIL_USER` (when the login is not the address), and `EMAIL_PORT` (465 by default). Update the list of services on the privacy page (`src/app/privacy/page.tsx`) at the same time.
 
 On hosts with a connection pooler (such as Vercel with Neon), you can also set `DATABASE_URL_UNPOOLED` to a direct connection. Prisma migrations use it when it is set.
+
+The site's own address, used in search listings and the sitemap, follows the main domain of the Vercel project. After you add a new domain there, deploy again and make the old address redirect to it. Set `NEXT_PUBLIC_SITE_URL` (such as `https://example.com`) only to use another address.
+
+## What is open without an account
+
+The kana and particle pages, all N5 lessons, and the first three lessons of each track on the other levels can be read by anyone and are listed in `/sitemap.xml`. Everything personal, and the other lessons, need an account. The rule is in `src/lib/public-access.ts`.
 
 ## Running locally
 
@@ -84,7 +90,7 @@ The recordings in `public/audio` are ordinary MP3 files made ahead of time with 
 | --- | --- |
 | `npm run audio:check -- --levels N5,N4,N3,N2,N1` | List lines that have no recording, and recordings no longer used |
 | `npm run audio:build -- --levels N5,N4,N3,N2,N1 --prune` | Record what is missing and delete what is no longer used |
-| `npm run audio:mock` | Record the N5 mock test listening questions |
+| `npm run audio:mock -- n4` | Record the listening questions of the N4 mock tests (`n5` for N5). Add question ids to record only those |
 
 Recording needs the VOICEVOX Nemo engine and `ffmpeg`. `scripts/audio/voice.ts` says how to start the engine. A recording is named after its text and reading, so a changed sentence is never read out with the old recording: until it is recorded again, the app uses the Japanese voice of the learner's device.
 

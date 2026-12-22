@@ -62,7 +62,7 @@ export async function practiceFor(userId: string, level: JLPTLevel, skill: Skill
     let i = 0;
     return fill(await metFirst(userId, pool), (k) => kanjiQuestion(k, pool, i++ % 2 === 1), n);
   }
-  if (skill === "vocab-meaning" || skill === "kanji-reading" || skill === "orthography" || skill === "context" || skill === "paraphrase") {
+  if (skill === "vocab-meaning" || skill === "kanji-reading" || skill === "orthography" || skill === "context" || skill === "paraphrase" || skill === "usage") {
     const pool = await wordPool(level);
     const words = await metFirst(userId, pool);
     const make = {
@@ -71,6 +71,7 @@ export async function practiceFor(userId: string, level: JLPTLevel, skill: Skill
       orthography: (w: Word) => spellingQuestion(w, pool),
       context: (w: Word) => contextQuestion(w, pool),
       paraphrase: (w: Word) => meaningQuestion(w, pool),
+      usage: (w: Word) => contextQuestion(w, pool),
     }[skill];
     const made = fill(words, make, n);
     return made.length > 0 || !trap ? made : fill(words, (w) => readingQuestion(w, pool), n);

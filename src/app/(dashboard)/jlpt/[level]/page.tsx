@@ -9,17 +9,24 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { LinkPending } from "@/components/ui/link-pending";
-import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
+import { SignUpInvite } from "@/components/public/sign-up-invite";
+import { pageMeta } from "@/lib/lesson-seo";
 import { lineOf } from "@/lib/levels";
 import { countLabel, levelTracks, pickNext } from "@/lib/next-station";
+import { isOpenLesson, isOpenLevel, SAMPLES_PER_TRACK } from "@/lib/public-access";
+import { getUserId } from "@/lib/session";
 import { JLPT_LEVELS, type JLPTLevel } from "@/lib/utils";
 
 type Props = { params: Promise<{ level: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const line = lineOf((await params).level);
-  return { title: `${line.code} course` };
+  return pageMeta(
+    `JLPT ${line.code} course: vocabulary, kanji and grammar`,
+    `Every JLPT ${line.code} lesson in order: vocabulary by topic, kanji with stroke order, and grammar with examples and common mistakes. ${line.desc}`,
+    `/jlpt/${line.id}`,
+  );
 }
 
 const setNo = (s: string) => Number(s.match(/(\d+)$/)?.[1] ?? 0);
@@ -29,8 +36,7 @@ export default async function LevelPage({ params }: Props) {
   const level = levelParam.toUpperCase() as JLPTLevel;
   if (levelParam !== levelParam.toLowerCase() || !JLPT_LEVELS.includes(level)) notFound();
 
-  const session = await auth();
-  const userId = session!.user!.id as string;
+  const userId = await getUserId();
   const [tracks, sets, grammarQuestions] = await Promise.all([
     levelTracks(userId, level),
     prisma.quizQuestion.groupBy({ by: ["quizSet"], where: { level, quizSet: { not: null } }, _count: true }),
@@ -72,14 +78,22 @@ export default async function LevelPage({ params }: Props) {
           )}
         </div>
         <div className="flex items-center gap-4 border-t border-line px-5 py-3 sm:px-6">
-          <Progress value={done} max={total} label={`${level} lessons done`} />
-          <span className="shrink-0 text-sm tabular-nums text-ink-mute">{done} of {total} lessons</span>
+          {userId ? (
+            <>
+              <Progress value={done} max={total} label={`${level} lessons done`} />
+              <span className="shrink-0 text-sm tabular-nums text-ink-mute">{done} of {total} lessons</span>
+            </>
+          ) : (
+            <span className="text-sm text-ink-mute">
+              {isOpenLevel(level) ? `${total} lessons, all open to read` : `${total} lessons. The first ${SAMPLES_PER_TRACK} of each kind are open to read; the rest need a free account.`}
+            </span>
+          )}
         </div>
       </header>
 
       <p className="max-w-prose text-ink-mute">
-        This is the whole {level} course. Open any lesson, or press {done > 0 ? "Next lesson" : "Start"} and we pick one, so vocabulary, kanji and grammar grow together.{" "}
-        <a href="#quiz" className="font-bold text-ink underline decoration-brand decoration-2 underline-offset-4">Quizzes and tests</a> are below the lessons.
+        This is the whole {level} course. {userId || isOpenLevel(level) ? "Open any lesson" : "Open a lesson without a lock"}, or press {done > 0 ? "Next lesson" : "Start"} and we pick one, so vocabulary, kanji and grammar grow together.{" "}
+        {userId && <><a href="#quiz" className="font-bold text-ink underline decoration-brand decoration-2 underline-offset-4">Quizzes and tests</a> are below the lessons.</>}
       </p>
 
       <div className="grid items-start gap-5 lg:grid-cols-3">
@@ -87,7 +101,7 @@ export default async function LevelPage({ params }: Props) {
           <Card key={track.type} className="flex flex-col">
             <CardHeader className="flex-row items-baseline justify-between pb-2 sm:p-5 sm:pb-2">
               <CardTitle as="h2">{track.label}</CardTitle>
-              <span className="text-sm tabular-nums text-ink-mute">{track.done} of {track.items.length}</span>
+              <span className="text-sm tabular-nums text-ink-mute">{userId ? `${track.done} of ${track.items.length}` : `${track.items.length} lessons`}</span>
             </CardHeader>
             <CardContent className="flex flex-1 flex-col justify-between gap-3 sm:p-5 sm:pt-0">
               {track.items.length === 0 ? (
@@ -102,6 +116,7 @@ export default async function LevelPage({ params }: Props) {
                       title: l.title,
                       detail: l.score != null ? `Quiz ${l.score}%` : countLabel(track.type, l.count),
                       className: nearNext(track, i) ? undefined : "max-lg:hidden",
+                      locked: !userId && !isOpenLesson(level, l.number),
                       state: l.done ? "done" : l.id === track.next?.id ? "next" : "ahead",
                     }))}
                   />
@@ -115,7 +130,18 @@ export default async function LevelPage({ params }: Props) {
         ))}
       </div>
 
-      <Card id="quiz" className="scroll-mt-20">
+      {!userId && (
+        <SignUpInvite
+          title={mockSets.length > 0 ? `Then try a real ${level} mock test` : "Keep your place on the line"}
+          text={
+            mockSets.length > 0
+              ? "With a free account you can take timed mock tests with listening, see why you lost each point, and practise exactly that."
+              : `A free account opens every ${level} lesson, quizzes you on them, and brings the words back for review before you forget them.`
+          }
+        />
+      )}
+
+      {userId && <Card id="quiz" className="scroll-mt-20">
         <CardHeader>
           <CardTitle as="h2">Quizzes and tests</CardTitle>
         </CardHeader>
@@ -146,7 +172,7 @@ export default async function LevelPage({ params }: Props) {
             </TestRow>
           )}
         </CardContent>
-      </Card>
+      </Card>}
     </div>
   );
 }

@@ -4,6 +4,7 @@ import { Contact, ExternalLink, LegalPage, Section } from "@/components/legal/le
 export const metadata: Metadata = {
   title: "Privacy",
   description: "What Watashi No Nihongo stores about you, which services it uses, and how to have your data deleted.",
+  alternates: { canonical: "/privacy" },
 };
 
 // Keep this page true. When the app stores something new or starts using another service, change it here too.

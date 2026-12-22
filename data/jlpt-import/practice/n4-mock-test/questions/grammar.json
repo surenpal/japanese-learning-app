@@ -1,0 +1,1606 @@
+[
+ {
+  "id": "T1-grammar-M1-01",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 1,
+  "stem": "わたしの うちから [海|うみ]（　　）[見|み]えます。",
+  "options": [
+   "に",
+   "で",
+   "を",
+   "が"
+  ],
+  "answer": 4,
+  "explanation": "見える takes が: the sea is what can be seen."
+ },
+ {
+  "id": "T1-grammar-M1-02",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 2,
+  "stem": "[来年|らいねん]、[日本|にほん]へ [行|い]こう（　　）[思|おも]って います。",
+  "options": [
+   "を",
+   "と",
+   "に",
+   "が"
+  ],
+  "answer": 2,
+  "explanation": "Volitional + と思っている: I am thinking of doing it."
+ },
+ {
+  "id": "T1-grammar-M1-03",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 3,
+  "stem": "あしたは [雨|あめ]が（　　）かもしれません。",
+  "options": [
+   "ふる",
+   "ふって",
+   "ふろう",
+   "ふり"
+  ],
+  "answer": 1,
+  "explanation": "かもしれない follows the plain form."
+ },
+ {
+  "id": "T1-grammar-M1-04",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 4,
+  "stem": "「[田中|たなか]さんは あした [来|き]ますか。」「ええ、[来|く]る（　　）です。きのう、[来|く]ると [言|い]って いましたから。」",
+  "options": [
+   "ところ",
+   "はず",
+   "まま",
+   "ため"
+  ],
+  "answer": 2,
+  "explanation": "はずだ: you are sure, and you have a reason."
+ },
+ {
+  "id": "T1-grammar-M1-05",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 5,
+  "stem": "[妹|いもうと]は ピアノを（　　）ことが できます。",
+  "options": [
+   "ひき",
+   "ひいて",
+   "ひく",
+   "ひけ"
+  ],
+  "answer": 3,
+  "explanation": "Dictionary form + ことができる: can do."
+ },
+ {
+  "id": "T1-grammar-M1-06",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 6,
+  "stem": "[子|こ]どもの ころ、きらいな [野菜|やさい]を [母|はは]に（　　）、いやでした。",
+  "options": [
+   "[食|た]べやすくて",
+   "[食|た]べたくて",
+   "[食|た]べさせて",
+   "[食|た]べさせられて"
+  ],
+  "answer": 4,
+  "explanation": "Causative-passive: I was made to eat it."
+ },
+ {
+  "id": "T1-grammar-M1-07",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 7,
+  "stem": "この ペンは [書|か]き（　　）ので、よく [使|つか]います。",
+  "options": [
+   "すぎる",
+   "にくい",
+   "やすい",
+   "たい"
+  ],
+  "answer": 3,
+  "explanation": "ます-stem + やすい: easy to do."
+ },
+ {
+  "id": "T1-grammar-M1-08",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 8,
+  "stem": "[電気|でんき]を つけた（　　）、ねて しまいました。",
+  "options": [
+   "まま",
+   "だけ",
+   "まで",
+   "より"
+  ],
+  "answer": 1,
+  "explanation": "た-form + まま: leaving things as they were."
+ },
+ {
+  "id": "T1-grammar-M1-09",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 9,
+  "stem": "[日本|にほん]に [来|き]て（　　）、もう [二|に][年|ねん]に なります。",
+  "options": [
+   "ので",
+   "まで",
+   "から",
+   "より"
+  ],
+  "answer": 3,
+  "explanation": "て-form + から: since."
+ },
+ {
+  "id": "T1-grammar-M1-10",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 10,
+  "stem": "しゅくだいを わすれて（　　）、[先生|せんせい]に しかられました。",
+  "options": [
+   "みて",
+   "あげて",
+   "おいて",
+   "しまって"
+  ],
+  "answer": 4,
+  "explanation": "～てしまう: something happened that you regret."
+ },
+ {
+  "id": "T1-grammar-M1-11",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 11,
+  "stem": "A「その かさ、どうしたんですか。」\nB「[雨|あめ]が ふって きたので、[友|とも]だちが（　　）んです。」",
+  "options": [
+   "[貸|か]して もらった",
+   "[貸|か]して あげた",
+   "[借|か]りて くれた",
+   "[貸|か]して くれた"
+  ],
+  "answer": 4,
+  "explanation": "The friend is the subject (友だちが) and did it for me: ～てくれた."
+ },
+ {
+  "id": "T1-grammar-M1-12",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 12,
+  "stem": "[時間|じかん]が（　　）、いっしょに お[茶|ちゃ]を [飲|の]みませんか。",
+  "options": [
+   "あれば",
+   "あるのに",
+   "あっても",
+   "あったので"
+  ],
+  "answer": 1,
+  "explanation": "～ば: if you have time."
+ },
+ {
+  "id": "T1-grammar-M1-13",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 13,
+  "stem": "[社長|しゃちょう]は もう お[帰|かえ]りに（　　）。",
+  "options": [
+   "なりました",
+   "いたしました",
+   "ございました",
+   "しました"
+  ],
+  "answer": 1,
+  "explanation": "お + stem + になる: respectful, for what the president does."
+ },
+ {
+  "id": "T1-grammar-M2-01",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 1,
+  "stem": "[駅前|えきまえ]に [新|あたら]しく ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ と [思|おも]って います。",
+  "options": [
+   "できた",
+   "レストランへ",
+   "[行|い]って",
+   "みよう"
+  ],
+  "answer": 3,
+  "correct_order": [
+   "できた",
+   "レストランへ",
+   "[行|い]って",
+   "みよう"
+  ],
+  "star_slot": 3,
+  "full_sentence": "[駅前|えきまえ]に [新|あたら]しく できた レストランへ [行|い]って みよう と [思|おも]って います。",
+  "explanation": "I am thinking of trying the restaurant that has just opened by the station."
+ },
+ {
+  "id": "T1-grammar-M2-02",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 2,
+  "stem": "この ＿＿＿ ＿★＿ ＿＿＿ ＿＿＿ 、[子|こ]どもには むずかしいです。",
+  "options": [
+   "[多|おお]い",
+   "[漢字|かんじ]が",
+   "[本|ほん]は",
+   "ので"
+  ],
+  "answer": 2,
+  "correct_order": [
+   "[本|ほん]は",
+   "[漢字|かんじ]が",
+   "[多|おお]い",
+   "ので"
+  ],
+  "star_slot": 2,
+  "full_sentence": "この [本|ほん]は [漢字|かんじ]が [多|おお]い ので 、[子|こ]どもには むずかしいです。",
+  "explanation": "This book has many kanji, so it is hard for children."
+ },
+ {
+  "id": "T1-grammar-M2-03",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 3,
+  "stem": "[田中|たなか]さんが ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ いますか。",
+  "options": [
+   "どこに",
+   "いるか",
+   "[住|す]んで",
+   "[知|し]って"
+  ],
+  "answer": 2,
+  "correct_order": [
+   "どこに",
+   "[住|す]んで",
+   "いるか",
+   "[知|し]って"
+  ],
+  "star_slot": 3,
+  "full_sentence": "[田中|たなか]さんが どこに [住|す]んで いるか [知|し]って いますか。",
+  "explanation": "Do you know where Tanaka lives?"
+ },
+ {
+  "id": "T1-grammar-M2-04",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 4,
+  "stem": "[先月|せんげつ] [買|か]った ＿＿＿ ＿★＿ ＿＿＿ ＿＿＿ しまいました。",
+  "options": [
+   "カメラを",
+   "こわされて",
+   "[弟|おとうと]に",
+   "ばかりの"
+  ],
+  "answer": 1,
+  "correct_order": [
+   "ばかりの",
+   "カメラを",
+   "[弟|おとうと]に",
+   "こわされて"
+  ],
+  "star_slot": 2,
+  "full_sentence": "[先月|せんげつ] [買|か]った ばかりの カメラを [弟|おとうと]に こわされて しまいました。",
+  "explanation": "My little brother broke the camera I had only bought last month."
+ },
+ {
+  "id": "T1-grammar-M3-01",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 1,
+  "passage_title": "[日本|にほん]の [電車|でんしゃ]",
+  "passage_author": "アリ",
+  "passage": "　[日本|にほん]へ [来|き]て、いちばん おどろいたのは [電車|でんしゃ]です。わたしの [国|くに]の [電車|でんしゃ]は、よく おくれます。[三十分|さんじゅっぷん][1][来|こ]ない ことも あります。でも、[日本|にほん]の [電車|でんしゃ]は、あまり おくれません。\n　[電車|でんしゃ]の [中|なか]は とても しずかです。[電話|でんわ]で [話|はな]して いる [人|ひと]は ほとんど いません。はじめは、どうして[2]、わかりませんでした。[日本人|にほんじん]の [友|とも]だちに [聞|き]くと、「ほかの [人|ひと]が うるさいと [思|おも]うからだよ。」と[3]。\n　[今|いま]は、わたしも [電車|でんしゃ]の [中|なか]では [電話|でんわ]を しない[4]。",
+  "blank": 1,
+  "options": [
+   "しか",
+   "を",
+   "も",
+   "に"
+  ],
+  "answer": 3,
+  "explanation": "Number + も: as many as, surprisingly long."
+ },
+ {
+  "id": "T1-grammar-M3-02",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 2,
+  "passage_title": "[日本|にほん]の [電車|でんしゃ]",
+  "passage_author": "アリ",
+  "passage": "　[日本|にほん]へ [来|き]て、いちばん おどろいたのは [電車|でんしゃ]です。わたしの [国|くに]の [電車|でんしゃ]は、よく おくれます。[三十分|さんじゅっぷん][1][来|こ]ない ことも あります。でも、[日本|にほん]の [電車|でんしゃ]は、あまり おくれません。\n　[電車|でんしゃ]の [中|なか]は とても しずかです。[電話|でんわ]で [話|はな]して いる [人|ひと]は ほとんど いません。はじめは、どうして[2]、わかりませんでした。[日本人|にほんじん]の [友|とも]だちに [聞|き]くと、「ほかの [人|ひと]が うるさいと [思|おも]うからだよ。」と[3]。\n　[今|いま]は、わたしも [電車|でんしゃ]の [中|なか]では [電話|でんわ]を しない[4]。",
+  "blank": 2,
+  "options": [
+   "しずかですか",
+   "しずかなのに",
+   "しずかだから",
+   "しずかなのか"
+  ],
+  "answer": 4,
+  "explanation": "A question inside a sentence uses the plain form + か."
+ },
+ {
+  "id": "T1-grammar-M3-03",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 3,
+  "passage_title": "[日本|にほん]の [電車|でんしゃ]",
+  "passage_author": "アリ",
+  "passage": "　[日本|にほん]へ [来|き]て、いちばん おどろいたのは [電車|でんしゃ]です。わたしの [国|くに]の [電車|でんしゃ]は、よく おくれます。[三十分|さんじゅっぷん][1][来|こ]ない ことも あります。でも、[日本|にほん]の [電車|でんしゃ]は、あまり おくれません。\n　[電車|でんしゃ]の [中|なか]は とても しずかです。[電話|でんわ]で [話|はな]して いる [人|ひと]は ほとんど いません。はじめは、どうして[2]、わかりませんでした。[日本人|にほんじん]の [友|とも]だちに [聞|き]くと、「ほかの [人|ひと]が うるさいと [思|おも]うからだよ。」と[3]。\n　[今|いま]は、わたしも [電車|でんしゃ]の [中|なか]では [電話|でんわ]を しない[4]。",
+  "blank": 3,
+  "options": [
+   "[教|おし]えて あげました",
+   "[教|おし]えて くれました",
+   "[教|おし]えさせました",
+   "[教|おし]えて もらいました"
+  ],
+  "answer": 2,
+  "explanation": "The friend did it for me: ～てくれました."
+ },
+ {
+  "id": "T1-grammar-M3-04",
+  "test": 1,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 4,
+  "passage_title": "[日本|にほん]の [電車|でんしゃ]",
+  "passage_author": "アリ",
+  "passage": "　[日本|にほん]へ [来|き]て、いちばん おどろいたのは [電車|でんしゃ]です。わたしの [国|くに]の [電車|でんしゃ]は、よく おくれます。[三十分|さんじゅっぷん][1][来|こ]ない ことも あります。でも、[日本|にほん]の [電車|でんしゃ]は、あまり おくれません。\n　[電車|でんしゃ]の [中|なか]は とても しずかです。[電話|でんわ]で [話|はな]して いる [人|ひと]は ほとんど いません。はじめは、どうして[2]、わかりませんでした。[日本人|にほんじん]の [友|とも]だちに [聞|き]くと、「ほかの [人|ひと]が うるさいと [思|おも]うからだよ。」と[3]。\n　[今|いま]は、わたしも [電車|でんしゃ]の [中|なか]では [電話|でんわ]を しない[4]。",
+  "blank": 4,
+  "options": [
+   "ようと して います",
+   "はずが ありません",
+   "ところです",
+   "ように して います"
+  ],
+  "answer": 4,
+  "explanation": "～ないようにしている: I make sure not to."
+ },
+ {
+  "id": "T2-grammar-M1-01",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 1,
+  "stem": "わたしは [兄|あに]（　　）せが [高|たか]くないです。",
+  "options": [
+   "だけ",
+   "ほど",
+   "まで",
+   "ばかり"
+  ],
+  "answer": 2,
+  "explanation": "A ほど + negative: not as … as A."
+ },
+ {
+  "id": "T2-grammar-M1-02",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 2,
+  "stem": "この いすは [木|き]（　　）できて います。",
+  "options": [
+   "で",
+   "が",
+   "に",
+   "を"
+  ],
+  "answer": 1,
+  "explanation": "Material you can still see: で."
+ },
+ {
+  "id": "T2-grammar-M1-03",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 3,
+  "stem": "[大学|だいがく]に [入|はい]る（　　）、[毎日|まいにち] [勉強|べんきょう]して います。",
+  "options": [
+   "ばかり",
+   "ところ",
+   "ために",
+   "だけ"
+  ],
+  "answer": 3,
+  "explanation": "Dictionary form + ために: in order to."
+ },
+ {
+  "id": "T2-grammar-M1-04",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 4,
+  "stem": "[先生|せんせい]が [来|く]る（　　）、[教室|きょうしつ]で [待|ま]って いて ください。",
+  "options": [
+   "までに",
+   "まで",
+   "より",
+   "ごろ"
+  ],
+  "answer": 2,
+  "explanation": "まで: keep doing it until then. までに is a deadline."
+ },
+ {
+  "id": "T2-grammar-M1-05",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 5,
+  "stem": "あ、[見|み]て ください。たなの [上|うえ]の にもつ、（　　）そうですよ。",
+  "options": [
+   "おちる",
+   "おちて",
+   "おち",
+   "おちた"
+  ],
+  "answer": 3,
+  "explanation": "ます-stem + そう: it looks as if it will fall."
+ },
+ {
+  "id": "T2-grammar-M1-06",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 6,
+  "stem": "この [漢字|かんじ]の [読|よ]み[方|かた]を（　　）くださいませんか。",
+  "options": [
+   "[教|おし]えた",
+   "[教|おし]える",
+   "[教|おし]え",
+   "[教|おし]えて"
+  ],
+  "answer": 4,
+  "explanation": "て-form + くださいませんか: a polite request."
+ },
+ {
+  "id": "T2-grammar-M1-07",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 7,
+  "stem": "[今|いま]から ごはんを（　　）ところです。いっしょに [食|た]べませんか。",
+  "options": [
+   "[食|た]べる",
+   "[食|た]べて いた",
+   "[食|た]べた",
+   "[食|た]べて"
+  ],
+  "answer": 1,
+  "explanation": "Dictionary form + ところ: just about to. 今から shows it has not started."
+ },
+ {
+  "id": "T2-grammar-M1-08",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 8,
+  "stem": "[電車|でんしゃ]の [中|なか]で だれかに さいふを（　　）ので、けいさつに [行|い]きました。",
+  "options": [
+   "とられた",
+   "とった",
+   "とらせた",
+   "とれた"
+  ],
+  "answer": 1,
+  "explanation": "Passive: something bad was done to me."
+ },
+ {
+  "id": "T2-grammar-M1-09",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 9,
+  "stem": "[薬|くすり]を [飲|の]んだ（　　）、ねつが [下|さ]がりません。",
+  "options": [
+   "から",
+   "ので",
+   "のに",
+   "なら"
+  ],
+  "answer": 3,
+  "explanation": "のに: although. The result is not what you expected."
+ },
+ {
+  "id": "T2-grammar-M1-10",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 10,
+  "stem": "[友|とも]だちが [来|く]るので、[飲|の]み[物|もの]を [買|か]って（　　）つもりです。",
+  "options": [
+   "ほしい",
+   "なる",
+   "ある",
+   "おく"
+  ],
+  "answer": 4,
+  "explanation": "～ておく: to do something in advance."
+ },
+ {
+  "id": "T2-grammar-M1-11",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 11,
+  "stem": "[毎日|まいにち] [練習|れんしゅう]したので、[日本語|にほんご]で [電話|でんわ]が（　　）ように なりました。",
+  "options": [
+   "かけよう",
+   "かけられる",
+   "かけた",
+   "かけて"
+  ],
+  "answer": 2,
+  "explanation": "Potential + ようになる: to become able to."
+ },
+ {
+  "id": "T2-grammar-M1-12",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 12,
+  "stem": "「あしたの パーティーに [行|い]きますか。」「（　　）どうか、まだ わかりません。」",
+  "options": [
+   "[行|い]けば",
+   "[行|い]くか",
+   "[行|い]って",
+   "[行|い]くと"
+  ],
+  "answer": 2,
+  "explanation": "～かどうか: whether or not."
+ },
+ {
+  "id": "T2-grammar-M1-13",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 13,
+  "stem": "[先生|せんせい]、その にもつ、わたしが お（　　）します。",
+  "options": [
+   "[持|も]ち",
+   "[持|も]って",
+   "[持|も]た",
+   "[持|も]つ"
+  ],
+  "answer": 1,
+  "explanation": "お + stem + する: humble, I will do it for you."
+ },
+ {
+  "id": "T2-grammar-M2-01",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 1,
+  "stem": "[母|はは]は ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ 、いつも おこります。",
+  "options": [
+   "ので",
+   "わたしが",
+   "[食|た]べない",
+   "[野菜|やさい]を"
+  ],
+  "answer": 3,
+  "correct_order": [
+   "わたしが",
+   "[野菜|やさい]を",
+   "[食|た]べない",
+   "ので"
+  ],
+  "star_slot": 3,
+  "full_sentence": "[母|はは]は わたしが [野菜|やさい]を [食|た]べない ので 、いつも おこります。",
+  "explanation": "My mother always gets angry because I don't eat vegetables."
+ },
+ {
+  "id": "T2-grammar-M2-02",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 2,
+  "stem": "[日本|にほん]の [夏|なつ]は、 ＿＿＿ ＿＿＿ ＿＿＿ ＿★＿ [暑|あつ]くないです。",
+  "options": [
+   "[夏|なつ]",
+   "[国|くに]の",
+   "わたしの",
+   "ほど"
+  ],
+  "answer": 4,
+  "correct_order": [
+   "わたしの",
+   "[国|くに]の",
+   "[夏|なつ]",
+   "ほど"
+  ],
+  "star_slot": 4,
+  "full_sentence": "[日本|にほん]の [夏|なつ]は、 わたしの [国|くに]の [夏|なつ] ほど [暑|あつ]くないです。",
+  "explanation": "Summer in Japan is not as hot as summer in my country."
+ },
+ {
+  "id": "T2-grammar-M2-03",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 3,
+  "stem": "[来年|らいねん]、 ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ 。",
+  "options": [
+   "なりました",
+   "[帰|かえ]る",
+   "[国|くに]へ",
+   "ことに"
+  ],
+  "answer": 4,
+  "correct_order": [
+   "[国|くに]へ",
+   "[帰|かえ]る",
+   "ことに",
+   "なりました"
+  ],
+  "star_slot": 3,
+  "full_sentence": "[来年|らいねん]、 [国|くに]へ [帰|かえ]る ことに なりました 。",
+  "explanation": "It has been decided that I will go back to my country next year."
+ },
+ {
+  "id": "T2-grammar-M2-04",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 4,
+  "stem": "[電車|でんしゃ]の [中|なか]で ＿＿＿ ＿＿＿ ＿＿＿ ＿★＿ 、とても いたかったです。",
+  "options": [
+   "[人|ひと]に",
+   "ふまれて",
+   "となりの",
+   "[足|あし]を"
+  ],
+  "answer": 2,
+  "correct_order": [
+   "となりの",
+   "[人|ひと]に",
+   "[足|あし]を",
+   "ふまれて"
+  ],
+  "star_slot": 4,
+  "full_sentence": "[電車|でんしゃ]の [中|なか]で となりの [人|ひと]に [足|あし]を ふまれて 、とても いたかったです。",
+  "explanation": "The person next to me on the train stepped on my foot, and it really hurt."
+ },
+ {
+  "id": "T2-grammar-M3-01",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 1,
+  "passage_title": "わたしの カレー",
+  "passage_author": "リン",
+  "passage": "　わたしは [今|いま]、[日本|にほん]に [一人|ひとり]で [住|す]んで います。[国|くに]に いた とき、[料理|りょうり]は いつも [母|はは]が [作|つく]って くれました。[1]、[日本|にほん]では [自分|じぶん]で [作|つく]らなければ なりません。はじめは [何|なに]も[2]。[毎日|まいにち] パンや おべんとうを [買|か]って [食|た]べて いました。\n　[先月|せんげつ]、[母|はは]に [電話|でんわ]を して、カレーの [作|つく]り[方|かた]を[3]。きのう、その カレーを [作|つく]って、[友|とも]だちに [食|た]べて もらいました。[友|とも]だちは「おいしい。」と [言|い]って くれました。\n　[夏休|なつやす]みに [国|くに]へ [帰|かえ]ったら、[母|はは]に わたしの カレーを[4]と [思|おも]って います。",
+  "blank": 1,
+  "options": [
+   "でも",
+   "たとえば",
+   "だから",
+   "それで"
+  ],
+  "answer": 1,
+  "explanation": "でも: the two sentences are in contrast."
+ },
+ {
+  "id": "T2-grammar-M3-02",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 2,
+  "passage_title": "わたしの カレー",
+  "passage_author": "リン",
+  "passage": "　わたしは [今|いま]、[日本|にほん]に [一人|ひとり]で [住|す]んで います。[国|くに]に いた とき、[料理|りょうり]は いつも [母|はは]が [作|つく]って くれました。[1]、[日本|にほん]では [自分|じぶん]で [作|つく]らなければ なりません。はじめは [何|なに]も[2]。[毎日|まいにち] パンや おべんとうを [買|か]って [食|た]べて いました。\n　[先月|せんげつ]、[母|はは]に [電話|でんわ]を して、カレーの [作|つく]り[方|かた]を[3]。きのう、その カレーを [作|つく]って、[友|とも]だちに [食|た]べて もらいました。[友|とも]だちは「おいしい。」と [言|い]って くれました。\n　[夏休|なつやす]みに [国|くに]へ [帰|かえ]ったら、[母|はは]に わたしの カレーを[4]と [思|おも]って います。",
+  "blank": 2,
+  "options": [
+   "[作|つく]れました",
+   "[作|つく]りすぎました",
+   "[作|つく]れませんでした",
+   "[作|つく]りはじめました"
+  ],
+  "answer": 3,
+  "explanation": "何も + negative: I couldn't make anything."
+ },
+ {
+  "id": "T2-grammar-M3-03",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 3,
+  "passage_title": "わたしの カレー",
+  "passage_author": "リン",
+  "passage": "　わたしは [今|いま]、[日本|にほん]に [一人|ひとり]で [住|す]んで います。[国|くに]に いた とき、[料理|りょうり]は いつも [母|はは]が [作|つく]って くれました。[1]、[日本|にほん]では [自分|じぶん]で [作|つく]らなければ なりません。はじめは [何|なに]も[2]。[毎日|まいにち] パンや おべんとうを [買|か]って [食|た]べて いました。\n　[先月|せんげつ]、[母|はは]に [電話|でんわ]を して、カレーの [作|つく]り[方|かた]を[3]。きのう、その カレーを [作|つく]って、[友|とも]だちに [食|た]べて もらいました。[友|とも]だちは「おいしい。」と [言|い]って くれました。\n　[夏休|なつやす]みに [国|くに]へ [帰|かえ]ったら、[母|はは]に わたしの カレーを[4]と [思|おも]って います。",
+  "blank": 3,
+  "options": [
+   "[教|おし]えて あげました",
+   "[教|おし]えて もらいました",
+   "[教|おし]えて くれました",
+   "[教|おし]えさせました"
+  ],
+  "answer": 2,
+  "explanation": "母に … ～てもらう: I had my mother teach me."
+ },
+ {
+  "id": "T2-grammar-M3-04",
+  "test": 2,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 4,
+  "passage_title": "わたしの カレー",
+  "passage_author": "リン",
+  "passage": "　わたしは [今|いま]、[日本|にほん]に [一人|ひとり]で [住|す]んで います。[国|くに]に いた とき、[料理|りょうり]は いつも [母|はは]が [作|つく]って くれました。[1]、[日本|にほん]では [自分|じぶん]で [作|つく]らなければ なりません。はじめは [何|なに]も[2]。[毎日|まいにち] パンや おべんとうを [買|か]って [食|た]べて いました。\n　[先月|せんげつ]、[母|はは]に [電話|でんわ]を して、カレーの [作|つく]り[方|かた]を[3]。きのう、その カレーを [作|つく]って、[友|とも]だちに [食|た]べて もらいました。[友|とも]だちは「おいしい。」と [言|い]って くれました。\n　[夏休|なつやす]みに [国|くに]へ [帰|かえ]ったら、[母|はは]に わたしの カレーを[4]と [思|おも]って います。",
+  "blank": 4,
+  "options": [
+   "[食|た]べさせたい",
+   "[食|た]べられたい",
+   "[食|た]べたがる",
+   "[食|た]べそうだ"
+  ],
+  "answer": 1,
+  "explanation": "Causative + たい: I want to let her eat it."
+ },
+ {
+  "id": "T3-grammar-M1-01",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 1,
+  "stem": "[車|くるま]が [多|おお]いですから、[気|き]（　　）つけて ください。",
+  "options": [
+   "に",
+   "で",
+   "が",
+   "を"
+  ],
+  "answer": 4,
+  "explanation": "気をつける = to be careful."
+ },
+ {
+  "id": "T3-grammar-M1-02",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 2,
+  "stem": "レポートは、あしたの [五|ご][時|じ]（　　）[出|だ]さなければ なりません。",
+  "options": [
+   "まで",
+   "ずつ",
+   "しか",
+   "までに"
+  ],
+  "answer": 4,
+  "explanation": "までに: a deadline."
+ },
+ {
+  "id": "T3-grammar-M1-03",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 3,
+  "stem": "この [店|みせ]は ねだんも [安|やす]い（　　）、[料理|りょうり]も おいしいです。",
+  "options": [
+   "し",
+   "や",
+   "と",
+   "か"
+  ],
+  "answer": 1,
+  "explanation": "し links two reasons or two good points."
+ },
+ {
+  "id": "T3-grammar-M1-04",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 4,
+  "stem": "この くつは（　　）すぎて、はけません。",
+  "options": [
+   "[大|おお]きくて",
+   "[大|おお]きい",
+   "[大|おお]き",
+   "[大|おお]きく"
+  ],
+  "answer": 3,
+  "explanation": "い-adjective without い + すぎる: too big."
+ },
+ {
+  "id": "T3-grammar-M1-05",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 5,
+  "stem": "[母|はは]は [妹|いもうと]に [部屋|へや]を（　　）。",
+  "options": [
+   "そうじして くれました",
+   "そうじさせました",
+   "そうじしました",
+   "そうじされました"
+  ],
+  "answer": 2,
+  "explanation": "Causative: person に thing を させる, to make someone do it."
+ },
+ {
+  "id": "T3-grammar-M1-06",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 6,
+  "stem": "あした [雨|あめ]が（　　）、[花見|はなみ]は ありません。",
+  "options": [
+   "ふるのに",
+   "ふりながら",
+   "ふったら",
+   "ふろうと"
+  ],
+  "answer": 3,
+  "explanation": "～たら: if."
+ },
+ {
+  "id": "T3-grammar-M1-07",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 7,
+  "stem": "[部屋|へや]の [電気|でんき]が きえて います。[山田|やまだ]さんは もう ねた（　　）。",
+  "options": [
+   "ままです",
+   "ほうです",
+   "ことです",
+   "ようです"
+  ],
+  "answer": 4,
+  "explanation": "ようだ: it seems so, judging from what you see."
+ },
+ {
+  "id": "T3-grammar-M1-08",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 8,
+  "stem": "ドアに かぎが かけて（　　）。",
+  "options": [
+   "あります",
+   "しまいます",
+   "おきます",
+   "います"
+  ],
+  "answer": 1,
+  "explanation": "が + transitive verb + てある: somebody did it, and it is still so."
+ },
+ {
+  "id": "T3-grammar-M1-09",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 9,
+  "stem": "さっき [食|た]べた（　　）なのに、もう おなかが すきました。",
+  "options": [
+   "とき",
+   "ばかり",
+   "まで",
+   "あと"
+  ],
+  "answer": 2,
+  "explanation": "た-form + ばかり: only just did."
+ },
+ {
+  "id": "T3-grammar-M1-10",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 10,
+  "stem": "[駅|えき]に（　　）、[電話|でんわ]して ください。",
+  "options": [
+   "[着|つ]いたのに",
+   "[着|つ]いたら",
+   "[着|つ]いて いて",
+   "[着|つ]くと"
+  ],
+  "answer": 2,
+  "explanation": "A request can follow ～たら, but not ～と."
+ },
+ {
+  "id": "T3-grammar-M1-11",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 11,
+  "stem": "[友|とも]だちに ひっこしを（　　）。",
+  "options": [
+   "[手|て]つだいました",
+   "[手|て]つだって あげました",
+   "[手|て]つだって もらいました",
+   "[手|て]つだって くれました"
+  ],
+  "answer": 3,
+  "explanation": "友だちに ～てもらう: I had a friend help me."
+ },
+ {
+  "id": "T3-grammar-M1-12",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 12,
+  "stem": "たばこは（　　）ほうが いいですよ。[体|からだ]に よくないですから。",
+  "options": [
+   "すった",
+   "すって",
+   "すう",
+   "すわない"
+  ],
+  "answer": 4,
+  "explanation": "～ないほうがいい: it is better not to."
+ },
+ {
+  "id": "T3-grammar-M1-13",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 13,
+  "stem": "「[先生|せんせい]は いつ [日本|にほん]へ（　　）か。」「[先月|せんげつ] [来|き]ました。」",
+  "options": [
+   "いたしました",
+   "まいりました",
+   "いらっしゃいました",
+   "おりました"
+  ],
+  "answer": 3,
+  "explanation": "いらっしゃる is the respectful word for 来る. まいる is humble."
+ },
+ {
+  "id": "T3-grammar-M2-01",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 1,
+  "stem": "すみません。この [部屋|へや]に ＿＿＿ ＿★＿ ＿＿＿ ＿＿＿ か。",
+  "options": [
+   "も",
+   "でしょう",
+   "[入|はい]って",
+   "いい"
+  ],
+  "answer": 1,
+  "correct_order": [
+   "[入|はい]って",
+   "も",
+   "いい",
+   "でしょう"
+  ],
+  "star_slot": 2,
+  "full_sentence": "すみません。この [部屋|へや]に [入|はい]って も いい でしょう か。",
+  "explanation": "Excuse me, may I go into this room?"
+ },
+ {
+  "id": "T3-grammar-M2-02",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 2,
+  "stem": "けさ、 ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ しまいました。",
+  "options": [
+   "[出|で]かけて",
+   "まま",
+   "[開|あ]けた",
+   "まどを"
+  ],
+  "answer": 2,
+  "correct_order": [
+   "まどを",
+   "[開|あ]けた",
+   "まま",
+   "[出|で]かけて"
+  ],
+  "star_slot": 3,
+  "full_sentence": "けさ、 まどを [開|あ]けた まま [出|で]かけて しまいました。",
+  "explanation": "This morning I went out with the window left open."
+ },
+ {
+  "id": "T3-grammar-M2-03",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 3,
+  "stem": "この [町|まち]は、[十年前|じゅうねんまえ] ＿＿＿ ＿＿＿ ＿＿＿ ＿★＿ なりました。",
+  "options": [
+   "[多|おお]く",
+   "より",
+   "ずっと",
+   "[人|ひと]が"
+  ],
+  "answer": 1,
+  "correct_order": [
+   "より",
+   "ずっと",
+   "[人|ひと]が",
+   "[多|おお]く"
+  ],
+  "star_slot": 4,
+  "full_sentence": "この [町|まち]は、[十年前|じゅうねんまえ] より ずっと [人|ひと]が [多|おお]く なりました。",
+  "explanation": "There are far more people in this town than ten years ago."
+ },
+ {
+  "id": "T3-grammar-M2-04",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 4,
+  "stem": "わたしは、[日本|にほん]の ＿＿＿ ＿★＿ ＿＿＿ ＿＿＿ [勉強|べんきょう]して います。",
+  "options": [
+   "[入|はい]る",
+   "[大学|だいがく]に",
+   "[毎日|まいにち]",
+   "ために"
+  ],
+  "answer": 1,
+  "correct_order": [
+   "[大学|だいがく]に",
+   "[入|はい]る",
+   "ために",
+   "[毎日|まいにち]"
+  ],
+  "star_slot": 2,
+  "full_sentence": "わたしは、[日本|にほん]の [大学|だいがく]に [入|はい]る ために [毎日|まいにち] [勉強|べんきょう]して います。",
+  "explanation": "I study every day to get into a Japanese university."
+ },
+ {
+  "id": "T3-grammar-M3-01",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 1,
+  "passage_title": "[日曜日|にちようび]の しっぱい",
+  "passage_author": "マルコ",
+  "passage": "　[先週|せんしゅう]の [日曜日|にちようび]、[友|とも]だちと [十|じゅう][時|じ]に [駅|えき]で [会|あ]う やくそくを しました。[前|まえ]の [日|ひ]、おそくまで ゲームを して いたので、[朝|あさ]、[早|はや]く[1]。[時計|とけい]を [見|み]ると、もう [九時半|くじはん]でした。わたしは [朝|あさ]ご[飯|はん]を[2]、[急|いそ]いで [家|いえ]を [出|で]ました。\n　[駅|えき]に [着|つ]いた とき、[友|とも]だちは いませんでした。[電話|でんわ]を すると、[友|とも]だちは わらって、「やくそくは [来週|らいしゅう]だよ。」と [言|い]いました。わたしは [日|ひ]を[3]しまったのです。\n　とても はずかしかったですが、[天気|てんき]が よかったので、[一人|ひとり]で [公園|こうえん]を さんぽしました。これからは、やくそくを したら、すぐ カレンダーに[4]。",
+  "blank": 1,
+  "options": [
+   "おこしました",
+   "おきて いました",
+   "おきられませんでした",
+   "おきた ことが あります"
+  ],
+  "answer": 3,
+  "explanation": "Potential, negative and past: I couldn't get up."
+ },
+ {
+  "id": "T3-grammar-M3-02",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 2,
+  "passage_title": "[日曜日|にちようび]の しっぱい",
+  "passage_author": "マルコ",
+  "passage": "　[先週|せんしゅう]の [日曜日|にちようび]、[友|とも]だちと [十|じゅう][時|じ]に [駅|えき]で [会|あ]う やくそくを しました。[前|まえ]の [日|ひ]、おそくまで ゲームを して いたので、[朝|あさ]、[早|はや]く[1]。[時計|とけい]を [見|み]ると、もう [九時半|くじはん]でした。わたしは [朝|あさ]ご[飯|はん]を[2]、[急|いそ]いで [家|いえ]を [出|で]ました。\n　[駅|えき]に [着|つ]いた とき、[友|とも]だちは いませんでした。[電話|でんわ]を すると、[友|とも]だちは わらって、「やくそくは [来週|らいしゅう]だよ。」と [言|い]いました。わたしは [日|ひ]を[3]しまったのです。\n　とても はずかしかったですが、[天気|てんき]が よかったので、[一人|ひとり]で [公園|こうえん]を さんぽしました。これからは、やくそくを したら、すぐ カレンダーに[4]。",
+  "blank": 2,
+  "options": [
+   "[食|た]べても",
+   "[食|た]べなくて",
+   "[食|た]べるので",
+   "[食|た]べないで"
+  ],
+  "answer": 4,
+  "explanation": "～ないで: without doing. ～なくて gives a reason."
+ },
+ {
+  "id": "T3-grammar-M3-03",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 3,
+  "passage_title": "[日曜日|にちようび]の しっぱい",
+  "passage_author": "マルコ",
+  "passage": "　[先週|せんしゅう]の [日曜日|にちようび]、[友|とも]だちと [十|じゅう][時|じ]に [駅|えき]で [会|あ]う やくそくを しました。[前|まえ]の [日|ひ]、おそくまで ゲームを して いたので、[朝|あさ]、[早|はや]く[1]。[時計|とけい]を [見|み]ると、もう [九時半|くじはん]でした。わたしは [朝|あさ]ご[飯|はん]を[2]、[急|いそ]いで [家|いえ]を [出|で]ました。\n　[駅|えき]に [着|つ]いた とき、[友|とも]だちは いませんでした。[電話|でんわ]を すると、[友|とも]だちは わらって、「やくそくは [来週|らいしゅう]だよ。」と [言|い]いました。わたしは [日|ひ]を[3]しまったのです。\n　とても はずかしかったですが、[天気|てんき]が よかったので、[一人|ひとり]で [公園|こうえん]を さんぽしました。これからは、やくそくを したら、すぐ カレンダーに[4]。",
+  "blank": 3,
+  "options": [
+   "[間|ま]に[合|あ]って",
+   "くらべて",
+   "まちがえて",
+   "つづけて"
+  ],
+  "answer": 3,
+  "explanation": "間違える (まちがえる) = to get something wrong."
+ },
+ {
+  "id": "T3-grammar-M3-04",
+  "test": 3,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 4,
+  "passage_title": "[日曜日|にちようび]の しっぱい",
+  "passage_author": "マルコ",
+  "passage": "　[先週|せんしゅう]の [日曜日|にちようび]、[友|とも]だちと [十|じゅう][時|じ]に [駅|えき]で [会|あ]う やくそくを しました。[前|まえ]の [日|ひ]、おそくまで ゲームを して いたので、[朝|あさ]、[早|はや]く[1]。[時計|とけい]を [見|み]ると、もう [九時半|くじはん]でした。わたしは [朝|あさ]ご[飯|はん]を[2]、[急|いそ]いで [家|いえ]を [出|で]ました。\n　[駅|えき]に [着|つ]いた とき、[友|とも]だちは いませんでした。[電話|でんわ]を すると、[友|とも]だちは わらって、「やくそくは [来週|らいしゅう]だよ。」と [言|い]いました。わたしは [日|ひ]を[3]しまったのです。\n　とても はずかしかったですが、[天気|てんき]が よかったので、[一人|ひとり]で [公園|こうえん]を さんぽしました。これからは、やくそくを したら、すぐ カレンダーに[4]。",
+  "blank": 4,
+  "options": [
+   "[書|か]いた ばかりです",
+   "[書|か]こうと [思|おも]います",
+   "[書|か]くそうです",
+   "[書|か]いて ありました"
+  ],
+  "answer": 2,
+  "explanation": "Volitional + と思う: what I mean to do from now on."
+ },
+ {
+  "id": "T4-grammar-M1-01",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 1,
+  "stem": "わたしの [朝|あさ]ご[飯|はん]は、いつも コーヒー（　　）です。パンは [食|た]べません。",
+  "options": [
+   "も",
+   "より",
+   "しか",
+   "だけ"
+  ],
+  "answer": 4,
+  "explanation": "だけ: only. しか needs a negative."
+ },
+ {
+  "id": "T4-grammar-M1-02",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 2,
+  "stem": "ゆうべ、ビールを [十本|じゅっぽん]（　　）[飲|の]んで しまいました。[飲|の]みすぎです。",
+  "options": [
+   "も",
+   "に",
+   "しか",
+   "が"
+  ],
+  "answer": 1,
+  "explanation": "Number + も: as many as."
+ },
+ {
+  "id": "T4-grammar-M1-03",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 3,
+  "stem": "[日本|にほん]では、くつを ぬいで [家|いえ]に [入|はい]る（　　）に なって います。",
+  "options": [
+   "ところ",
+   "こと",
+   "ため",
+   "もの"
+  ],
+  "answer": 2,
+  "explanation": "～ことになっている: it is the rule."
+ },
+ {
+  "id": "T4-grammar-M1-04",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 4,
+  "stem": "[林|はやし]さんは [来月|らいげつ] けっこんする（　　）です。きのう、[友|とも]だちから [聞|き]きました。",
+  "options": [
+   "ばかり",
+   "たい",
+   "まま",
+   "そう"
+  ],
+  "answer": 4,
+  "explanation": "Plain form + そうだ: I heard that."
+ },
+ {
+  "id": "T4-grammar-M1-05",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 5,
+  "stem": "[兄|あに]は わたしに お[金|かね]を（　　）くれませんでした。",
+  "options": [
+   "[貸|か]した",
+   "[貸|か]し",
+   "[貸|か]して",
+   "[貸|か]す"
+  ],
+  "answer": 3,
+  "explanation": "～てくれない: does not do it for me."
+ },
+ {
+  "id": "T4-grammar-M1-06",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 6,
+  "stem": "もう おそいから、[早|はや]く（　　）なさい。",
+  "options": [
+   "ねる",
+   "ねて",
+   "ね",
+   "ねろ"
+  ],
+  "answer": 3,
+  "explanation": "ます-stem + なさい: an order, often from a parent."
+ },
+ {
+  "id": "T4-grammar-M1-07",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 7,
+  "stem": "「[部長|ぶちょう]、[気分|きぶん]が わるいので、きょうは [早|はや]く（　　）ください。」",
+  "options": [
+   "[帰|かえ]りたくて",
+   "[帰|かえ]って",
+   "[帰|かえ]られて",
+   "[帰|かえ]らせて"
+  ],
+  "answer": 4,
+  "explanation": "～させてください: please let me."
+ },
+ {
+  "id": "T4-grammar-M1-08",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 8,
+  "stem": "[空|そら]が [暗|くら]く なって、[急|きゅう]に [雨|あめ]が ふり（　　）。",
+  "options": [
+   "[出|だ]しました",
+   "なおしました",
+   "やすかったです",
+   "にくかったです"
+  ],
+  "answer": 1,
+  "explanation": "ます-stem + 出す: to start suddenly."
+ },
+ {
+  "id": "T4-grammar-M1-09",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 9,
+  "stem": "この [道|みち]を まっすぐ（　　）、[右|みぎ]に [銀行|ぎんこう]が あります。",
+  "options": [
+   "[行|い]こうと",
+   "[行|い]くと",
+   "[行|い]きながら",
+   "[行|い]くのに"
+  ],
+  "answer": 2,
+  "explanation": "～と: when you do this, that is always the result. Used for directions."
+ },
+ {
+  "id": "T4-grammar-M1-10",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 10,
+  "stem": "[店|みせ]で [新|あたら]しい くつを はいて（　　）。ちょうど よかったです。",
+  "options": [
+   "ありました",
+   "みました",
+   "おきました",
+   "くれました"
+  ],
+  "answer": 2,
+  "explanation": "～てみる: to try something."
+ },
+ {
+  "id": "T4-grammar-M1-11",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 11,
+  "stem": "[弟|おとうと]は [新|あたら]しい ゲームを（　　）。",
+  "options": [
+   "ほしがって います",
+   "ほしく なりました",
+   "ほしかったです",
+   "ほしいです"
+  ],
+  "answer": 1,
+  "explanation": "For what another person wants: ～を ほしがっている."
+ },
+ {
+  "id": "T4-grammar-M1-12",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 12,
+  "stem": "[寒|さむ]いですね。まどを（　　）か。",
+  "options": [
+   "しめられます",
+   "しまりましょう",
+   "しまります",
+   "しめましょう"
+  ],
+  "answer": 4,
+  "explanation": "まどを takes the transitive しめる. ましょうか offers to do it."
+ },
+ {
+  "id": "T4-grammar-M1-13",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 1,
+  "type": "Grammar form 文法形式の判断",
+  "no": 13,
+  "stem": "わたしは [先生|せんせい]の お[宅|たく]で、めずらしい [絵|え]を（　　）。",
+  "options": [
+   "おっしゃいました",
+   "めしあがりました",
+   "はいけんしました",
+   "ごらんに なりました"
+  ],
+  "answer": 3,
+  "explanation": "拝見する (はいけんする) is the humble word for 見る. ごらんになる is respectful."
+ },
+ {
+  "id": "T4-grammar-M2-01",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 1,
+  "stem": "[兄|あに]は ＿＿＿ ＿＿＿ ＿＿＿ ＿★＿ です。",
+  "options": [
+   "[上手|じょうず]",
+   "わたしより",
+   "[作|つく]るのが",
+   "[料理|りょうり]を"
+  ],
+  "answer": 1,
+  "correct_order": [
+   "[料理|りょうり]を",
+   "[作|つく]るのが",
+   "わたしより",
+   "[上手|じょうず]"
+  ],
+  "star_slot": 4,
+  "full_sentence": "[兄|あに]は [料理|りょうり]を [作|つく]るのが わたしより [上手|じょうず] です。",
+  "explanation": "My older brother is better at cooking than I am."
+ },
+ {
+  "id": "T4-grammar-M2-02",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 2,
+  "stem": "もし ＿＿＿ ＿★＿ ＿＿＿ ＿＿＿ [見|み]ましょう。",
+  "options": [
+   "[雨|あめ]が",
+   "[映画|えいが]を",
+   "うちで",
+   "ふったら"
+  ],
+  "answer": 4,
+  "correct_order": [
+   "[雨|あめ]が",
+   "ふったら",
+   "うちで",
+   "[映画|えいが]を"
+  ],
+  "star_slot": 2,
+  "full_sentence": "もし [雨|あめ]が ふったら うちで [映画|えいが]を [見|み]ましょう。",
+  "explanation": "If it rains, let's watch a film at home."
+ },
+ {
+  "id": "T4-grammar-M2-03",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 3,
+  "stem": "わたしは ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ なりたいです。",
+  "options": [
+   "[歌|うた]が",
+   "[上手|じょうず]に",
+   "[歌|うた]える",
+   "ように"
+  ],
+  "answer": 3,
+  "correct_order": [
+   "[歌|うた]が",
+   "[上手|じょうず]に",
+   "[歌|うた]える",
+   "ように"
+  ],
+  "star_slot": 3,
+  "full_sentence": "わたしは [歌|うた]が [上手|じょうず]に [歌|うた]える ように なりたいです。",
+  "explanation": "I want to become able to sing well."
+ },
+ {
+  "id": "T4-grammar-M2-04",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 2,
+  "type": "Sentence composition 文の組み立て",
+  "no": 4,
+  "stem": "[山田|やまだ]さんは、 ＿＿＿ ＿＿＿ ＿★＿ ＿＿＿ と [言|い]って いました。",
+  "options": [
+   "[来|こ]ない",
+   "かも",
+   "しれない",
+   "あした"
+  ],
+  "answer": 2,
+  "correct_order": [
+   "あした",
+   "[来|こ]ない",
+   "かも",
+   "しれない"
+  ],
+  "star_slot": 3,
+  "full_sentence": "[山田|やまだ]さんは、 あした [来|こ]ない かも しれない と [言|い]って いました。",
+  "explanation": "Yamada said they might not come tomorrow."
+ },
+ {
+  "id": "T4-grammar-M3-01",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 1,
+  "passage_title": "ごみの [出|だ]し[方|かた]",
+  "passage_author": "ナム",
+  "passage": "　[日本|にほん]に [来|き]た ばかりの ころ、ごみの [出|だ]し[方|かた]が わからなくて、こまりました。わたしの [国|くに]では、どんな ごみも [同|おな]じ ふくろに [入|い]れます。[1]、[日本|にほん]では、もえる ごみと もえない ごみを [分|わ]けなければ なりません。ごみを [出|だ]す [日|ひ]も[2]。\n　ある [日|ひ]、わたしは まちがえて、びんを [月曜日|げつようび]に [出|だ]して しまいました。となりの おばあさんが それを [見|み]て、ごみの カレンダーを [持|も]って きて[3]。それから、[毎週|まいしゅう] おばあさんと [話|はな]す[4]。[今|いま]では、とても [大切|たいせつ]な [友|とも]だちです。",
+  "blank": 1,
+  "options": [
+   "または",
+   "けれども",
+   "それで",
+   "だから"
+  ],
+  "answer": 2,
+  "explanation": "けれども: the two countries are in contrast."
+ },
+ {
+  "id": "T4-grammar-M3-02",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 2,
+  "passage_title": "ごみの [出|だ]し[方|かた]",
+  "passage_author": "ナム",
+  "passage": "　[日本|にほん]に [来|き]た ばかりの ころ、ごみの [出|だ]し[方|かた]が わからなくて、こまりました。わたしの [国|くに]では、どんな ごみも [同|おな]じ ふくろに [入|い]れます。[1]、[日本|にほん]では、もえる ごみと もえない ごみを [分|わ]けなければ なりません。ごみを [出|だ]す [日|ひ]も[2]。\n　ある [日|ひ]、わたしは まちがえて、びんを [月曜日|げつようび]に [出|だ]して しまいました。となりの おばあさんが それを [見|み]て、ごみの カレンダーを [持|も]って きて[3]。それから、[毎週|まいしゅう] おばあさんと [話|はな]す[4]。[今|いま]では、とても [大切|たいせつ]な [友|とも]だちです。",
+  "blank": 2,
+  "options": [
+   "[決|き]まりましょう",
+   "[決|き]めて みます",
+   "[決|き]めたいです",
+   "[決|き]まって います"
+  ],
+  "answer": 4,
+  "explanation": "決まっている: it is fixed."
+ },
+ {
+  "id": "T4-grammar-M3-03",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 3,
+  "passage_title": "ごみの [出|だ]し[方|かた]",
+  "passage_author": "ナム",
+  "passage": "　[日本|にほん]に [来|き]た ばかりの ころ、ごみの [出|だ]し[方|かた]が わからなくて、こまりました。わたしの [国|くに]では、どんな ごみも [同|おな]じ ふくろに [入|い]れます。[1]、[日本|にほん]では、もえる ごみと もえない ごみを [分|わ]けなければ なりません。ごみを [出|だ]す [日|ひ]も[2]。\n　ある [日|ひ]、わたしは まちがえて、びんを [月曜日|げつようび]に [出|だ]して しまいました。となりの おばあさんが それを [見|み]て、ごみの カレンダーを [持|も]って きて[3]。それから、[毎週|まいしゅう] おばあさんと [話|はな]す[4]。[今|いま]では、とても [大切|たいせつ]な [友|とも]だちです。",
+  "blank": 3,
+  "options": [
+   "あげました",
+   "くれました",
+   "おきました",
+   "もらいました"
+  ],
+  "answer": 2,
+  "explanation": "The neighbour did it for me: ～てくれました."
+ },
+ {
+  "id": "T4-grammar-M3-04",
+  "test": 4,
+  "section": "grammar",
+  "mondai": 3,
+  "type": "Text grammar 文章の文法",
+  "no": 4,
+  "passage_title": "ごみの [出|だ]し[方|かた]",
+  "passage_author": "ナム",
+  "passage": "　[日本|にほん]に [来|き]た ばかりの ころ、ごみの [出|だ]し[方|かた]が わからなくて、こまりました。わたしの [国|くに]では、どんな ごみも [同|おな]じ ふくろに [入|い]れます。[1]、[日本|にほん]では、もえる ごみと もえない ごみを [分|わ]けなければ なりません。ごみを [出|だ]す [日|ひ]も[2]。\n　ある [日|ひ]、わたしは まちがえて、びんを [月曜日|げつようび]に [出|だ]して しまいました。となりの おばあさんが それを [見|み]て、ごみの カレンダーを [持|も]って きて[3]。それから、[毎週|まいしゅう] おばあさんと [話|はな]す[4]。[今|いま]では、とても [大切|たいせつ]な [友|とも]だちです。",
+  "blank": 4,
+  "options": [
+   "ために なりました",
+   "はずに なりました",
+   "ように なりました",
+   "ままに なりました"
+  ],
+  "answer": 3,
+  "explanation": "～ようになる: it became a habit."
+ }
+]

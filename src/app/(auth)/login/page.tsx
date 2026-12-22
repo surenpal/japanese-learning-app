@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { AuthShell } from "@/components/auth/auth-shell";
 import { Field, FormError } from "@/components/auth/field";
+import { safeNext } from "@/lib/public-access";
 import { Button } from "@/components/ui/button";
 
 export default function LoginPage() {
@@ -21,7 +22,7 @@ export default function LoginPage() {
     try {
       const res = await signIn("credentials", { email: email.trim(), password, redirect: false });
       if (!res?.error) {
-        router.push("/dashboard");
+        router.push(safeNext(new URLSearchParams(window.location.search).get("next")));
         return;
       }
       setError("That email and password do not match. Check both and try again.");
