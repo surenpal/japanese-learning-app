@@ -2,6 +2,7 @@
 import * as fs from "fs";
 import * as path from "path";
 import { CONTRASTS, PARTICLES } from "../../src/lib/content/particles";
+import { CITIES } from "../../src/lib/journey/cities";
 import { STORIES } from "../../src/lib/stories";
 import { clipId, isSpeakable, markupReading, plainText } from "../../src/lib/audio/key";
 
@@ -60,7 +61,9 @@ export function listClips(levels: string[]): Clip[] {
     add("kana", "kana", k.character);
     for (const e of k.details?.examples ?? []) add("word", "N5", e.word, e.kana);
   }
+  // The dialect phrases of the train journey belong to no level. They are recorded with N5.
   if (levels.includes("N5")) {
+    for (const c of CITIES) add("sentence", "N5", c.phrase.jp);
     for (const { jp } of [...PARTICLES.flatMap((p) => p.uses.map((u) => u.example)), ...CONTRASTS.flatMap((c) => c.pairs)]) add("sentence", "N5", jp);
   }
 

@@ -192,7 +192,7 @@ async function trackSkills(tx: Tx, userId: string, answers: LearnAnswer[]) {
 }
 
 async function earnStamps(userId: string, info: { hour: number; daysAway: number; level: number; longest: number }) {
-  const have = new Set((await prisma.learnerStamp.findMany({ where: { userId }, select: { key: true } })).map((s) => s.key));
+  const have = new Set((await prisma.learnerStamp.findMany({ where: { userId, key: { in: STAMPS.map((s) => s.key) } }, select: { key: true } })).map((s) => s.key));
   if (have.size === STAMPS.length) return [];
   const [lessons, sums, puzzles, stories, missionsDays, voicing, passed, perfect] = await Promise.all([
     prisma.userProgress.count({ where: { userId, completed: true } }),

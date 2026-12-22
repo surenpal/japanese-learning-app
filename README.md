@@ -8,6 +8,7 @@ A web app for learning Japanese and preparing for the JLPT. Learners can:
 - Take timed N5 and N4 mock tests or a level check, see why each point was lost, and practise exactly that with the exam coach.
 - Play four short games, a daily word puzzle and six story conversations.
 - See the next lesson, three daily missions, a streak and due reviews on the Today page, and stamps, skills and weekly progress on the Progress page.
+- Travel across Japan by train: every finished lesson moves them on, and 18 cities each have a scene, a local dish, a dialect phrase and a stamp (see `docs/JOURNEY.md`).
 - Search words, kanji and grammar in English, romaji, kana or kanji.
 - Ask an AI assistant questions about Japanese.
 - Use the interface in many languages.
@@ -83,6 +84,7 @@ Then open [http://localhost:3000](http://localhost:3000) and register an account
 | `npm run data:kana` | Rebuild `prisma/data/kana.json` |
 | `npm run data:n1` | Rebuild the N1 lessons in `prisma/data/n1-*.json` from `data/jlpt-import` |
 | `npm run data:kanji-strokes -- <kanjivg folder>` | Rebuild the kanji stroke order files in `public/kanji` from a KanjiVG checkout |
+| `npx tsx scripts/build-journey-map.ts <countries-10m.json>` | Redraw the map of the journey from the `world-atlas` npm package |
 
 ## Japanese audio
 

@@ -1,4 +1,4 @@
-import { ChartNoAxesColumn, Gamepad2, GraduationCap, Headphones, House, Layers, PencilLine, Route, Target, Type, BriefcaseBusiness, type LucideIcon } from "lucide-react";
+import { ChartNoAxesColumn, Gamepad2, GraduationCap, Headphones, House, Layers, PencilLine, Route, Target, TrainFront, Type, BriefcaseBusiness, type LucideIcon } from "lucide-react";
 
 export type NavItem = {
   href: string;
@@ -20,6 +20,7 @@ export const NAV: NavGroup[] = [
       { href: "/jlpt", label: "Learn", icon: Route, tab: true, levels: true },
       { href: "/flashcards", label: "Review", icon: Layers, tab: true },
       { href: "/play", label: "Play", icon: Gamepad2, tab: true },
+      { href: "/journey", label: "Journey", icon: TrainFront },
       { href: "/quizzes", label: "Quizzes", icon: PencilLine },
       { href: "/coach", label: "Exam coach", icon: Target },
       { href: "/listening", label: "Listening", icon: Headphones },

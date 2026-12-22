@@ -5,7 +5,7 @@ import { winterScene } from "@/lib/winter";
 test("Mt. Fuji is on the home pages and snow on the menus", () => {
   assert.equal(winterScene("/", false), "home");
   assert.equal(winterScene("/dashboard", false), "today");
-  for (const p of ["/login", "/jlpt", "/jlpt/n5", "/jlpt/n5/kanji", "/play", "/quizzes"]) assert.equal(winterScene(p, false), "menu", p);
+  for (const p of ["/login", "/jlpt", "/jlpt/n5", "/jlpt/n5/kanji", "/journey", "/play", "/quizzes"]) assert.equal(winterScene(p, false), "menu", p);
   assert.equal(winterScene("/play", true), "menu");
 });
 

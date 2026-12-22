@@ -39,7 +39,12 @@ const query = async (text: string, voice: Voice) =>
   (await (await post("/audio_query", { text, speaker: String(VOICES[voice]) })).json()) as Query;
 
 /** Words the engine reads another way than the lessons do. */
-const DICTIONARY = [{ surface: "日本", pronunciation: "ニホン", accent_type: "2", word_type: "PROPER_NOUN", priority: "7" }];
+const DICTIONARY = [
+  { surface: "日本", pronunciation: "ニホン", accent_type: "2", word_type: "PROPER_NOUN", priority: "7" },
+  // Dialect words of the train journey, which the engine would cut in two.
+  { surface: "いずい", pronunciation: "イズイ", accent_type: "2", word_type: "ADJECTIVE", priority: "7" },
+  { surface: "おでんせ", pronunciation: "オデンセ", accent_type: "0", word_type: "PROPER_NOUN", priority: "7" },
+];
 
 export async function prepareEngine() {
   for (const engine of ENGINES) {
