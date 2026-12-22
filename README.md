@@ -1,4 +1,4 @@
-# Easy Nihongo
+# Watashi No Nihongo
 
 A web app for learning Japanese and preparing for the JLPT. Learners can:
 

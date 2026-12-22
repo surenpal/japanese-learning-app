@@ -46,12 +46,12 @@ export default function LandingPage() {
   return (
     <div className="min-h-screen bg-white dark:bg-gray-950">
       {/* Header */}
-      <header className="border-b border-gray-100 dark:border-gray-800 px-6 py-4 flex items-center justify-between max-w-7xl mx-auto">
+      <header className="border-b border-gray-100 dark:border-gray-800 px-4 sm:px-6 py-4 flex items-center justify-between gap-2 max-w-7xl mx-auto">
         <div className="flex items-center gap-2">
-          <span className="text-3xl">🇯🇵</span>
+          <span className="text-2xl sm:text-3xl">🇯🇵</span>
           <div>
-            <p className="font-bold text-lg text-gray-900 dark:text-gray-100 leading-tight">Easy Nihongo</p>
-            <p className="text-xs text-gray-400 dark:text-gray-500">Learn Japanese for JLPT · JFT · Skills Test</p>
+            <p className="font-bold sm:text-lg text-gray-900 dark:text-gray-100 leading-tight whitespace-nowrap">Watashi No Nihongo</p>
+            <p className="hidden sm:block text-xs text-gray-400 dark:text-gray-500">Learn Japanese for JLPT · JFT · Skills Test</p>
           </div>
         </div>
         <div className="flex items-center gap-2">
@@ -59,7 +59,7 @@ export default function LandingPage() {
           <Button variant="secondary" asChild>
             <Link href="/login">Sign in</Link>
           </Button>
-          <Button asChild>
+          <Button className="hidden sm:inline-flex" asChild>
             <Link href="/register">Get started free</Link>
           </Button>
         </div>
@@ -124,7 +124,7 @@ export default function LandingPage() {
       </section>
 
       <footer className="text-center py-6 text-xs text-gray-400 dark:text-gray-500 border-t border-gray-100 dark:border-gray-800">
-        © {new Date().getFullYear()} Easy Nihongo — Built for JLPT, JFT & Skills Test learners
+        © {new Date().getFullYear()} Watashi No Nihongo — Built for JLPT, JFT & Skills Test learners
       </footer>
     </div>
   );
