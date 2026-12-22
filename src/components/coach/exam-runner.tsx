@@ -60,7 +60,7 @@ function StartScreen({ exam, saved, onStart }: { exam: Exam; saved: Run | null; 
     <div className="mx-auto max-w-2xl space-y-6" data-line={exam.level.toLowerCase()}>
       <h1 className="font-display text-3xl font-black text-ink">{exam.title}</h1>
       <Card>
-        <CardContent className="space-y-5 pt-6">
+        <CardContent className="space-y-5 pt-5 sm:pt-6">
           <ul className="divide-y divide-line">
             {exam.sections.map((s) => (
               <li key={s.id} className="flex items-baseline justify-between gap-4 py-3 first:pt-0">
@@ -189,7 +189,7 @@ function Paper({ first, storageKey }: { first: Run; storageKey: string }) {
       </div>
 
       <Card>
-        <CardContent className="space-y-6 pt-6">
+        <CardContent className="space-y-6 pt-5 sm:pt-6">
           <QuestionBody q={q} />
           <OptionList q={q} selected={run.answers[q.id] ?? null} reveal={false} onSelect={(l) => setRun((r) => ({ ...r, answers: { ...r.answers, [q.id]: l } }))} />
           <div className="flex items-center justify-between gap-2">

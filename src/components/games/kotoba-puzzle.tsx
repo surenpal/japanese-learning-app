@@ -99,7 +99,7 @@ export function KotobaPuzzle({ first }: { first: PuzzleView }) {
     const g = puzzle.guesses[r];
     const typing = !g && r === puzzle.guesses.length && !puzzle.over;
     return (
-      <div key={r} className="grid grid-cols-4 gap-2" role="row">
+      <div key={r} className="grid grid-cols-4 gap-1.5 sm:gap-2" role="row">
         {Array.from({ length: LENGTH }, (_, i) => {
           const c = g ? g.text[i] : typing ? kana[i] ?? (i === kana.length ? pending : "") : "";
           return (
@@ -120,13 +120,13 @@ export function KotobaPuzzle({ first }: { first: PuzzleView }) {
   });
 
   return (
-    <div className="space-y-5">
-      <div className="mx-auto grid max-w-[17rem] gap-2 sm:max-w-xs" role="table" aria-label="Your guesses">{rows}</div>
-      <p role="status" className="min-h-6 text-center text-sm text-ink-soft">{message}</p>
+    <div className="space-y-2 sm:space-y-5">
+      <div className="mx-auto grid max-w-[12.5rem] gap-1.5 sm:max-w-xs sm:gap-2" role="table" aria-label="Your guesses">{rows}</div>
+      <p role="status" className="min-h-6 text-center text-sm text-ink-soft max-sm:my-1">{message}</p>
 
       {puzzle.over && puzzle.word ? (
         <Card className="animate-rise">
-          <CardContent className="space-y-4 pt-6">
+          <CardContent className="space-y-4 pt-5 sm:pt-6">
             <PokoSays mood={puzzle.solved ? "cheer" : "think"}>
               {puzzle.solved ? PRAISE[puzzle.guesses.length - 1] : "Not today. Now it is a word you will never forget, which is the better prize."}
             </PokoSays>

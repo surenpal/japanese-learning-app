@@ -170,7 +170,7 @@ export function QuizClient({
 
         {missed.length > 0 && (
           <Card>
-            <CardContent className="space-y-5 pt-6">
+            <CardContent className="space-y-5 pt-5 sm:pt-6">
               <h2 className="font-display text-lg font-black text-ink">What to remember</h2>
               {traps.slice(0, 2).map((t) => <TrapNote key={t} trap={t} className="rounded-2xl bg-warn-tint p-4 text-sm" />)}
               <ul className="divide-y divide-line">
@@ -205,7 +205,7 @@ export function QuizClient({
       </div>
 
       <Card key={`${index}-${q.id}`} className="animate-rise">
-        <CardContent className="space-y-6 pt-6">
+        <CardContent className="space-y-6 pt-5 sm:pt-6">
           <QuestionBody q={q} />
           <OptionList q={q} selected={selected} reveal={revealed} onSelect={select} />
         </CardContent>

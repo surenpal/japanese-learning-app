@@ -4,7 +4,7 @@ import { cn, JLPT_LEVELS } from "@/lib/utils";
 /** N5 to N1 as links that keep you on the same page. */
 export function LevelTabs({ current, href }: { current: string; href: (level: string) => string }) {
   return (
-    <nav aria-label="Level" className="flex flex-wrap gap-2">
+    <nav aria-label="Level" className="flex flex-wrap gap-1.5 sm:gap-2">
       {JLPT_LEVELS.map((level) => (
         <Link
           key={level}
@@ -12,7 +12,7 @@ export function LevelTabs({ current, href }: { current: string; href: (level: st
           data-line={level.toLowerCase()}
           aria-current={level === current ? "page" : undefined}
           className={cn(
-            "flex h-10 items-center gap-2 rounded-full border-2 px-4 font-display text-sm font-black",
+            "flex h-10 items-center gap-1.5 rounded-full border-2 px-2.5 sm:gap-2 sm:px-4 font-display text-sm font-black",
             level === current ? "border-(--line-color) bg-surface text-ink" : "border-line text-ink-mute hover:border-ink-mute hover:text-ink",
           )}
         >

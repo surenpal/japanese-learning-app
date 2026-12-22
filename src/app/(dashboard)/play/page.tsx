@@ -30,7 +30,7 @@ export default async function PlayPage({ searchParams }: { searchParams: Promise
       <PageHeader title="Play">Short games that count. Words you miss here go into your review.</PageHeader>
 
       <Card>
-        <CardContent className="flex flex-wrap items-center justify-between gap-6 pt-6">
+        <CardContent className="flex flex-wrap items-center justify-between gap-6 pt-5 sm:pt-6">
           <div className="flex items-center gap-5">
             <span aria-hidden lang="ja" className="grid grid-cols-2 gap-1 font-study text-lg font-semibold">
               {["こ", "と", "ば", "?"].map((c, i) => <span key={c} className={`grid h-9 w-9 place-items-center rounded-lg ${["bg-ok text-paper", "bg-sunk text-ink-mute", "bg-info-tint text-info", "bg-warn-tint text-warn"][i]}`}>{c}</span>)}

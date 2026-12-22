@@ -45,7 +45,7 @@ export default async function ReportPage({ params }: { params: Promise<{ id: str
       <PageHeader title={attempt.title ?? "Test report"} actions={<Button variant="secondary" asChild><Link href={`/coach?level=${level}`}>All tests</Link></Button>} />
 
       <Card>
-        <CardContent className="flex flex-wrap items-center justify-between gap-6 pt-6">
+        <CardContent className="flex flex-wrap items-center justify-between gap-6 pt-5 sm:pt-6">
           <div>
             <p className="font-display text-5xl font-black text-ink">{r.right}<span className="text-2xl text-ink-mute"> of {r.total}</span></p>
             {change !== null && (

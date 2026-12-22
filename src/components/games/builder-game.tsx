@@ -103,7 +103,7 @@ export function BuilderGame({ level, sentences: fromServer }: { level: string; s
         <span className="font-display text-xl font-black tabular-nums text-ink">{score}</span>
       </div>
       <Card>
-        <CardContent className="space-y-6 pt-6">
+        <CardContent className="space-y-6 pt-5 sm:pt-6">
           <p className="text-xl font-bold leading-snug text-ink">{s.en}</p>
           <div className={cn("flex min-h-20 flex-wrap items-center gap-1.5 border-b-4 border-dotted border-ink-mute pb-3", verdict === "wrong" && "animate-shake")} aria-label="Your sentence">
             {train.length === 0 && <span className="text-ink-mute">Tap the first car</span>}

@@ -98,11 +98,15 @@ export async function ensureToday(userId: string, today: string) {
   const found = await prisma.dailyActivity.findUnique({ where: { userId_day: { userId, day: today } } });
   if (found?.missions) return found;
   const now = new Date();
-  const [dueCards, openMistakes, lessons] = await Promise.all([
-    prisma.flashcardSRS.count({ where: { userId, nextReviewAt: { lte: now } } }),
+  const [seenDue, unseen, profile, openMistakes, lessons] = await Promise.all([
+    prisma.flashcardSRS.count({ where: { userId, lastReviewedAt: { not: null }, nextReviewAt: { lte: now } } }),
+    prisma.flashcardSRS.count({ where: { userId, lastReviewedAt: null } }),
+    prisma.learnerProfile.findUnique({ where: { userId }, select: { newPerDay: true } }),
     prisma.mistake.count({ where: { userId, fixedAt: null, dueAt: { lte: now } } }),
     prisma.userProgress.count({ where: { userId, completed: true } }),
   ]);
+  // Only as many cards as the learner can really review today.
+  const dueCards = seenDue + Math.min(unseen, profile?.newPerDay ?? 0);
   const missions = pickMissions(userId, today, { dueCards, openMistakes, newLearner: lessons === 0 }) as unknown as Prisma.InputJsonValue;
   await prisma.dailyActivity.createMany({ data: { userId, day: today, missions }, skipDuplicates: true });
   return prisma.dailyActivity.findUniqueOrThrow({ where: { userId_day: { userId, day: today } } });

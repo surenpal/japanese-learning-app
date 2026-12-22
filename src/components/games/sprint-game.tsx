@@ -131,7 +131,7 @@ export function SprintGame({ game, level, questions: fromServer }: { game: Rules
         <TramFront className="absolute bottom-0 h-8 w-8 rounded-md bg-surface text-ink" style={{ left: `calc(${progress} * (100% - 2rem))` }} />
       </div>
       <Card>
-        <CardContent className="space-y-6 pt-6">
+        <CardContent className="space-y-6 pt-5 sm:pt-6">
           <QuestionBody q={q} />
           <OptionList q={q} selected={selected} reveal={selected !== null} onSelect={answer} />
         </CardContent>
