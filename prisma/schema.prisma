@@ -24,6 +24,15 @@ model User {
   flashcards   FlashcardSRS[]
   quizAttempts QuizAttempt[]
   streak       Streak?
+
+  learner       LearnerProfile?
+  dailyActivity DailyActivity[]
+  stamps        LearnerStamp[]
+  skillStats    SkillStat[]
+  mistakes      Mistake[]
+  storyRuns     StoryRun[]
+  puzzleRuns    PuzzleRun[]
+  gameScores    GameScore[]
 }
 
 model Account {
@@ -129,21 +138,21 @@ model VocabularyItem {
 // ─── Kanji ────────────────────────────────────────────────────────────────────
 
 model KanjiItem {
-  id          String     @id @default(cuid())
-  character   String
-  onyomi      String?
-  kunyomi     String?
-  meaning     String
+  id           String     @id @default(cuid())
+  character    String
+  onyomi       String?
+  kunyomi      String?
+  meaning      String
   strokeCount  Int?
   example      String?
   hiragana     String?
-  exampleTrans String?  @db.Text
+  exampleTrans String?    @db.Text
   commonWords  Json?
   examType     ExamType
-  level       JLPTLevel?
-  lessonId    String?
-  sortOrder   Int        @default(0)
-  createdAt   DateTime   @default(now())
+  level        JLPTLevel?
+  lessonId     String?
+  sortOrder    Int        @default(0)
+  createdAt    DateTime   @default(now())
 
   lesson     Lesson?        @relation(fields: [lessonId], references: [id])
   flashcards FlashcardSRS[]
@@ -181,27 +190,27 @@ model KanaItem {
 // ─── Quizzes ──────────────────────────────────────────────────────────────────
 
 model QuizQuestion {
-  id            String      @id @default(cuid())
-  question      String      @db.Text
-  optionA       String
-  optionB       String
-  optionC       String
-  optionD       String
-  correctAnswer String
-  explanation   String?     @db.Text
-  examType      ExamType
-  level         JLPTLevel?
-  contentType   ContentType
-  isPracticeExam Boolean    @default(false)
-  setNumber     Int?
+  id             String      @id @default(cuid())
+  question       String      @db.Text
+  optionA        String
+  optionB        String
+  optionC        String
+  optionD        String
+  correctAnswer  String
+  explanation    String?     @db.Text
+  examType       ExamType
+  level          JLPTLevel?
+  contentType    ContentType
+  isPracticeExam Boolean     @default(false)
+  setNumber      Int?
   // Reading passage or document shown above the question (mock tests, review tests)
-  passage       String?     @db.Text
+  passage        String?     @db.Text
   // Named set the question belongs to, e.g. "n5-review-3" or "n5-mock-1"
-  quizSet       String?
+  quizSet        String?
   // Lesson the question checks (grammar quick checks)
-  lessonId      String?
-  sortOrder     Int         @default(0)
-  createdAt     DateTime    @default(now())
+  lessonId       String?
+  sortOrder      Int         @default(0)
+  createdAt      DateTime    @default(now())
 
   lesson   Lesson?               @relation(fields: [lessonId], references: [id], onDelete: SetNull)
   attempts QuizAttemptQuestion[]
@@ -221,6 +230,8 @@ model QuizAttempt {
   timeTaken   Int?
   // What was taken, e.g. "N5 mock test 1" or "Quiz: Food and drink"
   title       String?
+  // Mock tests and level checks: every question as it was shown, with the answer given (used by the coach report)
+  detail      Json?
   createdAt   DateTime    @default(now())
 
   user      User                  @relation(fields: [userId], references: [id], onDelete: Cascade)
@@ -250,6 +261,8 @@ model FlashcardSRS {
   easeFactor     Float     @default(2.5)
   nextReviewAt   DateTime  @default(now())
   lastReviewedAt DateTime?
+  // How often a learned card was forgotten. Cards with many lapses are shown as "sticky" words.
+  lapses         Int       @default(0)
   createdAt      DateTime  @default(now())
 
   user       User            @relation(fields: [userId], references: [id], onDelete: Cascade)
@@ -287,4 +300,141 @@ model Streak {
   updatedAt     DateTime  @updatedAt
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+// ─── Learning engine (XP, missions, mistakes, weak points) ───────────────────
+// Days are the learner's own calendar day as "YYYY-MM-DD", from LearnerProfile.timezone.
+
+model LearnerProfile {
+  userId       String   @id
+  xp           Int      @default(0)
+  timezone     String   @default("UTC")
+  lastStudyDay String?
+  // Omamori: each one saves the streak on one missed day
+  charms       Int      @default(1)
+  examDate     String?
+  newPerDay    Int      @default(15)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model DailyActivity {
+  id        String @id @default(cuid())
+  userId    String
+  day       String
+  xp        Int    @default(0)
+  answers   Int    @default(0)
+  correct   Int    @default(0)
+  reviews   Int    @default(0)
+  lessons   Int    @default(0)
+  games     Int    @default(0)
+  stories   Int    @default(0)
+  puzzles   Int    @default(0)
+  tests     Int    @default(0)
+  fixed     Int    @default(0)
+  listening Int    @default(0)
+  // The day's three missions: [{ key, target, done }]
+  missions  Json?
+  // The fortune slip drawn after all missions are done
+  fortune   Int?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, day])
+}
+
+model LearnerStamp {
+  id       String   @id @default(cuid())
+  userId   String
+  key      String
+  earnedAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, key])
+}
+
+// How well a learner does one skill ("kanji-reading") or avoids one trap ("trap:voicing") at one level
+model SkillStat {
+  id        String   @id @default(cuid())
+  userId    String
+  level     String
+  skill     String
+  seen      Int      @default(0)
+  correct   Int      @default(0)
+  // Moving average of the last answers, 0 to 1
+  recent    Float    @default(0.5)
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, level, skill])
+}
+
+model Mistake {
+  id          String    @id @default(cuid())
+  userId      String
+  // "v:<vocabulary id>", "k:<kanji id>" or "q:<question id>"
+  itemKey     String
+  skill       String
+  level       String?
+  trap        String?
+  lastAnswer  String?
+  wrongCount  Int       @default(1)
+  rightInRow  Int       @default(0)
+  dueAt       DateTime  @default(now())
+  lastWrongAt DateTime  @default(now())
+  fixedAt     DateTime?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, itemKey, skill])
+  @@index([userId, fixedAt, dueAt])
+}
+
+model StoryRun {
+  id        String   @id @default(cuid())
+  userId    String
+  storyId   String
+  bestScore Int      @default(0)
+  endings   String[]
+  plays     Int      @default(1)
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, storyId])
+}
+
+// The daily word puzzle. The answer is kept on the row so it can't change halfway through the day.
+model PuzzleRun {
+  id           String    @id @default(cuid())
+  userId       String
+  day          String
+  vocabularyId String
+  answer       String
+  guesses      String[]
+  hint         Boolean   @default(false)
+  solved       Boolean   @default(false)
+  finishedAt   DateTime?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, day])
+}
+
+model GameScore {
+  id        String   @id @default(cuid())
+  userId    String
+  game      String
+  level     String
+  best      Int      @default(0)
+  plays     Int      @default(0)
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, game, level])
 }
