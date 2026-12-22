@@ -26,14 +26,54 @@ function getTransport() {
   return transport;
 }
 
+/** The reason in words that point to the setting to fix. It never includes the password. */
+function explain(err: unknown): string {
+  const { code, responseCode, message } = err as { code?: string; responseCode?: number; message?: string };
+  if (code === "EAUTH") {
+    return `${host} refused the sign-in for EMAIL_ADDRESS (${responseCode ?? code}). For Gmail, EMAIL_PASSWORD must be a 16-letter app password made in that same account, not its normal password. After changing it in Vercel, redeploy.`;
+  }
+  return `${host} could not be used: ${message ?? code ?? "unknown error"}`;
+}
+
+const MINUTE = 60_000;
+let lastCheck: { ok: boolean; until: number } | null = null;
+
+/**
+ * Signs in to the email service without sending anything. This says nothing about any account, so a
+ * visitor can be told the result. It is remembered for a while so that visitors can't make the app
+ * sign in over and over, which Google may block.
+ */
+export async function emailWorks(): Promise<boolean> {
+  if (!emailReady) {
+    console.error("[EMAIL] EMAIL_ADDRESS or EMAIL_PASSWORD is not set.");
+    return false;
+  }
+  if (lastCheck && Date.now() < lastCheck.until) return lastCheck.ok;
+  let ok = true;
+  try {
+    await getTransport().verify();
+  } catch (err) {
+    ok = false;
+    console.error(`[EMAIL] ${explain(err)}`);
+  }
+  lastCheck = { ok, until: Date.now() + (ok ? 10 : 1) * MINUTE };
+  return ok;
+}
+
 async function send(to: string, subject: string, text: string) {
   // { name, address } objects are never parsed as a list, so an odd address can't add a recipient.
-  await getTransport().sendMail({
-    from: { name: APP_NAME, address: CONTACT_EMAIL! },
-    to: { name: "", address: to },
-    subject,
-    text: `${text}\n\n${APP_NAME}\n${SITE_URL}\n`,
-  });
+  try {
+    await getTransport().sendMail({
+      from: { name: APP_NAME, address: CONTACT_EMAIL! },
+      to: { name: "", address: to },
+      subject,
+      text: `${text}\n\n${APP_NAME}\n${SITE_URL}\n`,
+    });
+    console.info(`[EMAIL] Sent "${subject}".`);
+  } catch (err) {
+    lastCheck = null;
+    console.error(`[EMAIL] Could not send "${subject}". ${explain(err)}`);
+  }
 }
 
 export function sendResetLink(to: string, token: string) {

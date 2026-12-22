@@ -1,6 +1,6 @@
 import { after, NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
-import { emailReady, sendResetLink } from "@/lib/email";
+import { emailWorks, sendResetLink } from "@/lib/email";
 import { createResetToken } from "@/lib/password-reset";
 
 const schema = z.object({ email: z.string().trim().max(254).email() });
@@ -8,8 +8,9 @@ const schema = z.object({ email: z.string().trim().max(254).email() });
 export async function POST(req: NextRequest) {
   const parsed = schema.safeParse(await req.json().catch(() => null));
   if (!parsed.success) return NextResponse.json({ error: "Type your email address." }, { status: 400 });
-  if (!emailReady) {
-    return NextResponse.json({ error: "Password reset is not available yet. Please try again another day." }, { status: 503 });
+  // Checked before anything about the account, so this answer is the same for every address.
+  if (!(await emailWorks())) {
+    return NextResponse.json({ error: "We can't send emails right now, so no link was sent. Please try again later." }, { status: 503 });
   }
 
   // Everything that depends on the account happens after the answer is sent. The answer and the time
