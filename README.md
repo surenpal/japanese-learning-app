@@ -9,7 +9,7 @@ A web app for learning Japanese and preparing for the JLPT. Learners can:
 - Ask an AI assistant questions about Japanese.
 - Use the interface in many languages.
 
-It is built with Next.js 16 (App Router), React 19, Tailwind CSS 4, Prisma 7 with PostgreSQL, and Auth.js (NextAuth v5) for email and password sign-in. The AI assistant uses Groq.
+It is built with Next.js 16 (App Router), React 19, Tailwind CSS 4, Prisma 7 with PostgreSQL, and Auth.js (NextAuth v5) for email and password sign-in. The AI assistant uses Groq and looks up related words, kanji and grammar in the lesson data.
 
 ## Environment variables
 
