@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Ear, Keyboard, MessageCircleQuestion, Mic } from "lucide-react";
+import { LevelTabs } from "@/components/learn/level-tabs";
 import { Badge } from "@/components/ui/badge";
 import { PageHeader } from "@/components/ui/page-header";
 import { prisma } from "@/lib/db";
 import { DRILLS, type Drill } from "@/lib/listening";
-import { cn, JLPT_LEVELS, type JLPTLevel } from "@/lib/utils";
+import { JLPT_LEVELS, type JLPTLevel } from "@/lib/utils";
 
 export const metadata: Metadata = { title: "Listening" };
 
@@ -25,18 +26,7 @@ export default async function ListeningPage({ searchParams }: { searchParams: Pr
     <div className="mx-auto max-w-4xl space-y-8" data-line={level.toLowerCase()}>
       <PageHeader title="Listening">Train your ear a few minutes at a time. Sentences are read by four different voices.</PageHeader>
 
-      <nav aria-label="Level" className="flex flex-wrap gap-2">
-        {JLPT_LEVELS.map((l) => (
-          <Link
-            key={l}
-            href={`/listening?level=${l}`}
-            aria-current={l === level ? "page" : undefined}
-            className={cn("flex h-11 min-w-14 items-center justify-center rounded-xl border px-4 font-bold", l === level ? "border-ink bg-ink text-paper" : "border-line bg-surface text-ink-soft hover:border-ink-mute")}
-          >
-            {l}
-          </Link>
-        ))}
-      </nav>
+      <LevelTabs current={level} href={(l) => `/listening?level=${l}`} />
 
       <ul className="grid gap-4 sm:grid-cols-2">
         {(Object.keys(DRILLS) as Drill[]).map((drill) => {
