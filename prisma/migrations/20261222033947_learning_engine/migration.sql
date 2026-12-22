@@ -35,6 +35,7 @@ CREATE TABLE "DailyActivity" (
     "tests" INTEGER NOT NULL DEFAULT 0,
     "fixed" INTEGER NOT NULL DEFAULT 0,
     "listening" INTEGER NOT NULL DEFAULT 0,
+    "newCards" INTEGER NOT NULL DEFAULT 0,
     "missions" JSONB,
     "fortune" INTEGER,
 

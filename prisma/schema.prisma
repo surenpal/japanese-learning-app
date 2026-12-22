@@ -340,6 +340,8 @@ model DailyActivity {
   tests     Int    @default(0)
   fixed     Int    @default(0)
   listening Int    @default(0)
+  // Flashcards seen for the first time, to hold back the rest of a big lesson until tomorrow
+  newCards  Int    @default(0)
   // The day's three missions: [{ key, target, done }]
   missions  Json?
   // The fortune slip drawn after all missions are done
