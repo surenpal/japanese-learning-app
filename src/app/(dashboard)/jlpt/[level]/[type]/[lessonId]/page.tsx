@@ -23,35 +23,8 @@ import { isOpenLesson } from "@/lib/public-access";
 import { getUserId } from "@/lib/session";
 import { absoluteUrl } from "@/lib/site";
 import { JLPT_LEVELS } from "@/lib/utils";
-import { getLocale } from "@/lib/get-locale";
-import { DEFAULT_LOCALE } from "@/lib/i18n-config";
-import { loadMessages } from "@/lib/load-messages";
+import { getTranslator } from "@/lib/get-translator";
 import type { Level } from "@/lib/learning-path";
-
-type Messages = Record<string, unknown>;
-
-function tStr(msgs: Messages, section: string, key: string, field: string): string | null {
-  const sec = msgs[section] as Record<string, Record<string, unknown>> | undefined;
-  const entry = sec?.[key];
-  const val = entry?.[field];
-  return typeof val === "string" ? val : null;
-}
-
-function tStrArr(msgs: Messages, section: string, key: string, field: string): string[] | null {
-  const sec = msgs[section] as Record<string, Record<string, unknown>> | undefined;
-  const val = sec?.[key]?.[field];
-  return Array.isArray(val) ? (val as string[]) : null;
-}
-
-/**
- * Translations are stored by word only, and the same word can be taught in two levels (or with two
- * readings) with another meaning or sentence. So use a translation only when it was made from this
- * card's own English text; otherwise show the English.
- */
-function tVocab(msgs: Messages, english: Messages, word: string, field: string, text: string): string {
-  if (tStr(english, "vocab", word, field) !== text) return text;
-  return tStr(msgs, "vocab", word, field) ?? text;
-}
 
 type Props = { params: Promise<{ level: string; type: string; lessonId: string }> };
 
@@ -96,7 +69,8 @@ export default async function LessonDetailPage({ params }: Props) {
   const { contentType } = track;
   const here = track.items[position];
   const line = lineOf(level);
-  const toLink = (l?: { href: string; title: string }) => (l ? { href: l.href, label: l.title } : null);
+  const t = await getTranslator();
+  const toLink = (l?: { href: string; title: string }) => (l ? { href: l.href, label: t.title(l.title) } : null);
   const neighbours = { prev: toLink(track.items[position - 1]), next: toLink(track.items[position + 1]) };
   const back = (
     <Link href={`/jlpt/${line.id}/${type}`} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-ink-soft hover:text-ink">
@@ -108,17 +82,13 @@ export default async function LessonDetailPage({ params }: Props) {
     return (
       <div className="max-w-3xl mx-auto space-y-6">
         {back}
-        <StationSign as="h1" line={line.id} number={position + 1} ja={line.ja} title={here.title} sub={countLabel(type, here.count)} {...neighbours} />
+        <StationSign as="h1" line={line.id} number={position + 1} ja={line.ja} title={t.title(here.title)} titleLang={t.langOf(t.title(here.title), here.title)} sub={countLabel(type, here.count)} {...neighbours} />
         <SignUpInvite title="This lesson opens with a free account" text={`Create one to read it, take its quiz and keep your place in ${level}.`}>
           <Button variant="outline" asChild><Link href={`/login?next=${encodeURIComponent(here.href)}`} rel="nofollow">Sign in</Link></Button>
         </SignUpInvite>
       </div>
     );
   }
-
-  const locale = await getLocale();
-  const messages = await loadMessages(locale);
-  const english = locale === DEFAULT_LOCALE ? messages : await loadMessages(DEFAULT_LOCALE);
 
   const lesson = await prisma.lesson.findUnique({
     where: { id: lessonId },
@@ -137,9 +107,9 @@ export default async function LessonDetailPage({ params }: Props) {
 
   // Where to go afterwards: worked out as if this lesson were finished.
   const following = pickNext(
-    tracks.map((t) => {
-      const items = t.items.map((l) => (l.id === lesson.id ? { ...l, done: true } : l));
-      return { ...t, items, done: items.filter((l) => l.done).length, next: items.find((l) => !l.done) };
+    tracks.map((track) => {
+      const items = track.items.map((l) => (l.id === lesson.id ? { ...l, done: true } : l));
+      return { ...track, items, done: items.filter((l) => l.done).length, next: items.find((l) => !l.done) };
     }),
   );
 
@@ -157,7 +127,8 @@ export default async function LessonDetailPage({ params }: Props) {
         line={line.id}
         number={position + 1}
         ja={line.ja}
-        title={lesson.title}
+        title={t.title(lesson.title)}
+        titleLang={t.langOf(t.title(lesson.title), lesson.title)}
         sub={<>{countLabel(type, itemCount)}{lessonScore != null && <>, last quiz {lessonScore}%</>}</>}
         {...neighbours}
       />
@@ -170,29 +141,15 @@ export default async function LessonDetailPage({ params }: Props) {
         lesson.grammarItems.map((g) => {
           const usage = g.usage as GrammarUsage | null;
           const examples = (g.examples as { jp: string; hiragana?: string; romaji?: string; en: string }[]) ?? [];
-          // Translations exist only for the first sample points, which had the short {a, b} usage.
-          const translated = !usage?.forms;
-          const tExamples = translated ? tStrArr(messages, "grammar", g.pattern, "exampleTrans") : null;
           return (
             <GrammarPointCard
               key={g.id}
+              t={t}
               pattern={g.pattern}
-              meaning={(translated && tStr(messages, "grammar", g.pattern, "meaning")) || g.meaning}
-              usage={
-                usage && translated
-                  ? {
-                      ...usage,
-                      a: tStr(messages, "grammar", g.pattern, "usage_a") ?? usage.a,
-                      b: tStr(messages, "grammar", g.pattern, "usage_b") ?? usage.b,
-                    }
-                  : usage
-              }
-              commonMistakes={
-                g.commonMistakes
-                  ? (translated && tStr(messages, "grammar", g.pattern, "commonMistakes")) || g.commonMistakes
-                  : null
-              }
-              examples={examples.map((ex, i) => ({ ...ex, en: tExamples?.[i] ?? ex.en }))}
+              meaning={g.meaning}
+              usage={usage}
+              commonMistakes={g.commonMistakes}
+              examples={examples}
             />
           );
         })}
@@ -200,7 +157,9 @@ export default async function LessonDetailPage({ params }: Props) {
       {/* Vocabulary items */}
       {contentType === "VOCABULARY" && (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          {lesson.vocabularyItems.map((v) => (
+          {lesson.vocabularyItems.map((v) => {
+            const local = t.wordItem(v);
+            return (
             <Card key={v.id}>
               <CardContent className="space-y-3 pt-5 sm:pt-6">
                 <div className="flex items-start justify-between gap-3">
@@ -210,7 +169,7 @@ export default async function LessonDetailPage({ params }: Props) {
                   </div>
                   <SpeakButton text={v.word} reading={v.reading} size="md" />
                 </div>
-                <p className="text-lg font-bold leading-snug">{tVocab(messages, english, v.word, "meaning", v.meaning)}</p>
+                <p lang={t.langOf(local.meaning, v.meaning)} className="text-lg font-bold leading-snug">{local.meaning}</p>
                 {v.example && (
                   <div className="space-y-0.5 border-t border-line pt-3">
                     <div className="flex items-start justify-between gap-3">
@@ -218,15 +177,16 @@ export default async function LessonDetailPage({ params }: Props) {
                       <SpeakButtons text={v.example} reading={v.hiragana} />
                     </div>
                     {v.hiragana && <p lang="ja" className="text-sm text-ink-mute">{v.hiragana}</p>}
-                    {v.exampleTrans && (
-                      <p className="text-sm text-ink-soft">{tVocab(messages, english, v.word, "exampleTrans", v.exampleTrans)}</p>
+                    {v.exampleTrans && local.exampleTrans && (
+                      <p lang={t.langOf(local.exampleTrans, v.exampleTrans)} className="text-sm text-ink-soft">{local.exampleTrans}</p>
                     )}
                   </div>
                 )}
                 <WordNote note={v.note} />
               </CardContent>
             </Card>
-          ))}
+            );
+          })}
         </div>
       )}
 
@@ -234,19 +194,25 @@ export default async function LessonDetailPage({ params }: Props) {
       {contentType === "KANJI" && (
         <div className="grid grid-cols-1 gap-4">
           {lesson.kanjiItems.map((k) => {
-            const originalWords = k.commonWords as string[][] | undefined;
-            const tCommonWords = tStrArr(messages, "kanji", k.character, "commonWords");
-            const mergedWords = originalWords?.map((w, i) => [w[0], w[1], tCommonWords?.[i] ?? w[2]]);
+            const local = t.kanjiItem(k);
+            const commonWords = k.commonWords as string[][] | undefined;
             return (
               <Card key={k.id}>
                 <CardContent className="space-y-4 pt-5 sm:pt-6">
                   <KanjiCardSection
                     character={k.character}
-                    meaning={tStr(messages, "kanji", k.character, "meaning") ?? k.meaning}
+                    meaning={local.meaning}
                     onyomi={k.onyomi}
                     kunyomi={k.kunyomi}
                     strokeCount={k.strokeCount}
-                    commonWords={mergedWords ?? originalWords}
+                    commonWords={commonWords?.map((w) => [w[0], w[1], t.word(w[0], w[2])])}
+                    lang={t.langOf(local.meaning, k.meaning)}
+                    labels={{
+                      words: t.text("Words that use it"),
+                      onyomi: t.text("Chinese-style reading"),
+                      kunyomi: t.text("Japanese reading"),
+                      write: t.text("Write it"),
+                    }}
                   />
 
                   {k.example && (
@@ -256,8 +222,8 @@ export default async function LessonDetailPage({ params }: Props) {
                         <SpeakButtons text={k.example} reading={k.hiragana} />
                       </div>
                       {k.hiragana && <p lang="ja" className="text-sm text-ink-mute">{k.hiragana}</p>}
-                      {k.exampleTrans && (
-                        <p className="text-sm text-ink-soft">{tStr(messages, "kanji", k.character, "exampleTrans") ?? k.exampleTrans}</p>
+                      {k.exampleTrans && local.exampleTrans && (
+                        <p lang={t.langOf(local.exampleTrans, k.exampleTrans)} className="text-sm text-ink-soft">{local.exampleTrans}</p>
                       )}
                     </div>
                   )}
@@ -296,7 +262,7 @@ export default async function LessonDetailPage({ params }: Props) {
           done={done}
           cards={lesson.vocabularyItems.length + lesson.kanjiItems.length}
           quizHref={hasQuiz ? `/quizzes?lessonId=${lesson.id}` : undefined}
-          next={following ? { href: following.href, title: following.title, detail: countLabel(following.track.type, following.count) } : null}
+          next={following ? { href: following.href, title: t.title(following.title), detail: countLabel(following.track.type, following.count) } : null}
           line={line.id}
         />
       ) : (

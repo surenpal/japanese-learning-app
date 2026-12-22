@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { EmptyState } from "@/components/ui/empty-state";
 import { PageHeader } from "@/components/ui/page-header";
 import { prisma } from "@/lib/db";
+import { getTranslator } from "@/lib/get-translator";
 import { PATH_STEPS } from "@/lib/learning-path";
 import { SignUpInvite } from "@/components/public/sign-up-invite";
 import { pageMeta } from "@/lib/lesson-seo";
@@ -37,6 +38,7 @@ export default async function TrackPage({ params }: Props) {
   if (!JLPT_LEVELS.includes(level) || !track) notFound();
 
   const userId = await getUserId();
+  const t = await getTranslator();
   const line = lineOf(level);
 
   const [counts, lessons] = await Promise.all([
@@ -97,7 +99,7 @@ export default async function TrackPage({ params }: Props) {
               return {
                 id: l.id,
                 href: `/jlpt/${line.id}/${type}/${l.id}`,
-                title: l.title,
+                title: t.title(l.title),
                 detail: <span lang="ja" className="line-clamp-1">{sample.join("、")}</span>,
                 locked: !userId && !isOpenLesson(level, i + 1),
                 state: l.userProgress[0]?.completed ? "done" as const : l.id === nextId ? "next" as const : "ahead" as const,

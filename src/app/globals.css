@@ -289,3 +289,9 @@ svg .animate-smoke { transform-origin: center; }
     scroll-behavior: auto !important;
   }
 }
+
+/* The heading font has only some of the letters of these languages, which would mix two fonts in one word. */
+.font-display:is(:lang(vi), :lang(zh)),
+.font-display :is(:lang(vi), :lang(zh)) {
+  font-family: system-ui, "Noto Sans", sans-serif;
+}

@@ -1,4 +1,5 @@
 import { prisma } from "@/lib/db";
+import { getTranslator } from "@/lib/get-translator";
 import { JLPT_LEVELS, type JLPTLevel } from "@/lib/utils";
 import {
   contextQuestion, kanjiQuestion, meaningQuestion, readingQuestion, sample, shuffle, spellingQuestion, type Kanji, type QuizQ, type Word,
@@ -12,16 +13,20 @@ export const QUESTION_FIELDS = {
   correctAnswer: true, explanation: true, contentType: true, level: true, lessonId: true, audioUrl: true, transcript: true,
 } as const;
 
-const wordPool = (level: JLPTLevel): Promise<Word[]> =>
-  prisma.vocabularyItem.findMany({
+async function wordPool(level: JLPTLevel): Promise<Word[]> {
+  const words = await prisma.vocabularyItem.findMany({
     where: { level, examType: "JLPT", lessonId: { not: null } },
     select: { id: true, word: true, reading: true, meaning: true, example: true, exampleTrans: true },
   });
-const kanjiPool = (level: JLPTLevel): Promise<Kanji[]> =>
-  prisma.kanjiItem.findMany({
+  return (await getTranslator()).quizWords(words);
+}
+async function kanjiPool(level: JLPTLevel): Promise<Kanji[]> {
+  const kanji = await prisma.kanjiItem.findMany({
     where: { level, examType: "JLPT", lessonId: { not: null } },
     select: { id: true, character: true, meaning: true, onyomi: true, kunyomi: true },
   });
+  return (await getTranslator()).quizKanji(kanji);
+}
 
 /** Questions from the database for one skill. Mock test questions are left out, so the tests stay fresh. */
 async function storedFor(level: JLPTLevel, skill: Skill, trap?: string): Promise<QuizQ[]> {
@@ -129,11 +134,15 @@ export async function rematchQuestions(mistakes: { itemKey: string; skill: strin
       if (m.itemKey.startsWith("q:")) return stored.find((q) => q.id === id) ?? null;
       if (m.itemKey.startsWith("k:")) {
         const k = kanji.find((x) => x.id === id);
-        return k ? kanjiQuestion(k, kanjiPools.get(k.level!) ?? [], Math.random() < 0.5) : null;
+        if (!k) return null;
+        const pool = kanjiPools.get(k.level!) ?? [];
+        // The one from the pool is in the learner's language, like the other options.
+        return kanjiQuestion(pool.find((x) => x.id === id) ?? k, pool, Math.random() < 0.5);
       }
-      const w = words.find((x) => x.id === id);
-      if (!w) return null;
-      const pool = wordPools.get(w.level!) ?? [];
+      const row = words.find((x) => x.id === id);
+      if (!row) return null;
+      const pool = wordPools.get(row.level!) ?? [];
+      const w = pool.find((x) => x.id === id) ?? row;
       const asked =
         m.skill === "kanji-reading" ? readingQuestion(w, pool) :
         m.skill === "orthography" ? spellingQuestion(w, pool) :

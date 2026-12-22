@@ -1,0 +1,89 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { test } from "node:test";
+import { DEFAULT_LOCALE, LOCALE_CODES } from "@/lib/i18n-config";
+import { kanjiQuestion, meaningQuestion, optionText, type Word } from "@/lib/quiz";
+import { translator, type Messages } from "@/lib/translate";
+
+const read = <T>(path: string): T => JSON.parse(readFileSync(path, "utf8"));
+type Row = { word: string; reading: string; meaning: string };
+type KanjiRow = { character: string; meaning: string; commonWords?: string[][] };
+
+const words = read<Row[]>("prisma/data/n5vocabulary.json");
+const topics = read<{ N5: { topics: { title: string }[] } }>("prisma/data/vocab-topics.json").N5.topics;
+const themes = read<{ N5: { theme: string; kanji: KanjiRow[] }[] }>("prisma/data/kanji-themes.json").N5;
+const grammar = read<{ lessons: { title: string }[]; points: { pattern: string; meaning: string; usage: string }[] }>("prisma/data/grammar-book-n5.json");
+const listed = read<KanjiRow[]>("prisma/data/n5kanji.json");
+// As in the seed: the themes only add the kanji that the list does not have.
+const kanji = [...listed, ...themes.flatMap((t) => t.kanji).filter((k) => !listed.some((l) => l.character === k.character))];
+
+const locales = LOCALE_CODES.filter((l) => l !== DEFAULT_LOCALE);
+const messages = Object.fromEntries(locales.map((l) => [l, read<Messages>(`messages/${l}.json`)]));
+
+for (const locale of locales) {
+  test(`every N5 lesson text is translated: ${locale}`, () => {
+    const m = messages[locale];
+    const missing = [
+      ...words.map((w) => `${w.word}|${w.meaning}`).filter((k) => !m.words[k]),
+      ...kanji.flatMap((k) => k.commonWords ?? []).map((w) => `${w[0]}|${w[2]}`).filter((k) => !m.words[k]),
+      ...kanji.map((k) => `${k.character}|${k.meaning}`).filter((k) => !m.kanji[k]),
+      ...grammar.points.map((p) => `${p.pattern}|${p.meaning}`).filter((k) => !m.grammar[k]),
+      ...grammar.points.map((p) => p.usage).filter((k) => !m.text[k]),
+      ...[...grammar.lessons, ...topics].map((l) => l.title).filter((k) => !m.text[k]),
+      ...themes.map((t) => t.theme).filter((k) => !m.text[k]),
+    ];
+    assert.deepEqual(missing, []);
+  });
+}
+
+test("translations are in their own script and hold no markup", () => {
+  const script: Record<string, RegExp> = { ne: /[\u0900-\u097f]/, my: /[\u1000-\u109f]/, ko: /[\uac00-\ud7a3]/, zh: /[\u4e00-\u9fff]/ };
+  for (const locale of locales) {
+    for (const part of Object.values(messages[locale])) {
+      for (const [key, value] of Object.entries(part)) {
+        assert.ok(value.trim(), `${locale}: ${key} is empty`);
+        assert.doesNotMatch(value, /<[a-z/]|&[a-z]+;/i, `${locale}: ${key}`);
+        if (script[locale]) assert.match(value, script[locale], `${locale}: ${key}`);
+      }
+    }
+  }
+});
+
+test("a text whose English changed is shown in English", () => {
+  const t = translator("vi", messages.vi);
+  const w = words[0];
+  assert.notEqual(t.word(w.word, w.meaning), w.meaning);
+  assert.equal(t.word(w.word, "something new"), "something new");
+  assert.equal(translator("en", null).word(w.word, w.meaning), w.meaning);
+});
+
+test("lesson titles keep their number", () => {
+  const t = translator("ko", messages.ko);
+  const title = grammar.lessons[0].title;
+  assert.equal(t.title(`Lesson 1: ${title}`), `1. ${messages.ko.text[title]}`);
+  assert.equal(t.title(`${topics[0].title} (1 of 2)`), `${messages.ko.text[topics[0].title]} (1/2)`);
+  assert.equal(t.title("Not translated (1 of 2)"), "Not translated (1 of 2)");
+});
+
+test("quizzes never mix languages", () => {
+  const t = translator("ne", messages.ne);
+  const all = words.map((w, i) => ({ ...w, id: String(i) }));
+  assert.ok(t.quizWords(all).every((w) => w.meaning !== w.english));
+  const withNew = t.quizWords([...all, { id: "x", word: "新", reading: "しん", meaning: "not translated" }]);
+  assert.ok(withNew.every((w) => w.meaning === w.english));
+});
+
+test("translated quizzes have four different answers and the right one", () => {
+  for (const locale of locales) {
+    const t = translator(locale, messages[locale]);
+    const pool: Word[] = t.quizWords(words.map((w, i) => ({ ...w, id: String(i) })));
+    for (const w of pool.filter((_, i) => i % 10 === 0)) {
+      const q = meaningQuestion(w, pool);
+      assert.ok(q, `${locale}: ${w.word}`);
+      assert.equal(new Set([q.optionA, q.optionB, q.optionC, q.optionD]).size, 4);
+      assert.ok(w.meaning.startsWith(optionText(q, q.correctAnswer)));
+    }
+    const kanjiPool = t.quizKanji(kanji.map((k, i) => ({ ...k, id: String(i), onyomi: null, kunyomi: null })));
+    for (const k of kanjiPool) for (const reverse of [true, false]) assert.ok(kanjiQuestion(k, kanjiPool, reverse), `${locale}: ${k.character}`);
+  }
+});

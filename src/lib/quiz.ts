@@ -79,12 +79,14 @@ function choice(id: string, question: string, right: string, wrongInOrder: strin
   };
 }
 
-const firstSense = (meaning: string) => meaning.split(";")[0].trim();
+export const sensesOf = (meaning: string) => meaning.split(/[;；]/).map((s) => s.trim());
+export const firstSense = (meaning: string) => sensesOf(meaning)[0];
 const KANJI = /[\u4e00-\u9fff]/;
 const hasKanji = (s: string) => KANJI.test(s);
 const isQuestion = (q: QuizQ | null): q is QuizQ => q !== null;
 
-export type Word = { id: string; word: string; reading: string; meaning: string; example?: string | null; exampleTrans?: string | null };
+/** `english` is set when `meaning` is in another language. */
+export type Word = { id: string; word: string; reading: string; meaning: string; english?: string; example?: string | null; exampleTrans?: string | null };
 export type Kanji = { id: string; character: string; meaning: string; onyomi: string | null; kunyomi: string | null };
 
 const sayWord = (w: Word) => ({ text: w.word, reading: w.reading });
@@ -92,12 +94,12 @@ const explainWord = (w: Word) => `${w.word}${w.reading === w.word ? "" : ` (${w.
 
 /** A few random words from the pool that could stand in for this one: verbs for a verb, and so on. */
 function similarWords(w: Word, pool: Word[], n: number): Word[] {
-  const kind = (x: Word) => (x.meaning.startsWith("to ") ? "verb" : /い$/.test(x.word) && hasKanji(x.word) ? "adjective" : "other");
-  const senses = new Set(w.meaning.split(";").map((s) => s.trim()));
+  const kind = (x: Word) => ((x.english ?? x.meaning).startsWith("to ") ? "verb" : /い$/.test(x.word) && hasKanji(x.word) ? "adjective" : "other");
+  const senses = new Set(sensesOf(w.meaning));
   const out: Word[] = [];
   for (let tries = 0; out.length < n && tries < 400; tries++) {
     const p = pool[Math.floor(Math.random() * pool.length)];
-    if (p.word === w.word || out.includes(p) || p.meaning.split(";").some((s) => senses.has(s.trim()))) continue;
+    if (p.word === w.word || out.includes(p) || sensesOf(p.meaning).some((s) => senses.has(s))) continue;
     if (tries < 200 && kind(p) !== kind(w)) continue;
     out.push(p);
   }
@@ -159,12 +161,12 @@ export function wordQuestions(words: Word[], pool: Word[]): QuizQ[] {
 }
 
 export function kanjiQuestion(k: Kanji, pool: Kanji[], reverse = false): QuizQ | null {
-  const sense = (x: Kanji) => firstSense(x.meaning.replace(/,/g, ";"));
+  const sense = (x: Kanji) => firstSense(x.meaning.replace(/[,，、]/g, ";"));
   const readings = [k.onyomi, k.kunyomi].filter(Boolean).join(" / ");
   const explanation = `${k.character} = ${k.meaning}${readings ? ` (${readings})` : ""}`;
   const others = sample(pool.filter((p) => sense(p) !== sense(k)), 5);
   return reverse
-    ? choice(`${GENERATED_PREFIX}kc-${k.id}`, `Which kanji means "${sense(k)}"?`, k.character, [...almostSpellings(k.character, []).filter((c) => pool.some((p) => p.character === c)).slice(0, 2), ...others.map((p) => p.character)], explanation)
+    ? choice(`${GENERATED_PREFIX}kc-${k.id}`, `Which kanji means "${sense(k)}"?`, k.character, [...almostSpellings(k.character, []).filter((c) => pool.some((p) => p.character === c && sense(p) !== sense(k))).slice(0, 2), ...others.map((p) => p.character)], explanation)
     : choice(`${GENERATED_PREFIX}km-${k.id}`, `What does the kanji 「${k.character}」 mean?`, sense(k), others.map(sense), explanation);
 }
 
