@@ -4,8 +4,10 @@ A web app for learning Japanese and preparing for the JLPT. Learners can:
 
 - Study hiragana and katakana.
 - Work through JLPT lessons by level, covering vocabulary, kanji (with stroke order) and grammar.
-- Review words with flashcards and test themselves with quizzes.
-- See the next lesson, due reviews and progress on a personal dashboard.
+- Review words with flashcards that return just before they are forgotten, and win rematches against old mistakes.
+- Take timed N5 mock tests or a level check, see why each point was lost, and practise exactly that with the exam coach.
+- Play four short games, a daily word puzzle and six story conversations.
+- See the next lesson, three daily missions, a streak and due reviews on the Today page, and stamps, skills and weekly progress on the Progress page.
 - Search words, kanji and grammar in English, romaji, kana or kanji.
 - Ask an AI assistant questions about Japanese.
 - Use the interface in many languages.
