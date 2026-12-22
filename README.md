@@ -70,8 +70,8 @@ The recordings in `public/audio` are ordinary MP3 files made ahead of time with 
 
 | Command | What it does |
 | --- | --- |
-| `npm run audio:check -- --levels N5,N4` | List lines that have no recording, and recordings no longer used |
-| `npm run audio:build -- --levels N5,N4 --prune` | Record what is missing and delete what is no longer used |
+| `npm run audio:check -- --levels N5,N4,N3,N2,N1` | List lines that have no recording, and recordings no longer used |
+| `npm run audio:build -- --levels N5,N4,N3,N2,N1 --prune` | Record what is missing and delete what is no longer used |
 | `npm run audio:mock` | Record the N5 mock test listening questions |
 
 Recording needs the VOICEVOX Nemo engine and `ffmpeg`. `scripts/audio/voice.ts` says how to start the engine. A recording is named after its text and reading, so a changed sentence is never read out with the old recording: until it is recorded again, the app uses the Japanese voice of the learner's device.

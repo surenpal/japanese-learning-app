@@ -2,6 +2,7 @@
 import * as fs from "fs";
 import * as path from "path";
 import { CONTRASTS, PARTICLES } from "../../src/lib/content/particles";
+import { STORIES } from "../../src/lib/stories";
 import { clipId, isSpeakable, markupReading, plainText } from "../../src/lib/audio/key";
 
 export type Clip = { id: string; kind: "kana" | "word" | "sentence"; level: string; text: string; reading?: string; speaker?: number };
@@ -19,6 +20,9 @@ type Guide = {
   everyday?: { textbook: string; everyday: string }[];
   mistakes?: { right: string }[];
 };
+
+/** Voices of the people in the stories, as places in SENTENCE_VOICES (0 and 2 are women, 1 and 3 men). The learner is 0. */
+const STORY_VOICE: Record<string, number> = { 店員: 2, あおい: 2, 店長: 1, 隣の人: 3, みなと: 3, 駅員: 1, 部長: 1, 同僚: 3 };
 
 export function listClips(levels: string[]): Clip[] {
   const clips = new Map<string, Clip>();
@@ -42,6 +46,13 @@ export function listClips(levels: string[]): Clip[] {
     for (const line of guide.dialogue?.lines ?? []) add("sentence", level, line.jp, null, people.indexOf(line.who));
     for (const text of [...(guide.everyday ?? []).flatMap((e) => [e.textbook, e.everyday]), ...(guide.mistakes ?? []).map((m) => m.right)]) {
       if (isSpeakable(text)) add("sentence", level, text);
+    }
+  }
+
+  for (const story of STORIES.filter((s) => levels.includes(s.level))) {
+    for (const scene of story.scenes) {
+      for (const line of [...scene.lines, ...scene.replies.flatMap((r) => r.back)]) add("sentence", story.level, line.jp, null, STORY_VOICE[line.who]);
+      for (const reply of scene.replies) add("sentence", story.level, reply.jp, null, 0);
     }
   }
 
