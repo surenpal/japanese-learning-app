@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect, useCallback } from "react";
 import { X, Mic, MicOff, Send, Volume2, VolumeX, Languages, BookOpen, CheckSquare } from "lucide-react";
+import { Poko } from "@/components/brand/poko";
 import { Button } from "@/components/ui/button";
 
 interface Message {
@@ -18,7 +19,7 @@ const QUICK_ACTIONS = [
 const WELCOME_MESSAGE: Message = {
   role: "assistant",
   content:
-    "こんにちは！I'm Sensei, your AI Japanese learning assistant! 🎌\n\nI can help you:\n• Translate any language → Japanese\n• Check your grammar\n• Explain 【kanji】 and vocabulary\n• Practice conversation\n\nWhat would you like to learn today?",
+    "こんにちは. I am Poko. Ask me about a word, a sentence or a grammar point, or write to me in Japanese and I will answer.\n\nI am an AI, so I can be wrong. For anything important, check a lesson too.",
 };
 
 export function AIAssistant() {
@@ -30,7 +31,6 @@ export function AIAssistant() {
   const [voiceInputLang, setVoiceInputLang] = useState<"en-US" | "ja-JP">("en-US");
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [voiceEnabled, setVoiceEnabled] = useState(false);
-  const [isPulsing, setIsPulsing] = useState(false);
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -39,17 +39,6 @@ export function AIAssistant() {
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages]);
-
-  // Periodic bounce animation on the button
-  useEffect(() => {
-    const interval = setInterval(() => {
-      if (!isOpen) {
-        setIsPulsing(true);
-        setTimeout(() => setIsPulsing(false), 600);
-      }
-    }, 6000);
-    return () => clearInterval(interval);
-  }, [isOpen]);
 
   const sendMessage = useCallback(
     async (text: string) => {
@@ -142,14 +131,15 @@ export function AIAssistant() {
       if (part.startsWith("【") && part.endsWith("】")) {
         const word = part.slice(1, -1);
         return (
-          <span
+          <button
             key={i}
-            className="bg-yellow-100 dark:bg-yellow-900/50 text-yellow-800 dark:text-yellow-300 px-1 rounded cursor-pointer hover:bg-yellow-200 dark:hover:bg-yellow-800/60 transition-colors underline decoration-dotted"
+            type="button"
+            className="font-semibold underline decoration-brand decoration-2 underline-offset-4"
             onClick={() => sendMessage(`Explain this word/kanji in detail: ${word}`)}
             title={`Click to learn about "${word}"`}
           >
             {word}
-          </span>
+          </button>
         );
       }
       // The AI sometimes uses Markdown bold even when asked for plain text.
@@ -170,18 +160,18 @@ export function AIAssistant() {
       {/* Chat Panel */}
       {isOpen && (
         <div
-          className="fixed bottom-24 right-6 w-80 sm:w-96 bg-white dark:bg-gray-900 rounded-2xl shadow-2xl border border-gray-200 dark:border-gray-700 flex flex-col overflow-hidden z-50"
-          style={{ height: "500px" }}
+          className="fixed inset-x-3 bottom-20 z-50 flex h-[min(32rem,calc(100dvh-7rem))] animate-rise flex-col overflow-hidden rounded-2xl border border-line bg-surface shadow-2xl sm:left-auto sm:right-6 sm:w-96 lg:bottom-24"
+          role="dialog"
+          aria-label="Ask Poko"
+          onKeyDown={(e) => e.key === "Escape" && setIsOpen(false)}
         >
           {/* Header */}
-          <div className="bg-gradient-to-r from-purple-600 to-indigo-600 p-3 flex items-center justify-between flex-shrink-0">
+          <div className="bg-[#172036] p-3 flex items-center justify-between flex-shrink-0">
             <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 bg-white/20 rounded-full flex items-center justify-center text-xl">
-                🎌
-              </div>
+              <Poko className="w-10" />
               <div>
-                <p className="text-white font-semibold text-sm leading-tight">Sensei AI 先生</p>
-                <p className="text-white/70 text-xs">Japanese Learning Assistant</p>
+                <p className="text-white font-semibold text-sm leading-tight">Ask Poko</p>
+                <p className="text-white/70 text-xs">AI help with Japanese</p>
               </div>
             </div>
             <div className="flex items-center gap-1">
@@ -195,7 +185,8 @@ export function AIAssistant() {
                   setVoiceEnabled((v) => !v);
                   if (isSpeaking) stopSpeaking();
                 }}
-                title={voiceEnabled ? "Voice output on — click to mute" : "Enable voice output"}
+                title={voiceEnabled ? "Stop reading answers aloud" : "Read answers aloud"}
+                aria-label={voiceEnabled ? "Stop reading answers aloud" : "Read answers aloud"}
               >
                 {voiceEnabled ? <Volume2 className="w-4 h-4" /> : <VolumeX className="w-4 h-4" />}
               </Button>
@@ -204,6 +195,7 @@ export function AIAssistant() {
                 size="icon"
                 className="w-8 h-8 text-white/70 hover:text-white hover:bg-white/10"
                 onClick={() => setIsOpen(false)}
+                aria-label="Close"
               >
                 <X className="w-4 h-4" />
               </Button>
@@ -211,12 +203,12 @@ export function AIAssistant() {
           </div>
 
           {/* Quick actions */}
-          <div className="flex gap-1.5 px-3 py-2 bg-gray-50 dark:bg-gray-800/60 border-b border-gray-100 dark:border-gray-700 flex-shrink-0">
+          <div className="flex gap-1.5 px-3 py-2 border-b border-line flex-shrink-0">
             {QUICK_ACTIONS.map(({ label, prompt, icon: Icon }) => (
               <button
                 key={label}
                 onClick={() => setInput(prompt)}
-                className="flex items-center gap-1 text-xs px-2.5 py-1 rounded-full bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-600 text-gray-600 dark:text-gray-300 hover:bg-purple-50 dark:hover:bg-purple-900/30 hover:border-purple-300 hover:text-purple-700 dark:hover:text-purple-300 transition-colors"
+                className="flex items-center gap-1 min-h-9 rounded-full border border-line px-3 text-xs font-semibold text-ink-soft hover:border-ink-mute hover:text-ink"
               >
                 <Icon className="w-3 h-3" />
                 {label}
@@ -229,15 +221,13 @@ export function AIAssistant() {
             {messages.map((msg, i) => (
               <div key={i} className={`flex ${msg.role === "user" ? "justify-end" : "justify-start"}`}>
                 {msg.role === "assistant" && (
-                  <div className="w-6 h-6 rounded-full bg-gradient-to-br from-purple-500 to-indigo-500 flex items-center justify-center text-xs mr-1.5 flex-shrink-0 mt-0.5">
-                    <span>🎌</span>
-                  </div>
+                  <Poko className="mr-1.5 w-7 self-start" />
                 )}
                 <div
                   className={`max-w-[78%] rounded-2xl px-3 py-2 text-sm whitespace-pre-wrap leading-relaxed ${
                     msg.role === "user"
-                      ? "bg-purple-600 text-white rounded-tr-sm"
-                      : "bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-200 rounded-tl-sm"
+                      ? "bg-ink text-paper rounded-tr-sm"
+                      : "bg-sunk text-ink rounded-tl-sm"
                   }`}
                 >
                   {msg.role === "assistant" ? formatMessage(msg.content) : msg.content}
@@ -248,21 +238,19 @@ export function AIAssistant() {
             {/* Loading indicator */}
             {isLoading && (
               <div className="flex justify-start">
-                <div className="w-6 h-6 rounded-full bg-gradient-to-br from-purple-500 to-indigo-500 flex items-center justify-center text-xs mr-1.5 flex-shrink-0">
-                  <span>🎌</span>
-                </div>
-                <div className="bg-gray-100 dark:bg-gray-800 rounded-2xl rounded-tl-sm px-3 py-3">
+                <Poko className="mr-1.5 w-7 self-start" />
+                <div className="bg-sunk rounded-2xl rounded-tl-sm px-3 py-3">
                   <div className="flex gap-1 items-center">
                     <span
-                      className="w-2 h-2 bg-gray-400 rounded-full animate-bounce"
+                      className="w-2 h-2 bg-ink-mute rounded-full animate-bounce"
                       style={{ animationDelay: "0ms" }}
                     />
                     <span
-                      className="w-2 h-2 bg-gray-400 rounded-full animate-bounce"
+                      className="w-2 h-2 bg-ink-mute rounded-full animate-bounce"
                       style={{ animationDelay: "150ms" }}
                     />
                     <span
-                      className="w-2 h-2 bg-gray-400 rounded-full animate-bounce"
+                      className="w-2 h-2 bg-ink-mute rounded-full animate-bounce"
                       style={{ animationDelay: "300ms" }}
                     />
                   </div>
@@ -273,10 +261,11 @@ export function AIAssistant() {
           </div>
 
           {/* Input */}
-          <div className="p-3 border-t border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-900 flex-shrink-0">
+          <div className="p-3 border-t border-line flex-shrink-0">
             <div className="flex items-center gap-2">
               <input
                 type="text"
+                aria-label="Message to Poko"
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 onKeyDown={(e) => {
@@ -285,15 +274,15 @@ export function AIAssistant() {
                     sendMessage(input);
                   }
                 }}
-                placeholder={isListening ? "Listening..." : "Ask in any language..."}
+                placeholder={isListening ? "Listening" : "Ask in any language"}
                 disabled={isListening}
-                className="min-w-0 flex-1 text-sm bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-600 rounded-xl px-3 py-2 text-gray-800 dark:text-gray-200 placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-purple-400 focus:border-transparent disabled:opacity-60"
+                className="min-w-0 flex-1 rounded-xl border border-line bg-paper px-3 py-2 text-base text-ink placeholder:text-ink-mute disabled:opacity-60 sm:text-sm"
               />
               <button
                 type="button"
                 onClick={() => setVoiceInputLang((lang) => (lang === "en-US" ? "ja-JP" : "en-US"))}
                 disabled={isListening}
-                className="flex-shrink-0 rounded-lg px-1.5 py-1 text-xs font-medium text-gray-500 dark:text-gray-400 hover:text-purple-600 hover:bg-purple-50 dark:hover:bg-purple-950 transition-colors disabled:opacity-60"
+                className="flex-shrink-0 rounded-lg px-1.5 py-1 text-xs font-medium text-ink-mute hover:bg-ink/6 hover:text-ink transition-colors disabled:opacity-60"
                 title={
                   voiceInputLang === "en-US"
                     ? "Microphone listens for English. Click for Japanese"
@@ -312,17 +301,19 @@ export function AIAssistant() {
                 size="icon"
                 className={`w-9 h-9 flex-shrink-0 rounded-xl transition-colors ${
                   isListening
-                    ? "text-red-500 bg-red-50 dark:bg-red-950 hover:bg-red-100"
-                    : "text-gray-400 hover:text-purple-600 hover:bg-purple-50 dark:hover:bg-purple-950"
+                    ? "bg-bad-tint text-bad"
+                    : "text-ink-mute"
                 }`}
                 onClick={toggleVoiceInput}
-                title={isListening ? "Stop recording" : "Voice input"}
+                title={isListening ? "Stop recording" : "Speak"}
+                aria-label={isListening ? "Stop recording" : "Speak"}
               >
                 {isListening ? <MicOff className="w-4 h-4" /> : <Mic className="w-4 h-4" />}
               </Button>
               <Button
                 size="icon"
-                className="w-9 h-9 flex-shrink-0 bg-purple-600 hover:bg-purple-700 text-white rounded-xl"
+                className="w-9 h-9 flex-shrink-0"
+                aria-label="Send"
                 onClick={() => sendMessage(input)}
                 disabled={!input.trim() || isLoading}
               >
@@ -332,37 +323,27 @@ export function AIAssistant() {
             {isSpeaking && (
               <button
                 onClick={stopSpeaking}
-                className="mt-1.5 text-xs text-purple-500 hover:text-purple-700 w-full text-center"
+                className="mt-1.5 text-xs text-ink-soft hover:text-ink w-full text-center"
               >
-                ▶ Speaking... (click to stop)
+                Speaking. Press to stop
               </button>
             )}
           </div>
         </div>
       )}
 
-      {/* Floating character button */}
-      <button
-        onClick={() => setIsOpen((o) => !o)}
-        className={`fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full shadow-xl flex items-center justify-center transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-400 ${
-          isOpen
-            ? "bg-gray-600 hover:bg-gray-700 scale-95"
-            : `bg-gradient-to-br from-purple-500 to-indigo-600 hover:from-purple-600 hover:to-indigo-700 hover:scale-110 ${isPulsing ? "animate-bounce" : ""}`
-        }`}
-        title={isOpen ? "Close Sensei AI" : "Open Sensei AI 先生"}
-        aria-label={isOpen ? "Close AI assistant" : "Open AI assistant"}
-      >
-        {isOpen ? (
-          <X className="w-6 h-6 text-white" />
-        ) : (
-          <span className="text-2xl select-none" role="img" aria-hidden>
-            🎌
-          </span>
-        )}
-        {!isOpen && (
-          <span className="absolute inset-0 rounded-full bg-purple-400 animate-ping opacity-25 pointer-events-none" />
-        )}
-      </button>
+      {/* Above the bottom bar on phones, in the corner on wide screens */}
+      {!isOpen && (
+        <button
+          type="button"
+          onClick={() => setIsOpen(true)}
+          className="fixed bottom-20 right-4 z-30 flex h-14 w-14 items-end justify-center overflow-hidden rounded-full border-2 border-ink bg-brand shadow-lg transition-transform hover:scale-105 lg:bottom-6 lg:right-6"
+          title="Ask Poko"
+          aria-label="Ask Poko, the AI helper"
+        >
+          <Poko className="w-12" />
+        </button>
+      )}
     </>
   );
 }

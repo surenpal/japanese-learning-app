@@ -51,8 +51,8 @@ export function StationSign({
   className?: string;
 }) {
   return (
-    <section data-line={line} className={cn("overflow-hidden rounded-2xl border border-line bg-surface", className)}>
-      <div className="flex flex-col items-center gap-3 px-5 pb-6 pt-6 text-center">
+    <section data-line={line} className={cn("flex flex-col overflow-hidden rounded-2xl border border-line bg-surface", className)}>
+      <div className="flex flex-1 flex-col items-center justify-center gap-3 px-5 py-6 text-center">
         <div className="flex items-center gap-3">
           <StationCode line={line} number={number} />
           {ja && <p lang="ja" className="font-display text-lg font-black text-ink-soft">{ja}</p>}

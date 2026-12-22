@@ -1,5 +1,9 @@
-import { prisma } from "@/lib/db";
+import type { Metadata } from "next";
 import { KanaTrainer } from "@/components/kana/kana-trainer";
+import { PageHeader } from "@/components/ui/page-header";
+import { prisma } from "@/lib/db";
+
+export const metadata: Metadata = { title: "Kana" };
 
 export default async function HiraganaKatakanaPage() {
   const [hiragana, katakana] = await Promise.all([
@@ -8,16 +12,10 @@ export default async function HiraganaKatakanaPage() {
   ]);
 
   return (
-    <div className="max-w-5xl mx-auto space-y-6">
-      <div>
-        <h1 className="text-2xl font-bold text-gray-900">Hiragana & Katakana</h1>
-        <p className="text-sm text-gray-500 mt-1">
-          Master both Japanese syllabaries — inspired by{" "}
-          <a href="https://www.tofugu.com/japanese/learn-hiragana/" target="_blank" rel="noopener noreferrer" className="text-red-600 hover:underline">
-            Tofugu&apos;s method
-          </a>
-        </p>
-      </div>
+    <div data-line="kana" className="mx-auto max-w-5xl space-y-6">
+      <PageHeader title="Kana">
+        Learn one row, take its quiz, then go on to the next. Hiragana first: it is used in every sentence. Katakana is for words from other languages.
+      </PageHeader>
       <KanaTrainer hiragana={hiragana} katakana={katakana} />
     </div>
   );

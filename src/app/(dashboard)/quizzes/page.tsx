@@ -1,14 +1,21 @@
+import type { Metadata } from "next";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { QuizClient } from "@/components/quiz/quiz-client";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { StationCode } from "@/components/brand/station";
+import { EmptyState } from "@/components/ui/empty-state";
+import { PageHeader } from "@/components/ui/page-header";
+import { lineOf } from "@/lib/levels";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { BookOpen, FileText, Grid3x3, GraduationCap, LayoutGrid } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { JLPT_LEVELS } from "@/lib/utils";
 import { kanjiQuestions, sample, wordQuestions, type QuizQ } from "@/lib/quiz";
 import type { ContentType, ExamType, JLPTLevel } from "@prisma/client";
+
+export const metadata: Metadata = { title: "Quizzes" };
 
 interface SearchParams {
   examType?: string;
@@ -173,24 +180,16 @@ export default async function QuizzesPage({ searchParams }: { searchParams: Prom
   if (wantsQuiz) {
     const quiz = await loadQuiz(sp);
     return (
-      <div className="max-w-3xl mx-auto space-y-6">
-        <div className="space-y-1">
-          <div className="flex items-center gap-2">
-            <Button variant="ghost" size="sm" asChild>
-              <Link href={quiz?.backHref ?? "/quizzes"}>← Back</Link>
-            </Button>
-            <h1 className="text-xl font-bold text-gray-900 dark:text-gray-100">{quiz?.title ?? "Quiz"}</h1>
-          </div>
-          {quiz?.subtitle && <p className="text-sm text-gray-500 dark:text-gray-400 pl-2">{quiz.subtitle}</p>}
-        </div>
+      <div className="mx-auto max-w-3xl space-y-5">
+        <Link href={quiz?.backHref ?? "/quizzes"} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-ink-soft hover:text-ink">
+          <ArrowLeft aria-hidden className="h-4 w-4" /> {quiz?.backLabel ?? "Back to quizzes"}
+        </Link>
+        <PageHeader title={quiz?.title ?? "Quiz"}>{quiz?.subtitle}</PageHeader>
 
         {!quiz || quiz.questions.length === 0 ? (
-          <Card>
-            <CardContent className="py-16 text-center">
-              <p className="text-gray-400">No questions here yet. They are coming soon.</p>
-              <Button className="mt-4" asChild><Link href="/quizzes">Back to quizzes</Link></Button>
-            </CardContent>
-          </Card>
+          <EmptyState title="No questions here yet" text="Try another quiz while we write them.">
+            <Button asChild><Link href="/quizzes">See all quizzes</Link></Button>
+          </EmptyState>
         ) : (
           <QuizClient
             questions={quiz.questions}
@@ -222,140 +221,108 @@ export default async function QuizzesPage({ searchParams }: { searchParams: Prom
   const reviewSets = sets.filter((s) => /-review-\d+$/.test(s.quizSet!)).sort((a, b) => (b.level ?? "").localeCompare(a.level ?? "") || setNo(a.quizSet!) - setNo(b.quizSet!));
   const mockSets = sets.filter((s) => /-mock-\d+$/.test(s.quizSet!)).sort((a, b) => (b.level ?? "").localeCompare(a.level ?? "") || setNo(a.quizSet!) - setNo(b.quizSet!));
 
+  const samples = [
+    { label: "JFT-Basic", href: "/quizzes?examType=JFT&isPracticeExam=true" },
+    { label: "Skills Test", href: "/quizzes?examType=SKILL_TEST&setNumber=1&isPracticeExam=true" },
+  ];
+
   return (
-    <div className="max-w-4xl mx-auto space-y-6">
-      <div>
-        <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-100">Quizzes</h1>
-        <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
-          Every lesson also has its own quiz: open the lesson and press &quot;Quiz on this lesson&quot;.
-        </p>
-      </div>
+    <div className="mx-auto max-w-4xl space-y-6">
+      <PageHeader title="Quizzes">Every lesson has its own quiz too, at the end of the lesson.</PageHeader>
 
-      {/* Level quizzes */}
       <Card>
-        <CardHeader className="pb-3">
-          <CardTitle className="text-base">Quick quiz by level</CardTitle>
-          <p className="text-sm text-gray-500 dark:text-gray-400">20 random questions, new ones each time.</p>
+        <CardHeader>
+          <CardTitle as="h2">Quick quiz</CardTitle>
+          <CardDescription>Up to {QUIZ_LENGTH} questions from a whole level, different each time.</CardDescription>
         </CardHeader>
-        <CardContent className="space-y-3">
-          {levels.map((level) => (
-            <div key={level} className="flex flex-wrap items-center gap-2">
-              <Badge variant={level} className="w-10 justify-center">{level}</Badge>
-              {count(vocabByLevel, level) >= 4 && (
-                <Button variant="outline" size="sm" asChild>
-                  <Link href={`/quizzes?examType=JLPT&level=${level}&contentType=VOCABULARY`}>
-                    <BookOpen className="w-4 h-4 text-blue-500" /> Words
-                  </Link>
-                </Button>
-              )}
-              {count(kanjiByLevel, level) >= 4 && (
-                <Button variant="outline" size="sm" asChild>
-                  <Link href={`/quizzes?examType=JLPT&level=${level}&contentType=KANJI`}>
-                    <Grid3x3 className="w-4 h-4 text-green-500" /> Kanji
-                  </Link>
-                </Button>
-              )}
-              {count(grammarByLevel, level) > 0 && (
-                <Button variant="outline" size="sm" asChild>
-                  <Link href={`/quizzes?examType=JLPT&level=${level}&contentType=GRAMMAR`}>
-                    <FileText className="w-4 h-4 text-red-500" /> Grammar
-                  </Link>
-                </Button>
-              )}
-            </div>
-          ))}
+        <CardContent>
+          <ul className="divide-y divide-line">
+            {levels.map((level) => (
+              <li key={level} className="flex flex-wrap items-center gap-x-4 gap-y-3 py-3 first:pt-0 last:pb-0">
+                <StationCode line={lineOf(level).id} />
+                <span className="mr-auto font-bold max-sm:w-[calc(100%-4rem)]">{lineOf(level).name}</span>
+                <span className="flex flex-wrap gap-2">
+                  {[
+                    { type: "VOCABULARY", label: "Words", ready: count(vocabByLevel, level) >= 4 },
+                    { type: "KANJI", label: "Kanji", ready: count(kanjiByLevel, level) >= 4 },
+                    { type: "GRAMMAR", label: "Grammar", ready: count(grammarByLevel, level) > 0 },
+                  ].filter((q) => q.ready).map((q) => (
+                    <Button key={q.type} variant="secondary" size="sm" asChild>
+                      <Link href={`/quizzes?examType=JLPT&level=${level}&contentType=${q.type}`} aria-label={`${level} ${q.label.toLowerCase()} quiz`}>{q.label}</Link>
+                    </Button>
+                  ))}
+                </span>
+              </li>
+            ))}
+          </ul>
         </CardContent>
       </Card>
 
-      {/* Mock tests */}
       {mockSets.length > 0 && (
-        <Card id="mock-tests">
-          <CardHeader className="pb-3">
-            <CardTitle className="text-base flex items-center gap-2">
-              <GraduationCap className="w-4 h-4 text-purple-500" /> Mock tests
-            </CardTitle>
-            <p className="text-sm text-gray-500 dark:text-gray-400">
-              Full practice papers in the real JLPT format: vocabulary, grammar and reading. Listening is not included yet.
-            </p>
+        <Card id="mock-tests" className="scroll-mt-20">
+          <CardHeader>
+            <CardTitle as="h2">Mock tests</CardTitle>
+            <CardDescription>Vocabulary, grammar and reading in the order of the real JLPT. The listening part is not included yet.</CardDescription>
           </CardHeader>
-          <CardContent className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <CardContent className="grid grid-cols-2 gap-3 sm:grid-cols-4">
             {mockSets.map((s) => (
-              <Button key={s.quizSet} variant="outline" asChild className="h-auto py-3 flex-col">
-                <Link href={`/quizzes?quizSet=${s.quizSet}`}>
-                  <span className="font-semibold">{quizSetTitle(s.quizSet!)}</span>
-                  <span className="text-xs text-gray-400">{s._count} questions</span>
-                </Link>
-              </Button>
-            ))}
-          </CardContent>
-        </Card>
-      )}
-
-      {/* Review tests */}
-      {reviewSets.length > 0 && (
-        <Card id="review-tests">
-          <CardHeader className="pb-3">
-            <CardTitle className="text-base">Grammar review tests</CardTitle>
-            <p className="text-sm text-gray-500 dark:text-gray-400">
-              Each test covers 3 or 4 grammar lessons. Take it after you finish those lessons.
-            </p>
-          </CardHeader>
-          <CardContent className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-            {reviewSets.map((s) => (
-              <Button key={s.quizSet} variant="outline" asChild className="h-auto py-3 flex-col">
-                <Link href={`/quizzes?quizSet=${s.quizSet}`}>
-                  <span className="font-semibold">{s.level} test {setNo(s.quizSet!)}</span>
-                  <span className="text-xs text-gray-400">{s._count} questions</span>
-                </Link>
-              </Button>
-            ))}
-          </CardContent>
-        </Card>
-      )}
-
-      {/* JFT and Skills Test samples */}
-      <Card>
-        <CardHeader className="pb-3">
-          <CardTitle className="text-base">JFT and Skills Test samples</CardTitle>
-          <p className="text-sm text-gray-500 dark:text-gray-400">A few sample questions. Full practice sets are coming soon.</p>
-        </CardHeader>
-        <CardContent className="flex flex-wrap gap-3">
-          {[
-            { label: "JFT sample questions", href: "/quizzes?examType=JFT&isPracticeExam=true" },
-            { label: "Skills Test sample questions", href: "/quizzes?examType=SKILL_TEST&setNumber=1&isPracticeExam=true" },
-          ].map(({ label, href }) => (
-            <Button key={href} variant="outline" asChild>
-              <Link href={href}>
-                <LayoutGrid className="w-4 h-4 mr-1 text-gray-400" />
-                {label}
+              <Link key={s.quizSet} data-line={s.level?.toLowerCase()} href={`/quizzes?quizSet=${s.quizSet}`} className="rounded-xl border border-line border-t-8 border-t-(--line-color) p-3 hover:border-ink-mute hover:border-t-(--line-color)">
+                <span className="block font-bold">{quizSetTitle(s.quizSet!)}</span>
+                <span className="text-sm text-ink-mute">{s._count} questions</span>
               </Link>
-            </Button>
+            ))}
+          </CardContent>
+        </Card>
+      )}
+
+      {reviewSets.length > 0 && (
+        <Card id="review-tests" className="scroll-mt-20">
+          <CardHeader>
+            <CardTitle as="h2">Grammar review tests</CardTitle>
+            <CardDescription>Each one covers three or four grammar lessons. Take it when you have finished them.</CardDescription>
+          </CardHeader>
+          <CardContent className="space-y-4">
+            {[...new Set(reviewSets.map((s) => s.level!))].map((level) => (
+              <div key={level} className="flex flex-wrap items-center gap-2">
+                <Badge variant={level} className="mr-2">{level}</Badge>
+                {reviewSets.filter((s) => s.level === level).map((s) => (
+                  <Button key={s.quizSet} variant="secondary" size="sm" asChild>
+                    <Link href={`/quizzes?quizSet=${s.quizSet}`} aria-label={quizSetTitle(s.quizSet!)}>Test {setNo(s.quizSet!)}</Link>
+                  </Button>
+                ))}
+              </div>
+            ))}
+          </CardContent>
+        </Card>
+      )}
+
+      <Card>
+        <CardHeader>
+          <CardTitle as="h2">Other exams</CardTitle>
+          <CardDescription>A few sample questions for each, to see what they are like.</CardDescription>
+        </CardHeader>
+        <CardContent className="flex flex-wrap gap-2">
+          {samples.map((s) => (
+            <Button key={s.href} variant="secondary" asChild><Link href={s.href}>{s.label} samples</Link></Button>
           ))}
         </CardContent>
       </Card>
 
-      {/* Recent history */}
       {recentAttempts.length > 0 && (
         <Card>
-          <CardHeader>
-            <CardTitle className="text-base">Recent Attempts</CardTitle>
-          </CardHeader>
+          <CardHeader><CardTitle as="h2">Your last quizzes</CardTitle></CardHeader>
           <CardContent>
-            <div className="space-y-2">
+            <ul className="divide-y divide-line">
               {recentAttempts.map((a) => (
-                <div key={a.id} className="flex items-center justify-between text-sm py-2 border-b border-gray-100 dark:border-gray-700 last:border-0">
-                  <div>
-                    <span className="font-medium text-gray-800 dark:text-gray-200">
-                      {a.title ?? `${a.examType} ${a.level ?? ""} ${a.contentType}`}
-                    </span>
-                    <p className="text-xs text-gray-400">{new Date(a.createdAt).toLocaleDateString()}</p>
-                  </div>
-                  <span className={`font-bold ${a.score / a.total >= 0.7 ? "text-green-600" : "text-red-600"}`}>
-                    {a.score}/{a.total}
+                <li key={a.id} className="flex items-center justify-between gap-4 py-3 first:pt-0 last:pb-0">
+                  <span className="min-w-0">
+                    <span className="block font-semibold">{a.title ?? `${a.examType} ${a.level ?? ""} ${a.contentType}`}</span>
+                    <span className="text-sm text-ink-mute">{a.createdAt.toLocaleDateString("en-GB", { day: "numeric", month: "long" })}</span>
                   </span>
-                </div>
+                  <Badge variant={a.score / a.total >= 0.7 ? "ok" : "warn"} className="tabular-nums">{a.score} of {a.total}</Badge>
+                </li>
               ))}
-            </div>
+            </ul>
           </CardContent>
         </Card>
       )}

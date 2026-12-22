@@ -1,140 +1,136 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { redirect } from "next/navigation";
+import { ArrowRight, Layers } from "lucide-react";
+import { Stamp } from "@/components/brand/stamp";
+import { StationSign } from "@/components/brand/station";
+import { PokoSays } from "@/components/brand/poko";
+import { Button } from "@/components/ui/button";
+import { Progress } from "@/components/ui/progress";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
-import Link from "next/link";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { BookOpen, Brain, FileText, Flame, Star, Type } from "lucide-react";
+import { LINES, lineOf } from "@/lib/levels";
+import { countLabel, nextStation } from "@/lib/next-station";
 
-const quickLinks = [
-  { href: "/jlpt", label: "JLPT", icon: BookOpen, color: "text-red-600 bg-red-50" },
-  { href: "/jft", label: "JFT", icon: Star, color: "text-blue-600 bg-blue-50" },
-  { href: "/skill-test", label: "Skills Test", icon: FileText, color: "text-green-600 bg-green-50" },
-  { href: "/hiragana-katakana", label: "Kana", icon: Type, color: "text-yellow-600 bg-yellow-50" },
-  { href: "/flashcards", label: "Flashcards", icon: Brain, color: "text-purple-600 bg-purple-50" },
-];
+export const metadata: Metadata = { title: "Today" };
 
 export default async function DashboardPage() {
   const session = await auth();
-  const userId = session?.user?.id;
+  const userId = session!.user!.id as string;
 
-  if (!userId) {
-    return (
-      <div className="flex items-center justify-center h-64">
-        <p className="text-gray-500">Unable to load session. Please <a href="/login" className="text-red-600 underline">sign in again</a>.</p>
-      </div>
-    );
-  }
-
-  const [streak, recentProgress, dueFlashcards] = await Promise.all([
-    prisma.streak.findUnique({ where: { userId } }),
+  const [user, stop, due, recent] = await Promise.all([
+    prisma.user.findUnique({ where: { id: userId }, select: { name: true, onboardedAt: true, startLevel: true, dailyMinutes: true } }),
+    nextStation(userId),
+    prisma.flashcardSRS.count({ where: { userId, nextReviewAt: { lte: new Date() } } }),
     prisma.userProgress.findMany({
       where: { userId, completed: true },
-      include: { lesson: true },
+      select: { id: true, lesson: { select: { id: true, title: true, level: true, contentType: true } } },
       orderBy: { completedAt: "desc" },
-      take: 5,
-    }),
-    prisma.flashcardSRS.count({
-      where: { userId, nextReviewAt: { lte: new Date() } },
+      take: 4,
     }),
   ]);
 
-  const totalCompleted = await prisma.userProgress.count({ where: { userId, completed: true } });
+  // Signed in with an account that no longer exists (for example after a database reset).
+  if (!user) redirect("/login");
+  if (!user.onboardedAt && recent.length === 0) redirect("/welcome");
+
+  const line = lineOf(stop.level);
+  const isNew = recent.length === 0;
+  const first = user.name?.split(" ")[0];
+  const says = isNew
+    ? user.startLevel
+      ? `${first ? `${first}, your` : "Your"} first station is below. It takes about ten minutes.`
+      : "New to Japanese? Learn hiragana first. It makes every other lesson easier."
+    : due > 0
+      ? `${due} ${due === 1 ? "card is" : "cards are"} waiting to be reviewed. A quick review first makes the next lesson stick.`
+      : "Nothing to review. The line is clear, so on to the next station.";
 
   return (
-    <div className="max-w-5xl mx-auto space-y-6">
-      {/* Welcome */}
-      <div>
-        <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-100">
-          Welcome back, {session?.user?.name?.split(" ")[0] ?? "Learner"} 👋
-        </h1>
-        <p className="text-gray-500 dark:text-gray-400 text-sm mt-1">
-          {new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" })}
-        </p>
-      </div>
+    <div className="mx-auto max-w-5xl space-y-6">
+      <h1 className="sr-only">Today</h1>
+      <PokoSays mood={isNew ? "hello" : due > 0 ? "think" : "happy"}>{says}</PokoSays>
 
-      {/* Stats row */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        {[
-          { icon: Flame, color: "text-orange-500", bg: "bg-orange-50 dark:bg-orange-950/60", value: streak?.currentStreak ?? 0, label: "Day streak" },
-          { icon: BookOpen, color: "text-green-600", bg: "bg-green-50 dark:bg-green-950/60", value: totalCompleted, label: "Lessons done" },
-          { icon: Brain, color: "text-purple-600", bg: "bg-purple-50 dark:bg-purple-950/60", value: dueFlashcards, label: "Cards due" },
-          { icon: Flame, color: "text-red-500", bg: "bg-red-50 dark:bg-red-950/60", value: streak?.longestStreak ?? 0, label: "Best streak" },
-        ].map(({ icon: Icon, color, bg, value, label }) => (
-          <Card key={label} className="hover:shadow-md transition-all duration-200">
-            <CardContent className="pt-5 pb-5">
-              <div className={`w-9 h-9 rounded-xl ${bg} flex items-center justify-center mb-3`}>
-                <Icon className={`w-5 h-5 ${color}`} />
-              </div>
-              <p className="text-2xl font-bold text-gray-900 dark:text-gray-100">{value}</p>
-              <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{label}</p>
-            </CardContent>
-          </Card>
-        ))}
-      </div>
-
-      {/* Quick start */}
-      <div>
-        <h2 className="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-3">Quick Start</h2>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
-          {quickLinks.map(({ href, label, icon: Icon, color }) => (
-            <Link
-              key={href}
-              href={href}
-              className="flex flex-col items-center gap-2 p-4 rounded-2xl border border-gray-200/80 dark:border-gray-700/60 bg-white dark:bg-gray-800/90 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 text-sm font-medium text-gray-700 dark:text-gray-300"
-            >
-              <div className={`w-10 h-10 rounded-xl flex items-center justify-center ${color} dark:opacity-90`}>
-                <Icon className="w-5 h-5" />
-              </div>
-              {label}
-            </Link>
-          ))}
-        </div>
-        {dueFlashcards > 0 && (
-          <Button asChild className="mt-3 rounded-xl w-full sm:w-auto">
-            <Link href="/flashcards">Review {dueFlashcards} flashcard{dueFlashcards !== 1 ? "s" : ""} due</Link>
-          </Button>
+      <div className="grid gap-5 lg:grid-cols-[1.7fr_1fr]">
+        {stop.next ? (
+          <StationSign
+            line={line.id}
+            number={stop.next.number}
+            ja={line.ja}
+            title={stop.next.title}
+            sub={countLabel(stop.next.track.type, stop.next.count)}
+            prev={stop.next.prev && { href: stop.next.prev.href, label: stop.next.prev.title }}
+            next={stop.next.after && { href: stop.next.after.href, label: stop.next.after.title }}
+          >
+            <Button size="lg" asChild className="mt-2 min-w-52">
+              <Link href={stop.next.href}>{stop.done > 0 ? "Next lesson" : "Start lesson"} <ArrowRight aria-hidden className="h-5 w-5" /></Link>
+            </Button>
+          </StationSign>
+        ) : (
+          <section data-line={line.id} className="flex flex-col items-center gap-3 rounded-2xl border border-line bg-surface p-8 text-center">
+            <Stamp ja="完走" label={`${stop.level} complete`} />
+            <h2 className="font-display text-2xl font-black">You reached the end of the {line.name}</h2>
+            <Button size="lg" asChild>
+              <Link href={stop.nextLevel ? `/jlpt/${stop.nextLevel.toLowerCase()}` : "/quizzes"}>{stop.nextLevel ? `Change to ${stop.nextLevel}` : "Take a test"}</Link>
+            </Button>
+          </section>
         )}
+
+        <div className="flex flex-col gap-5">
+          {isNew && !user.startLevel ? (
+            <Link href="/hiragana-katakana" data-line="kana" className="flex flex-1 flex-col justify-between gap-4 rounded-2xl border-2 border-(--line-color) bg-surface p-5 hover:bg-ink/3">
+              <div>
+                <h2 className="font-display text-lg font-black">{LINES.kana.name}</h2>
+                <p className="mt-1 text-sm text-ink-mute">Start with あ, い, う, え, お. The rest follows the same pattern.</p>
+              </div>
+              <span className="flex items-center gap-1.5 font-bold">Learn hiragana <ArrowRight aria-hidden className="h-4 w-4" /></span>
+            </Link>
+          ) : (
+            <section className="flex flex-1 flex-col justify-between gap-4 rounded-2xl border border-line bg-surface p-5">
+              <div>
+                <h2 className="flex items-center gap-2 font-display text-lg font-black"><Layers aria-hidden className="h-5 w-5" /> Review</h2>
+                <p className="mt-1 text-sm text-ink-mute">
+                  {due > 0 ? `${due} ${due === 1 ? "card" : "cards"} due now` : "Finish a words or kanji lesson and its cards come back here when it is time."}
+                </p>
+              </div>
+              {due > 0 && <Button variant="ink" asChild><Link href="/flashcards">Review {due > 20 ? "20 cards" : "now"}</Link></Button>}
+            </section>
+          )}
+
+          <section data-line={line.id} className="rounded-2xl border border-line bg-surface p-5">
+            <div className="flex items-baseline justify-between gap-2">
+              <h2 className="font-display text-lg font-black">{line.name}</h2>
+              <span className="text-sm tabular-nums text-ink-mute">{stop.done} of {stop.total}</span>
+            </div>
+            <Progress value={stop.done} max={stop.total} label={`${stop.level} lessons done`} className="mt-3" />
+            <ul className="mt-3 space-y-1 text-sm text-ink-soft">
+              {stop.tracks.map((t) => (
+                <li key={t.type} className="flex justify-between"><span>{t.label}</span><span className="tabular-nums">{t.done} of {t.items.length}</span></li>
+              ))}
+            </ul>
+            <Link href={`/jlpt/${line.id}`} className="mt-3 inline-block text-sm font-bold underline decoration-brand decoration-2 underline-offset-4">Open the line map</Link>
+          </section>
+        </div>
       </div>
 
-      {/* Recent activity */}
-      <Card>
-        <CardHeader>
-          <CardTitle>Recent Activity</CardTitle>
-        </CardHeader>
-        <CardContent>
-          {recentProgress.length === 0 ? (
-            <div className="text-center py-8 text-gray-400">
-              <BookOpen className="w-10 h-10 mx-auto mb-2 opacity-30" />
-              <p className="text-sm">No lessons completed yet. Start learning!</p>
-              <Button className="mt-4" asChild>
-                <Link href="/jlpt">Browse JLPT lessons</Link>
-              </Button>
-            </div>
-          ) : (
-            <div className="space-y-3">
-              
-              {recentProgress.map((p: { id: string; completedAt: Date | null; score?: number | null; lesson: { title: string } }) => (
-                <div key={p.id} className="flex items-center justify-between py-2 border-b border-gray-100 dark:border-gray-700 last:border-0">
-                  <div>
-                    <p className="text-sm font-medium text-gray-800 dark:text-gray-200">{p.lesson.title}</p>
-                    <p className="text-xs text-gray-400 dark:text-gray-500">
-                      {p.completedAt
-                        ? new Date(p.completedAt).toLocaleDateString()
-                        : "—"}
-                    </p>
-                  </div>
-                  {p.score != null && (
-                    <Badge variant={p.score >= 70 ? "default" : "secondary"}>
-                      {p.score}%
-                    </Badge>
-                  )}
-                </div>
-              ))}
-            </div>
-          )}
-        </CardContent>
-      </Card>
+      {recent.length > 0 && (
+        <section>
+          <h2 className="mb-2 font-display text-lg font-black">Stations you passed</h2>
+          <ul className="flex flex-wrap gap-2">
+            {recent.map(({ id, lesson }) => (
+              <li key={id}>
+                <Link
+                  data-line={lesson.level?.toLowerCase()}
+                  href={`/jlpt/${lesson.level?.toLowerCase()}/${lesson.contentType.toLowerCase()}/${lesson.id}`}
+                  className="flex min-h-11 items-center gap-2.5 rounded-full border border-line bg-surface px-4 text-sm font-semibold hover:border-ink-mute"
+                >
+                  <span aria-hidden className="h-3 w-3 rounded-full bg-(--line-color)" />
+                  {lesson.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </div>
   );
 }
