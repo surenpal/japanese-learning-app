@@ -23,7 +23,7 @@ export function Navbar({ user, locale = "en", onMenuClick }: NavbarProps) {
 
       {/* Title (mobile) */}
       <Link href="/dashboard" className="md:hidden font-bold text-gray-900 dark:text-gray-100">
-        🇯🇵 Nihongo
+        🇯🇵 Easy Nihongo
       </Link>
 
       {/* Search placeholder */}

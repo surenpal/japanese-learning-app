@@ -50,7 +50,7 @@ export default function LandingPage() {
         <div className="flex items-center gap-2">
           <span className="text-3xl">🇯🇵</span>
           <div>
-            <p className="font-bold text-lg text-gray-900 dark:text-gray-100 leading-tight">Nihongo Master</p>
+            <p className="font-bold text-lg text-gray-900 dark:text-gray-100 leading-tight">Easy Nihongo</p>
             <p className="text-xs text-gray-400 dark:text-gray-500">Learn Japanese for JLPT · JFT · Skills Test</p>
           </div>
         </div>
@@ -124,7 +124,7 @@ export default function LandingPage() {
       </section>
 
       <footer className="text-center py-6 text-xs text-gray-400 dark:text-gray-500 border-t border-gray-100 dark:border-gray-800">
-        © {new Date().getFullYear()} Nihongo Master — Built for JLPT, JFT & Skills Test learners
+        © {new Date().getFullYear()} Easy Nihongo — Built for JLPT, JFT & Skills Test learners
       </footer>
     </div>
   );

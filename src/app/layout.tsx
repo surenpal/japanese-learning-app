@@ -6,7 +6,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 const geist = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Nihongo Master – Learn Japanese for JLPT, JFT & Skills Test",
+  title: "Easy Nihongo – Learn Japanese for JLPT, JFT & Skills Test",
   description:
     "Master Japanese with structured lessons, flashcards, and quizzes for JLPT N5–N1, JFT, and Skills Test exams.",
 };
