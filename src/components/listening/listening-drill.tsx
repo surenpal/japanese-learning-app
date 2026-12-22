@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, useTransition, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { Check, X } from "lucide-react";
@@ -30,6 +30,7 @@ const ASK = { words: "Which word did you hear?", meaning: "What does it mean?", 
 
 export function ListeningDrill({ drill, items, level, backHref }: Props) {
   const router = useRouter();
+  const [loading, startLoading] = useTransition();
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [typed, setTyped] = useState("");
@@ -119,7 +120,9 @@ export function ListeningDrill({ drill, items, level, backHref }: Props) {
             {missed.length === 0 ? "Nothing got past you. Right on time." : "Play the ones below once more. The second time is when they stick."}
           </p>
           <div className="mt-2 flex flex-wrap justify-center gap-2">
-            <Button onClick={() => router.refresh()}>Another round</Button>
+            <Button disabled={loading} onClick={() => startLoading(() => router.refresh())}>
+              {loading ? "Choosing sentences" : "Another round"}
+            </Button>
             <Button variant="secondary" asChild>
               <Link href={backHref}>All exercises</Link>
             </Button>

@@ -224,7 +224,7 @@ export function ShadowTrainer({ items, level }: { items: ListeningItem[]; level:
           <Button variant="ghost" onClick={() => go(index - 1)} disabled={index === 0}>
             <ChevronLeft aria-hidden className="h-4 w-4" /> Back
           </Button>
-          <Button variant="secondary" onClick={() => void startHandsFree()} disabled={recording}>
+          <Button variant="secondary" className="order-first w-full sm:order-none sm:w-auto" onClick={() => void startHandsFree()} disabled={recording}>
             <Repeat aria-hidden className="h-4 w-4" /> Hands-free: listen and repeat
           </Button>
           {index + 1 < items.length ? (

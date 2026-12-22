@@ -61,6 +61,22 @@ Then open [http://localhost:3000](http://localhost:3000) and register an account
 | `npm run data:n1` | Rebuild the N1 lessons in `prisma/data/n1-*.json` from `data/jlpt-import` |
 | `npm run data:kanji-strokes -- <kanjivg folder>` | Rebuild the kanji stroke order files in `public/kanji` from a KanjiVG checkout |
 
+## Japanese audio
+
+The recordings in `public/audio` are ordinary MP3 files made ahead of time with [VOICEVOX Nemo](https://voicevox.hiroshiba.jp/nemo/). Running the app needs no key and no paid service. The [terms](https://voicevox.hiroshiba.jp/nemo/term/) allow use in a paid app as long as "VOICEVOX Nemo" is credited, so keep the credit in the footer and on the credits page.
+
+| Command | What it does |
+| --- | --- |
+| `npm run audio:check -- --levels N5,N4` | List lines that have no recording, and recordings no longer used |
+| `npm run audio:build -- --levels N5,N4 --prune` | Record what is missing and delete what is no longer used |
+| `npm run audio:mock` | Record the N5 mock test listening questions |
+
+Recording needs the VOICEVOX Nemo engine and `ffmpeg`. `scripts/audio/voice.ts` says how to start the engine. A recording is named after its text and reading, so a changed sentence is never read out with the old recording: until it is recorded again, the app uses the Japanese voice of the learner's device.
+
+When words are added, refresh their pitch accents first with the command at the top of `scripts/audio/accents.py`.
+
+To serve the recordings from other storage, set `NEXT_PUBLIC_AUDIO_BASE_URL` when building.
+
 ## Project layout
 
 - `src/app` holds pages and API routes.
@@ -68,4 +84,5 @@ Then open [http://localhost:3000](http://localhost:3000) and register an account
 - `prisma` holds the schema, migrations, seed script and seed data.
 - `messages` holds interface translations.
 - `data/jlpt-import` holds raw JLPT N5 to N1 data (see its README for sources and licences).
+- `public/audio` holds the Japanese recordings, made with VOICEVOX Nemo.
 - `public/kanji` holds the stroke order of every N5 to N1 kanji, made from [KanjiVG](https://kanjivg.tagaini.net) (CC BY-SA 3.0, see `public/kanji/LICENSE.txt`).
