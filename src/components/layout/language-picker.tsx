@@ -61,7 +61,7 @@ export function LanguagePicker({ currentLocale }: Props) {
 
       {open && (
         <div className="absolute bottom-12 left-0 z-50 w-64 overflow-hidden rounded-2xl border border-line bg-surface shadow-xl">
-          <p className="border-b border-line px-4 py-2.5 text-xs text-ink-mute">Language of the N5 lessons. The rest of the app is still in English.</p>
+          <p className="border-b border-line px-4 py-2.5 text-xs text-ink-mute">Language of the N5 and N4 lessons. The rest of the app is still in English.</p>
           <div className="max-h-[min(24rem,60dvh)] overflow-y-auto">
             {LOCALES.map((locale) => (
               <button
