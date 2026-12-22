@@ -4,22 +4,24 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500 disabled:pointer-events-none disabled:opacity-50",
+  "inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-bold transition-[background-color,border-color,transform] active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50",
   {
     variants: {
       variant: {
-        default: "bg-red-600 text-white hover:bg-red-700 shadow-sm",
-        secondary: "bg-white dark:bg-gray-800 text-gray-900 dark:text-gray-100 border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 shadow-sm",
-        ghost: "hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-700 dark:text-gray-300",
-        outline: "border border-red-600 text-red-600 hover:bg-red-50",
-        destructive: "bg-red-100 text-red-700 hover:bg-red-200",
-        link: "text-red-600 underline-offset-4 hover:underline",
+        /** The one thing to press next. Use it once per screen. */
+        default: "bg-brand text-brand-ink hover:bg-brand-hover",
+        ink: "bg-ink text-paper hover:bg-ink-soft",
+        secondary: "border border-line bg-surface text-ink hover:border-ink-mute",
+        outline: "border-2 border-ink/80 text-ink hover:bg-ink/5",
+        ghost: "text-ink-soft hover:bg-ink/6 hover:text-ink",
+        destructive: "bg-bad-tint text-bad hover:brightness-95",
+        link: "text-ink underline decoration-brand decoration-2 underline-offset-4 hover:decoration-ink",
       },
       size: {
-        default: "h-10 px-4 py-2",
-        sm: "h-8 px-3 text-xs",
-        lg: "h-12 px-8 text-base",
-        icon: "h-10 w-10",
+        default: "h-11 px-5",
+        sm: "h-9 px-3.5 text-[0.8125rem]",
+        lg: "h-14 rounded-2xl px-7 text-base",
+        icon: "h-11 w-11",
       },
     },
     defaultVariants: { variant: "default", size: "default" },
@@ -35,13 +37,7 @@ export interface ButtonProps
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
   ({ className, variant, size, asChild = false, ...props }, ref) => {
     const Comp = asChild ? Slot : "button";
-    return (
-      <Comp
-        className={cn(buttonVariants({ variant, size, className }))}
-        ref={ref}
-        {...props}
-      />
-    );
+    return <Comp className={cn(buttonVariants({ variant, size, className }))} ref={ref} {...props} />;
   }
 );
 Button.displayName = "Button";
