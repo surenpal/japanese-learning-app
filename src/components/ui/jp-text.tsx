@@ -10,10 +10,10 @@ import { cn } from "@/lib/utils";
 export function JpText({ text, className, furigana = true }: { text: string; className?: string; furigana?: boolean }) {
   const parts = text.split(/(\*\*[^*]+\*\*)/g);
   return (
-    <span className={className}>
+    <span lang="ja" className={className}>
       {parts.map((part, i) =>
         part.startsWith("**") && part.endsWith("**") && part.length > 4 ? (
-          <strong key={i} className="font-bold text-rose-600 dark:text-rose-400">
+          <strong key={i} className="font-bold underline decoration-brand decoration-[0.2em] underline-offset-[0.22em]">
             {ruby(part.slice(2, -2), furigana)}
           </strong>
         ) : (
@@ -35,7 +35,7 @@ function ruby(text: string, furigana: boolean): ReactNode[] {
       furigana ? (
         <ruby key={m.index}>
           {m[1]}
-          <rt className="text-[0.55em] font-normal text-gray-500 dark:text-gray-400">{m[2]}</rt>
+          <rt className="text-[0.55em] font-normal text-ink-mute">{m[2]}</rt>
         </ruby>
       ) : (
         m[1]

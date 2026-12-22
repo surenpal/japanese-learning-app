@@ -15,6 +15,11 @@ model User {
   emailVerified DateTime?
   image         String?
   password      String?
+  // Answers from the welcome questions. onboardedAt is empty until they are answered or skipped.
+  goal          String?
+  startLevel    JLPTLevel?
+  dailyMinutes  Int       @default(10)
+  onboardedAt   DateTime?
   createdAt     DateTime  @default(now())
   updatedAt     DateTime  @updatedAt
 
