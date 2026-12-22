@@ -1,25 +1,190 @@
 @import "tailwindcss";
-@variant dark (&:where(.dark, .dark *));
+@custom-variant dark (&:where(.dark, .dark *));
 
+/*
+ * The look of the app: a Japanese railway. White station signs on platform-grey, dark ink,
+ * tactile-paving yellow for the thing to press, and one line colour per level.
+ * How to use it: docs/DESIGN.md
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+  color-scheme: light;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --paper: #f1f4f7;
+  --surface: #ffffff;
+  --sunk: #e6ebf1;
+  --ink: #172036;
+  --ink-soft: #434e68;
+  --ink-mute: #5d6780;
+  --line: #d3dae4;
+
+  --brand: #ffc81e;
+  --brand-hover: #ffd451;
+  --brand-ink: #172036;
+
+  --ok: #0f7553;
+  --ok-tint: #dcf3e8;
+  --bad: #bf2c1b;
+  --bad-tint: #fce5e0;
+  --warn: #8f5200;
+  --warn-tint: #fff0cc;
+  --info: #1c5aa8;
+  --info-tint: #e0edfb;
+
+  --line-kana: #e8679a;
+  --line-n5: #35a853;
+  --line-n4: #1a9ed9;
+  --line-n3: #f08300;
+  --line-n2: #d7263d;
+  --line-n1: #7b4bb5;
+  --line-jft: #0f9d94;
+  --line-skills: #93703a;
+
+  /* Neutrals behind the gray-* classes, tinted towards the ink. */
+  --g50: #f5f7fa;
+  --g100: #e9edf2;
+  --g200: #d3dae4;
+  --g300: #b4bdcc;
+  --g400: #657089;
+  --g500: #566179;
+  --g600: #434e68;
 }
 
 .dark {
-  --background: #0a0a0a;
-  --foreground: #ededed;
+  color-scheme: dark;
+
+  --paper: #0f1526;
+  --surface: #182036;
+  --sunk: #232d49;
+  --ink: #eef2fa;
+  --ink-soft: #bcc6da;
+  --ink-mute: #97a3bc;
+  --line: #2d3856;
+
+  --ok: #62d3a2;
+  --ok-tint: #12352f;
+  --bad: #ff9282;
+  --bad-tint: #43202a;
+  --warn: #ffc861;
+  --warn-tint: #3a2e1a;
+  --info: #8cbcf7;
+  --info-tint: #1b3154;
+
+  --line-kana: #f28bb3;
+  --line-n5: #4cc46c;
+  --line-n4: #3fb7ee;
+  --line-n3: #ff9d2e;
+  --line-n2: #f0566a;
+  --line-n1: #a57be0;
+  --line-jft: #2fbdb3;
+  --line-skills: #bd9658;
+
+  --g400: #a3aec5;
+  --g500: #929eb7;
+  --g600: #6d7a96;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-sunk: var(--sunk);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-mute: var(--ink-mute);
+  --color-line: var(--line);
+
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-ink: var(--brand-ink);
+
+  --color-ok: var(--ok);
+  --color-ok-tint: var(--ok-tint);
+  --color-bad: var(--bad);
+  --color-bad-tint: var(--bad-tint);
+  --color-warn: var(--warn);
+  --color-warn-tint: var(--warn-tint);
+  --color-info: var(--info);
+  --color-info-tint: var(--info-tint);
+
+  --color-gray-50: var(--g50);
+  --color-gray-100: var(--g100);
+  --color-gray-200: var(--g200);
+  --color-gray-300: var(--g300);
+  --color-gray-400: var(--g400);
+  --color-gray-500: var(--g500);
+  --color-gray-600: var(--g600);
+  --color-gray-700: #2d3856;
+  --color-gray-800: #182036;
+  --color-gray-900: #172036;
+  --color-gray-950: #0f1526;
+
+  --font-sans: var(--font-figtree), "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", "Meiryo", sans-serif;
+  --font-display: var(--font-zen-maru), var(--font-figtree), "Hiragino Maru Gothic ProN", sans-serif;
+  --font-study: var(--font-klee), "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+
+  --animate-pop: pop 260ms cubic-bezier(0.2, 1.4, 0.4, 1) both;
+  --animate-shake: shake 320ms ease-in-out;
+  --animate-stamp: stamp 420ms cubic-bezier(0.2, 0.9, 0.3, 1) both;
+  --animate-rise: rise 380ms cubic-bezier(0.2, 0.8, 0.3, 1) both;
+
+  @keyframes pop {
+    from { transform: scale(0.92); opacity: 0; }
+  }
+  @keyframes shake {
+    20%, 60% { transform: translateX(-5px); }
+    40%, 80% { transform: translateX(5px); }
+  }
+  /* A rubber stamp coming down on paper. */
+  @keyframes stamp {
+    from { transform: scale(1.9) rotate(-16deg); opacity: 0; }
+    65% { transform: scale(0.95) rotate(-7deg); opacity: 1; }
+  }
+  @keyframes rise {
+    from { transform: translateY(10px); opacity: 0; }
+  }
+}
+
+@layer base {
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-figtree), "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", "Meiryo", sans-serif;
+  }
+
+  h1, h2, h3 { text-wrap: balance; }
+  button:not(:disabled), summary, label[for] { cursor: pointer; }
+
+  :focus-visible {
+    outline: 3px solid var(--info);
+    outline-offset: 2px;
+  }
+
+  ::selection { background: var(--brand); color: var(--brand-ink); }
+}
+
+/* Sets the line colour for everything inside: <div data-line="n5"> then bg-(--line-color). */
+[data-line] { --line-color: var(--ink); }
+[data-line="kana"] { --line-color: var(--line-kana); }
+[data-line="n5"] { --line-color: var(--line-n5); }
+[data-line="n4"] { --line-color: var(--line-n4); }
+[data-line="n3"] { --line-color: var(--line-n3); }
+[data-line="n2"] { --line-color: var(--line-n2); }
+[data-line="n1"] { --line-color: var(--line-n1); }
+[data-line="jft"] { --line-color: var(--line-jft); }
+[data-line="skills"] { --line-color: var(--line-skills); }
+
+/* The raised dots of a platform edge. Decoration only. */
+@utility tactile {
+  background-color: var(--brand);
+  background-image: radial-gradient(circle, rgb(0 0 0 / 0.17) 0 3px, transparent 3.5px);
+  background-size: 14px 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
 }

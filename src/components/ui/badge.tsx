@@ -3,18 +3,24 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const badgeVariants = cva(
-  "inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors",
+  "inline-flex items-center rounded-full border-2 px-2.5 py-0.5 text-xs font-bold",
   {
     variants: {
       variant: {
-        default: "bg-red-600 text-white border-transparent",
-        secondary: "bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200 border-transparent",
-        outline: "text-gray-700 dark:text-gray-300 border-gray-200 dark:border-gray-600",
-        N5: "bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-300 border-green-200 dark:border-green-700",
-        N4: "bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-300 border-blue-200 dark:border-blue-700",
-        N3: "bg-yellow-100 dark:bg-yellow-900 text-yellow-800 dark:text-yellow-300 border-yellow-200 dark:border-yellow-700",
-        N2: "bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-300 border-orange-200 dark:border-orange-700",
-        N1: "bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-300 border-red-200 dark:border-red-700",
+        default: "border-transparent bg-ink text-paper",
+        secondary: "border-transparent bg-sunk text-ink-soft",
+        outline: "border-line text-ink-soft",
+        brand: "border-transparent bg-brand text-brand-ink",
+        ok: "border-transparent bg-ok-tint text-ok",
+        bad: "border-transparent bg-bad-tint text-bad",
+        warn: "border-transparent bg-warn-tint text-warn",
+        info: "border-transparent bg-info-tint text-info",
+        // Levels: a white sign with a ring in the line's colour.
+        N5: "border-(--line-n5) bg-surface text-ink",
+        N4: "border-(--line-n4) bg-surface text-ink",
+        N3: "border-(--line-n3) bg-surface text-ink",
+        N2: "border-(--line-n2) bg-surface text-ink",
+        N1: "border-(--line-n1) bg-surface text-ink",
       },
     },
     defaultVariants: { variant: "default" },
