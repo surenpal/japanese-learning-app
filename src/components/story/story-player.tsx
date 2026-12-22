@@ -90,7 +90,7 @@ export function StoryPlayer({ story, found, next }: { story: Story; found: strin
   return (
     <div className="mx-auto max-w-2xl space-y-4" data-line={story.level.toLowerCase()}>
       <h1 className="sr-only">{story.title}</h1>
-      <div className="sticky top-0 z-20 flex items-center gap-4 rounded-2xl border border-line bg-surface px-4 py-2.5">
+      <div className="sticky top-16 z-20 flex items-center gap-4 rounded-2xl border border-line bg-surface px-4 py-2.5">
         <AirGauge air={air} of={story.scenes.length} />
         <Button variant="ghost" size="sm" aria-pressed={english} onClick={() => setEnglish(!english)}>{english ? "Hide English" : "Show English"}</Button>
       </div>
@@ -151,7 +151,7 @@ export function StoryPlayer({ story, found, next }: { story: Story; found: strin
           </CardContent>
         </Card>
       )}
-      <div ref={bottom} />
+      <div ref={bottom} className="scroll-mb-24 lg:scroll-mb-8" />
     </div>
   );
 }

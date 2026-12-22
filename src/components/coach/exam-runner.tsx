@@ -11,6 +11,7 @@ import { postLearn } from "@/lib/learn/client";
 import type { Exam } from "@/lib/learn/exam";
 import type { Reward } from "@/lib/learn/record";
 import { givenAnswer } from "@/lib/quiz";
+import { useScrollBack } from "@/lib/use-scroll-back";
 import { cn } from "@/lib/utils";
 
 /** A test in progress. Kept in the browser, so a closed tab or a flat battery does not lose it. */
@@ -92,6 +93,7 @@ function Paper({ first, storageKey }: { first: Run; storageKey: string }) {
   const [run, setRun] = useState(first);
   const [now, setNow] = useState(() => Date.now());
   const [confirming, setConfirming] = useState(false);
+  const top = useScrollBack<HTMLDivElement>(`${run.section}-${run.index}`);
   const [state, setState] = useState<"open" | "sending" | "failed">("open");
   const shownAt = useRef(0);
   const router = useRouter();
@@ -178,9 +180,9 @@ function Paper({ first, storageKey }: { first: Run; storageKey: string }) {
   }
 
   return (
-    <div className="mx-auto max-w-3xl space-y-4" data-line={exam.level.toLowerCase()}>
+    <div ref={top} className="mx-auto max-w-3xl scroll-mt-20 space-y-4" data-line={exam.level.toLowerCase()}>
       <h1 className="sr-only">{exam.title}</h1>
-      <div className="sticky top-0 z-20 -mx-2 flex items-center justify-between gap-3 rounded-2xl border border-line bg-surface px-4 py-2.5">
+      <div className="sticky top-16 z-20 -mx-2 flex items-center justify-between gap-3 rounded-2xl border border-line bg-surface px-4 py-2.5">
         <p className="min-w-0 truncate font-bold text-ink">
           {section.name} <span className="font-normal text-ink-mute">{run.index + 1} of {section.questions.length}</span>
         </p>

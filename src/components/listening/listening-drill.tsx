@@ -16,6 +16,7 @@ import { toHiragana } from "@/lib/audio/romaji";
 import { compareDictation, type DictationMark } from "@/lib/dictation";
 import { postLearn } from "@/lib/learn/client";
 import type { ListeningItem } from "@/lib/listening";
+import { useScrollBack } from "@/lib/use-scroll-back";
 import { cn } from "@/lib/utils";
 
 interface Props {
@@ -39,6 +40,7 @@ export function ListeningDrill({ drill, items, level, backHref }: Props) {
   const [given, setGiven] = useState<Given[]>([]);
   const [started, setStarted] = useState(false);
   const [done, setDone] = useState(false);
+  const top = useScrollBack<HTMLDivElement>(done ? "result" : index);
   const askedAt = useRef(0);
   const nextButton = useRef<HTMLButtonElement>(null);
 
@@ -107,7 +109,7 @@ export function ListeningDrill({ drill, items, level, backHref }: Props) {
     const score = given.filter((g) => g.correct).length;
     const missed = items.filter((it) => given.some((g) => g.key === it.key && !g.correct));
     return (
-      <div className="space-y-5">
+      <div ref={top} className="scroll-mt-20 space-y-5">
         <Card className="flex flex-col items-center gap-3 px-6 py-8 text-center">
           <Poko mood={missed.length === 0 ? "cheer" : "happy"} className="w-28" />
           <p className="font-display text-3xl font-black text-ink">
@@ -140,7 +142,7 @@ export function ListeningDrill({ drill, items, level, backHref }: Props) {
   }
 
   return (
-    <div className="space-y-5">
+    <div ref={top} className="scroll-mt-20 space-y-5">
       <div className="space-y-1.5">
         <p className="text-xs text-ink-mute">
           {index + 1} of {items.length}
