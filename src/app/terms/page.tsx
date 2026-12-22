@@ -28,7 +28,7 @@ export default function TermsPage() {
         <ul>
           <li>try to get into other people&apos;s accounts, or break or overload the app</li>
           <li>copy the lessons in bulk, by hand or with a program, or sell them</li>
-          <li>use the Poko chat for anything illegal or harmful, or to get around its limits</li>
+          <li>use the Poko chat or voice calls for anything illegal or harmful, or to get around its limits</li>
         </ul>
         <p>We may close an account that does these things. If we can, we will write to you first.</p>
       </Section>

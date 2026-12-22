@@ -40,6 +40,7 @@ model User {
   storyRuns     StoryRun[]
   puzzleRuns    PuzzleRun[]
   gameScores    GameScore[]
+  voiceCalls    VoiceCall[]
 
   passwordResets PasswordResetToken[]
 }
@@ -468,4 +469,25 @@ model GameScore {
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@unique([userId, game, level])
+}
+
+// ─── Voice calls with Poko ───────────────────────────────────────────────────
+// Only when and how long, to keep to the time limits. What was said is never stored.
+model VoiceCall {
+  id        String    @id @default(cuid())
+  userId    String
+  // OpenAI's name for the call, to hang it up from the server
+  callId    String?
+  level     String
+  topic     String
+  startedAt DateTime  @default(now())
+  // The latest moment the call may last. Until endedAt is set, all of this time counts as used
+  endsAt    DateTime
+  endedAt   DateTime?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, startedAt])
+  @@index([startedAt])
+  @@index([endedAt, endsAt])
 }

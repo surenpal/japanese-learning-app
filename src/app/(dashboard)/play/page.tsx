@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Phone } from "lucide-react";
 import { LevelTabs } from "@/components/learn/level-tabs";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -12,6 +12,7 @@ import { ensureProfile } from "@/lib/learn/record";
 import { currentLevel } from "@/lib/learn/weak-points";
 import { requireUserId } from "@/lib/session";
 import { STORIES } from "@/lib/stories";
+import { voiceIsOn } from "@/lib/talk/calls";
 
 export const metadata: Metadata = { title: "Play" };
 
@@ -43,6 +44,18 @@ export default async function PlayPage({ searchParams }: { searchParams: Promise
           <Button variant={puzzle?.finishedAt ? "secondary" : "default"} asChild><Link href="/play/kotoba">{puzzle?.finishedAt ? "See the word" : puzzle?.guesses.length ? "Continue" : "Play today's word"}</Link></Button>
         </CardContent>
       </Card>
+
+      {voiceIsOn() && (
+        <Card>
+          <CardContent className="flex flex-wrap items-center justify-between gap-6 pt-5 sm:pt-6">
+            <div>
+              <h2 className="font-display text-xl font-black text-ink">Call Poko</h2>
+              <p className="max-w-md text-ink-soft">Talk out loud in Japanese, like a phone call. Poko listens and answers.</p>
+            </div>
+            <Button variant="secondary" asChild><Link href={`/talk?level=${level}`}><Phone aria-hidden className="h-4 w-4" /> Open calls</Link></Button>
+          </CardContent>
+        </Card>
+      )}
 
       <section className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">

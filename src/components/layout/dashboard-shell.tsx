@@ -7,16 +7,18 @@ import { TabBar } from "@/components/layout/tab-bar";
 interface DashboardShellProps {
   user?: { name?: string | null; email?: string | null };
   locale?: string;
+  /** Whether voice calls are switched on. */
+  voice?: boolean;
   children: React.ReactNode;
 }
 
-export function DashboardShell({ user, locale = "en", children }: DashboardShellProps) {
+export function DashboardShell({ user, locale = "en", voice = false, children }: DashboardShellProps) {
   return (
     <div className="lg:grid lg:grid-cols-[15.5rem_minmax(0,1fr)]">
       <a href="#main" className="sr-only z-60 rounded-xl bg-ink px-4 py-2 font-bold text-paper focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
         Skip to content
       </a>
-      <Sidebar user={user} locale={locale} />
+      <Sidebar user={user} locale={locale} voice={voice} />
       <div className="flex min-h-dvh min-w-0 flex-col">
         <Navbar />
         <main id="main" tabIndex={-1} className="flex-1 px-4 pb-10 pt-6 outline-none sm:px-6 lg:px-10 lg:pt-9">
@@ -30,7 +32,7 @@ export function DashboardShell({ user, locale = "en", children }: DashboardShell
           <VoiceCredit />
         </footer>
       </div>
-      <TabBar user={user} locale={locale} />
+      <TabBar user={user} locale={locale} voice={voice} />
     </div>
   );
 }

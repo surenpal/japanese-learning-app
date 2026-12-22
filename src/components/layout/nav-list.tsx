@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { NAV, isActive } from "@/lib/nav";
 import { cn, JLPT_LEVELS } from "@/lib/utils";
 
-export function NavList({ onNavigate }: { onNavigate?: () => void }) {
+export function NavList({ voice, onNavigate }: { voice: boolean; onNavigate?: () => void }) {
   const pathname = usePathname();
   return (
     <nav aria-label="Main" className="flex flex-col gap-5">
@@ -13,7 +13,7 @@ export function NavList({ onNavigate }: { onNavigate?: () => void }) {
         <div key={i}>
           {group.title && <p className="mb-1.5 px-3 text-xs font-bold text-ink-mute">{group.title}</p>}
           <ul className="flex flex-col gap-0.5">
-            {group.items.map(({ href, label, icon: Icon, levels }) => {
+            {group.items.filter((item) => voice || !item.voice).map(({ href, label, icon: Icon, levels }) => {
               const active = isActive(pathname, href);
               return (
                 <li key={href}>

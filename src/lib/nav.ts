@@ -1,4 +1,4 @@
-import { ChartNoAxesColumn, Gamepad2, GraduationCap, Headphones, House, Layers, PencilLine, Route, Target, Type, BriefcaseBusiness, type LucideIcon } from "lucide-react";
+import { ChartNoAxesColumn, Gamepad2, GraduationCap, Headphones, House, Layers, Phone, PencilLine, Route, Target, Type, BriefcaseBusiness, type LucideIcon } from "lucide-react";
 
 export type NavItem = {
   href: string;
@@ -8,6 +8,8 @@ export type NavItem = {
   tab?: boolean;
   /** Shows N5 to N1 under the link, so a level is one click away. */
   levels?: boolean;
+  /** Shown only when voice calls are switched on (see src/lib/talk/calls.ts). */
+  voice?: boolean;
 };
 
 export type NavGroup = { title?: string; items: NavItem[] };
@@ -20,6 +22,7 @@ export const NAV: NavGroup[] = [
       { href: "/jlpt", label: "Learn", icon: Route, tab: true, levels: true },
       { href: "/flashcards", label: "Review", icon: Layers, tab: true },
       { href: "/play", label: "Play", icon: Gamepad2, tab: true },
+      { href: "/talk", label: "Talk", icon: Phone, voice: true },
       { href: "/quizzes", label: "Quizzes", icon: PencilLine },
       { href: "/coach", label: "Exam coach", icon: Target },
       { href: "/listening", label: "Listening", icon: Headphones },
