@@ -5,7 +5,9 @@ import { DialoguePlayer } from "@/components/audio/dialogue-player";
 import { SpeakButton } from "@/components/audio/speak-button";
 import { isSpeakable } from "@/lib/audio/key";
 import { Card, CardContent } from "@/components/ui/card";
+import { LocalText } from "@/components/lessons/local-text";
 import { JpText } from "@/components/ui/jp-text";
+import type { Translator } from "@/lib/translate";
 
 /**
  * What the word and grammar cards cannot show: how the lesson sounds in real life.
@@ -34,34 +36,40 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 
 const body = "text-sm leading-relaxed text-ink-soft";
 
-export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
+export function LessonGuide({ t, guide }: { t: Translator; guide: LessonGuideData | null }) {
   if (!guide) return null;
   const { intro, usage, everyday, mistakes, dialogue, culture, practice, link } = guide;
   return (
     <Card>
       <CardContent className="pt-5 sm:pt-6 space-y-6">
-        <h2 className="font-display text-xl font-black">In real life</h2>
+        <h2 className="font-display text-xl font-black">{t.text("In real life")}</h2>
 
         {(intro || usage) && (
           <div className={`${body} space-y-2`}>
-            {intro && <p><JpText text={intro} /></p>}
-            {usage && <p><JpText text={usage} /></p>}
+            {intro && <p><LocalText t={t} text={intro} /></p>}
+            {usage && <p><LocalText t={t} text={usage} /></p>}
           </div>
         )}
 
         {dialogue && (
-          <Section title={dialogue.title}>
-            <DialoguePlayer lines={dialogue.lines} />
+          <Section title={t.text(dialogue.title)}>
+            <DialoguePlayer
+              lines={dialogue.lines.map((line) => {
+                const local = t.text(line.en);
+                return { ...line, en: local, lang: t.langOf(local, line.en) };
+              })}
+              labels={{ play: t.text("Play the conversation"), stop: t.text("Stop") }}
+            />
           </Section>
         )}
 
         {everyday && (
-          <Section title="Textbook and everyday Japanese">
+          <Section title={t.text("Textbook and everyday Japanese")}>
             <ul className="space-y-3">
               {everyday.map((e, i) => (
                 <li key={i} className="space-y-1">
                   <div className="grid gap-x-6 gap-y-1 sm:grid-cols-2">
-                    {[["Textbook", e.textbook], ["Everyday", e.everyday]].map(([label, text]) => (
+                    {[[t.text("Textbook"), e.textbook], [t.text("Everyday"), e.everyday]].map(([label, text]) => (
                       <div key={label} className="flex items-end justify-between gap-3">
                         <p className="text-ink">
                           <span className="block text-xs text-ink-mute">{label}</span>
@@ -71,7 +79,7 @@ export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
                       </div>
                     ))}
                   </div>
-                  <p className={body}><JpText text={e.note} /></p>
+                  <p className={body}><LocalText t={t} text={e.note} /></p>
                 </li>
               ))}
             </ul>
@@ -79,22 +87,22 @@ export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
         )}
 
         {mistakes && (
-          <Section title="Common mistakes">
+          <Section title={t.text("Common mistakes")}>
             <ul className="space-y-3">
               {mistakes.map((m, i) => (
                 <li key={i} className="space-y-1">
                   <p className="text-ink-mute">
-                    <span className="mr-2 text-sm font-semibold text-bad">Not</span>
-                    <JpText text={m.wrong} />
+                    <span className="mr-2 text-sm font-semibold text-bad">{t.text("Not")}</span>
+                    <LocalText t={t} text={m.wrong} />
                   </p>
                   <div className="flex items-center justify-between gap-3">
                     <p className="text-ink">
-                      <span className="mr-2 text-sm font-semibold text-ok">Say</span>
+                      <span className="mr-2 text-sm font-semibold text-ok">{t.text("Say")}</span>
                       <JpText text={m.right} />
                     </p>
                     {isSpeakable(m.right) && <SpeakButton text={m.right} />}
                   </div>
-                  <p className={body}><JpText text={m.why} /></p>
+                  <p className={body}><LocalText t={t} text={m.why} /></p>
                 </li>
               ))}
             </ul>
@@ -102,23 +110,23 @@ export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
         )}
 
         {culture && (
-          <Section title="Good to know">
+          <Section title={t.text("Good to know")}>
             <ul className={`${body} list-disc space-y-1.5 pl-5`}>
-              {culture.map((c, i) => <li key={i}><JpText text={c} /></li>)}
+              {culture.map((c, i) => <li key={i}><LocalText t={t} text={c} /></li>)}
             </ul>
           </Section>
         )}
 
         {practice && (
-          <Section title="Try it">
+          <Section title={t.text("Try it")}>
             <ul className="space-y-2">
               {practice.map((p, i) => (
                 <li key={i}>
                   <details className="rounded-lg border border-line px-3 py-2">
                     <summary className="cursor-pointer text-sm text-ink">
-                      <JpText text={p.q} /> <span className="text-xs text-ink-mute underline">Show answer</span>
+                      <LocalText t={t} text={p.q} /> <span className="text-xs text-ink-mute underline">{t.text("Show answer")}</span>
                     </summary>
-                    <p className="pt-2 text-ink"><JpText text={p.a} /></p>
+                    <p className="pt-2 text-ink"><LocalText t={t} text={p.a} /></p>
                   </details>
                 </li>
               ))}
@@ -128,7 +136,7 @@ export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
 
         {link && (
           <Link href={link.href} className="inline-flex items-center gap-1 text-sm font-medium text-ink underline">
-            {link.label} <ArrowRight className="h-4 w-4" aria-hidden />
+            {t.text(link.label)} <ArrowRight className="h-4 w-4" aria-hidden />
           </Link>
         )}
       </CardContent>

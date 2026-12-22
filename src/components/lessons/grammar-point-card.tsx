@@ -42,6 +42,10 @@ export function GrammarPointCard({
   const localMeaning = t.grammar(pattern, meaning);
   const use = usage?.a && t.text(usage.a);
   const useLang = use && usage?.a ? t.langOf(use, usage.a) : undefined;
+  const local = (english: string) => {
+    const shown = t.text(english);
+    return <span lang={t.langOf(shown, english)}>{shown}</span>;
+  };
   return (
     <Card>
       <CardContent className="space-y-4 pt-5 sm:pt-6">
@@ -53,7 +57,7 @@ export function GrammarPointCard({
         {usage?.chips && usage.chips.length > 0 && (
           <div className="flex flex-wrap gap-1.5">
             {usage.chips.map((c) => (
-              <Badge key={c} variant="outline" className="font-normal">{c}</Badge>
+              <Badge key={c} variant="outline" className="font-normal">{local(c)}</Badge>
             ))}
           </div>
         )}
@@ -62,7 +66,7 @@ export function GrammarPointCard({
         {usage && !rich && (usage.a || usage.b) && (
           <div className="space-y-1 text-ink-soft">
             {use && <p lang={useLang}>{use}</p>}
-            {usage.b && <p>{usage.b}</p>}
+            {usage.b && <p>{local(usage.b)}</p>}
           </div>
         )}
         {usage && rich && (
@@ -70,22 +74,22 @@ export function GrammarPointCard({
             {use && <p lang={useLang} className="text-ink">{use}</p>}
             <div className="space-y-2 rounded-xl bg-sunk/60 p-4">
               <p className="font-bold">{t.text("How to make it")}</p>
-              {usage.b && <p className="text-ink">{usage.b}</p>}
+              {usage.b && <p className="text-ink">{local(usage.b)}</p>}
               {usage.forms && usage.forms.length > 0 && (
                 <ul className="space-y-1">
                   {usage.forms.map((f, i) => (
                     <li key={i} className="flex flex-wrap items-baseline gap-x-2">
                       <JpText text={f.jp} className="text-base text-ink" />
-                      <span className="text-xs text-ink-mute">{f.gloss}</span>
+                      <span className="text-xs text-ink-mute">{local(f.gloss)}</span>
                     </li>
                   ))}
                 </ul>
               )}
-              {usage.formationNote && <p className="text-xs text-ink-mute">{usage.formationNote}</p>}
+              {usage.formationNote && <p className="text-xs text-ink-mute">{local(usage.formationNote)}</p>}
             </div>
             {usage.register && (
               <p className="text-xs text-ink-mute">
-                <span className="font-semibold">{t.text("Politeness:")}</span> {usage.register}
+                <span className="font-semibold">{t.text("Politeness:")}</span> {local(usage.register)}
               </p>
             )}
           </div>
@@ -120,7 +124,7 @@ export function GrammarPointCard({
                 <p className="text-ok">
                   <span aria-label="Right">✓</span> <JpText text={w.right} />
                 </p>
-                <p className="text-sm text-ink-soft">{w.why}</p>
+                <p className="text-sm text-ink-soft">{local(w.why)}</p>
               </div>
             ))}
           </div>
@@ -129,7 +133,7 @@ export function GrammarPointCard({
         {commonMistakes && (
           <div className="space-y-1 rounded-xl bg-warn-tint p-4">
             <p className="font-bold text-warn">{t.text("Watch out")}</p>
-            <p className="whitespace-pre-line text-[0.9375rem] text-ink-soft">{commonMistakes}</p>
+            <p className="whitespace-pre-line text-[0.9375rem] text-ink-soft">{local(commonMistakes)}</p>
           </div>
         )}
 
@@ -137,7 +141,7 @@ export function GrammarPointCard({
           <details className="text-[0.9375rem] text-ink-soft">
             <summary className="cursor-pointer font-bold text-ink">{t.text("More about it")}</summary>
             <div className="mt-2 space-y-1">
-              {usage.nuance && <p>{usage.nuance}</p>}
+              {usage.nuance && <p>{local(usage.nuance)}</p>}
               {usage.related && (
                 <p>
                   <span className="font-semibold">{t.text("Compare with:")}</span> {usage.related}
