@@ -80,7 +80,7 @@ async function backfillFlashcards(prisma: PrismaClient) {
 }
 
 // ─── Vocabulary ───────────────────────────────────────────────────────────────
-type VocabRow = { word: string; reading: string; meaning: string; example?: string; Hiragana?: string; exampleTrans?: string };
+type VocabRow = { id?: string; word: string; reading: string; meaning: string; example?: string; Hiragana?: string; exampleTrans?: string };
 type TopicFile = Record<Level, { topics: { key: string; title: string }[]; words: Record<string, string> }>;
 
 async function seedVocabulary(prisma: PrismaClient, level: Level, file: string, topics: TopicFile) {
@@ -89,7 +89,8 @@ async function seedVocabulary(prisma: PrismaClient, level: Level, file: string, 
   const { topics: topicList, words } = topics[level];
 
   // Ids stay as they were when words were split into sets of 35, so flashcards keep working.
-  const items = rows.map((v, i) => ({ ...v, id: `${lv}-vs${Math.floor(i / 35) + 1}-${(i % 35) + 1}`, key: `${v.word}|${v.reading}` }));
+  // Words added later have their own id in the JSON. Add new words at the end of the file, with an id.
+  const items = rows.map((v, i) => ({ ...v, id: v.id ?? `${lv}-vs${Math.floor(i / 35) + 1}-${(i % 35) + 1}`, key: `${v.word}|${v.reading}` }));
   const seen = new Set<string>();
   const unique = items.filter((v) => (seen.has(v.key) ? false : (seen.add(v.key), true)));
   const duplicateIds = items.filter((v) => !unique.includes(v)).map((v) => v.id);

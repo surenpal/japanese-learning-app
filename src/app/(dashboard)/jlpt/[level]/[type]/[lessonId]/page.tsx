@@ -10,6 +10,7 @@ import { CompleteLessonButton } from "@/components/lessons/complete-lesson-butto
 import { KanjiCardSection } from "@/components/kanji/kanji-card-section";
 import { GrammarPointCard, type GrammarUsage } from "@/components/lessons/grammar-point-card";
 import { getLocale } from "@/lib/get-locale";
+import { DEFAULT_LOCALE } from "@/lib/i18n-config";
 import { loadMessages } from "@/lib/load-messages";
 import { lessonNeighbours, PATH_STEPS, stepIndex, type PathContentType } from "@/lib/learning-path";
 
@@ -28,6 +29,16 @@ function tStrArr(msgs: Messages, section: string, key: string, field: string): s
   return Array.isArray(val) ? (val as string[]) : null;
 }
 
+/**
+ * Translations are stored by word only, and the same word can be taught in two levels (or with two
+ * readings) with another meaning or sentence. So use a translation only when it was made from this
+ * card's own English text; otherwise show the English.
+ */
+function tVocab(msgs: Messages, english: Messages, word: string, field: string, text: string): string {
+  if (tStr(english, "vocab", word, field) !== text) return text;
+  return tStr(msgs, "vocab", word, field) ?? text;
+}
+
 export default async function LessonDetailPage({
   params,
 }: {
@@ -42,6 +53,7 @@ export default async function LessonDetailPage({
 
   const locale = await getLocale();
   const messages = await loadMessages(locale);
+  const english = locale === DEFAULT_LOCALE ? messages : await loadMessages(DEFAULT_LOCALE);
 
   const lesson = await prisma.lesson.findUnique({
     where: { id: lessonId },
@@ -130,7 +142,7 @@ export default async function LessonDetailPage({
                   <p className="text-sm text-indigo-500 dark:text-indigo-400 font-medium mt-0.5">{v.reading}</p>
                 </div>
                 <p className="text-sm text-gray-500 dark:text-gray-400 uppercase tracking-wide font-semibold">
-                  {tStr(messages, "vocab", v.word, "meaning") ?? v.meaning}
+                  {tVocab(messages, english, v.word, "meaning", v.meaning)}
                 </p>
                 {v.example && (
                   <div className="border-l-2 border-blue-400 dark:border-blue-500 pl-3 space-y-0.5">
@@ -140,7 +152,7 @@ export default async function LessonDetailPage({
                     )}
                     {v.exampleTrans && (
                       <p className="text-xs text-gray-400 dark:text-gray-500">
-                        {tStr(messages, "vocab", v.word, "exampleTrans") ?? v.exampleTrans}
+                        {tVocab(messages, english, v.word, "exampleTrans", v.exampleTrans)}
                       </p>
                     )}
                   </div>
