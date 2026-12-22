@@ -31,6 +31,8 @@ export function PublicShell({ children }: { children: React.ReactNode }) {
           <Link href="/jlpt" className="underline underline-offset-2">All lessons</Link>
           <Link href="/hiragana-katakana" className="underline underline-offset-2">Hiragana and katakana</Link>
           <Link href="/particles" className="underline underline-offset-2">Particles</Link>
+          <Link href="/privacy" className="underline underline-offset-2">Privacy</Link>
+          <Link href="/terms" className="underline underline-offset-2">Terms</Link>
           <Link href="/credits" className="underline underline-offset-2">Sources and credits</Link>
           <VoiceCredit />
         </div>

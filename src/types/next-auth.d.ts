@@ -13,11 +13,13 @@ declare module "next-auth" {
 
   interface User {
     id: string;
+    passwordVersion?: number;
   }
 }
 
 declare module "next-auth/jwt" {
   interface JWT {
     id?: string;
+    passwordVersion?: number;
   }
 }

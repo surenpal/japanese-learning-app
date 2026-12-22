@@ -171,7 +171,11 @@ export default async function LandingPage() {
 
       <footer className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-8 text-sm text-ink-mute sm:px-6">
         <p>© {new Date().getFullYear()} Watashi No Nihongo</p>
-        <Link href="/credits" className="underline underline-offset-2">Sources and credits</Link>
+        <nav aria-label="About this site" className="flex flex-wrap gap-x-5 gap-y-2">
+          <Link href="/privacy" className="underline underline-offset-2">Privacy</Link>
+          <Link href="/terms" className="underline underline-offset-2">Terms</Link>
+          <Link href="/credits" className="underline underline-offset-2">Sources and credits</Link>
+        </nav>
       </footer>
     </div>
   );

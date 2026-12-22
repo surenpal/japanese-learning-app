@@ -29,6 +29,18 @@ AUTH_SECRET="..."
 GROQ_API_KEY="..."
 ```
 
+To let learners reset a forgotten password, the app also needs an account to send email from:
+
+```bash
+# A Gmail address made for the app. It is also shown as the contact address on the privacy and terms pages
+EMAIL_ADDRESS="..."
+
+# A Google app password for that address, from https://myaccount.google.com/apppasswords (not its normal password)
+EMAIL_PASSWORD="..."
+```
+
+Gmail allows 500 emails a day. Once the app has its own domain, any email service with an SMTP login can take over: set `EMAIL_HOST`, `EMAIL_USER` (when the login is not the address), and `EMAIL_PORT` (465 by default). Update the list of services on the privacy page (`src/app/privacy/page.tsx`) at the same time.
+
 On hosts with a connection pooler (such as Vercel with Neon), you can also set `DATABASE_URL_UNPOOLED` to a direct connection. Prisma migrations use it when it is set.
 
 The site's own address, used in search listings and the sitemap, follows the main domain of the Vercel project. After you add a new domain there, deploy again and make the old address redirect to it. Set `NEXT_PUBLIC_SITE_URL` (such as `https://example.com`) only to use another address.

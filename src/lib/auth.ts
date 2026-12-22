@@ -9,6 +9,9 @@ const loginSchema = z.object({
   password: z.string().min(6),
 });
 
+/** Changes with every password reset. A sign-in remembers it, so a reset also ends the sign-ins of an intruder. */
+const passwordVersion = (user: { passwordChangedAt: Date | null }) => user.passwordChangedAt?.getTime() ?? 0;
+
 export const { handlers, signIn, signOut, auth } = NextAuth({
   session: { strategy: "jwt" },
   secret: process.env.AUTH_SECRET,
@@ -42,6 +45,7 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
             email: user.email,
             name: user.name,
             image: user.image,
+            passwordVersion: passwordVersion(user),
           };
         } catch (err) {
           console.error("[AUTH ERROR]", err);
@@ -52,7 +56,22 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
   ],
   callbacks: {
     async jwt({ token, user }) {
-      if (user?.id) token.id = user.id;
+      if (user?.id) {
+        token.id = user.id;
+        token.passwordVersion = user.passwordVersion;
+        return token;
+      }
+      if (!token.id) return token;
+      let current;
+      try {
+        current = await prisma.user.findUnique({ where: { id: token.id }, select: { passwordChangedAt: true } });
+      } catch (err) {
+        // A database hiccup should not sign everyone out.
+        console.error("[SESSION CHECK ERROR]", err);
+        return token;
+      }
+      // Null ends the sign-in: the account is gone, or its password was reset after this sign-in.
+      if (!current || passwordVersion(current) !== (token.passwordVersion ?? 0)) return null;
       return token;
     },
     async session({ session, token }) {

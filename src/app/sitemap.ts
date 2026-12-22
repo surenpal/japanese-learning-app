@@ -21,5 +21,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ];
     }),
   );
-  return ["/", "/jlpt", "/hiragana-katakana", "/particles", ...levels.flat(), "/credits"].map((path) => ({ url: absoluteUrl(path) }));
+  return ["/", "/jlpt", "/hiragana-katakana", "/particles", ...levels.flat(), "/privacy", "/terms", "/credits"].map((path) => ({ url: absoluteUrl(path) }));
 }

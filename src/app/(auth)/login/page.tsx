@@ -42,6 +42,7 @@ export default function LoginPage() {
         <FormError>{error}</FormError>
         <Field label="Email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
         <Field label="Password" type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} required />
+        <Link href="/forgot-password" className="self-start text-sm font-bold text-ink-soft underline underline-offset-4 hover:text-ink">Forgot your password?</Link>
         <Button type="submit" size="lg" disabled={loading} className="mt-2 w-full">{loading ? "Signing in" : "Sign in"}</Button>
       </form>
     </AuthShell>

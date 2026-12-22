@@ -24,6 +24,8 @@ export function DashboardShell({ user, locale = "en", children }: DashboardShell
         </main>
         {/* pb leaves room for the bottom bar and the chat button on phones */}
         <footer className="flex flex-wrap gap-x-5 gap-y-1 px-4 pb-40 text-xs text-ink-mute sm:px-6 lg:px-10 lg:pb-8">
+          <Link href="/privacy" className="underline underline-offset-2">Privacy</Link>
+          <Link href="/terms" className="underline underline-offset-2">Terms</Link>
           <Link href="/credits" className="underline underline-offset-2">Sources and credits</Link>
           <VoiceCredit />
         </footer>
