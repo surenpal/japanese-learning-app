@@ -1,144 +1,76 @@
+import type { Metadata } from "next";
 import Link from "next/link";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { ChevronRight } from "lucide-react";
+import { StationCode } from "@/components/brand/station";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { PageHeader } from "@/components/ui/page-header";
 import { Progress } from "@/components/ui/progress";
-import { BookOpen, FileText, Grid3x3 } from "lucide-react";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
-import { JLPT_LEVELS, LEVEL_DESCRIPTIONS, LEVEL_COLORS } from "@/lib/utils";
+import { LINES, lineOf } from "@/lib/levels";
+import { currentLevel } from "@/lib/next-station";
+import { JLPT_LEVELS } from "@/lib/utils";
 
-export default async function JLPTPage() {
+export const metadata: Metadata = { title: "Learn" };
+
+export default async function LearnPage() {
   const session = await auth();
   const userId = session!.user!.id as string;
 
-  // Get lesson counts and user progress per level
-  const levelData = await Promise.all(
-    JLPT_LEVELS.map(async (level) => {
-      const totalLessons = await prisma.lesson.count({
-        where: { examType: "JLPT", level },
-      });
-      const completed = await prisma.userProgress.count({
-        where: { userId, completed: true, lesson: { level } },
-      });
-      return { level, totalLessons, completed };
-    })
-  );
+  const [totals, finished, here] = await Promise.all([
+    prisma.lesson.groupBy({ by: ["level"], where: { examType: "JLPT" }, _count: true }),
+    prisma.userProgress.findMany({
+      where: { userId, completed: true, lesson: { examType: "JLPT" } },
+      select: { lesson: { select: { level: true } } },
+    }),
+    currentLevel(userId),
+  ]);
+
+  const lines = JLPT_LEVELS.map((level) => ({
+    level,
+    line: lineOf(level),
+    total: totals.find((t) => t.level === level)?._count ?? 0,
+    done: finished.filter((p) => p.lesson.level === level).length,
+  }));
 
   return (
-    <div className="max-w-5xl mx-auto space-y-6">
-      <div>
-        <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-100">JLPT Preparation</h1>
-        <p className="text-gray-500 text-sm mt-1">
-          Japanese Language Proficiency Test — N5 (Beginner) to N1 (Advanced)
-        </p>
-      </div>
+    <div className="mx-auto max-w-3xl space-y-6">
+      <PageHeader title="Choose a line">All lines are open. Change whenever a lesson feels too easy or too hard.</PageHeader>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-        {levelData.map(({ level, totalLessons, completed }) => {
-          const pct = totalLessons > 0 ? Math.round((completed / totalLessons) * 100) : 0;
-          const comingSoon = totalLessons === 0;
-          return (
-            <Card key={level} className={comingSoon ? "opacity-70" : "hover:shadow-md transition-shadow"}>
-              <CardHeader className="pb-3">
-                <div className="flex items-start justify-between">
-                  <Badge variant={level as keyof typeof LEVEL_COLORS} className="text-base px-3 py-0.5">
-                    {level}
-                  </Badge>
-                  {completed === totalLessons && totalLessons > 0 && (
-                    <span className="text-xs text-green-600 font-medium">✓ Complete</span>
-                  )}
-                  {comingSoon && (
-                    <span className="text-xs text-gray-500 dark:text-gray-400 font-medium">Coming soon</span>
-                  )}
-                </div>
-                <CardTitle className="mt-2">{level} — {levelLabel(level)}</CardTitle>
-                <CardDescription>{LEVEL_DESCRIPTIONS[level]}</CardDescription>
-              </CardHeader>
-              {comingSoon ? (
-                <CardContent>
-                  <p className="text-sm text-gray-500 dark:text-gray-400">
-                    Lessons for this level are being prepared. Check back later!
-                  </p>
-                </CardContent>
-              ) : (
-                <CardContent className="space-y-4">
-                  <div>
-                    <div className="flex justify-between text-xs text-gray-500 dark:text-gray-400 mb-1">
-                      <span>{completed} / {totalLessons} lessons</span>
-                      <span>{pct}%</span>
-                    </div>
-                    <Progress value={pct} />
-                  </div>
-                  <div className="flex gap-2 flex-wrap">
-                    <Button size="sm" variant="outline" asChild>
-                      <Link href={`/jlpt/${level.toLowerCase()}/grammar`}>
-                        <FileText className="w-3.5 h-3.5" />
-                        Grammar
-                      </Link>
-                    </Button>
-                    <Button size="sm" variant="outline" asChild>
-                      <Link href={`/jlpt/${level.toLowerCase()}/vocabulary`}>
-                        <BookOpen className="w-3.5 h-3.5" />
-                        Vocabulary
-                      </Link>
-                    </Button>
-                    <Button size="sm" variant="outline" asChild>
-                      <Link href={`/jlpt/${level.toLowerCase()}/kanji`}>
-                        <Grid3x3 className="w-3.5 h-3.5" />
-                        Kanji
-                      </Link>
-                    </Button>
-                  </div>
-                  <Button className="w-full" size="sm" asChild>
-                    <Link href={`/jlpt/${level.toLowerCase()}`}>
-                      {completed > 0 ? "Continue studying" : "Start studying"}
-                    </Link>
-                  </Button>
-                </CardContent>
-              )}
-            </Card>
-          );
-        })}
-      </div>
+      <Link href="/hiragana-katakana" data-line="kana" className="flex items-center gap-4 rounded-2xl border border-line bg-surface p-4 hover:border-ink-mute sm:p-5">
+        <StationCode line="kana" />
+        <span className="min-w-0 flex-1">
+          <span className="block font-display text-lg font-black leading-tight">{LINES.kana.name}</span>
+          <span className="mt-1 block text-sm text-ink-mute">{LINES.kana.desc}</span>
+        </span>
+        <ChevronRight aria-hidden className="h-5 w-5 shrink-0 text-ink-mute" />
+      </Link>
 
-      {/* Resources */}
-      <Card>
-        <CardHeader>
-          <CardTitle className="text-base">Recommended Resources</CardTitle>
-        </CardHeader>
-        <CardContent>
-          <div className="flex flex-wrap gap-2 text-sm">
-            {[
-              { name: "JLPT Official", url: "https://www.jlpt.jp" },
-              { name: "JLPT Pro", url: "https://jlptpro.com/" },
-              { name: "TryJLPT", url: "https://tryjlpt.com" },
-              { name: "Nihongo-Pro", url: "https://www.nihongo-pro.com" },
-            ].map((r) => (
-              <a
-                key={r.name}
-                href={r.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-3 py-1.5 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 hover:bg-gray-50 dark:hover:bg-gray-700 text-gray-600 dark:text-gray-300 transition-colors"
-              >
-                {r.name} ↗
-              </a>
-            ))}
-          </div>
-        </CardContent>
-      </Card>
+      <ul className="space-y-3">
+        {lines.map(({ level, line, total, done }) => (
+          <li key={level} data-line={line.id}>
+            <Link href={`/jlpt/${line.id}`} className="flex items-stretch overflow-hidden rounded-2xl border border-line bg-surface hover:border-ink-mute">
+              <span aria-hidden className="w-2.5 shrink-0 bg-(--line-color)" />
+              <span className="flex min-w-0 flex-1 items-center gap-4 p-4 sm:p-5">
+                <StationCode line={line.id} />
+                <span className="min-w-0 flex-1">
+                  <span className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                    <span className="font-display text-lg font-black leading-tight">{line.name}</span>
+                    {level === here && <Badge variant="brand">You are here</Badge>}
+                    {total > 0 && done === total && <Badge variant="ok">Complete</Badge>}
+                  </span>
+                  <span className="mt-1 block text-sm text-ink-mute">{line.stage}. {line.desc}</span>
+                  <span className="mt-3 flex items-center gap-3">
+                    <Progress value={done} max={total} label={`${level} lessons done`} className="h-2" />
+                    <span className="shrink-0 text-sm tabular-nums text-ink-mute">{done} of {total}</span>
+                  </span>
+                </span>
+                <ChevronRight aria-hidden className="h-5 w-5 shrink-0 text-ink-mute" />
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
     </div>
   );
-}
-
-function levelLabel(level: string) {
-  const map: Record<string, string> = {
-    N5: "Beginner",
-    N4: "Elementary",
-    N3: "Intermediate",
-    N2: "Upper-Intermediate",
-    N1: "Advanced",
-  };
-  return map[level] ?? "";
 }

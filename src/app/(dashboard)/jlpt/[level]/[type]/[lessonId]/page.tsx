@@ -1,11 +1,13 @@
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/db";
 import { auth } from "@/lib/auth";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
+import { StationSign } from "@/components/brand/station";
+import { JpText } from "@/components/ui/jp-text";
+import { lineOf } from "@/lib/levels";
+import { countLabel, levelTracks, pickNext } from "@/lib/next-station";
 import { CompleteLessonButton } from "@/components/lessons/complete-lesson-button";
 import { KanjiCardSection } from "@/components/kanji/kanji-card-section";
 import { GrammarPointCard, type GrammarUsage } from "@/components/lessons/grammar-point-card";
@@ -13,7 +15,7 @@ import { SpeakButton, SpeakButtons } from "@/components/audio/speak-button";
 import { getLocale } from "@/lib/get-locale";
 import { DEFAULT_LOCALE } from "@/lib/i18n-config";
 import { loadMessages } from "@/lib/load-messages";
-import { lessonNeighbours, PATH_STEPS, stepIndex, type PathContentType } from "@/lib/learning-path";
+import { PATH_STEPS } from "@/lib/learning-path";
 
 type Messages = Record<string, unknown>;
 
@@ -71,34 +73,44 @@ export default async function LessonDetailPage({
 
   const done = lesson.userProgress[0]?.completed ?? false;
   const lessonScore = lesson.userProgress[0]?.score ?? null;
-  const nav = await lessonNeighbours(level, contentType as PathContentType, lesson.id);
-  const stepNo = stepIndex(contentType) + 1;
+  const line = lineOf(level);
+  const itemCount = lesson.grammarItems.length + lesson.vocabularyItems.length + lesson.kanjiItems.length;
+
+  const tracks = await levelTracks(userId, level);
+  const track = tracks.find((t) => t.contentType === contentType)!;
+  const position = track.items.findIndex((l) => l.id === lesson.id);
+  const toLink = (l?: { href: string; title: string }) => (l ? { href: l.href, label: l.title } : null);
+  const neighbours = { prev: toLink(track.items[position - 1]), next: toLink(track.items[position + 1]) };
+  // Where to go afterwards: worked out as if this lesson were finished.
+  const following = pickNext(
+    tracks.map((t) => {
+      const items = t.items.map((l) => (l.id === lesson.id ? { ...l, done: true } : l));
+      return { ...t, items, done: items.filter((l) => l.done).length, next: items.find((l) => !l.done) };
+    }),
+  );
+
   // Grammar lessons have their own quiz questions; word and kanji quizzes are made from the lesson's items.
   const hasQuiz =
     lesson._count.quizQuestions > 0 || lesson.vocabularyItems.length >= 4 || lesson.kanjiItems.length >= 4;
 
   return (
     <div className="max-w-3xl mx-auto space-y-6">
-      {/* Header */}
-      <div className="flex items-center gap-3">
-        <Button variant="ghost" size="icon" asChild className="rounded-xl">
-          <Link href={`/jlpt/${levelParam}/${type}`}>
-            <ArrowLeft className="w-4 h-4" />
-          </Link>
-        </Button>
-        <Badge variant={level}>{level}</Badge>
-        <h1 className="text-xl font-bold text-gray-900 dark:text-gray-100">{lesson.title}</h1>
-      </div>
+      <Link href={`/jlpt/${levelParam}/${type}`} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-ink-soft hover:text-ink">
+        <ArrowLeft aria-hidden className="h-4 w-4" /> All {level} {track.one} lessons
+      </Link>
 
-      {/* Where this lesson sits in the level's path */}
-      <p className="text-xs font-medium text-gray-400 dark:text-gray-500">
-        Step {stepNo} of 4: {nav.step.label} · Lesson {nav.position} of {nav.total}
-        {lessonScore != null && <> · Last quiz score {lessonScore}%</>}
-      </p>
+      <StationSign
+        as="h1"
+        line={line.id}
+        number={position + 1}
+        ja={line.ja}
+        title={lesson.title}
+        sub={<>{countLabel(type, itemCount)}{lessonScore != null && <>, last quiz {lessonScore}%</>}</>}
+        {...neighbours}
+      />
 
-      {lesson.description && (
-        <p className="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">{lesson.description}</p>
-      )}
+      {/* Word and kanji lessons only list their items here, which the cards already show */}
+      {contentType === "GRAMMAR" && lesson.description && <p className="max-w-prose leading-relaxed text-ink-soft">{lesson.description}</p>}
 
       {/* Grammar items */}
       {contentType === "GRAMMAR" &&
@@ -136,32 +148,26 @@ export default async function LessonDetailPage({
       {contentType === "VOCABULARY" && (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {lesson.vocabularyItems.map((v) => (
-            <Card key={v.id} className="hover:shadow-md transition-all duration-200">
-              <CardContent className="pt-5 space-y-3">
+            <Card key={v.id}>
+              <CardContent className="space-y-3 pt-5 sm:pt-6">
                 <div className="flex items-start justify-between gap-3">
-                  <div>
-                    <p lang="ja" className="text-3xl font-bold text-gray-900 dark:text-gray-100">{v.word}</p>
-                    <p lang="ja" className="text-sm text-indigo-500 dark:text-indigo-400 font-medium mt-0.5">{v.reading}</p>
+                  <div className="min-w-0">
+                    <p lang="ja" className="font-study text-4xl leading-tight">{v.word}</p>
+                    {v.reading !== v.word && <p lang="ja" className="mt-1 text-ink-mute">{v.reading}</p>}
                   </div>
                   <SpeakButton text={v.word} reading={v.reading} size="md" />
                 </div>
-                <p className="text-sm text-gray-500 dark:text-gray-400 uppercase tracking-wide font-semibold">
-                  {tVocab(messages, english, v.word, "meaning", v.meaning)}
-                </p>
+                <p className="text-lg font-bold leading-snug">{tVocab(messages, english, v.word, "meaning", v.meaning)}</p>
                 {v.example && (
-                  <div className="flex items-start justify-between gap-3">
-                  <div className="border-l-2 border-blue-400 dark:border-blue-500 pl-3 space-y-0.5">
-                    <p className="text-sm text-gray-700 dark:text-gray-300">{v.example}</p>
-                    {v.hiragana && (
-                      <p className="text-sm text-gray-500 dark:text-gray-400">{v.hiragana}</p>
-                    )}
+                  <div className="space-y-0.5 border-t border-line pt-3">
+                    <div className="flex items-start justify-between gap-3">
+                      <JpText text={v.example} className="block text-[1.0625rem] leading-relaxed" />
+                      <SpeakButtons text={v.example} reading={v.hiragana} />
+                    </div>
+                    {v.hiragana && <p lang="ja" className="text-sm text-ink-mute">{v.hiragana}</p>}
                     {v.exampleTrans && (
-                      <p className="text-xs text-gray-400 dark:text-gray-500">
-                        {tVocab(messages, english, v.word, "exampleTrans", v.exampleTrans)}
-                      </p>
+                      <p className="text-sm text-ink-soft">{tVocab(messages, english, v.word, "exampleTrans", v.exampleTrans)}</p>
                     )}
-                  </div>
-                  <SpeakButtons text={v.example} reading={v.hiragana} />
                   </div>
                 )}
               </CardContent>
@@ -178,8 +184,8 @@ export default async function LessonDetailPage({
             const tCommonWords = tStrArr(messages, "kanji", k.character, "commonWords");
             const mergedWords = originalWords?.map((w, i) => [w[0], w[1], tCommonWords?.[i] ?? w[2]]);
             return (
-              <Card key={k.id} className="hover:shadow-md transition-all duration-200">
-                <CardContent className="pt-5 space-y-4">
+              <Card key={k.id}>
+                <CardContent className="space-y-4 pt-5 sm:pt-6">
                   <KanjiCardSection
                     character={k.character}
                     meaning={tStr(messages, "kanji", k.character, "meaning") ?? k.meaning}
@@ -189,21 +195,15 @@ export default async function LessonDetailPage({
                     commonWords={mergedWords ?? originalWords}
                   />
 
-                  {/* Sentence */}
                   {k.example && (
-                    <div className="space-y-1">
-                      <div className="flex items-center justify-between gap-3">
-                        <p className="text-sm font-semibold text-purple-600 dark:text-purple-400">Sentence:</p>
+                    <div className="space-y-0.5 border-t border-line pt-4">
+                      <div className="flex items-start justify-between gap-3">
+                        <JpText text={k.example} className="block text-[1.0625rem] leading-relaxed" />
                         <SpeakButtons text={k.example} reading={k.hiragana} />
                       </div>
-                      <p className="text-sm text-gray-800 dark:text-gray-200">{k.example}</p>
-                      {k.hiragana && (
-                        <p className="text-sm text-gray-500 dark:text-gray-400">{k.hiragana}</p>
-                      )}
+                      {k.hiragana && <p lang="ja" className="text-sm text-ink-mute">{k.hiragana}</p>}
                       {k.exampleTrans && (
-                        <p className="text-sm text-gray-400 dark:text-gray-500">
-                          {tStr(messages, "kanji", k.character, "exampleTrans") ?? k.exampleTrans}
-                        </p>
+                        <p className="text-sm text-ink-soft">{tStr(messages, "kanji", k.character, "exampleTrans") ?? k.exampleTrans}</p>
                       )}
                     </div>
                   )}
@@ -211,7 +211,7 @@ export default async function LessonDetailPage({
               </Card>
             );
           })}
-          <p className="text-xs text-gray-400 dark:text-gray-500">
+          <p className="text-xs text-ink-mute">
             Stroke order from{" "}
             <a href="https://kanjivg.tagaini.net" target="_blank" rel="noopener noreferrer" className="underline">KanjiVG</a>
             {" "}(
@@ -223,7 +223,7 @@ export default async function LessonDetailPage({
 
       {/* The N1 words, kanji and many of the sentences come from open data that asks for credit */}
       {level === "N1" && contentType !== "GRAMMAR" && (
-        <p className="text-xs text-gray-400 dark:text-gray-500">
+        <p className="text-xs text-ink-mute">
           Meanings and kanji readings from{" "}
           <a href="https://www.edrdg.org/edrdg/licence.html" target="_blank" rel="noopener noreferrer" className="underline">JMdict and KANJIDIC2</a>
           {" "}(CC BY-SA 4.0). Some example sentences from{" "}
@@ -234,47 +234,14 @@ export default async function LessonDetailPage({
         </p>
       )}
 
-      {/* Actions */}
-      <div className="flex flex-wrap items-start gap-3 pt-2">
-        <CompleteLessonButton
-          lessonId={lessonId}
-          done={done}
-          hasCards={lesson.vocabularyItems.length + lesson.kanjiItems.length > 0}
-        />
-        {hasQuiz && (
-          <Button variant="secondary" asChild>
-            <Link href={`/quizzes?lessonId=${lesson.id}`}>Quiz on this lesson</Link>
-          </Button>
-        )}
-      </div>
-
-      {/* Previous / next in the path */}
-      <div className="flex flex-col sm:flex-row gap-3 justify-between border-t border-gray-100 dark:border-gray-800 pt-4">
-        {nav.prev ? (
-          <Button variant="ghost" asChild className="justify-start h-auto py-2">
-            <Link href={nav.prev.href}>
-              <ArrowLeft className="w-4 h-4" />
-              <span className="text-left">
-                <span className="block text-xs text-gray-400">Previous</span>
-                {nav.prev.label}
-              </span>
-            </Link>
-          </Button>
-        ) : (
-          <span />
-        )}
-        {nav.next && (
-          <Button variant={nav.nextIsNewStep ? "default" : "outline"} asChild className="justify-end h-auto py-2">
-            <Link href={nav.next.href}>
-              <span className="text-right">
-                <span className="block text-xs opacity-70">{nav.nextIsNewStep ? "Next step" : "Next lesson"}</span>
-                {nav.next.label}
-              </span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </Button>
-        )}
-      </div>
+      <CompleteLessonButton
+        lessonId={lessonId}
+        done={done}
+        cards={lesson.vocabularyItems.length + lesson.kanjiItems.length}
+        quizHref={hasQuiz ? `/quizzes?lessonId=${lesson.id}` : undefined}
+        next={following ? { href: following.href, title: following.title, detail: countLabel(following.track.type, following.count) } : null}
+        line={line.id}
+      />
     </div>
   );
 }

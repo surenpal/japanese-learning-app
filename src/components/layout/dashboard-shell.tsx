@@ -1,30 +1,34 @@
-"use client";
-import { useState } from "react";
+import Link from "next/link";
 import { Sidebar } from "@/components/layout/sidebar";
 import { Navbar } from "@/components/layout/navbar";
 import { VoiceCredit } from "@/components/audio/voice-credit";
+import { TabBar } from "@/components/layout/tab-bar";
 
 interface DashboardShellProps {
-  user?: { name?: string | null; email?: string | null; image?: string | null };
+  user?: { name?: string | null; email?: string | null };
   locale?: string;
   children: React.ReactNode;
 }
 
-export function DashboardShell({ user, locale, children }: DashboardShellProps) {
-  const [sidebarOpen, setSidebarOpen] = useState(false);
-
+export function DashboardShell({ user, locale = "en", children }: DashboardShellProps) {
   return (
-    <div className="flex h-screen overflow-hidden bg-gray-50 dark:bg-gray-950">
-      <Sidebar open={sidebarOpen} onClose={() => setSidebarOpen(false)} />
-      <div className="flex flex-col flex-1 overflow-hidden">
-        <Navbar user={user} locale={locale} onMenuClick={() => setSidebarOpen(true)} />
-        <main className="flex-1 overflow-y-auto p-6">
+    <div className="lg:grid lg:grid-cols-[15.5rem_minmax(0,1fr)]">
+      <a href="#main" className="sr-only z-60 rounded-xl bg-ink px-4 py-2 font-bold text-paper focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
+        Skip to content
+      </a>
+      <Sidebar user={user} locale={locale} />
+      <div className="flex min-h-dvh min-w-0 flex-col">
+        <Navbar />
+        <main id="main" tabIndex={-1} className="flex-1 px-4 pb-10 pt-6 outline-none sm:px-6 lg:px-10 lg:pt-9">
           {children}
-          <footer className="mx-auto mt-12 max-w-4xl border-t border-line pt-4">
-            <VoiceCredit />
-          </footer>
         </main>
+        {/* pb leaves room for the bottom bar and the chat button on phones */}
+        <footer className="flex flex-wrap gap-x-5 gap-y-1 px-4 pb-40 text-xs text-ink-mute sm:px-6 lg:px-10 lg:pb-8">
+          <Link href="/credits" className="underline underline-offset-2">Sources and credits</Link>
+          <VoiceCredit />
+        </footer>
       </div>
+      <TabBar user={user} locale={locale} />
     </div>
   );
 }

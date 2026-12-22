@@ -11,11 +11,12 @@ export function ThemeToggle() {
       variant="ghost"
       size="icon"
       onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
-      title="Toggle theme"
+      title="Light or dark"
+      aria-label="Switch between light and dark"
       suppressHydrationWarning
     >
-      <Sun className="w-4 h-4 text-gray-500 dark:hidden" suppressHydrationWarning />
-      <Moon className="w-4 h-4 text-gray-500 hidden dark:block" suppressHydrationWarning />
+      <Sun className="h-5 w-5 dark:hidden" suppressHydrationWarning />
+      <Moon className="hidden h-5 w-5 dark:block" suppressHydrationWarning />
     </Button>
   );
 }

@@ -1,6 +1,7 @@
 'use client';
 
-import { Fragment, useRef, useState } from 'react';
+import { useRef, useState } from 'react';
+import { Play } from 'lucide-react';
 import { KanjiStrokeOrder, KanjiStrokeOrderHandle } from './kanji-stroke-order';
 import { Button } from '@/components/ui/button';
 import { SpeakButton } from '@/components/audio/speak-button';
@@ -19,58 +20,53 @@ export function KanjiCardSection({ character, meaning, onyomi, kunyomi, strokeCo
   const [loaded, setLoaded] = useState(false);
   const hasCommonWords = commonWords && commonWords.length > 0;
 
-  return (
-    <div className="space-y-4">
-      {/* Row 1: SVG + reading info */}
-      <div className="flex gap-6 items-start">
-        <KanjiStrokeOrder ref={strokeRef} character={character} onLoaded={() => setLoaded(true)} />
-        <div className="space-y-1.5 text-sm pt-1 flex-1">
-          <p className="font-semibold text-gray-900 dark:text-gray-100 text-base">{meaning}</p>
-          {onyomi && (
-            <div className="flex gap-2 items-center">
-              <span className="text-xs text-gray-400 w-6">音</span>
-              <span className="text-gray-600 dark:text-gray-300">{onyomi}</span>
-            </div>
-          )}
-          {kunyomi && (
-            <div className="flex gap-2 items-center">
-              <span className="text-xs text-gray-400 w-6">訓</span>
-              <span className="text-gray-600 dark:text-gray-300">{kunyomi}</span>
-            </div>
-          )}
-          {strokeCount && (
-            <p className="text-xs text-gray-400 dark:text-gray-500">{strokeCount} Strokes</p>
-          )}
-        </div>
-      </div>
+  const readings = [
+    { ja: "音", label: "Chinese-style reading", value: onyomi },
+    { ja: "訓", label: "Japanese reading", value: kunyomi },
+  ].filter((r) => r.value);
 
-      {/* Row 2: Stroke Order button + Common Words, both from the same left margin */}
-      {loaded && (
-        <div className="space-y-2">
-          <Button
-            size="sm"
-            className="text-xs h-7 px-3 bg-green-600 hover:bg-green-700 text-white"
-            onClick={() => strokeRef.current?.strokeOrder()}
-          >
-            Stroke Order
+  return (
+    <div className="grid gap-5 sm:grid-cols-[auto_1fr]">
+      <div className="flex items-center gap-4 sm:flex-col sm:items-stretch sm:gap-2">
+        <KanjiStrokeOrder ref={strokeRef} character={character} onLoaded={() => setLoaded(true)} />
+        {loaded && (
+          <Button size="sm" variant="secondary" onClick={() => strokeRef.current?.strokeOrder()}>
+            <Play aria-hidden className="h-4 w-4" /> Write it
           </Button>
-          {hasCommonWords && (
-            <p className="text-sm font-semibold text-purple-600 dark:text-purple-400">Common Words：</p>
-          )}
-          {hasCommonWords && (
-            <div className="grid grid-cols-[auto_auto_auto_1fr] items-center gap-x-4 gap-y-1 text-sm text-gray-700 dark:text-gray-300">
-              {commonWords.map((w, i) => (
-                <Fragment key={i}>
-                  <SpeakButton text={w[0]} reading={w[1]} />
-                  <span className="font-medium">{w[0]}</span>
-                  <span className="text-gray-500 dark:text-gray-400">{w[1]}</span>
-                  <span>{w[2]}</span>
-                </Fragment>
-              ))}
-            </div>
-          )}
+        )}
+      </div>
+      <div className="min-w-0 space-y-3">
+        <div>
+          <h2 className="text-xl font-bold leading-snug">{meaning}</h2>
+          {strokeCount && <p className="text-sm text-ink-mute">{strokeCount} {strokeCount === 1 ? "stroke" : "strokes"}</p>}
         </div>
-      )}
+        <dl className="space-y-1.5">
+          {readings.map((r) => (
+            <div key={r.ja} className="flex items-baseline gap-2.5">
+              <dt title={r.label} className="rounded-md bg-sunk px-1.5 text-sm text-ink-soft">
+                <span lang="ja" aria-hidden>{r.ja}</span>
+                <span className="sr-only">{r.label}</span>
+              </dt>
+              <dd lang="ja" className="text-[1.0625rem]">{r.value}</dd>
+            </div>
+          ))}
+        </dl>
+        {hasCommonWords && (
+          <table className="text-[0.9375rem]">
+            <caption className="mb-1 text-left text-sm font-bold">Words that use it</caption>
+            <tbody>
+              {commonWords.map((w, i) => (
+                <tr key={i} className="align-middle">
+                  <td className="py-1 pr-3"><SpeakButton text={w[0]} reading={w[1]} /></td>
+                  <td lang="ja" className="py-0.5 pr-4 text-[1.0625rem] font-semibold">{w[0]}</td>
+                  <td lang="ja" className="py-0.5 pr-4 text-ink-mute">{w[1]}</td>
+                  <td className="py-0.5">{w[2]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
+      </div>
     </div>
   );
 }

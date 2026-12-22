@@ -90,18 +90,18 @@ export const KanjiStrokeOrder = forwardRef<KanjiStrokeOrderHandle, Props>(
 
     if (data === null) {
       return (
-        <div className="w-28 h-28 flex-shrink-0 flex items-center justify-center bg-gray-50 dark:bg-gray-700/60 rounded-xl border border-gray-100 dark:border-gray-600">
-          <span className="text-5xl font-bold text-gray-900 dark:text-gray-100">{character}</span>
+        <div className="w-28 h-28 flex-shrink-0 flex items-center justify-center rounded-xl border border-line bg-paper">
+          <span className="font-study text-6xl" lang="ja">{character}</span>
         </div>
       );
     }
 
     return (
-      <div className="w-28 h-28 flex-shrink-0 bg-gray-50 dark:bg-gray-700/60 rounded-xl border border-gray-100 dark:border-gray-600 p-1">
+      <div className="w-28 h-28 flex-shrink-0 rounded-xl border border-line bg-paper p-1">
         {data && (
           <svg viewBox="0 0 109 109" className="w-full h-full" role="img" aria-label={`Stroke order of ${character}`}>
             {/* Faint outline of the whole kanji, so the learner sees where the strokes go. */}
-            <g className="text-gray-200 dark:text-gray-600" fill="none" stroke="currentColor" strokeWidth={4} strokeLinecap="round" strokeLinejoin="round">
+            <g className="text-line" fill="none" stroke="currentColor" strokeWidth={4} strokeLinecap="round" strokeLinejoin="round">
               {data.strokes.map((d, i) => <path key={i} d={d} />)}
             </g>
             <g fill="none" strokeWidth={4} strokeLinecap="round" strokeLinejoin="round">

@@ -86,7 +86,8 @@ async function record(q: Source, explanation: string): Promise<Question> {
     test: q.test,
     mondai: q.mondai,
     type: q.type,
-    question: q.mondai <= 2 ? `${q.situation}\n${q.question}` : q.mondai === 3 ? "Listen. Which one do you say?" : "Listen. Which answer fits?",
+    // As in the real test, what is asked is heard and not printed.
+    question: q.mondai <= 2 ? "Listen, then choose the right answer." : q.mondai === 3 ? "Listen. Which one do you say?" : "Listen. Which answer fits?",
     options: q.options,
     answer: q.answer,
     explanation,

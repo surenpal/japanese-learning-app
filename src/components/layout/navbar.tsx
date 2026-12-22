@@ -1,58 +1,27 @@
-"use client";
 import Link from "next/link";
-import { signOut } from "next-auth/react";
-import { Button } from "@/components/ui/button";
-import { ThemeToggle } from "@/components/theme-toggle";
-import { LanguagePicker } from "@/components/layout/language-picker";
-import { LogOut, Menu, User } from "lucide-react";
+import { Search } from "lucide-react";
+import { Logo } from "@/components/layout/logo";
 
-
-interface NavbarProps {
-  user?: { name?: string | null; email?: string | null; image?: string | null };
-  locale?: string;
-  onMenuClick?: () => void;
-}
-
-export function Navbar({ user, locale = "en", onMenuClick }: NavbarProps) {
+/** The top bar: the name on small screens, and search everywhere. */
+export function Navbar() {
   return (
-    <header className="sticky top-0 z-50 h-14 flex items-center justify-between px-4 bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800 shadow-sm">
-      {/* Mobile menu */}
-      <button className="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800" onClick={onMenuClick}>
-        <Menu className="w-5 h-5 text-gray-600 dark:text-gray-400" />
-      </button>
-
-      {/* Title (mobile) */}
-      <Link href="/dashboard" className="md:hidden whitespace-nowrap text-sm sm:text-base font-bold text-gray-900 dark:text-gray-100">
-        🇯🇵 Watashi No Nihongo
+    <header className="sticky top-0 z-30 flex h-16 items-center gap-3 border-b border-line bg-surface px-4 sm:px-6 lg:px-10">
+      <Link href="/dashboard" className="mr-auto rounded-xl lg:hidden">
+        <Logo compact />
       </Link>
-
-      {/* Search placeholder */}
-      <div className="hidden md:flex flex-1 max-w-md">
+      <form action="/search" role="search" className="relative hidden w-full max-w-md sm:block">
+        <Search aria-hidden className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-mute" />
         <input
-          className="w-full px-4 py-1.5 text-sm bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500 text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500"
-          placeholder="Search lessons, kanji, vocabulary..."
+          name="q"
+          type="search"
+          aria-label="Search words, kanji, grammar and lessons"
+          placeholder="Search in English, kana or kanji"
+          className="h-10 w-full rounded-xl border border-line bg-paper pl-10 pr-3 text-sm text-ink placeholder:text-ink-mute"
         />
-      </div>
-
-      {/* User */}
-      <div className="flex items-center gap-2">
-        <div className="hidden sm:flex items-center gap-2 text-sm text-gray-600 dark:text-gray-400">
-          <div className="w-8 h-8 rounded-full bg-red-100 dark:bg-red-900 flex items-center justify-center">
-            <User className="w-4 h-4 text-red-600 dark:text-red-400" />
-          </div>
-          <span className="font-medium">{user?.name ?? user?.email ?? "User"}</span>
-        </div>
-        <LanguagePicker currentLocale={locale} />
-        <ThemeToggle />
-        <Button
-          variant="ghost"
-          size="icon"
-          onClick={() => signOut({ callbackUrl: "/" })}
-          title="Sign out"
-        >
-          <LogOut className="w-4 h-4 text-gray-500 dark:text-gray-400" />
-        </Button>
-      </div>
+      </form>
+      <Link href="/search" aria-label="Search" className="flex h-11 w-11 items-center justify-center rounded-xl text-ink-soft hover:bg-ink/6 sm:hidden">
+        <Search aria-hidden className="h-5 w-5" />
+      </Link>
     </header>
   );
 }
