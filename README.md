@@ -31,6 +31,12 @@ GROQ_API_KEY="..."
 
 On hosts with a connection pooler (such as Vercel with Neon), you can also set `DATABASE_URL_UNPOOLED` to a direct connection. Prisma migrations use it when it is set.
 
+The site's own address, used in search listings and the sitemap, follows the main domain of the Vercel project. After you add a new domain there, deploy again and make the old address redirect to it. Set `NEXT_PUBLIC_SITE_URL` (such as `https://example.com`) only to use another address.
+
+## What is open without an account
+
+The kana and particle pages, all N5 lessons, and the first three lessons of each track on the other levels can be read by anyone and are listed in `/sitemap.xml`. Everything personal, and the other lessons, need an account. The rule is in `src/lib/public-access.ts`.
+
 ## Running locally
 
 You need Node.js 20 or later and a PostgreSQL database.

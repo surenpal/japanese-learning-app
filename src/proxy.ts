@@ -1,14 +1,17 @@
 import { auth } from "@/lib/auth";
 import { NextResponse } from "next/server";
+import { isPublicStudyPage } from "@/lib/public-access";
 
 const publicRoutes = ["/", "/login", "/register", "/credits"];
 
 export default auth((req) => {
   const { nextUrl, auth: session } = req;
-  const isPublic = publicRoutes.includes(nextUrl.pathname);
+  const isPublic = publicRoutes.includes(nextUrl.pathname) || isPublicStudyPage(nextUrl.pathname);
 
   if (!session && !isPublic) {
-    return NextResponse.redirect(new URL("/login", nextUrl));
+    const login = new URL("/login", nextUrl);
+    login.searchParams.set("next", nextUrl.pathname + nextUrl.search);
+    return NextResponse.redirect(login);
   }
 
   if (session && (nextUrl.pathname === "/login" || nextUrl.pathname === "/register")) {
