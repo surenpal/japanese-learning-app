@@ -41,7 +41,7 @@ function cleanHistory(messages: unknown): ChatMessage[] {
   return firstUser === -1 ? [] : recent.slice(firstUser);
 }
 
-const SYSTEM_PROMPT = `You are Sensei (先生), a friendly AI Japanese language learning assistant embedded in Nihongo Master, a Japanese learning app.
+const SYSTEM_PROMPT = `You are Sensei (先生), a friendly AI Japanese language learning assistant embedded in Watashi No Nihongo, a Japanese learning app.
 
 Your capabilities:
 1. Translate any language to Japanese — always show: Japanese text, reading in (hiragana/romaji), and meaning

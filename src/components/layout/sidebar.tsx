@@ -41,8 +41,8 @@ export function Sidebar({ open = false, onClose }: SidebarProps) {
         <div className="flex items-center gap-2">
           <span className="text-2xl">🇯🇵</span>
           <div>
-            <p className="font-bold text-gray-900 dark:text-gray-100 leading-tight">Nihongo</p>
-            <p className="text-xs text-gray-400 dark:text-gray-500">Master Japanese</p>
+            <p className="font-bold text-gray-900 dark:text-gray-100 leading-tight">Watashi No Nihongo</p>
+            <p className="text-xs text-gray-400 dark:text-gray-500">Learn Japanese</p>
           </div>
         </div>
         {/* Close button — mobile only */}
