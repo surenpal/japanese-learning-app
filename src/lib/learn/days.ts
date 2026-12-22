@@ -1,5 +1,8 @@
 /** Calendar days in the learner's own time zone, written "YYYY-MM-DD". */
 
+/** Set by the browser, read by the server. */
+export const TIMEZONE_COOKIE_NAME = "app-timezone";
+
 export function safeTimezone(tz: string | null | undefined): string {
   if (!tz) return "UTC";
   try {

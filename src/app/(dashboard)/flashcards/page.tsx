@@ -1,88 +1,105 @@
-import { auth } from "@/lib/auth";
-import { prisma } from "@/lib/db";
-import { FlashcardReviewer } from "@/components/flashcards/flashcard-reviewer";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
+import type { Metadata } from "next";
 import Link from "next/link";
-import { Brain, Plus } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { FlashcardReviewer, type ReviewCard } from "@/components/flashcards/flashcard-reviewer";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { EmptyState } from "@/components/ui/empty-state";
+import { PageHeader } from "@/components/ui/page-header";
+import { prisma } from "@/lib/db";
+import { nextCards, reviewLoad } from "@/lib/flashcards";
+import { addDays, dayIn } from "@/lib/learn/days";
+import { ensureProfile } from "@/lib/learn/record";
+import { STICKY_LAPSES } from "@/lib/learn/srs";
+import { requireUserId } from "@/lib/session";
 
-export default async function FlashcardsPage() {
-  const session = await auth();
-  const userId = session!.user!.id as string;
+export const metadata: Metadata = { title: "Review" };
 
-  const dueCards = await prisma.flashcardSRS.findMany({
-    where: { userId, nextReviewAt: { lte: new Date() } },
-    include: { vocabulary: true, kanji: true },
-    orderBy: { nextReviewAt: "asc" },
-    take: 20,
+export default async function FlashcardsPage({ searchParams }: { searchParams: Promise<{ more?: string }> }) {
+  const userId = await requireUserId();
+  const more = (await searchParams).more === "1";
+  const profile = await ensureProfile(userId);
+  const load = await reviewLoad(userId);
+  const now = new Date();
+  const [cards, openMistakes, coming, sticky] = await Promise.all([
+    nextCards(userId, load, more),
+    prisma.mistake.count({ where: { userId, fixedAt: null, dueAt: { lte: now } } }),
+    prisma.flashcardSRS.findMany({
+      where: { userId, lastReviewedAt: { not: null }, nextReviewAt: { gt: now, lte: new Date(now.getTime() + 8 * 86_400_000) } },
+      select: { nextReviewAt: true },
+    }),
+    prisma.flashcardSRS.findMany({ where: { userId, lapses: { gte: STICKY_LAPSES } }, include: { vocabulary: true, kanji: true }, orderBy: { lapses: "desc" }, take: 8 }),
+  ]);
+
+  const today = dayIn(profile.timezone, now);
+  const week = Array.from({ length: 7 }, (_, i) => {
+    const day = addDays(today, i + 1);
+    return { day, count: coming.filter((c) => dayIn(profile.timezone, c.nextReviewAt) === day).length };
   });
-
-  const totalCards = await prisma.flashcardSRS.count({ where: { userId } });
-  const upcomingCount = await prisma.flashcardSRS.count({
-    where: { userId, nextReviewAt: { gt: new Date() } },
-  });
+  const most = Math.max(1, ...week.map((d) => d.count));
+  const list: ReviewCard[] = cards.map((c) => ({
+    id: c.id, repetitions: c.repetitions, easeFactor: c.easeFactor, interval: c.interval, lapses: c.lapses, isNew: !c.lastReviewedAt,
+    vocabulary: c.vocabulary, kanji: c.kanji,
+  }));
 
   return (
-    <div className="max-w-3xl mx-auto space-y-6">
-      <div className="flex items-start justify-between">
-        <div>
-          <h1 className="text-2xl font-bold text-gray-900">Flashcards</h1>
-          <p className="text-sm text-gray-500 mt-1">
-            Spaced repetition (SM-2) — inspired by{" "}
-            <a href="https://apps.ankiweb.net" target="_blank" rel="noopener noreferrer" className="text-red-600 hover:underline">
-              Anki
-            </a>
-          </p>
-        </div>
-        <Button asChild variant="secondary">
-          <Link href="/jlpt">
-            <Plus className="w-4 h-4" />
-            Add cards
-          </Link>
-        </Button>
-      </div>
+    <div className="mx-auto max-w-3xl space-y-6">
+      <PageHeader title="Review">
+        {load.due > 0 ? `${load.dueAgain} to review and ${load.fresh} new today.` : "Each word comes back just before you would forget it."}
+      </PageHeader>
 
-      {/* Stats */}
-      <div className="grid grid-cols-3 gap-4">
-        <Card>
-          <CardContent className="pt-5 text-center">
-            <p className="text-3xl font-bold text-red-600">{dueCards.length}</p>
-            <p className="text-xs text-gray-500 mt-1">Due now</p>
-          </CardContent>
-        </Card>
-        <Card>
-          <CardContent className="pt-5 text-center">
-            <p className="text-3xl font-bold text-gray-700">{upcomingCount}</p>
-            <p className="text-xs text-gray-500 mt-1">Upcoming</p>
-          </CardContent>
-        </Card>
-        <Card>
-          <CardContent className="pt-5 text-center">
-            <p className="text-3xl font-bold text-gray-700">{totalCards}</p>
-            <p className="text-xs text-gray-500 mt-1">Total cards</p>
-          </CardContent>
-        </Card>
-      </div>
+      {openMistakes > 0 && (
+        <Link href="/review/mistakes" className="flex items-center justify-between gap-4 rounded-2xl border border-line bg-surface px-5 py-4 hover:border-ink-mute">
+          <span><strong className="text-ink">{openMistakes} old {openMistakes === 1 ? "mistake wants" : "mistakes want"} a rematch</strong><span className="block text-sm text-ink-mute">From your quizzes, tests and games</span></span>
+          <ArrowRight className="h-5 w-5 shrink-0 text-ink-mute" aria-hidden />
+        </Link>
+      )}
 
-      {dueCards.length === 0 ? (
-        <Card>
-          <CardContent className="py-16 text-center">
-            <Brain className="w-12 h-12 mx-auto text-gray-200 mb-3" />
-            <p className="text-gray-500 font-medium">No cards due right now!</p>
-            <p className="text-sm text-gray-400 mt-1">
-              {totalCards === 0
-                ? "Finish a words or kanji lesson (press \"Mark as complete\") and its cards appear here."
-                : "Come back later — your next review will be scheduled automatically."}
-            </p>
-            {totalCards === 0 && (
-              <Button className="mt-4" asChild>
-                <Link href="/jlpt">Browse JLPT lessons</Link>
-              </Button>
-            )}
-          </CardContent>
-        </Card>
+      {list.length > 0 ? (
+        <FlashcardReviewer key={list.map((c) => c.id).join()} cards={list} />
+      ) : load.total === 0 ? (
+        <EmptyState mood="hello" title="Your deck is empty" text="Finish a words or kanji lesson, and its cards appear here by themselves.">
+          <Button asChild><Link href="/jlpt">Choose a lesson</Link></Button>
+        </EmptyState>
       ) : (
-        <FlashcardReviewer cards={dueCards} />
+        <EmptyState mood="sleep" title="Nothing due right now" text={load.unseen > 0 ? `You have met today's ${load.newPerDay} new cards. ${load.unseen} more are waiting for the next days.` : "Come back tomorrow, or play something in the meantime."}>
+          {load.unseen > 0 && <Button asChild><Link href="/flashcards?more=1">Learn more today</Link></Button>}
+          <Button variant="secondary" asChild><Link href="/play">Play a game</Link></Button>
+        </EmptyState>
+      )}
+
+      {load.total > 0 && (
+        <Card>
+          <CardHeader><CardTitle>The next seven days</CardTitle></CardHeader>
+          <CardContent>
+            <ol className="grid grid-cols-7 items-end gap-2">
+              {week.map((d) => (
+                <li key={d.day} className="text-center">
+                  <span className="block text-sm tabular-nums text-ink-soft">{d.count || ""}</span>
+                  <span aria-hidden className="mx-auto mt-1 block w-full max-w-10 rounded-t-md bg-info" style={{ height: `${d.count ? Math.max(6, (d.count / most) * 72) : 2}px`, opacity: d.count ? 1 : 0.3 }} />
+                  <span className="mt-1.5 block text-xs text-ink-mute">{new Date(`${d.day}T00:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", timeZone: "UTC" })}</span>
+                </li>
+              ))}
+            </ol>
+            <p className="mt-4 text-sm text-ink-mute">{load.total} cards in your deck, {load.unseen} of them not started.</p>
+          </CardContent>
+        </Card>
+      )}
+
+      {sticky.length > 0 && (
+        <Card>
+          <CardHeader><CardTitle>Words that keep slipping away</CardTitle></CardHeader>
+          <CardContent>
+            <ul className="divide-y divide-line">
+              {sticky.map((c) => (
+                <li key={c.id} className="flex items-baseline justify-between gap-4 py-2.5">
+                  <span lang="ja" className="font-study text-xl font-semibold text-ink">{c.vocabulary?.word ?? c.kanji?.character} <span className="font-sans text-sm font-normal text-ink-mute">{c.vocabulary?.reading}</span></span>
+                  <span className="text-right text-ink-soft">{c.vocabulary?.meaning ?? c.kanji?.meaning}</span>
+                </li>
+              ))}
+            </ul>
+          </CardContent>
+        </Card>
       )}
     </div>
   );

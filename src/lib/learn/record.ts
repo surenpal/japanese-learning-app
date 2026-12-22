@@ -1,7 +1,7 @@
 import { cookies } from "next/headers";
 import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
-import { dayIn, daysBetween, hash, hourIn, safeTimezone } from "./days";
+import { dayIn, daysBetween, hash, hourIn, safeTimezone, TIMEZONE_COOKIE_NAME } from "./days";
 import { FORTUNES } from "./fortunes";
 import { ALL_MISSIONS_XP, MISSION_XP, missionTitle, parseMissions, pickMissions, type Counter, type Mission } from "./missions";
 import { rankFor } from "./ranks";
@@ -9,7 +9,6 @@ import type { Skill } from "./skills";
 import { STAMPS } from "./stamps";
 import { MAX_CHARMS, studyToday } from "./streak";
 
-export const TIMEZONE_COOKIE = "app-timezone";
 const DAY_MS = 86_400_000;
 /** A mistake is fixed after this many right answers on different days. */
 export const WINS_TO_FIX = 2;
@@ -58,7 +57,7 @@ type Tx = Prisma.TransactionClient;
 
 async function requestTimezone(): Promise<string | null> {
   try {
-    const raw = (await cookies()).get(TIMEZONE_COOKIE)?.value;
+    const raw = (await cookies()).get(TIMEZONE_COOKIE_NAME)?.value;
     return raw ? safeTimezone(decodeURIComponent(raw)) : null;
   } catch {
     return null;
