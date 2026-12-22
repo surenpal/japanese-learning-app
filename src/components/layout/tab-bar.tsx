@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { AccountRow } from "@/components/layout/account-row";
 import { NavList } from "@/components/layout/nav-list";
+import { LinkPending } from "@/components/ui/link-pending";
 import { NAV, isActive } from "@/lib/nav";
 import { cn } from "@/lib/utils";
 
@@ -28,6 +29,7 @@ export function TabBar({ user, locale }: { user?: { name?: string | null; email?
             <Link key={href} href={href} aria-current={active ? "page" : undefined} className={cn(cell, active ? "text-ink" : "text-ink-mute")}>
               <span className={pill(active)}><Icon aria-hidden className="h-5 w-5" /></span>
               {label}
+              <LinkPending />
             </Link>
           );
         })}

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft } from "lucide-react";
+import { CourseTabs } from "@/components/learn/course-tabs";
 import { RouteList } from "@/components/brand/station";
 import { Button } from "@/components/ui/button";
 import { EmptyState } from "@/components/ui/empty-state";
@@ -17,7 +17,7 @@ type Props = { params: Promise<{ level: string; type: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { level, type } = await params;
-  return { title: `${level.toUpperCase()} ${PATH_STEPS.find((s) => s.type === type)?.short ?? type}` };
+  return { title: `${level.toUpperCase()} ${PATH_STEPS.find((s) => s.type === type)?.label.toLowerCase() ?? type}` };
 }
 
 export default async function TrackPage({ params }: Props) {
@@ -30,28 +30,29 @@ export default async function TrackPage({ params }: Props) {
   const userId = session!.user!.id as string;
   const line = lineOf(level);
 
-  const lessons = await prisma.lesson.findMany({
-    where: { examType: "JLPT", level, contentType: track.contentType },
-    orderBy: { order: "asc" },
-    select: {
-      id: true, title: true,
-      userProgress: { where: { userId }, select: { completed: true, score: true } },
-      // A few items, so each stop shows what is in it.
-      vocabularyItems: { orderBy: { sortOrder: "asc" }, take: 5, select: { word: true } },
-      kanjiItems: { orderBy: { sortOrder: "asc" }, take: 8, select: { character: true } },
-      grammarItems: { orderBy: { sortOrder: "asc" }, take: 3, select: { pattern: true } },
-      _count: { select: { vocabularyItems: true, kanjiItems: true, grammarItems: true } },
-    },
-  });
+  const [counts, lessons] = await Promise.all([
+    prisma.lesson.groupBy({ by: ["contentType"], where: { examType: "JLPT", level }, _count: true }),
+    prisma.lesson.findMany({
+      where: { examType: "JLPT", level, contentType: track.contentType },
+      orderBy: { order: "asc" },
+      select: {
+        id: true, title: true,
+        userProgress: { where: { userId }, select: { completed: true, score: true } },
+        // A few items, so each stop shows what is in it.
+        vocabularyItems: { orderBy: { sortOrder: "asc" }, take: 5, select: { word: true } },
+        kanjiItems: { orderBy: { sortOrder: "asc" }, take: 8, select: { character: true } },
+        grammarItems: { orderBy: { sortOrder: "asc" }, take: 3, select: { pattern: true } },
+        _count: { select: { vocabularyItems: true, kanjiItems: true, grammarItems: true } },
+      },
+    }),
+  ]);
   const nextId = lessons.find((l) => !l.userProgress[0]?.completed)?.id;
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
-      <Link href={`/jlpt/${line.id}`} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-ink-soft hover:text-ink">
-        <ArrowLeft aria-hidden className="h-4 w-4" /> {line.name}
-      </Link>
+      <CourseTabs level={level} type={type} counts={Object.fromEntries(PATH_STEPS.map((s) => [s.type, counts.find((c) => c.contentType === s.contentType)?._count ?? 0]))} />
       <PageHeader
-        title={`${level} ${track.short}`}
+        title={`${level} ${track.label.toLowerCase()}`}
         actions={
           lessons.length > 0 && (
             <>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LinkPending } from "@/components/ui/link-pending";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { ReactNode } from "react";
 import { LINES, type LineId } from "@/lib/levels";
@@ -98,6 +99,7 @@ export type RouteStop = {
   detail?: ReactNode;
   state: "done" | "next" | "ahead";
   aside?: ReactNode;
+  className?: string;
 };
 
 /** Lessons as stops down a coloured line. The next stop is marked; finished ones are filled in. */
@@ -105,7 +107,7 @@ export function RouteList({ line, stops, className }: { line: LineId; stops: Rou
   return (
     <ol data-line={line} className={cn("relative", className)}>
       {stops.map((stop, i) => (
-        <li key={stop.id} className="relative">
+        <li key={stop.id} className={cn("relative", stop.className)}>
           <span
             aria-hidden
             className={cn(
@@ -140,6 +142,7 @@ export function RouteList({ line, stops, className }: { line: LineId; stops: Rou
             </span>
             {stop.aside}
             <ChevronRight aria-hidden className="h-4 w-4 shrink-0 text-ink-mute" />
+            <LinkPending />
           </Link>
         </li>
       ))}

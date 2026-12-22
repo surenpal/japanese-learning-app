@@ -6,6 +6,8 @@ export type NavItem = {
   icon: LucideIcon;
   /** Shown in the phone's bottom bar. Keep it to four; everything else is under "More". */
   tab?: boolean;
+  /** Shows N5 to N1 under the link, so a level is one click away. */
+  levels?: boolean;
 };
 
 export type NavGroup = { title?: string; items: NavItem[] };
@@ -15,7 +17,7 @@ export const NAV: NavGroup[] = [
   {
     items: [
       { href: "/dashboard", label: "Today", icon: House, tab: true },
-      { href: "/jlpt", label: "Learn", icon: Route, tab: true },
+      { href: "/jlpt", label: "Learn", icon: Route, tab: true, levels: true },
       { href: "/flashcards", label: "Review", icon: Layers, tab: true },
       { href: "/play", label: "Play", icon: Gamepad2, tab: true },
       { href: "/quizzes", label: "Quizzes", icon: PencilLine },

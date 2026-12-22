@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ChevronRight } from "lucide-react";
 import { Stamp } from "@/components/brand/stamp";
 import { StationSign } from "@/components/brand/station";
 import { PokoSays } from "@/components/brand/poko";
+import { LevelTabs } from "@/components/learn/level-tabs";
 import { TodayPanel } from "@/components/learn/today-panel";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
+import { LinkPending } from "@/components/ui/link-pending";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { reviewLoad } from "@/lib/flashcards";
@@ -52,6 +54,14 @@ export default async function DashboardPage() {
       <h1 className="sr-only">Today</h1>
       <PokoSays mood={isNew ? "hello" : due > 0 ? "think" : "happy"}>{says}</PokoSays>
 
+      <section className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 rounded-2xl border border-line bg-surface p-4 sm:px-5">
+        <div>
+          <h2 className="font-display text-lg font-black">Courses</h2>
+          <p className="text-sm text-ink-mute">All vocabulary, kanji and grammar for a level</p>
+        </div>
+        <LevelTabs elsewhere current={stop.level} href={(l) => `/jlpt/${l.toLowerCase()}`} />
+      </section>
+
       {!isNew && <TodayPanel userId={userId} />}
 
       <div className="grid gap-5 lg:grid-cols-[1.7fr_1fr]">
@@ -66,7 +76,7 @@ export default async function DashboardPage() {
             next={stop.next.after && { href: stop.next.after.href, label: stop.next.after.title }}
           >
             <Button size="lg" asChild className="mt-2 min-w-52">
-              <Link href={stop.next.href}>{stop.done > 0 ? "Next lesson" : "Start lesson"} <ArrowRight aria-hidden className="h-5 w-5" /></Link>
+              <Link href={stop.next.href}>{stop.done > 0 ? "Next lesson" : "Start lesson"} <ArrowRight aria-hidden className="h-5 w-5" /><LinkPending /></Link>
             </Button>
           </StationSign>
         ) : (
@@ -92,16 +102,21 @@ export default async function DashboardPage() {
 
           <section data-line={line.id} className="rounded-2xl border border-line bg-surface p-5">
             <div className="flex items-baseline justify-between gap-2">
-              <h2 className="font-display text-lg font-black">{line.name}</h2>
+              <h2 className="font-display text-lg font-black">{stop.level} {line.stage}</h2>
               <span className="text-sm tabular-nums text-ink-mute">{stop.done} of {stop.total}</span>
             </div>
             <Progress value={stop.done} max={stop.total} label={`${stop.level} lessons done`} className="mt-3" />
-            <ul className="mt-3 space-y-1 text-sm text-ink-soft">
+            <ul className="mt-2 text-sm text-ink-soft">
               {stop.tracks.map((t) => (
-                <li key={t.type} className="flex justify-between"><span>{t.label}</span><span className="tabular-nums">{t.done} of {t.items.length}</span></li>
+                <li key={t.type}>
+                  <Link href={`/jlpt/${line.id}/${t.type}`} className="-mx-2 flex min-h-10 items-center justify-between rounded-lg px-2 hover:bg-ink/6">
+                    <span className="font-semibold">{t.label}</span>
+                    <span className="flex items-center gap-1 tabular-nums">{t.done} of {t.items.length} <ChevronRight aria-hidden className="h-4 w-4 text-ink-mute" /></span>
+                  </Link>
+                </li>
               ))}
             </ul>
-            <Link href={`/jlpt/${line.id}`} className="mt-3 inline-block text-sm font-bold underline decoration-brand decoration-2 underline-offset-4">Open the line map</Link>
+            <Link href={`/jlpt/${line.id}`} className="mt-2 inline-block text-sm font-bold underline decoration-brand decoration-2 underline-offset-4">See the full {stop.level} course</Link>
           </section>
         </div>
       </div>

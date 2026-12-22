@@ -3,10 +3,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { Stamp } from "@/components/brand/stamp";
+import { CourseTabs } from "@/components/learn/course-tabs";
 import { RouteList, StationCode } from "@/components/brand/station";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
+import { LinkPending } from "@/components/ui/link-pending";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { lineOf } from "@/lib/levels";
@@ -17,7 +19,7 @@ type Props = { params: Promise<{ level: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const line = lineOf((await params).level);
-  return { title: `${line.code} ${line.name}` };
+  return { title: `${line.code} course` };
 }
 
 const setNo = (s: string) => Number(s.match(/(\d+)$/)?.[1] ?? 0);
@@ -52,16 +54,18 @@ export default async function LevelPage({ params }: Props) {
 
   return (
     <div data-line={line.id} className="mx-auto max-w-5xl space-y-6">
+      <CourseTabs level={level} counts={Object.fromEntries(tracks.map((t) => [t.type, t.items.length]))} />
+
       <header className="overflow-hidden rounded-2xl border border-line bg-surface">
         <div className="flex flex-wrap items-center gap-x-5 gap-y-4 p-5 sm:p-6">
           <StationCode line={line.id} className="h-16 w-16 rounded-2xl border-[6px]" />
           <div className="min-w-0 flex-1 basis-56">
-            <h1 className="font-display text-2xl font-black leading-tight sm:text-3xl">{line.name}</h1>
-            <p className="mt-1 text-ink-mute"><span lang="ja">{line.ja}</span>. {line.desc}</p>
+            <h1 className="font-display text-2xl font-black leading-tight sm:text-3xl">{level} {line.stage}</h1>
+            <p className="mt-1 text-ink-mute"><span lang="ja">{line.ja}</span>, the {line.name}. {line.desc}</p>
           </div>
           {next ? (
             <Button size="lg" asChild className="w-full sm:w-auto">
-              <Link href={next.href}>{done > 0 ? "Next lesson" : "Start"} <ArrowRight aria-hidden className="h-5 w-5" /></Link>
+              <Link href={next.href}>{done > 0 ? "Next lesson" : "Start"} <ArrowRight aria-hidden className="h-5 w-5" /><LinkPending /></Link>
             </Button>
           ) : (
             total > 0 && <Stamp ja="完走" label={`${level} complete`} />
@@ -74,10 +78,11 @@ export default async function LevelPage({ params }: Props) {
       </header>
 
       <p className="max-w-prose text-ink-mute">
-        Three tracks run side by side. Next lesson takes you to whichever is furthest behind, so words, kanji and grammar grow together.
+        This is the whole {level} course. Open any lesson, or press {done > 0 ? "Next lesson" : "Start"} and we pick one, so vocabulary, kanji and grammar grow together.{" "}
+        <a href="#quiz" className="font-bold text-ink underline decoration-brand decoration-2 underline-offset-4">Quizzes and tests</a> are below the lessons.
       </p>
 
-      <div className="grid gap-5 lg:grid-cols-3">
+      <div className="grid items-start gap-5 lg:grid-cols-3">
         {tracks.map((track) => (
           <Card key={track.type} className="flex flex-col">
             <CardHeader className="flex-row items-baseline justify-between pb-2 sm:p-5 sm:pb-2">
@@ -91,16 +96,17 @@ export default async function LevelPage({ params }: Props) {
                 <>
                   <RouteList
                     line={line.id}
-                    stops={windowed(track.items, track.next?.id).map((l) => ({
+                    stops={track.items.map((l, i) => ({
                       id: l.id,
                       href: l.href,
                       title: l.title,
                       detail: l.score != null ? `Quiz ${l.score}%` : countLabel(track.type, l.count),
+                      className: nearNext(track, i) ? undefined : "max-lg:hidden",
                       state: l.done ? "done" : l.id === track.next?.id ? "next" : "ahead",
                     }))}
                   />
-                  <Button variant="secondary" asChild>
-                    <Link href={`/jlpt/${line.id}/${track.type}`}>All {track.items.length} {track.one} lessons</Link>
+                  <Button variant="secondary" asChild className="lg:hidden">
+                    <Link href={`/jlpt/${line.id}/${track.type}`}>See all {track.items.length} {track.label.toLowerCase()} lessons</Link>
                   </Button>
                 </>
               )}
@@ -157,9 +163,9 @@ function TestRow({ title, text, children }: { title: string; text: string; child
   );
 }
 
-/** Five lessons, starting one before the next unfinished one, so the list moves along with you. */
-function windowed<T extends { id: string }>(items: T[], nextId?: string) {
-  const i = nextId ? items.findIndex((l) => l.id === nextId) : items.length;
-  const start = Math.max(0, Math.min(i - 1, items.length - 5));
-  return items.slice(start, start + 5);
+/** Phones show five lessons per track, from the one before the next unfinished lesson. The rest are one tap away. */
+function nearNext({ items, next }: { items: { id: string }[]; next?: { id: string } }, i: number) {
+  const at = next ? items.findIndex((l) => l.id === next.id) : items.length;
+  const start = Math.max(0, Math.min(at - 1, items.length - 5));
+  return i >= start && i < start + 5;
 }
