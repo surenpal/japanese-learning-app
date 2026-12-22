@@ -8205,6 +8205,738 @@
     "青": {
       "meaning": "blue",
       "exampleTrans": "I like blue."
+    },
+    "明るい": {
+      "meaning": "bright",
+      "exampleTrans": "This room is bright."
+    },
+    "うるさい": {
+      "meaning": "noisy; loud",
+      "exampleTrans": "It is noisy outside."
+    },
+    "いい": {
+      "meaning": "good (also よい)",
+      "exampleTrans": "This movie is good."
+    },
+    "あげる": {
+      "meaning": "to give (to someone)",
+      "exampleTrans": "I give my friend a present."
+    },
+    "ああ": {
+      "meaning": "oh!; ah!",
+      "exampleTrans": "Ah, it's nice weather, isn't it?"
+    },
+    "昨日": {
+      "meaning": "yesterday",
+      "exampleTrans": "I watched a movie yesterday."
+    },
+    "今日": {
+      "meaning": "today",
+      "exampleTrans": "Today is a day off."
+    },
+    "去年": {
+      "meaning": "last year",
+      "exampleTrans": "I came to Japan last year."
+    },
+    "火曜日": {
+      "meaning": "Tuesday",
+      "exampleTrans": "There is a test on Tuesday."
+    },
+    "カレンダー": {
+      "meaning": "calendar",
+      "exampleTrans": "I look at the calendar."
+    },
+    "時": {
+      "meaning": "time; when",
+      "exampleTrans": "When I was a child, I often swam."
+    },
+    "月": {
+      "meaning": "moon; month",
+      "exampleTrans": "The moon is beautiful tonight."
+    },
+    "週": {
+      "meaning": "week",
+      "exampleTrans": "I study Japanese three times a week."
+    },
+    "ころ／ごろ": {
+      "meaning": "about; around (a time)",
+      "exampleTrans": "I get up at about seven o'clock."
+    },
+    "過ぎ": {
+      "meaning": "past; after (a time)",
+      "exampleTrans": "It is five past three now."
+    },
+    "お正月": {
+      "meaning": "New Year",
+      "exampleTrans": "I see my family at New Year."
+    },
+    "～円": {
+      "meaning": "yen (Japanese money)",
+      "exampleTrans": "This bread is 100 yen."
+    },
+    "～回": {
+      "meaning": "counter for times (how often)",
+      "exampleTrans": "I take medicine three times a day."
+    },
+    "～階": {
+      "meaning": "counter for floors of a building",
+      "exampleTrans": "The toilet is on the second floor."
+    },
+    "～か月": {
+      "meaning": "counter for months",
+      "exampleTrans": "I studied Japanese for six months."
+    },
+    "～月": {
+      "meaning": "month of the year",
+      "exampleTrans": "My birthday is in April."
+    },
+    "～日": {
+      "meaning": "day of the month; counter for days",
+      "exampleTrans": "Today is the 15th."
+    },
+    "～週間": {
+      "meaning": "counter for weeks",
+      "exampleTrans": "I am going back to my country for two weeks."
+    },
+    "～時": {
+      "meaning": "o'clock",
+      "exampleTrans": "I go to bed at nine o'clock."
+    },
+    "～分": {
+      "meaning": "counter for minutes",
+      "exampleTrans": "It is five minutes to the station."
+    },
+    "～個": {
+      "meaning": "counter for small things",
+      "exampleTrans": "I bought three eggs."
+    },
+    "～歳": {
+      "meaning": "counter for years of age",
+      "exampleTrans": "My little sister is ten years old."
+    },
+    "～冊": {
+      "meaning": "counter for books",
+      "exampleTrans": "I read two books."
+    },
+    "～台": {
+      "meaning": "counter for machines and vehicles",
+      "exampleTrans": "There are three cars."
+    },
+    "～度": {
+      "meaning": "counter for times; degrees",
+      "exampleTrans": "Please say it one more time."
+    },
+    "～杯": {
+      "meaning": "counter for cups and glasses",
+      "exampleTrans": "I drank two cups of coffee."
+    },
+    "～番": {
+      "meaning": "number (in an order)",
+      "exampleTrans": "Question number two is difficult."
+    },
+    "～匹": {
+      "meaning": "counter for small animals",
+      "exampleTrans": "There are two cats."
+    },
+    "～枚": {
+      "meaning": "counter for flat things",
+      "exampleTrans": "Five stamps, please."
+    },
+    "～語": {
+      "meaning": "language",
+      "exampleTrans": "I speak Japanese and English."
+    },
+    "～屋": {
+      "meaning": "shop; store",
+      "exampleTrans": "There is a flower shop in front of the station."
+    },
+    "～さん": {
+      "meaning": "Mr.; Mrs.; Ms.",
+      "exampleTrans": "Ms. Tanaka is a teacher."
+    },
+    "～たち": {
+      "meaning": "ending that makes people plural",
+      "exampleTrans": "The children are playing in the park."
+    },
+    "ずつ": {
+      "meaning": "each; at a time",
+      "exampleTrans": "I will give two to each person."
+    },
+    "くらい／ぐらい": {
+      "meaning": "about; approximately",
+      "exampleTrans": "It takes about ten minutes to the station."
+    },
+    "だけ": {
+      "meaning": "only; just",
+      "exampleTrans": "I drink only water."
+    },
+    "父": {
+      "meaning": "father (one's own)",
+      "exampleTrans": "My father works at a bank."
+    },
+    "母": {
+      "meaning": "mother (one's own)",
+      "exampleTrans": "My mother is good at cooking."
+    },
+    "兄弟": {
+      "meaning": "brothers and sisters",
+      "exampleTrans": "I have two siblings."
+    },
+    "家庭": {
+      "meaning": "home; family",
+      "exampleTrans": "I want a happy home."
+    },
+    "彼": {
+      "meaning": "he; boyfriend",
+      "exampleTrans": "He is a student."
+    },
+    "彼女": {
+      "meaning": "she; girlfriend",
+      "exampleTrans": "She is good at singing."
+    },
+    "赤ちゃん": {
+      "meaning": "baby",
+      "exampleTrans": "The baby is sleeping."
+    },
+    "男の人": {
+      "meaning": "man",
+      "exampleTrans": "Who is that man?"
+    },
+    "女の人": {
+      "meaning": "woman",
+      "exampleTrans": "There are three women."
+    },
+    "会社員": {
+      "meaning": "company employee",
+      "exampleTrans": "My older brother is a company employee."
+    },
+    "牛肉": {
+      "meaning": "beef",
+      "exampleTrans": "I eat beef and vegetables."
+    },
+    "牛乳": {
+      "meaning": "(cow's) milk",
+      "exampleTrans": "I drink milk every morning."
+    },
+    "カレー": {
+      "meaning": "curry",
+      "exampleTrans": "I ate curry for lunch."
+    },
+    "辛い": {
+      "meaning": "spicy; hot",
+      "exampleTrans": "This curry is spicy."
+    },
+    "りんご": {
+      "meaning": "apple",
+      "exampleTrans": "I bought three apples."
+    },
+    "みかん": {
+      "meaning": "mandarin orange",
+      "exampleTrans": "I eat mandarin oranges in winter."
+    },
+    "バナナ": {
+      "meaning": "banana",
+      "exampleTrans": "I eat a banana in the morning."
+    },
+    "ケーキ": {
+      "meaning": "cake",
+      "exampleTrans": "I eat cake on my birthday."
+    },
+    "ジュース": {
+      "meaning": "juice",
+      "exampleTrans": "A cold juice, please."
+    },
+    "サンドイッチ": {
+      "meaning": "sandwich",
+      "exampleTrans": "I ate a sandwich in the park."
+    },
+    "寿司": {
+      "meaning": "sushi",
+      "exampleTrans": "I love sushi."
+    },
+    "うどん": {
+      "meaning": "udon (thick noodles)",
+      "exampleTrans": "I eat hot udon."
+    },
+    "ラーメン": {
+      "meaning": "ramen (noodles)",
+      "exampleTrans": "The ramen at this shop is delicious."
+    },
+    "天ぷら": {
+      "meaning": "tempura (fried food)",
+      "exampleTrans": "I made tempura."
+    },
+    "味噌汁": {
+      "meaning": "miso soup",
+      "exampleTrans": "I have miso soup in the morning."
+    },
+    "お湯": {
+      "meaning": "hot water",
+      "exampleTrans": "I make tea with hot water."
+    },
+    "氷": {
+      "meaning": "ice",
+      "exampleTrans": "I put ice in the glass."
+    },
+    "喫茶店": {
+      "meaning": "coffee shop; café",
+      "exampleTrans": "I talked with a friend at a coffee shop."
+    },
+    "酸っぱい": {
+      "meaning": "sour",
+      "exampleTrans": "This mandarin orange is sour."
+    },
+    "顔": {
+      "meaning": "face",
+      "exampleTrans": "I wash my face in the morning."
+    },
+    "髪": {
+      "meaning": "hair (on the head)",
+      "exampleTrans": "My older sister's hair is long."
+    },
+    "体": {
+      "meaning": "body",
+      "exampleTrans": "My older brother has a big body."
+    },
+    "眠い": {
+      "meaning": "sleepy",
+      "exampleTrans": "I am very sleepy today."
+    },
+    "かばん": {
+      "meaning": "bag",
+      "exampleTrans": "I put a book in my bag."
+    },
+    "花瓶": {
+      "meaning": "vase",
+      "exampleTrans": "I put flowers in the vase."
+    },
+    "紙": {
+      "meaning": "paper",
+      "exampleTrans": "Please write your name on the paper."
+    },
+    "切手": {
+      "meaning": "(postage) stamp",
+      "exampleTrans": "I buy stamps at the post office."
+    },
+    "棚": {
+      "meaning": "shelf",
+      "exampleTrans": "There is a clock on the shelf."
+    },
+    "壁": {
+      "meaning": "wall",
+      "exampleTrans": "I hang a picture on the wall."
+    },
+    "床": {
+      "meaning": "floor",
+      "exampleTrans": "I sit on the floor."
+    },
+    "天井": {
+      "meaning": "ceiling",
+      "exampleTrans": "This room has a high ceiling."
+    },
+    "屋根": {
+      "meaning": "roof",
+      "exampleTrans": "There is a cat on the roof."
+    },
+    "鏡": {
+      "meaning": "mirror",
+      "exampleTrans": "I look at my face in the mirror."
+    },
+    "タオル": {
+      "meaning": "towel",
+      "exampleTrans": "I dry my hands with a towel."
+    },
+    "エアコン": {
+      "meaning": "air conditioner",
+      "exampleTrans": "It is hot, so I turn on the air conditioner."
+    },
+    "パソコン": {
+      "meaning": "(personal) computer",
+      "exampleTrans": "I write letters on the computer."
+    },
+    "電子レンジ": {
+      "meaning": "microwave oven",
+      "exampleTrans": "I heat milk in the microwave."
+    },
+    "洗濯機": {
+      "meaning": "washing machine",
+      "exampleTrans": "I bought a new washing machine."
+    },
+    "掃除機": {
+      "meaning": "vacuum cleaner",
+      "exampleTrans": "I clean my room with a vacuum cleaner."
+    },
+    "電池": {
+      "meaning": "battery",
+      "exampleTrans": "There is no battery for the clock."
+    },
+    "カメラ": {
+      "meaning": "camera",
+      "exampleTrans": "This camera is light."
+    },
+    "電話番号": {
+      "meaning": "phone number",
+      "exampleTrans": "Please tell me your phone number."
+    },
+    "着る": {
+      "meaning": "to wear (on the upper body)",
+      "exampleTrans": "I am going to wear a sweater today."
+    },
+    "かぶる": {
+      "meaning": "to put on (a hat)",
+      "exampleTrans": "I put on a hat."
+    },
+    "黄色": {
+      "meaning": "yellow (noun)",
+      "exampleTrans": "I like yellow."
+    },
+    "黄色い": {
+      "meaning": "yellow",
+      "exampleTrans": "A yellow flower bloomed."
+    },
+    "茶色い": {
+      "meaning": "brown",
+      "exampleTrans": "I bought brown shoes."
+    },
+    "漢字": {
+      "meaning": "kanji (Chinese characters)",
+      "exampleTrans": "I study kanji every day."
+    },
+    "平仮名": {
+      "meaning": "hiragana",
+      "exampleTrans": "Please write it in hiragana."
+    },
+    "片仮名": {
+      "meaning": "katakana",
+      "exampleTrans": "I learned katakana."
+    },
+    "字": {
+      "meaning": "letter; handwriting",
+      "exampleTrans": "The teacher's handwriting is neat."
+    },
+    "教室": {
+      "meaning": "classroom",
+      "exampleTrans": "There are students in the classroom."
+    },
+    "教科書": {
+      "meaning": "textbook",
+      "exampleTrans": "Please open your textbook."
+    },
+    "黒板": {
+      "meaning": "blackboard",
+      "exampleTrans": "I read the letters on the blackboard."
+    },
+    "日本語": {
+      "meaning": "Japanese (language)",
+      "exampleTrans": "Japanese is interesting."
+    },
+    "会話": {
+      "meaning": "conversation",
+      "exampleTrans": "I have a conversation in Japanese."
+    },
+    "アルバイト": {
+      "meaning": "part-time job",
+      "exampleTrans": "I work part-time at a convenience store."
+    },
+    "日本": {
+      "meaning": "Japan",
+      "exampleTrans": "I live in Japan."
+    },
+    "世界": {
+      "meaning": "world",
+      "exampleTrans": "I look at a map of the world."
+    },
+    "角": {
+      "meaning": "corner",
+      "exampleTrans": "Please turn right at the next corner."
+    },
+    "スーパー": {
+      "meaning": "supermarket",
+      "exampleTrans": "I buy vegetables at the supermarket."
+    },
+    "空港": {
+      "meaning": "airport",
+      "exampleTrans": "I go to the airport by bus."
+    },
+    "動物園": {
+      "meaning": "zoo",
+      "exampleTrans": "I went to the zoo on Sunday."
+    },
+    "信号": {
+      "meaning": "traffic light",
+      "exampleTrans": "The traffic light is red."
+    },
+    "切符": {
+      "meaning": "ticket",
+      "exampleTrans": "I buy a ticket at the station."
+    },
+    "船": {
+      "meaning": "ship; boat",
+      "exampleTrans": "I go to the island by boat."
+    },
+    "遅れる": {
+      "meaning": "to be late",
+      "exampleTrans": "The bus was ten minutes late."
+    },
+    "送る": {
+      "meaning": "to send",
+      "exampleTrans": "I send a package to my mother."
+    },
+    "お土産": {
+      "meaning": "souvenir",
+      "exampleTrans": "I bought a souvenir for my friend."
+    },
+    "プレゼント": {
+      "meaning": "present; gift",
+      "exampleTrans": "I give my mother flowers as a present."
+    },
+    "もらう": {
+      "meaning": "to receive",
+      "exampleTrans": "I got a book from my friend."
+    },
+    "くれる": {
+      "meaning": "to give (to me)",
+      "exampleTrans": "My older sister gave me a watch."
+    },
+    "借りる": {
+      "meaning": "to borrow",
+      "exampleTrans": "I borrow books from the library."
+    },
+    "川": {
+      "meaning": "river",
+      "exampleTrans": "I saw fish in the river."
+    },
+    "木": {
+      "meaning": "tree; wood",
+      "exampleTrans": "There is a big tree in the garden."
+    },
+    "林": {
+      "meaning": "small forest; woods",
+      "exampleTrans": "I walk in the woods."
+    },
+    "太陽": {
+      "meaning": "sun",
+      "exampleTrans": "The sun came out."
+    },
+    "地震": {
+      "meaning": "earthquake",
+      "exampleTrans": "There was an earthquake yesterday."
+    },
+    "牛": {
+      "meaning": "cow",
+      "exampleTrans": "A cow is eating grass."
+    },
+    "馬": {
+      "meaning": "horse",
+      "exampleTrans": "Horses run fast."
+    },
+    "豚": {
+      "meaning": "pig",
+      "exampleTrans": "There are three pigs."
+    },
+    "ギター": {
+      "meaning": "guitar",
+      "exampleTrans": "My little brother plays the guitar."
+    },
+    "ピアノ": {
+      "meaning": "piano",
+      "exampleTrans": "I am learning the piano."
+    },
+    "サッカー": {
+      "meaning": "soccer; football",
+      "exampleTrans": "I play soccer on Saturdays."
+    },
+    "お花見": {
+      "meaning": "cherry blossom viewing",
+      "exampleTrans": "We go cherry blossom viewing in spring."
+    },
+    "北": {
+      "meaning": "north",
+      "exampleTrans": "Towns in the north are cold."
+    },
+    "真ん中": {
+      "meaning": "middle; center",
+      "exampleTrans": "There is a table in the middle of the room."
+    },
+    "嫌い": {
+      "meaning": "disliked; to dislike",
+      "exampleTrans": "I don't like fish."
+    },
+    "思う": {
+      "meaning": "to think",
+      "exampleTrans": "I think Japanese is difficult."
+    },
+    "気持ち": {
+      "meaning": "feeling",
+      "exampleTrans": "I understand how my mother feels."
+    },
+    "消える": {
+      "meaning": "to go out; to disappear",
+      "exampleTrans": "The light went out."
+    },
+    "切る": {
+      "meaning": "to cut",
+      "exampleTrans": "I cut the bread with a knife."
+    },
+    "軽い": {
+      "meaning": "light (not heavy)",
+      "exampleTrans": "This bag is light."
+    },
+    "かわいい": {
+      "meaning": "cute",
+      "exampleTrans": "This dog is cute."
+    },
+    "汚い": {
+      "meaning": "dirty",
+      "exampleTrans": "My hands are dirty."
+    },
+    "きれい": {
+      "meaning": "beautiful; clean",
+      "exampleTrans": "This flower is beautiful."
+    },
+    "簡単": {
+      "meaning": "easy; simple",
+      "exampleTrans": "This test was easy."
+    },
+    "優しい": {
+      "meaning": "kind; gentle",
+      "exampleTrans": "The teacher is very kind."
+    },
+    "ない": {
+      "meaning": "there is no; not have",
+      "exampleTrans": "There is no homework today."
+    },
+    "どんな": {
+      "meaning": "what kind of",
+      "exampleTrans": "What kind of music do you like?"
+    },
+    "そう": {
+      "meaning": "so; that's right",
+      "exampleTrans": "Yes, that's right."
+    },
+    "ぜんぜん": {
+      "meaning": "not at all",
+      "exampleTrans": "I don't understand at all."
+    },
+    "特に": {
+      "meaning": "especially",
+      "exampleTrans": "I like fruit. I especially like apples."
+    },
+    "本当に": {
+      "meaning": "really; truly",
+      "exampleTrans": "This book is really interesting."
+    },
+    "だから": {
+      "meaning": "so; that's why",
+      "exampleTrans": "Tomorrow is a day off, so I will go to bed late tonight."
+    },
+    "けど": {
+      "meaning": "but (casual)",
+      "exampleTrans": "It is expensive, but I will buy it."
+    },
+    "音": {
+      "meaning": "sound; noise",
+      "exampleTrans": "I can hear the sound of a car."
+    },
+    "キロ": {
+      "meaning": "kilogram; kilometre",
+      "exampleTrans": "It is two kilometres from my house to the station."
+    },
+    "あいさつ": {
+      "meaning": "greeting",
+      "exampleTrans": "I greet the teacher."
+    },
+    "ありがとうございます": {
+      "meaning": "thank you",
+      "exampleTrans": "Thank you for the present."
+    },
+    "すみません": {
+      "meaning": "excuse me; I'm sorry",
+      "exampleTrans": "Excuse me, where is the station?"
+    },
+    "ごめんなさい": {
+      "meaning": "I'm sorry",
+      "exampleTrans": "I'm sorry I'm late."
+    },
+    "お願いします": {
+      "meaning": "please (asking for something)",
+      "exampleTrans": "Coffee, please."
+    },
+    "おはようございます": {
+      "meaning": "good morning",
+      "exampleTrans": "Good morning, teacher."
+    },
+    "こんにちは": {
+      "meaning": "hello; good afternoon",
+      "exampleTrans": "Hello. Nice weather, isn't it?"
+    },
+    "こんばんは": {
+      "meaning": "good evening",
+      "exampleTrans": "Good evening. It's cold today, isn't it?"
+    },
+    "おやすみなさい": {
+      "meaning": "good night",
+      "exampleTrans": "I'm going to bed now. Good night."
+    },
+    "さようなら": {
+      "meaning": "goodbye",
+      "exampleTrans": "Goodbye, teacher."
+    },
+    "はじめまして": {
+      "meaning": "nice to meet you",
+      "exampleTrans": "Nice to meet you. I'm Tanaka."
+    },
+    "よろしくお願いします": {
+      "meaning": "pleased to meet you; I'm counting on you",
+      "exampleTrans": "I look forward to working with you from today."
+    },
+    "どういたしまして": {
+      "meaning": "you're welcome",
+      "exampleTrans": "\"Thank you.\" \"You're welcome.\""
+    },
+    "いただきます": {
+      "meaning": "said before eating",
+      "exampleTrans": "I say \"itadakimasu\" and then eat."
+    },
+    "ごちそうさまでした": {
+      "meaning": "said after eating; thank you for the meal",
+      "exampleTrans": "It was delicious. Thank you for the meal."
+    },
+    "いらっしゃいませ": {
+      "meaning": "welcome (said in shops)",
+      "exampleTrans": "Welcome. How many people?"
+    },
+    "いってきます": {
+      "meaning": "I'm off (said when leaving home)",
+      "exampleTrans": "I say \"ittekimasu\" and leave the house."
+    },
+    "いってらっしゃい": {
+      "meaning": "see you later (said to someone leaving home)",
+      "exampleTrans": "See you later. Take care."
+    },
+    "ただいま": {
+      "meaning": "I'm home",
+      "exampleTrans": "I'm home. I got tired today."
+    },
+    "おかえりなさい": {
+      "meaning": "welcome home",
+      "exampleTrans": "Welcome home, Dad."
+    },
+    "失礼します": {
+      "meaning": "excuse me (entering or leaving)",
+      "exampleTrans": "Excuse me. May I come in?"
+    },
+    "お元気ですか": {
+      "meaning": "how are you?",
+      "exampleTrans": "It's been a long time. How are you?"
+    },
+    "もしもし": {
+      "meaning": "hello (on the phone)",
+      "exampleTrans": "Hello, is this Mr. Tanaka?"
+    },
+    "九": {
+      "meaning": "nine",
+      "exampleTrans": "I go to school at nine o'clock."
     }
   },
   "grammar": {

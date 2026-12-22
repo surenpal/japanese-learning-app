@@ -4606,5 +4606,2147 @@
         "example": "犬より猫のほうが好きです。",
         "exampleTrans": "I like cats more than dogs.",
         "Hiragana": "いぬよりねこのほうがすきです。"
+    },
+    {
+        "id": "n5-v-会う-あう",
+        "word": "会う",
+        "reading": "あう",
+        "meaning": "to meet",
+        "example": "友だちに会う。",
+        "Hiragana": "ともだちにあう。",
+        "exampleTrans": "I meet a friend."
+    },
+    {
+        "id": "n5-v-青-あお",
+        "word": "青",
+        "reading": "あお",
+        "meaning": "blue",
+        "example": "青が好きです。",
+        "Hiragana": "あおがすきです。",
+        "exampleTrans": "I like blue."
+    },
+    {
+        "id": "n5-v-青い-あおい",
+        "word": "青い",
+        "reading": "あおい",
+        "meaning": "blue",
+        "example": "青い空があります。",
+        "Hiragana": "あおいそらがあります。",
+        "exampleTrans": "There is a blue sky."
+    },
+    {
+        "id": "n5-v-赤-あか",
+        "word": "赤",
+        "reading": "あか",
+        "meaning": "red",
+        "example": "赤が見えます。",
+        "Hiragana": "あかがみえます。",
+        "exampleTrans": "I can see red."
+    },
+    {
+        "id": "n5-v-赤い-あかい",
+        "word": "赤い",
+        "reading": "あかい",
+        "meaning": "red",
+        "example": "赤い花です。",
+        "Hiragana": "あかいはなです。",
+        "exampleTrans": "It is a red flower."
+    },
+    {
+        "id": "n5-v-朝-あさ",
+        "word": "朝",
+        "reading": "あさ",
+        "meaning": "morning",
+        "example": "朝に起きます。",
+        "Hiragana": "あさにおきます。",
+        "exampleTrans": "I wake up in the morning."
+    },
+    {
+        "id": "n5-v-朝御飯-あさごはん",
+        "word": "朝御飯",
+        "reading": "あさごはん",
+        "meaning": "breakfast",
+        "example": "朝御飯を食べます。",
+        "Hiragana": "あさごはんをたべます。",
+        "exampleTrans": "I eat breakfast."
+    },
+    {
+        "id": "n5-v-あさって-あさって",
+        "word": "あさって",
+        "reading": "あさって",
+        "meaning": "day after tomorrow",
+        "example": "あさって会いましょう。",
+        "Hiragana": "あさってあいましょう。",
+        "exampleTrans": "Let's meet the day after tomorrow."
+    },
+    {
+        "id": "n5-v-足-あし",
+        "word": "足",
+        "reading": "あし",
+        "meaning": "foot; leg",
+        "example": "足が痛いです。",
+        "Hiragana": "あしがいたいです。",
+        "exampleTrans": "My leg hurts."
+    },
+    {
+        "id": "n5-v-明日-あした",
+        "word": "明日",
+        "reading": "あした",
+        "meaning": "tomorrow",
+        "example": "明日行きます。",
+        "Hiragana": "あしたいきます。",
+        "exampleTrans": "I will go tomorrow."
+    },
+    {
+        "id": "n5-v-あそこ-あそこ",
+        "word": "あそこ",
+        "reading": "あそこ",
+        "meaning": "over there",
+        "example": "あそこにあります。",
+        "Hiragana": "あそこにあります。",
+        "exampleTrans": "It is over there."
+    },
+    {
+        "id": "n5-v-新しい-あたらしい",
+        "word": "新しい",
+        "reading": "あたらしい",
+        "meaning": "new",
+        "example": "新しい本を買いました。",
+        "Hiragana": "あたらしいほんをかいました。",
+        "exampleTrans": "I bought a new book."
+    },
+    {
+        "id": "n5-v-あちら-あちら",
+        "word": "あちら",
+        "reading": "あちら",
+        "meaning": "there (polite)",
+        "example": "トイレはあちらです。",
+        "Hiragana": "トイレはあちらです。",
+        "exampleTrans": "The restroom is over there."
+    },
+    {
+        "id": "n5-v-暑い-あつい",
+        "word": "暑い",
+        "reading": "あつい",
+        "meaning": "hot (weather)",
+        "example": "今日は暑いです。",
+        "Hiragana": "きょうはあついです。",
+        "exampleTrans": "It is hot today."
+    },
+    {
+        "id": "n5-v-熱い-あつい",
+        "word": "熱い",
+        "reading": "あつい",
+        "meaning": "hot (to the touch)",
+        "example": "このスープは熱いです。",
+        "Hiragana": "このスープはあついです。",
+        "exampleTrans": "This soup is hot."
+    },
+    {
+        "id": "n5-v-厚い-あつい",
+        "word": "厚い",
+        "reading": "あつい",
+        "meaning": "thick; deep; kind",
+        "example": "厚い本を読みます。",
+        "Hiragana": "あついほんをよみます。",
+        "exampleTrans": "I read a thick book."
+    },
+    {
+        "id": "n5-v-あっち-あっち",
+        "word": "あっち",
+        "reading": "あっち",
+        "meaning": "over there",
+        "example": "あっちに行きましょう。",
+        "Hiragana": "あっちにいきましょう。",
+        "exampleTrans": "Let's go over there."
+    },
+    {
+        "id": "n5-v-後-あと",
+        "word": "後",
+        "reading": "あと",
+        "meaning": "afterwards; later",
+        "example": "後で電話します。",
+        "Hiragana": "あとででんわします。",
+        "exampleTrans": "I will call later."
+    },
+    {
+        "id": "n5-v-あびる-あびる",
+        "word": "あびる",
+        "reading": "あびる",
+        "meaning": "to bathe; to shower",
+        "example": "シャワーをあびます。",
+        "Hiragana": "シャワーをあびます。",
+        "exampleTrans": "I take a shower."
+    },
+    {
+        "id": "n5-v-あまり-あまり",
+        "word": "あまり",
+        "reading": "あまり",
+        "meaning": "not very",
+        "example": "今日はあまり寒くないです。",
+        "Hiragana": "きょうはあまりさむくないです。",
+        "exampleTrans": "It is not very cold today."
+    },
+    {
+        "id": "n5-v-雨-あめ",
+        "word": "雨",
+        "reading": "あめ",
+        "meaning": "rain",
+        "example": "雨が降っています。",
+        "Hiragana": "あめがふっています。",
+        "exampleTrans": "It is raining."
+    },
+    {
+        "id": "n5-v-飴-あめ",
+        "word": "飴",
+        "reading": "あめ",
+        "meaning": "candy",
+        "example": "飴を食べます。",
+        "Hiragana": "あめをたべます。",
+        "exampleTrans": "I eat candy."
+    },
+    {
+        "id": "n5-v-洗う-あらう",
+        "word": "洗う",
+        "reading": "あらう",
+        "meaning": "to wash",
+        "example": "手を洗います。",
+        "Hiragana": "てをあらいます。",
+        "exampleTrans": "I wash my hands."
+    },
+    {
+        "id": "n5-v-ある-ある",
+        "word": "ある",
+        "reading": "ある",
+        "meaning": "to exist; to have (inanimate)",
+        "example": "机の上に本がある。",
+        "Hiragana": "つくえのうえにほんがある。",
+        "exampleTrans": "There is a book on the desk."
+    },
+    {
+        "id": "n5-v-歩く-あるく",
+        "word": "歩く",
+        "reading": "あるく",
+        "meaning": "to walk",
+        "example": "駅まで歩きます。",
+        "Hiragana": "えきまであるきます。",
+        "exampleTrans": "I walk to the station."
+    },
+    {
+        "id": "n5-v-あれ-あれ",
+        "word": "あれ",
+        "reading": "あれ",
+        "meaning": "that (over there)",
+        "example": "あれは何ですか。",
+        "Hiragana": "あれはなんですか。",
+        "exampleTrans": "What is that?"
+    },
+    {
+        "id": "n5-v-いかが-いかが",
+        "word": "いかが",
+        "reading": "いかが",
+        "meaning": "how (polite)",
+        "example": "お茶はいかがですか。",
+        "Hiragana": "おちゃはいかがですか。",
+        "exampleTrans": "How about some tea?"
+    },
+    {
+        "id": "n5-v-いくつ-いくつ",
+        "word": "いくつ",
+        "reading": "いくつ",
+        "meaning": "how many; how old",
+        "example": "りんごはいくつありますか。",
+        "Hiragana": "りんごはいくつありますか。",
+        "exampleTrans": "How many apples are there?"
+    },
+    {
+        "id": "n5-v-いくら-いくら",
+        "word": "いくら",
+        "reading": "いくら",
+        "meaning": "how much",
+        "example": "これはいくらですか。",
+        "Hiragana": "これはいくらですか。",
+        "exampleTrans": "How much is this?"
+    },
+    {
+        "id": "n5-v-池-いけ",
+        "word": "池",
+        "reading": "いけ",
+        "meaning": "pond",
+        "example": "池に魚がいます。",
+        "Hiragana": "いけにさかながいます。",
+        "exampleTrans": "There are fish in the pond."
+    },
+    {
+        "id": "n5-v-医者-いしゃ",
+        "word": "医者",
+        "reading": "いしゃ",
+        "meaning": "medical doctor",
+        "example": "父は医者です。",
+        "Hiragana": "ちちはいしゃです。",
+        "exampleTrans": "My father is a doctor."
+    },
+    {
+        "id": "n5-v-いす-いす",
+        "word": "いす",
+        "reading": "いす",
+        "meaning": "chair",
+        "example": "いすに座ります。",
+        "Hiragana": "いすにすわります。",
+        "exampleTrans": "I sit on a chair."
+    },
+    {
+        "id": "n5-v-一番-いちばん",
+        "word": "一番",
+        "reading": "いちばん",
+        "meaning": "best; first",
+        "example": "これがいちばん好きです。",
+        "Hiragana": "これがいちばんすきです。",
+        "exampleTrans": "I like this the most."
+    },
+    {
+        "id": "n5-v-いつ-いつ",
+        "word": "いつ",
+        "reading": "いつ",
+        "meaning": "when",
+        "example": "いつ行きますか。",
+        "Hiragana": "いついきますか。",
+        "exampleTrans": "When will you go?"
+    },
+    {
+        "id": "n5-v-五日-いつか",
+        "word": "五日",
+        "reading": "いつか",
+        "meaning": "five days; fifth day",
+        "example": "五日は休みです。",
+        "Hiragana": "いつかはやすみです。",
+        "exampleTrans": "The fifth day is a holiday."
+    },
+    {
+        "id": "n5-v-一緒-いっしょ",
+        "word": "一緒",
+        "reading": "いっしょ",
+        "meaning": "together",
+        "example": "一緒に行きましょう。",
+        "Hiragana": "いっしょにいきましょう。",
+        "exampleTrans": "Let's go together."
+    },
+    {
+        "id": "n5-v-五つ-いつつ",
+        "word": "五つ",
+        "reading": "いつつ",
+        "meaning": "five",
+        "example": "りんごを五つ買いました。",
+        "Hiragana": "りんごをいつつかいました。",
+        "exampleTrans": "I bought five apples."
+    },
+    {
+        "id": "n5-v-いつも-いつも",
+        "word": "いつも",
+        "reading": "いつも",
+        "meaning": "always",
+        "example": "彼はいつも元気です。",
+        "Hiragana": "かれはいつもげんきです。",
+        "exampleTrans": "He is always energetic."
+    },
+    {
+        "id": "n5-v-入れる-いれる",
+        "word": "入れる",
+        "reading": "いれる",
+        "meaning": "to put in",
+        "example": "箱に入れます。",
+        "Hiragana": "はこにいれます。",
+        "exampleTrans": "I put it in the box."
+    },
+    {
+        "id": "n5-v-色-いろ",
+        "word": "色",
+        "reading": "いろ",
+        "meaning": "color",
+        "example": "好きな色は何ですか。",
+        "Hiragana": "すきないろはなんですか。",
+        "exampleTrans": "What is your favorite color?"
+    },
+    {
+        "id": "n5-v-いろいろ-いろいろ",
+        "word": "いろいろ",
+        "reading": "いろいろ",
+        "meaning": "various",
+        "example": "いろいろな本があります。",
+        "Hiragana": "いろいろなほんがあります。",
+        "exampleTrans": "There are various books."
+    },
+    {
+        "id": "n5-v-上-うえ",
+        "word": "上",
+        "reading": "うえ",
+        "meaning": "on top of; above",
+        "example": "机の上にあります。",
+        "Hiragana": "つくえのうえにあります。",
+        "exampleTrans": "It is on top of the desk."
+    },
+    {
+        "id": "n5-v-後ろ-うしろ",
+        "word": "後ろ",
+        "reading": "うしろ",
+        "meaning": "behind",
+        "example": "家の後ろに公園があります。",
+        "Hiragana": "いえのうしろにこうえんがあります。",
+        "exampleTrans": "There is a park behind the house."
+    },
+    {
+        "id": "n5-v-薄い-うすい",
+        "word": "薄い",
+        "reading": "うすい",
+        "meaning": "thin; weak",
+        "example": "このコーヒーは薄いです。",
+        "Hiragana": "このコーヒーはうすいです。",
+        "exampleTrans": "This coffee is weak."
+    },
+    {
+        "id": "n5-v-歌-うた",
+        "word": "歌",
+        "reading": "うた",
+        "meaning": "song",
+        "example": "歌を歌います。",
+        "Hiragana": "うたをうたいます。",
+        "exampleTrans": "I sing a song."
+    },
+    {
+        "id": "n5-v-歌う-うたう",
+        "word": "歌う",
+        "reading": "うたう",
+        "meaning": "to sing",
+        "example": "よく歌を歌います。",
+        "Hiragana": "よくうたをうたいます。",
+        "exampleTrans": "I often sing songs."
+    },
+    {
+        "id": "n5-v-生まれる-うまれる",
+        "word": "生まれる",
+        "reading": "うまれる",
+        "meaning": "to be born",
+        "example": "日本で生まれました。",
+        "Hiragana": "にほんでうまれました。",
+        "exampleTrans": "I was born in Japan."
+    },
+    {
+        "id": "n5-v-海-うみ",
+        "word": "海",
+        "reading": "うみ",
+        "meaning": "sea",
+        "example": "海で泳ぎます。",
+        "Hiragana": "うみでおよぎます。",
+        "exampleTrans": "I swim in the sea."
+    },
+    {
+        "id": "n5-v-売る-うる",
+        "word": "売る",
+        "reading": "うる",
+        "meaning": "to sell",
+        "example": "店で野菜を売ります。",
+        "Hiragana": "みせでやさいをうります。",
+        "exampleTrans": "They sell vegetables at the store."
+    },
+    {
+        "id": "n5-v-ええ-ええ",
+        "word": "ええ",
+        "reading": "ええ",
+        "meaning": "yes",
+        "example": "ええ、分かります。",
+        "Hiragana": "ええ、わかります。",
+        "exampleTrans": "Yes, I understand."
+    },
+    {
+        "id": "n5-v-駅-えき",
+        "word": "駅",
+        "reading": "えき",
+        "meaning": "station",
+        "example": "駅で友達を待ちます。",
+        "Hiragana": "えきでともだちをまちます。",
+        "exampleTrans": "I wait for my friend at the station."
+    },
+    {
+        "id": "n5-v-エレベーター-エレベーター",
+        "word": "エレベーター",
+        "reading": "エレベーター",
+        "meaning": "elevator",
+        "example": "エレベーターで上に行きます。",
+        "Hiragana": "エレベーターでうえにいきます。",
+        "exampleTrans": "I go up by elevator."
+    },
+    {
+        "id": "n5-v-一昨年-おととし",
+        "word": "一昨年",
+        "reading": "おととし",
+        "meaning": "year before last",
+        "example": "一昨年日本に来ました。",
+        "Hiragana": "おととしにほんにきました。",
+        "exampleTrans": "I came to Japan the year before last."
+    },
+    {
+        "id": "n5-v-大人-おとな",
+        "word": "大人",
+        "reading": "おとな",
+        "meaning": "adult",
+        "example": "彼は大人です。",
+        "Hiragana": "かれはおとなです。",
+        "exampleTrans": "He is an adult."
+    },
+    {
+        "id": "n5-v-明るい-あかるい",
+        "word": "明るい",
+        "reading": "あかるい",
+        "meaning": "bright",
+        "example": "この部屋は明るいです。",
+        "Hiragana": "このへやはあかるいです。",
+        "exampleTrans": "This room is bright."
+    },
+    {
+        "id": "n5-v-うるさい-うるさい",
+        "word": "うるさい",
+        "reading": "うるさい",
+        "meaning": "noisy; loud",
+        "example": "外がうるさいです。",
+        "Hiragana": "そとがうるさいです。",
+        "exampleTrans": "It is noisy outside."
+    },
+    {
+        "id": "n5-v-いい-いい",
+        "word": "いい",
+        "reading": "いい",
+        "meaning": "good (also よい)",
+        "example": "この映画はいいです。",
+        "Hiragana": "このえいがはいいです。",
+        "exampleTrans": "This movie is good."
+    },
+    {
+        "id": "n5-v-あげる-あげる",
+        "word": "あげる",
+        "reading": "あげる",
+        "meaning": "to give (to someone)",
+        "example": "友だちにプレゼントをあげます。",
+        "Hiragana": "ともだちにプレゼントをあげます。",
+        "exampleTrans": "I give my friend a present."
+    },
+    {
+        "id": "n5-v-ああ-ああ",
+        "word": "ああ",
+        "reading": "ああ",
+        "meaning": "oh!; ah!",
+        "example": "ああ、いい天気ですね。",
+        "Hiragana": "ああ、いいてんきですね。",
+        "exampleTrans": "Ah, it's nice weather, isn't it?"
+    },
+    {
+        "id": "n5-v-昨日-きのう",
+        "word": "昨日",
+        "reading": "きのう",
+        "meaning": "yesterday",
+        "example": "昨日、映画を見ました。",
+        "Hiragana": "きのう、えいがをみました。",
+        "exampleTrans": "I watched a movie yesterday."
+    },
+    {
+        "id": "n5-v-今日-きょう",
+        "word": "今日",
+        "reading": "きょう",
+        "meaning": "today",
+        "example": "今日は休みです。",
+        "Hiragana": "きょうはやすみです。",
+        "exampleTrans": "Today is a day off."
+    },
+    {
+        "id": "n5-v-去年-きょねん",
+        "word": "去年",
+        "reading": "きょねん",
+        "meaning": "last year",
+        "example": "去年、日本に来ました。",
+        "Hiragana": "きょねん、にほんにきました。",
+        "exampleTrans": "I came to Japan last year."
+    },
+    {
+        "id": "n5-v-火曜日-かようび",
+        "word": "火曜日",
+        "reading": "かようび",
+        "meaning": "Tuesday",
+        "example": "火曜日にテストがあります。",
+        "Hiragana": "かようびにテストがあります。",
+        "exampleTrans": "There is a test on Tuesday."
+    },
+    {
+        "id": "n5-v-カレンダー-カレンダー",
+        "word": "カレンダー",
+        "reading": "カレンダー",
+        "meaning": "calendar",
+        "example": "カレンダーを見ます。",
+        "Hiragana": "カレンダーをみます。",
+        "exampleTrans": "I look at the calendar."
+    },
+    {
+        "id": "n5-v-時-とき",
+        "word": "時",
+        "reading": "とき",
+        "meaning": "time; when",
+        "example": "子供の時、よく泳ぎました。",
+        "Hiragana": "こどものとき、よくおよぎました。",
+        "exampleTrans": "When I was a child, I often swam."
+    },
+    {
+        "id": "n5-v-日-ひ",
+        "word": "日",
+        "reading": "ひ",
+        "meaning": "day; sun",
+        "example": "今日はとてもいい日です。",
+        "Hiragana": "きょうはとてもいいひです。",
+        "exampleTrans": "Today is a very good day."
+    },
+    {
+        "id": "n5-v-月-つき",
+        "word": "月",
+        "reading": "つき",
+        "meaning": "moon; month",
+        "example": "今晩は月がきれいです。",
+        "Hiragana": "こんばんはつきがきれいです。",
+        "exampleTrans": "The moon is beautiful tonight."
+    },
+    {
+        "id": "n5-v-週-しゅう",
+        "word": "週",
+        "reading": "しゅう",
+        "meaning": "week",
+        "example": "週に三回、日本語を勉強します。",
+        "Hiragana": "しゅうにさんかい、にほんごをべんきょうします。",
+        "exampleTrans": "I study Japanese three times a week."
+    },
+    {
+        "id": "n5-v-ころ／ごろ-ころ／ごろ",
+        "word": "ころ／ごろ",
+        "reading": "ころ／ごろ",
+        "meaning": "about; around (a time)",
+        "example": "七時ごろ起きます。",
+        "Hiragana": "しちじごろおきます。",
+        "exampleTrans": "I get up at about seven o'clock."
+    },
+    {
+        "id": "n5-v-過ぎ-すぎ",
+        "word": "過ぎ",
+        "reading": "すぎ",
+        "meaning": "past; after (a time)",
+        "example": "今、三時五分過ぎです。",
+        "Hiragana": "いま、さんじごふんすぎです。",
+        "exampleTrans": "It is five past three now."
+    },
+    {
+        "id": "n5-v-お正月-おしょうがつ",
+        "word": "お正月",
+        "reading": "おしょうがつ",
+        "meaning": "New Year",
+        "example": "お正月に家族と会います。",
+        "Hiragana": "おしょうがつにかぞくとあいます。",
+        "exampleTrans": "I see my family at New Year."
+    },
+    {
+        "id": "n5-v-～円-えん",
+        "word": "～円",
+        "reading": "えん",
+        "meaning": "yen (Japanese money)",
+        "example": "このパンは百円です。",
+        "Hiragana": "このパンはひゃくえんです。",
+        "exampleTrans": "This bread is 100 yen."
+    },
+    {
+        "id": "n5-v-～回-かい",
+        "word": "～回",
+        "reading": "かい",
+        "meaning": "counter for times (how often)",
+        "example": "一日に三回、薬を飲みます。",
+        "Hiragana": "いちにちにさんかい、くすりをのみます。",
+        "exampleTrans": "I take medicine three times a day."
+    },
+    {
+        "id": "n5-v-～階-かい",
+        "word": "～階",
+        "reading": "かい",
+        "meaning": "counter for floors of a building",
+        "example": "トイレは二階です。",
+        "Hiragana": "トイレはにかいです。",
+        "exampleTrans": "The toilet is on the second floor."
+    },
+    {
+        "id": "n5-v-～か月-かげつ",
+        "word": "～か月",
+        "reading": "かげつ",
+        "meaning": "counter for months",
+        "example": "日本語を六か月勉強しました。",
+        "Hiragana": "にほんごをろっかげつべんきょうしました。",
+        "exampleTrans": "I studied Japanese for six months."
+    },
+    {
+        "id": "n5-v-～月-がつ",
+        "word": "～月",
+        "reading": "がつ",
+        "meaning": "month of the year",
+        "example": "私の誕生日は四月です。",
+        "Hiragana": "わたしのたんじょうびはしがつです。",
+        "exampleTrans": "My birthday is in April."
+    },
+    {
+        "id": "n5-v-～日-にち",
+        "word": "～日",
+        "reading": "にち",
+        "meaning": "day of the month; counter for days",
+        "example": "今日は十五日です。",
+        "Hiragana": "きょうはじゅうごにちです。",
+        "exampleTrans": "Today is the 15th."
+    },
+    {
+        "id": "n5-v-～週間-しゅうかん",
+        "word": "～週間",
+        "reading": "しゅうかん",
+        "meaning": "counter for weeks",
+        "example": "二週間、国に帰ります。",
+        "Hiragana": "にしゅうかん、くににかえります。",
+        "exampleTrans": "I am going back to my country for two weeks."
+    },
+    {
+        "id": "n5-v-～時-じ",
+        "word": "～時",
+        "reading": "じ",
+        "meaning": "o'clock",
+        "example": "九時に寝ます。",
+        "Hiragana": "くじにねます。",
+        "exampleTrans": "I go to bed at nine o'clock."
+    },
+    {
+        "id": "n5-v-～分-ふん",
+        "word": "～分",
+        "reading": "ふん",
+        "meaning": "counter for minutes",
+        "example": "駅まで五分です。",
+        "Hiragana": "えきまでごふんです。",
+        "exampleTrans": "It is five minutes to the station."
+    },
+    {
+        "id": "n5-v-～個-こ",
+        "word": "～個",
+        "reading": "こ",
+        "meaning": "counter for small things",
+        "example": "卵を三個買いました。",
+        "Hiragana": "たまごをさんこかいました。",
+        "exampleTrans": "I bought three eggs."
+    },
+    {
+        "id": "n5-v-～歳-さい",
+        "word": "～歳",
+        "reading": "さい",
+        "meaning": "counter for years of age",
+        "example": "妹は十歳です。",
+        "Hiragana": "いもうとはじゅっさいです。",
+        "exampleTrans": "My little sister is ten years old."
+    },
+    {
+        "id": "n5-v-～冊-さつ",
+        "word": "～冊",
+        "reading": "さつ",
+        "meaning": "counter for books",
+        "example": "本を二冊読みました。",
+        "Hiragana": "ほんをにさつよみました。",
+        "exampleTrans": "I read two books."
+    },
+    {
+        "id": "n5-v-～台-だい",
+        "word": "～台",
+        "reading": "だい",
+        "meaning": "counter for machines and vehicles",
+        "example": "車が三台あります。",
+        "Hiragana": "くるまがさんだいあります。",
+        "exampleTrans": "There are three cars."
+    },
+    {
+        "id": "n5-v-～度-ど",
+        "word": "～度",
+        "reading": "ど",
+        "meaning": "counter for times; degrees",
+        "example": "もう一度言ってください。",
+        "Hiragana": "もういちどいってください。",
+        "exampleTrans": "Please say it one more time."
+    },
+    {
+        "id": "n5-v-～杯-はい",
+        "word": "～杯",
+        "reading": "はい",
+        "meaning": "counter for cups and glasses",
+        "example": "コーヒーを二杯飲みました。",
+        "Hiragana": "コーヒーをにはいのみました。",
+        "exampleTrans": "I drank two cups of coffee."
+    },
+    {
+        "id": "n5-v-～番-ばん",
+        "word": "～番",
+        "reading": "ばん",
+        "meaning": "number (in an order)",
+        "example": "二番の問題は難しいです。",
+        "Hiragana": "にばんのもんだいはむずかしいです。",
+        "exampleTrans": "Question number two is difficult."
+    },
+    {
+        "id": "n5-v-～匹-ひき",
+        "word": "～匹",
+        "reading": "ひき",
+        "meaning": "counter for small animals",
+        "example": "猫が二匹います。",
+        "Hiragana": "ねこがにひきいます。",
+        "exampleTrans": "There are two cats."
+    },
+    {
+        "id": "n5-v-～枚-まい",
+        "word": "～枚",
+        "reading": "まい",
+        "meaning": "counter for flat things",
+        "example": "切手を五枚ください。",
+        "Hiragana": "きってをごまいください。",
+        "exampleTrans": "Five stamps, please."
+    },
+    {
+        "id": "n5-v-～語-ご",
+        "word": "～語",
+        "reading": "ご",
+        "meaning": "language",
+        "example": "日本語と英語を話します。",
+        "Hiragana": "にほんごとえいごをはなします。",
+        "exampleTrans": "I speak Japanese and English."
+    },
+    {
+        "id": "n5-v-～屋-や",
+        "word": "～屋",
+        "reading": "や",
+        "meaning": "shop; store",
+        "example": "駅の前に花屋があります。",
+        "Hiragana": "えきのまえにはなやがあります。",
+        "exampleTrans": "There is a flower shop in front of the station."
+    },
+    {
+        "id": "n5-v-～さん-さん",
+        "word": "～さん",
+        "reading": "さん",
+        "meaning": "Mr.; Mrs.; Ms.",
+        "example": "田中さんは先生です。",
+        "Hiragana": "たなかさんはせんせいです。",
+        "exampleTrans": "Ms. Tanaka is a teacher."
+    },
+    {
+        "id": "n5-v-～たち-たち",
+        "word": "～たち",
+        "reading": "たち",
+        "meaning": "ending that makes people plural",
+        "example": "子供たちが公園で遊んでいます。",
+        "Hiragana": "こどもたちがこうえんであそんでいます。",
+        "exampleTrans": "The children are playing in the park."
+    },
+    {
+        "id": "n5-v-ずつ-ずつ",
+        "word": "ずつ",
+        "reading": "ずつ",
+        "meaning": "each; at a time",
+        "example": "一人に二つずつあげます。",
+        "Hiragana": "ひとりにふたつずつあげます。",
+        "exampleTrans": "I will give two to each person."
+    },
+    {
+        "id": "n5-v-くらい／ぐらい-くらい／ぐらい",
+        "word": "くらい／ぐらい",
+        "reading": "くらい／ぐらい",
+        "meaning": "about; approximately",
+        "example": "駅まで十分ぐらいかかります。",
+        "Hiragana": "えきまでじゅっぷんぐらいかかります。",
+        "exampleTrans": "It takes about ten minutes to the station."
+    },
+    {
+        "id": "n5-v-だけ-だけ",
+        "word": "だけ",
+        "reading": "だけ",
+        "meaning": "only; just",
+        "example": "水だけ飲みます。",
+        "Hiragana": "みずだけのみます。",
+        "exampleTrans": "I drink only water."
+    },
+    {
+        "id": "n5-v-父-ちち",
+        "word": "父",
+        "reading": "ちち",
+        "meaning": "father (one's own)",
+        "example": "父は銀行で働いています。",
+        "Hiragana": "ちちはぎんこうではたらいています。",
+        "exampleTrans": "My father works at a bank."
+    },
+    {
+        "id": "n5-v-母-はは",
+        "word": "母",
+        "reading": "はは",
+        "meaning": "mother (one's own)",
+        "example": "母は料理が上手です。",
+        "Hiragana": "はははりょうりがじょうずです。",
+        "exampleTrans": "My mother is good at cooking."
+    },
+    {
+        "id": "n5-v-兄弟-きょうだい",
+        "word": "兄弟",
+        "reading": "きょうだい",
+        "meaning": "brothers and sisters",
+        "example": "兄弟が二人います。",
+        "Hiragana": "きょうだいがふたりいます。",
+        "exampleTrans": "I have two siblings."
+    },
+    {
+        "id": "n5-v-家庭-かてい",
+        "word": "家庭",
+        "reading": "かてい",
+        "meaning": "home; family",
+        "example": "明るい家庭がほしいです。",
+        "Hiragana": "あかるいかていがほしいです。",
+        "exampleTrans": "I want a happy home."
+    },
+    {
+        "id": "n5-v-彼-かれ",
+        "word": "彼",
+        "reading": "かれ",
+        "meaning": "he; boyfriend",
+        "example": "彼は学生です。",
+        "Hiragana": "かれはがくせいです。",
+        "exampleTrans": "He is a student."
+    },
+    {
+        "id": "n5-v-彼女-かのじょ",
+        "word": "彼女",
+        "reading": "かのじょ",
+        "meaning": "she; girlfriend",
+        "example": "彼女は歌が上手です。",
+        "Hiragana": "かのじょはうたがじょうずです。",
+        "exampleTrans": "She is good at singing."
+    },
+    {
+        "id": "n5-v-赤ちゃん-あかちゃん",
+        "word": "赤ちゃん",
+        "reading": "あかちゃん",
+        "meaning": "baby",
+        "example": "赤ちゃんが寝ています。",
+        "Hiragana": "あかちゃんがねています。",
+        "exampleTrans": "The baby is sleeping."
+    },
+    {
+        "id": "n5-v-男の人-おとこのひと",
+        "word": "男の人",
+        "reading": "おとこのひと",
+        "meaning": "man",
+        "example": "あの男の人は誰ですか。",
+        "Hiragana": "あのおとこのひとはだれですか。",
+        "exampleTrans": "Who is that man?"
+    },
+    {
+        "id": "n5-v-女の人-おんなのひと",
+        "word": "女の人",
+        "reading": "おんなのひと",
+        "meaning": "woman",
+        "example": "女の人が三人います。",
+        "Hiragana": "おんなのひとがさんにんいます。",
+        "exampleTrans": "There are three women."
+    },
+    {
+        "id": "n5-v-会社員-かいしゃいん",
+        "word": "会社員",
+        "reading": "かいしゃいん",
+        "meaning": "company employee",
+        "example": "兄は会社員です。",
+        "Hiragana": "あにはかいしゃいんです。",
+        "exampleTrans": "My older brother is a company employee."
+    },
+    {
+        "id": "n5-v-牛肉-ぎゅうにく",
+        "word": "牛肉",
+        "reading": "ぎゅうにく",
+        "meaning": "beef",
+        "example": "牛肉と野菜を食べます。",
+        "Hiragana": "ぎゅうにくとやさいをたべます。",
+        "exampleTrans": "I eat beef and vegetables."
+    },
+    {
+        "id": "n5-v-牛乳-ぎゅうにゅう",
+        "word": "牛乳",
+        "reading": "ぎゅうにゅう",
+        "meaning": "(cow's) milk",
+        "example": "毎朝、牛乳を飲みます。",
+        "Hiragana": "まいあさ、ぎゅうにゅうをのみます。",
+        "exampleTrans": "I drink milk every morning."
+    },
+    {
+        "id": "n5-v-カレー-カレー",
+        "word": "カレー",
+        "reading": "カレー",
+        "meaning": "curry",
+        "example": "昼にカレーを食べました。",
+        "Hiragana": "ひるにカレーをたべました。",
+        "exampleTrans": "I ate curry for lunch."
+    },
+    {
+        "id": "n5-v-辛い-からい",
+        "word": "辛い",
+        "reading": "からい",
+        "meaning": "spicy; hot",
+        "example": "このカレーは辛いです。",
+        "Hiragana": "このカレーはからいです。",
+        "exampleTrans": "This curry is spicy."
+    },
+    {
+        "id": "n5-v-りんご-りんご",
+        "word": "りんご",
+        "reading": "りんご",
+        "meaning": "apple",
+        "example": "りんごを三つ買いました。",
+        "Hiragana": "りんごをみっつかいました。",
+        "exampleTrans": "I bought three apples."
+    },
+    {
+        "id": "n5-v-みかん-みかん",
+        "word": "みかん",
+        "reading": "みかん",
+        "meaning": "mandarin orange",
+        "example": "冬にみかんを食べます。",
+        "Hiragana": "ふゆにみかんをたべます。",
+        "exampleTrans": "I eat mandarin oranges in winter."
+    },
+    {
+        "id": "n5-v-バナナ-バナナ",
+        "word": "バナナ",
+        "reading": "バナナ",
+        "meaning": "banana",
+        "example": "朝はバナナを食べます。",
+        "Hiragana": "あさはバナナをたべます。",
+        "exampleTrans": "I eat a banana in the morning."
+    },
+    {
+        "id": "n5-v-ケーキ-ケーキ",
+        "word": "ケーキ",
+        "reading": "ケーキ",
+        "meaning": "cake",
+        "example": "誕生日にケーキを食べます。",
+        "Hiragana": "たんじょうびにケーキをたべます。",
+        "exampleTrans": "I eat cake on my birthday."
+    },
+    {
+        "id": "n5-v-ジュース-ジュース",
+        "word": "ジュース",
+        "reading": "ジュース",
+        "meaning": "juice",
+        "example": "冷たいジュースをください。",
+        "Hiragana": "つめたいジュースをください。",
+        "exampleTrans": "A cold juice, please."
+    },
+    {
+        "id": "n5-v-サンドイッチ-サンドイッチ",
+        "word": "サンドイッチ",
+        "reading": "サンドイッチ",
+        "meaning": "sandwich",
+        "example": "公園でサンドイッチを食べました。",
+        "Hiragana": "こうえんでサンドイッチをたべました。",
+        "exampleTrans": "I ate a sandwich in the park."
+    },
+    {
+        "id": "n5-v-寿司-すし",
+        "word": "寿司",
+        "reading": "すし",
+        "meaning": "sushi",
+        "example": "寿司が大好きです。",
+        "Hiragana": "すしがだいすきです。",
+        "exampleTrans": "I love sushi."
+    },
+    {
+        "id": "n5-v-うどん-うどん",
+        "word": "うどん",
+        "reading": "うどん",
+        "meaning": "udon (thick noodles)",
+        "example": "温かいうどんを食べます。",
+        "Hiragana": "あたたかいうどんをたべます。",
+        "exampleTrans": "I eat hot udon."
+    },
+    {
+        "id": "n5-v-ラーメン-ラーメン",
+        "word": "ラーメン",
+        "reading": "ラーメン",
+        "meaning": "ramen (noodles)",
+        "example": "この店のラーメンはおいしいです。",
+        "Hiragana": "このみせのラーメンはおいしいです。",
+        "exampleTrans": "The ramen at this shop is delicious."
+    },
+    {
+        "id": "n5-v-天ぷら-てんぷら",
+        "word": "天ぷら",
+        "reading": "てんぷら",
+        "meaning": "tempura (fried food)",
+        "example": "天ぷらを作りました。",
+        "Hiragana": "てんぷらをつくりました。",
+        "exampleTrans": "I made tempura."
+    },
+    {
+        "id": "n5-v-味噌汁-みそしる",
+        "word": "味噌汁",
+        "reading": "みそしる",
+        "meaning": "miso soup",
+        "example": "朝、味噌汁を飲みます。",
+        "Hiragana": "あさ、みそしるをのみます。",
+        "exampleTrans": "I have miso soup in the morning."
+    },
+    {
+        "id": "n5-v-お湯-おゆ",
+        "word": "お湯",
+        "reading": "おゆ",
+        "meaning": "hot water",
+        "example": "お湯でお茶を作ります。",
+        "Hiragana": "おゆでおちゃをつくります。",
+        "exampleTrans": "I make tea with hot water."
+    },
+    {
+        "id": "n5-v-氷-こおり",
+        "word": "氷",
+        "reading": "こおり",
+        "meaning": "ice",
+        "example": "コップに氷を入れます。",
+        "Hiragana": "コップにこおりをいれます。",
+        "exampleTrans": "I put ice in the glass."
+    },
+    {
+        "id": "n5-v-喫茶店-きっさてん",
+        "word": "喫茶店",
+        "reading": "きっさてん",
+        "meaning": "coffee shop; café",
+        "example": "喫茶店で友だちと話しました。",
+        "Hiragana": "きっさてんでともだちとはなしました。",
+        "exampleTrans": "I talked with a friend at a coffee shop."
+    },
+    {
+        "id": "n5-v-酸っぱい-すっぱい",
+        "word": "酸っぱい",
+        "reading": "すっぱい",
+        "meaning": "sour",
+        "example": "このみかんは酸っぱいです。",
+        "Hiragana": "このみかんはすっぱいです。",
+        "exampleTrans": "This mandarin orange is sour."
+    },
+    {
+        "id": "n5-v-顔-かお",
+        "word": "顔",
+        "reading": "かお",
+        "meaning": "face",
+        "example": "朝、顔を洗います。",
+        "Hiragana": "あさ、かおをあらいます。",
+        "exampleTrans": "I wash my face in the morning."
+    },
+    {
+        "id": "n5-v-髪-かみ",
+        "word": "髪",
+        "reading": "かみ",
+        "meaning": "hair (on the head)",
+        "example": "姉の髪は長いです。",
+        "Hiragana": "あねのかみはながいです。",
+        "exampleTrans": "My older sister's hair is long."
+    },
+    {
+        "id": "n5-v-体-からだ",
+        "word": "体",
+        "reading": "からだ",
+        "meaning": "body",
+        "example": "兄は体が大きいです。",
+        "Hiragana": "あにはからだがおおきいです。",
+        "exampleTrans": "My older brother has a big body."
+    },
+    {
+        "id": "n5-v-眠い-ねむい",
+        "word": "眠い",
+        "reading": "ねむい",
+        "meaning": "sleepy",
+        "example": "今日はとても眠いです。",
+        "Hiragana": "きょうはとてもねむいです。",
+        "exampleTrans": "I am very sleepy today."
+    },
+    {
+        "id": "n5-v-かばん-かばん",
+        "word": "かばん",
+        "reading": "かばん",
+        "meaning": "bag",
+        "example": "かばんに本を入れます。",
+        "Hiragana": "かばんにほんをいれます。",
+        "exampleTrans": "I put a book in my bag."
+    },
+    {
+        "id": "n5-v-花瓶-かびん",
+        "word": "花瓶",
+        "reading": "かびん",
+        "meaning": "vase",
+        "example": "花瓶に花を入れました。",
+        "Hiragana": "かびんにはなをいれました。",
+        "exampleTrans": "I put flowers in the vase."
+    },
+    {
+        "id": "n5-v-紙-かみ",
+        "word": "紙",
+        "reading": "かみ",
+        "meaning": "paper",
+        "example": "紙に名前を書いてください。",
+        "Hiragana": "かみになまえをかいてください。",
+        "exampleTrans": "Please write your name on the paper."
+    },
+    {
+        "id": "n5-v-切手-きって",
+        "word": "切手",
+        "reading": "きって",
+        "meaning": "(postage) stamp",
+        "example": "郵便局で切手を買います。",
+        "Hiragana": "ゆうびんきょくできってをかいます。",
+        "exampleTrans": "I buy stamps at the post office."
+    },
+    {
+        "id": "n5-v-棚-たな",
+        "word": "棚",
+        "reading": "たな",
+        "meaning": "shelf",
+        "example": "棚の上に時計があります。",
+        "Hiragana": "たなのうえにとけいがあります。",
+        "exampleTrans": "There is a clock on the shelf."
+    },
+    {
+        "id": "n5-v-壁-かべ",
+        "word": "壁",
+        "reading": "かべ",
+        "meaning": "wall",
+        "example": "壁に絵をかけます。",
+        "Hiragana": "かべにえをかけます。",
+        "exampleTrans": "I hang a picture on the wall."
+    },
+    {
+        "id": "n5-v-床-ゆか",
+        "word": "床",
+        "reading": "ゆか",
+        "meaning": "floor",
+        "example": "床に座ります。",
+        "Hiragana": "ゆかにすわります。",
+        "exampleTrans": "I sit on the floor."
+    },
+    {
+        "id": "n5-v-天井-てんじょう",
+        "word": "天井",
+        "reading": "てんじょう",
+        "meaning": "ceiling",
+        "example": "この部屋は天井が高いです。",
+        "Hiragana": "このへやはてんじょうがたかいです。",
+        "exampleTrans": "This room has a high ceiling."
+    },
+    {
+        "id": "n5-v-屋根-やね",
+        "word": "屋根",
+        "reading": "やね",
+        "meaning": "roof",
+        "example": "屋根の上に猫がいます。",
+        "Hiragana": "やねのうえにねこがいます。",
+        "exampleTrans": "There is a cat on the roof."
+    },
+    {
+        "id": "n5-v-鏡-かがみ",
+        "word": "鏡",
+        "reading": "かがみ",
+        "meaning": "mirror",
+        "example": "鏡で顔を見ます。",
+        "Hiragana": "かがみでかおをみます。",
+        "exampleTrans": "I look at my face in the mirror."
+    },
+    {
+        "id": "n5-v-タオル-タオル",
+        "word": "タオル",
+        "reading": "タオル",
+        "meaning": "towel",
+        "example": "タオルで手をふきます。",
+        "Hiragana": "タオルでてをふきます。",
+        "exampleTrans": "I dry my hands with a towel."
+    },
+    {
+        "id": "n5-v-エアコン-エアコン",
+        "word": "エアコン",
+        "reading": "エアコン",
+        "meaning": "air conditioner",
+        "example": "暑いですから、エアコンをつけます。",
+        "Hiragana": "あついですから、エアコンをつけます。",
+        "exampleTrans": "It is hot, so I turn on the air conditioner."
+    },
+    {
+        "id": "n5-v-パソコン-パソコン",
+        "word": "パソコン",
+        "reading": "パソコン",
+        "meaning": "(personal) computer",
+        "example": "パソコンで手紙を書きます。",
+        "Hiragana": "パソコンでてがみをかきます。",
+        "exampleTrans": "I write letters on the computer."
+    },
+    {
+        "id": "n5-v-電子レンジ-でんしレンジ",
+        "word": "電子レンジ",
+        "reading": "でんしレンジ",
+        "meaning": "microwave oven",
+        "example": "電子レンジで牛乳を温めます。",
+        "Hiragana": "でんしレンジでぎゅうにゅうをあたためます。",
+        "exampleTrans": "I heat milk in the microwave."
+    },
+    {
+        "id": "n5-v-洗濯機-せんたくき",
+        "word": "洗濯機",
+        "reading": "せんたくき",
+        "meaning": "washing machine",
+        "example": "新しい洗濯機を買いました。",
+        "Hiragana": "あたらしいせんたくきをかいました。",
+        "exampleTrans": "I bought a new washing machine."
+    },
+    {
+        "id": "n5-v-掃除機-そうじき",
+        "word": "掃除機",
+        "reading": "そうじき",
+        "meaning": "vacuum cleaner",
+        "example": "掃除機で部屋を掃除します。",
+        "Hiragana": "そうじきでへやをそうじします。",
+        "exampleTrans": "I clean my room with a vacuum cleaner."
+    },
+    {
+        "id": "n5-v-電池-でんち",
+        "word": "電池",
+        "reading": "でんち",
+        "meaning": "battery",
+        "example": "時計の電池がありません。",
+        "Hiragana": "とけいのでんちがありません。",
+        "exampleTrans": "There is no battery for the clock."
+    },
+    {
+        "id": "n5-v-カメラ-カメラ",
+        "word": "カメラ",
+        "reading": "カメラ",
+        "meaning": "camera",
+        "example": "このカメラは軽いです。",
+        "Hiragana": "このカメラはかるいです。",
+        "exampleTrans": "This camera is light."
+    },
+    {
+        "id": "n5-v-電話番号-でんわばんごう",
+        "word": "電話番号",
+        "reading": "でんわばんごう",
+        "meaning": "phone number",
+        "example": "電話番号を教えてください。",
+        "Hiragana": "でんわばんごうをおしえてください。",
+        "exampleTrans": "Please tell me your phone number."
+    },
+    {
+        "id": "n5-v-着る-きる",
+        "word": "着る",
+        "reading": "きる",
+        "meaning": "to wear (on the upper body)",
+        "example": "今日はセーターを着ます。",
+        "Hiragana": "きょうはセーターをきます。",
+        "exampleTrans": "I am going to wear a sweater today."
+    },
+    {
+        "id": "n5-v-かぶる-かぶる",
+        "word": "かぶる",
+        "reading": "かぶる",
+        "meaning": "to put on (a hat)",
+        "example": "帽子をかぶります。",
+        "Hiragana": "ぼうしをかぶります。",
+        "exampleTrans": "I put on a hat."
+    },
+    {
+        "id": "n5-v-黄色-きいろ",
+        "word": "黄色",
+        "reading": "きいろ",
+        "meaning": "yellow (noun)",
+        "example": "黄色が好きです。",
+        "Hiragana": "きいろがすきです。",
+        "exampleTrans": "I like yellow."
+    },
+    {
+        "id": "n5-v-黄色い-きいろい",
+        "word": "黄色い",
+        "reading": "きいろい",
+        "meaning": "yellow",
+        "example": "黄色い花が咲きました。",
+        "Hiragana": "きいろいはながさきました。",
+        "exampleTrans": "A yellow flower bloomed."
+    },
+    {
+        "id": "n5-v-茶色い-ちゃいろい",
+        "word": "茶色い",
+        "reading": "ちゃいろい",
+        "meaning": "brown",
+        "example": "茶色い靴を買いました。",
+        "Hiragana": "ちゃいろいくつをかいました。",
+        "exampleTrans": "I bought brown shoes."
+    },
+    {
+        "id": "n5-v-漢字-かんじ",
+        "word": "漢字",
+        "reading": "かんじ",
+        "meaning": "kanji (Chinese characters)",
+        "example": "毎日、漢字を勉強します。",
+        "Hiragana": "まいにち、かんじをべんきょうします。",
+        "exampleTrans": "I study kanji every day."
+    },
+    {
+        "id": "n5-v-平仮名-ひらがな",
+        "word": "平仮名",
+        "reading": "ひらがな",
+        "meaning": "hiragana",
+        "example": "平仮名で書いてください。",
+        "Hiragana": "ひらがなでかいてください。",
+        "exampleTrans": "Please write it in hiragana."
+    },
+    {
+        "id": "n5-v-片仮名-かたかな",
+        "word": "片仮名",
+        "reading": "かたかな",
+        "meaning": "katakana",
+        "example": "片仮名を覚えました。",
+        "Hiragana": "かたかなをおぼえました。",
+        "exampleTrans": "I learned katakana."
+    },
+    {
+        "id": "n5-v-字-じ",
+        "word": "字",
+        "reading": "じ",
+        "meaning": "letter; handwriting",
+        "example": "先生の字はきれいです。",
+        "Hiragana": "せんせいのじはきれいです。",
+        "exampleTrans": "The teacher's handwriting is neat."
+    },
+    {
+        "id": "n5-v-教室-きょうしつ",
+        "word": "教室",
+        "reading": "きょうしつ",
+        "meaning": "classroom",
+        "example": "教室に学生がいます。",
+        "Hiragana": "きょうしつにがくせいがいます。",
+        "exampleTrans": "There are students in the classroom."
+    },
+    {
+        "id": "n5-v-教科書-きょうかしょ",
+        "word": "教科書",
+        "reading": "きょうかしょ",
+        "meaning": "textbook",
+        "example": "教科書を開いてください。",
+        "Hiragana": "きょうかしょをひらいてください。",
+        "exampleTrans": "Please open your textbook."
+    },
+    {
+        "id": "n5-v-黒板-こくばん",
+        "word": "黒板",
+        "reading": "こくばん",
+        "meaning": "blackboard",
+        "example": "黒板の字を読みます。",
+        "Hiragana": "こくばんのじをよみます。",
+        "exampleTrans": "I read the letters on the blackboard."
+    },
+    {
+        "id": "n5-v-日本語-にほんご",
+        "word": "日本語",
+        "reading": "にほんご",
+        "meaning": "Japanese (language)",
+        "example": "日本語は面白いです。",
+        "Hiragana": "にほんごはおもしろいです。",
+        "exampleTrans": "Japanese is interesting."
+    },
+    {
+        "id": "n5-v-会話-かいわ",
+        "word": "会話",
+        "reading": "かいわ",
+        "meaning": "conversation",
+        "example": "日本語で会話をします。",
+        "Hiragana": "にほんごでかいわをします。",
+        "exampleTrans": "I have a conversation in Japanese."
+    },
+    {
+        "id": "n5-v-アルバイト-アルバイト",
+        "word": "アルバイト",
+        "reading": "アルバイト",
+        "meaning": "part-time job",
+        "example": "コンビニでアルバイトをしています。",
+        "Hiragana": "コンビニでアルバイトをしています。",
+        "exampleTrans": "I work part-time at a convenience store."
+    },
+    {
+        "id": "n5-v-日本-にほん",
+        "word": "日本",
+        "reading": "にほん",
+        "meaning": "Japan",
+        "example": "日本に住んでいます。",
+        "Hiragana": "にほんにすんでいます。",
+        "exampleTrans": "I live in Japan."
+    },
+    {
+        "id": "n5-v-世界-せかい",
+        "word": "世界",
+        "reading": "せかい",
+        "meaning": "world",
+        "example": "世界の地図を見ます。",
+        "Hiragana": "せかいのちずをみます。",
+        "exampleTrans": "I look at a map of the world."
+    },
+    {
+        "id": "n5-v-角-かど",
+        "word": "角",
+        "reading": "かど",
+        "meaning": "corner",
+        "example": "次の角を右に曲がってください。",
+        "Hiragana": "つぎのかどをみぎにまがってください。",
+        "exampleTrans": "Please turn right at the next corner."
+    },
+    {
+        "id": "n5-v-スーパー-スーパー",
+        "word": "スーパー",
+        "reading": "スーパー",
+        "meaning": "supermarket",
+        "example": "スーパーで野菜を買います。",
+        "Hiragana": "スーパーでやさいをかいます。",
+        "exampleTrans": "I buy vegetables at the supermarket."
+    },
+    {
+        "id": "n5-v-空港-くうこう",
+        "word": "空港",
+        "reading": "くうこう",
+        "meaning": "airport",
+        "example": "空港までバスで行きます。",
+        "Hiragana": "くうこうまでバスでいきます。",
+        "exampleTrans": "I go to the airport by bus."
+    },
+    {
+        "id": "n5-v-動物園-どうぶつえん",
+        "word": "動物園",
+        "reading": "どうぶつえん",
+        "meaning": "zoo",
+        "example": "日曜日に動物園へ行きました。",
+        "Hiragana": "にちようびにどうぶつえんへいきました。",
+        "exampleTrans": "I went to the zoo on Sunday."
+    },
+    {
+        "id": "n5-v-信号-しんごう",
+        "word": "信号",
+        "reading": "しんごう",
+        "meaning": "traffic light",
+        "example": "信号が赤です。",
+        "Hiragana": "しんごうがあかです。",
+        "exampleTrans": "The traffic light is red."
+    },
+    {
+        "id": "n5-v-切符-きっぷ",
+        "word": "切符",
+        "reading": "きっぷ",
+        "meaning": "ticket",
+        "example": "駅で切符を買います。",
+        "Hiragana": "えきできっぷをかいます。",
+        "exampleTrans": "I buy a ticket at the station."
+    },
+    {
+        "id": "n5-v-船-ふね",
+        "word": "船",
+        "reading": "ふね",
+        "meaning": "ship; boat",
+        "example": "船で島へ行きます。",
+        "Hiragana": "ふねでしまへいきます。",
+        "exampleTrans": "I go to the island by boat."
+    },
+    {
+        "id": "n5-v-遅れる-おくれる",
+        "word": "遅れる",
+        "reading": "おくれる",
+        "meaning": "to be late",
+        "example": "バスが十分遅れました。",
+        "Hiragana": "バスがじゅっぷんおくれました。",
+        "exampleTrans": "The bus was ten minutes late."
+    },
+    {
+        "id": "n5-v-送る-おくる",
+        "word": "送る",
+        "reading": "おくる",
+        "meaning": "to send",
+        "example": "母に荷物を送ります。",
+        "Hiragana": "ははににもつをおくります。",
+        "exampleTrans": "I send a package to my mother."
+    },
+    {
+        "id": "n5-v-お土産-おみやげ",
+        "word": "お土産",
+        "reading": "おみやげ",
+        "meaning": "souvenir",
+        "example": "友だちにお土産を買いました。",
+        "Hiragana": "ともだちにおみやげをかいました。",
+        "exampleTrans": "I bought a souvenir for my friend."
+    },
+    {
+        "id": "n5-v-プレゼント-プレゼント",
+        "word": "プレゼント",
+        "reading": "プレゼント",
+        "meaning": "present; gift",
+        "example": "母に花のプレゼントをします。",
+        "Hiragana": "ははにはなのプレゼントをします。",
+        "exampleTrans": "I give my mother flowers as a present."
+    },
+    {
+        "id": "n5-v-もらう-もらう",
+        "word": "もらう",
+        "reading": "もらう",
+        "meaning": "to receive",
+        "example": "友だちに本をもらいました。",
+        "Hiragana": "ともだちにほんをもらいました。",
+        "exampleTrans": "I got a book from my friend."
+    },
+    {
+        "id": "n5-v-くれる-くれる",
+        "word": "くれる",
+        "reading": "くれる",
+        "meaning": "to give (to me)",
+        "example": "姉が時計をくれました。",
+        "Hiragana": "あねがとけいをくれました。",
+        "exampleTrans": "My older sister gave me a watch."
+    },
+    {
+        "id": "n5-v-借りる-かりる",
+        "word": "借りる",
+        "reading": "かりる",
+        "meaning": "to borrow",
+        "example": "図書館で本を借ります。",
+        "Hiragana": "としょかんでほんをかります。",
+        "exampleTrans": "I borrow books from the library."
+    },
+    {
+        "id": "n5-v-川-かわ",
+        "word": "川",
+        "reading": "かわ",
+        "meaning": "river",
+        "example": "川で魚を見ました。",
+        "Hiragana": "かわでさかなをみました。",
+        "exampleTrans": "I saw fish in the river."
+    },
+    {
+        "id": "n5-v-木-き",
+        "word": "木",
+        "reading": "き",
+        "meaning": "tree; wood",
+        "example": "庭に大きい木があります。",
+        "Hiragana": "にわにおおきいきがあります。",
+        "exampleTrans": "There is a big tree in the garden."
+    },
+    {
+        "id": "n5-v-林-はやし",
+        "word": "林",
+        "reading": "はやし",
+        "meaning": "small forest; woods",
+        "example": "林の中を歩きます。",
+        "Hiragana": "はやしのなかをあるきます。",
+        "exampleTrans": "I walk in the woods."
+    },
+    {
+        "id": "n5-v-太陽-たいよう",
+        "word": "太陽",
+        "reading": "たいよう",
+        "meaning": "sun",
+        "example": "太陽が出ました。",
+        "Hiragana": "たいようがでました。",
+        "exampleTrans": "The sun came out."
+    },
+    {
+        "id": "n5-v-地震-じしん",
+        "word": "地震",
+        "reading": "じしん",
+        "meaning": "earthquake",
+        "example": "昨日、地震がありました。",
+        "Hiragana": "きのう、じしんがありました。",
+        "exampleTrans": "There was an earthquake yesterday."
+    },
+    {
+        "id": "n5-v-牛-うし",
+        "word": "牛",
+        "reading": "うし",
+        "meaning": "cow",
+        "example": "牛が草を食べています。",
+        "Hiragana": "うしがくさをたべています。",
+        "exampleTrans": "A cow is eating grass."
+    },
+    {
+        "id": "n5-v-馬-うま",
+        "word": "馬",
+        "reading": "うま",
+        "meaning": "horse",
+        "example": "馬は速く走ります。",
+        "Hiragana": "うまははやくはしります。",
+        "exampleTrans": "Horses run fast."
+    },
+    {
+        "id": "n5-v-豚-ぶた",
+        "word": "豚",
+        "reading": "ぶた",
+        "meaning": "pig",
+        "example": "豚が三匹います。",
+        "Hiragana": "ぶたがさんびきいます。",
+        "exampleTrans": "There are three pigs."
+    },
+    {
+        "id": "n5-v-ギター-ギター",
+        "word": "ギター",
+        "reading": "ギター",
+        "meaning": "guitar",
+        "example": "弟はギターを弾きます。",
+        "Hiragana": "おとうとはギターをひきます。",
+        "exampleTrans": "My little brother plays the guitar."
+    },
+    {
+        "id": "n5-v-ピアノ-ピアノ",
+        "word": "ピアノ",
+        "reading": "ピアノ",
+        "meaning": "piano",
+        "example": "ピアノを習っています。",
+        "Hiragana": "ピアノをならっています。",
+        "exampleTrans": "I am learning the piano."
+    },
+    {
+        "id": "n5-v-サッカー-サッカー",
+        "word": "サッカー",
+        "reading": "サッカー",
+        "meaning": "soccer; football",
+        "example": "土曜日にサッカーをします。",
+        "Hiragana": "どようびにサッカーをします。",
+        "exampleTrans": "I play soccer on Saturdays."
+    },
+    {
+        "id": "n5-v-お花見-おはなみ",
+        "word": "お花見",
+        "reading": "おはなみ",
+        "meaning": "cherry blossom viewing",
+        "example": "春にお花見をします。",
+        "Hiragana": "はるにおはなみをします。",
+        "exampleTrans": "We go cherry blossom viewing in spring."
+    },
+    {
+        "id": "n5-v-北-きた",
+        "word": "北",
+        "reading": "きた",
+        "meaning": "north",
+        "example": "北の町は寒いです。",
+        "Hiragana": "きたのまちはさむいです。",
+        "exampleTrans": "Towns in the north are cold."
+    },
+    {
+        "id": "n5-v-真ん中-まんなか",
+        "word": "真ん中",
+        "reading": "まんなか",
+        "meaning": "middle; center",
+        "example": "部屋の真ん中にテーブルがあります。",
+        "Hiragana": "へやのまんなかにテーブルがあります。",
+        "exampleTrans": "There is a table in the middle of the room."
+    },
+    {
+        "id": "n5-v-嫌い-きらい",
+        "word": "嫌い",
+        "reading": "きらい",
+        "meaning": "disliked; to dislike",
+        "example": "魚が嫌いです。",
+        "Hiragana": "さかながきらいです。",
+        "exampleTrans": "I don't like fish."
+    },
+    {
+        "id": "n5-v-思う-おもう",
+        "word": "思う",
+        "reading": "おもう",
+        "meaning": "to think",
+        "example": "日本語は難しいと思います。",
+        "Hiragana": "にほんごはむずかしいとおもいます。",
+        "exampleTrans": "I think Japanese is difficult."
+    },
+    {
+        "id": "n5-v-気持ち-きもち",
+        "word": "気持ち",
+        "reading": "きもち",
+        "meaning": "feeling",
+        "example": "母の気持ちが分かります。",
+        "Hiragana": "ははのきもちがわかります。",
+        "exampleTrans": "I understand how my mother feels."
+    },
+    {
+        "id": "n5-v-消える-きえる",
+        "word": "消える",
+        "reading": "きえる",
+        "meaning": "to go out; to disappear",
+        "example": "電気が消えました。",
+        "Hiragana": "でんきがきえました。",
+        "exampleTrans": "The light went out."
+    },
+    {
+        "id": "n5-v-切る-きる",
+        "word": "切る",
+        "reading": "きる",
+        "meaning": "to cut",
+        "example": "ナイフでパンを切ります。",
+        "Hiragana": "ナイフでパンをきります。",
+        "exampleTrans": "I cut the bread with a knife."
+    },
+    {
+        "id": "n5-v-軽い-かるい",
+        "word": "軽い",
+        "reading": "かるい",
+        "meaning": "light (not heavy)",
+        "example": "このかばんは軽いです。",
+        "Hiragana": "このかばんはかるいです。",
+        "exampleTrans": "This bag is light."
+    },
+    {
+        "id": "n5-v-かわいい-かわいい",
+        "word": "かわいい",
+        "reading": "かわいい",
+        "meaning": "cute",
+        "example": "この犬はかわいいです。",
+        "Hiragana": "このいぬはかわいいです。",
+        "exampleTrans": "This dog is cute."
+    },
+    {
+        "id": "n5-v-汚い-きたない",
+        "word": "汚い",
+        "reading": "きたない",
+        "meaning": "dirty",
+        "example": "手が汚いです。",
+        "Hiragana": "てがきたないです。",
+        "exampleTrans": "My hands are dirty."
+    },
+    {
+        "id": "n5-v-きれい-きれい",
+        "word": "きれい",
+        "reading": "きれい",
+        "meaning": "beautiful; clean",
+        "example": "この花はきれいです。",
+        "Hiragana": "このはなはきれいです。",
+        "exampleTrans": "This flower is beautiful."
+    },
+    {
+        "id": "n5-v-簡単-かんたん",
+        "word": "簡単",
+        "reading": "かんたん",
+        "meaning": "easy; simple",
+        "example": "このテストは簡単でした。",
+        "Hiragana": "このテストはかんたんでした。",
+        "exampleTrans": "This test was easy."
+    },
+    {
+        "id": "n5-v-優しい-やさしい",
+        "word": "優しい",
+        "reading": "やさしい",
+        "meaning": "kind; gentle",
+        "example": "先生はとても優しいです。",
+        "Hiragana": "せんせいはとてもやさしいです。",
+        "exampleTrans": "The teacher is very kind."
+    },
+    {
+        "id": "n5-v-ない-ない",
+        "word": "ない",
+        "reading": "ない",
+        "meaning": "there is no; not have",
+        "example": "今日は宿題がない。",
+        "Hiragana": "きょうはしゅくだいがない。",
+        "exampleTrans": "There is no homework today."
+    },
+    {
+        "id": "n5-v-どんな-どんな",
+        "word": "どんな",
+        "reading": "どんな",
+        "meaning": "what kind of",
+        "example": "どんな音楽が好きですか。",
+        "Hiragana": "どんなおんがくがすきですか。",
+        "exampleTrans": "What kind of music do you like?"
+    },
+    {
+        "id": "n5-v-そう-そう",
+        "word": "そう",
+        "reading": "そう",
+        "meaning": "so; that's right",
+        "example": "はい、そうです。",
+        "Hiragana": "はい、そうです。",
+        "exampleTrans": "Yes, that's right."
+    },
+    {
+        "id": "n5-v-ぜんぜん-ぜんぜん",
+        "word": "ぜんぜん",
+        "reading": "ぜんぜん",
+        "meaning": "not at all",
+        "example": "ぜんぜん分かりません。",
+        "Hiragana": "ぜんぜんわかりません。",
+        "exampleTrans": "I don't understand at all."
+    },
+    {
+        "id": "n5-v-特に-とくに",
+        "word": "特に",
+        "reading": "とくに",
+        "meaning": "especially",
+        "example": "果物が好きです。特にりんごが好きです。",
+        "Hiragana": "くだものがすきです。とくにりんごがすきです。",
+        "exampleTrans": "I like fruit. I especially like apples."
+    },
+    {
+        "id": "n5-v-本当に-ほんとうに",
+        "word": "本当に",
+        "reading": "ほんとうに",
+        "meaning": "really; truly",
+        "example": "この本は本当に面白いです。",
+        "Hiragana": "このほんはほんとうにおもしろいです。",
+        "exampleTrans": "This book is really interesting."
+    },
+    {
+        "id": "n5-v-だから-だから",
+        "word": "だから",
+        "reading": "だから",
+        "meaning": "so; that's why",
+        "example": "明日は休みです。だから、今晩は遅く寝ます。",
+        "Hiragana": "あしたはやすみです。だから、こんばんはおそくねます。",
+        "exampleTrans": "Tomorrow is a day off, so I will go to bed late tonight."
+    },
+    {
+        "id": "n5-v-けど-けど",
+        "word": "けど",
+        "reading": "けど",
+        "meaning": "but (casual)",
+        "example": "高いけど、買います。",
+        "Hiragana": "たかいけど、かいます。",
+        "exampleTrans": "It is expensive, but I will buy it."
+    },
+    {
+        "id": "n5-v-音-おと",
+        "word": "音",
+        "reading": "おと",
+        "meaning": "sound; noise",
+        "example": "車の音が聞こえます。",
+        "Hiragana": "くるまのおとがきこえます。",
+        "exampleTrans": "I can hear the sound of a car."
+    },
+    {
+        "id": "n5-v-キロ-キロ",
+        "word": "キロ",
+        "reading": "キロ",
+        "meaning": "kilogram; kilometre",
+        "example": "家から駅まで二キロです。",
+        "Hiragana": "いえからえきまでにキロです。",
+        "exampleTrans": "It is two kilometres from my house to the station."
+    },
+    {
+        "id": "n5-v-あいさつ-あいさつ",
+        "word": "あいさつ",
+        "reading": "あいさつ",
+        "meaning": "greeting",
+        "example": "先生にあいさつをします。",
+        "Hiragana": "せんせいにあいさつをします。",
+        "exampleTrans": "I greet the teacher."
+    },
+    {
+        "id": "n5-v-ありがとうございます-ありがとうございます",
+        "word": "ありがとうございます",
+        "reading": "ありがとうございます",
+        "meaning": "thank you",
+        "example": "プレゼントをありがとうございます。",
+        "Hiragana": "プレゼントをありがとうございます。",
+        "exampleTrans": "Thank you for the present."
+    },
+    {
+        "id": "n5-v-すみません-すみません",
+        "word": "すみません",
+        "reading": "すみません",
+        "meaning": "excuse me; I'm sorry",
+        "example": "すみません、駅はどこですか。",
+        "Hiragana": "すみません、えきはどこですか。",
+        "exampleTrans": "Excuse me, where is the station?"
+    },
+    {
+        "id": "n5-v-ごめんなさい-ごめんなさい",
+        "word": "ごめんなさい",
+        "reading": "ごめんなさい",
+        "meaning": "I'm sorry",
+        "example": "遅くなって、ごめんなさい。",
+        "Hiragana": "おそくなって、ごめんなさい。",
+        "exampleTrans": "I'm sorry I'm late."
+    },
+    {
+        "id": "n5-v-お願いします-おねがいします",
+        "word": "お願いします",
+        "reading": "おねがいします",
+        "meaning": "please (asking for something)",
+        "example": "コーヒーをお願いします。",
+        "Hiragana": "コーヒーをおねがいします。",
+        "exampleTrans": "Coffee, please."
+    },
+    {
+        "id": "n5-v-おはようございます-おはようございます",
+        "word": "おはようございます",
+        "reading": "おはようございます",
+        "meaning": "good morning",
+        "example": "先生、おはようございます。",
+        "Hiragana": "せんせい、おはようございます。",
+        "exampleTrans": "Good morning, teacher."
+    },
+    {
+        "id": "n5-v-こんにちは-こんにちは",
+        "word": "こんにちは",
+        "reading": "こんにちは",
+        "meaning": "hello; good afternoon",
+        "example": "こんにちは。いい天気ですね。",
+        "Hiragana": "こんにちは。いいてんきですね。",
+        "exampleTrans": "Hello. Nice weather, isn't it?"
+    },
+    {
+        "id": "n5-v-こんばんは-こんばんは",
+        "word": "こんばんは",
+        "reading": "こんばんは",
+        "meaning": "good evening",
+        "example": "こんばんは。今日は寒いですね。",
+        "Hiragana": "こんばんは。きょうはさむいですね。",
+        "exampleTrans": "Good evening. It's cold today, isn't it?"
+    },
+    {
+        "id": "n5-v-おやすみなさい-おやすみなさい",
+        "word": "おやすみなさい",
+        "reading": "おやすみなさい",
+        "meaning": "good night",
+        "example": "もう寝ます。おやすみなさい。",
+        "Hiragana": "もうねます。おやすみなさい。",
+        "exampleTrans": "I'm going to bed now. Good night."
+    },
+    {
+        "id": "n5-v-さようなら-さようなら",
+        "word": "さようなら",
+        "reading": "さようなら",
+        "meaning": "goodbye",
+        "example": "先生、さようなら。",
+        "Hiragana": "せんせい、さようなら。",
+        "exampleTrans": "Goodbye, teacher."
+    },
+    {
+        "id": "n5-v-はじめまして-はじめまして",
+        "word": "はじめまして",
+        "reading": "はじめまして",
+        "meaning": "nice to meet you",
+        "example": "はじめまして。私は田中です。",
+        "Hiragana": "はじめまして。わたしはたなかです。",
+        "exampleTrans": "Nice to meet you. I'm Tanaka."
+    },
+    {
+        "id": "n5-v-よろしくお願いします-よろしくおねがいします",
+        "word": "よろしくお願いします",
+        "reading": "よろしくおねがいします",
+        "meaning": "pleased to meet you; I'm counting on you",
+        "example": "今日からよろしくお願いします。",
+        "Hiragana": "きょうからよろしくおねがいします。",
+        "exampleTrans": "I look forward to working with you from today."
+    },
+    {
+        "id": "n5-v-どういたしまして-どういたしまして",
+        "word": "どういたしまして",
+        "reading": "どういたしまして",
+        "meaning": "you're welcome",
+        "example": "「ありがとうございます。」「どういたしまして。」",
+        "Hiragana": "「ありがとうございます。」「どういたしまして。」",
+        "exampleTrans": "\"Thank you.\" \"You're welcome.\""
+    },
+    {
+        "id": "n5-v-いただきます-いただきます",
+        "word": "いただきます",
+        "reading": "いただきます",
+        "meaning": "said before eating",
+        "example": "「いただきます」と言って、食べます。",
+        "Hiragana": "「いただきます」といって、たべます。",
+        "exampleTrans": "I say \"itadakimasu\" and then eat."
+    },
+    {
+        "id": "n5-v-ごちそうさまでした-ごちそうさまでした",
+        "word": "ごちそうさまでした",
+        "reading": "ごちそうさまでした",
+        "meaning": "said after eating; thank you for the meal",
+        "example": "おいしかったです。ごちそうさまでした。",
+        "Hiragana": "おいしかったです。ごちそうさまでした。",
+        "exampleTrans": "It was delicious. Thank you for the meal."
+    },
+    {
+        "id": "n5-v-いらっしゃいませ-いらっしゃいませ",
+        "word": "いらっしゃいませ",
+        "reading": "いらっしゃいませ",
+        "meaning": "welcome (said in shops)",
+        "example": "いらっしゃいませ。何名ですか。",
+        "Hiragana": "いらっしゃいませ。なんめいですか。",
+        "exampleTrans": "Welcome. How many people?"
+    },
+    {
+        "id": "n5-v-いってきます-いってきます",
+        "word": "いってきます",
+        "reading": "いってきます",
+        "meaning": "I'm off (said when leaving home)",
+        "example": "「いってきます」と言って、家を出ます。",
+        "Hiragana": "「いってきます」といって、いえをでます。",
+        "exampleTrans": "I say \"ittekimasu\" and leave the house."
+    },
+    {
+        "id": "n5-v-いってらっしゃい-いってらっしゃい",
+        "word": "いってらっしゃい",
+        "reading": "いってらっしゃい",
+        "meaning": "see you later (said to someone leaving home)",
+        "example": "いってらっしゃい。気をつけてね。",
+        "Hiragana": "いってらっしゃい。きをつけてね。",
+        "exampleTrans": "See you later. Take care."
+    },
+    {
+        "id": "n5-v-ただいま-ただいま",
+        "word": "ただいま",
+        "reading": "ただいま",
+        "meaning": "I'm home",
+        "example": "ただいま。今日は疲れました。",
+        "Hiragana": "ただいま。きょうはつかれました。",
+        "exampleTrans": "I'm home. I got tired today."
+    },
+    {
+        "id": "n5-v-おかえりなさい-おかえりなさい",
+        "word": "おかえりなさい",
+        "reading": "おかえりなさい",
+        "meaning": "welcome home",
+        "example": "お父さん、おかえりなさい。",
+        "Hiragana": "おとうさん、おかえりなさい。",
+        "exampleTrans": "Welcome home, Dad."
+    },
+    {
+        "id": "n5-v-失礼します-しつれいします",
+        "word": "失礼します",
+        "reading": "しつれいします",
+        "meaning": "excuse me (entering or leaving)",
+        "example": "失礼します。入ってもいいですか。",
+        "Hiragana": "しつれいします。はいってもいいですか。",
+        "exampleTrans": "Excuse me. May I come in?"
+    },
+    {
+        "id": "n5-v-お元気ですか-おげんきですか",
+        "word": "お元気ですか",
+        "reading": "おげんきですか",
+        "meaning": "how are you?",
+        "example": "お久しぶりです。お元気ですか。",
+        "Hiragana": "おひさしぶりです。おげんきですか。",
+        "exampleTrans": "It's been a long time. How are you?"
+    },
+    {
+        "id": "n5-v-もしもし-もしもし",
+        "word": "もしもし",
+        "reading": "もしもし",
+        "meaning": "hello (on the phone)",
+        "example": "もしもし、田中さんですか。",
+        "Hiragana": "もしもし、たなかさんですか。",
+        "exampleTrans": "Hello, is this Mr. Tanaka?"
+    },
+    {
+        "id": "n5-v-九-きゅう／く",
+        "word": "九",
+        "reading": "きゅう／く",
+        "meaning": "nine",
+        "example": "九時に学校へ行きます。",
+        "Hiragana": "くじにがっこうへいきます。",
+        "exampleTrans": "I go to school at nine o'clock."
     }
 ]
