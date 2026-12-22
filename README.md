@@ -11,7 +11,7 @@ A web app for learning Japanese and preparing for the JLPT. Learners can:
 - Travel across Japan by train: every finished lesson moves them on, and 18 cities each have a scene, a local dish, a dialect phrase and a stamp (see `docs/JOURNEY.md`).
 - Search words, kanji and grammar in English, romaji, kana or kanji.
 - Ask an AI assistant questions about Japanese.
-- Use the interface in many languages.
+- Read the N5 lessons in Nepali, Vietnamese, Burmese, Indonesian, Korean, Filipino or Chinese.
 
 It is built with Next.js 16 (App Router), React 19, Tailwind CSS 4, Prisma 7 with PostgreSQL, and Auth.js (NextAuth v5) for email and password sign-in. The AI assistant uses Groq and looks up related words, kanji and grammar in the lesson data.
 
@@ -77,8 +77,6 @@ Then open [http://localhost:3000](http://localhost:3000) and register an account
 | `npm run db:seed` | Load study content into the database |
 | `npm run db:deploy` | Migrate and seed, on Vercel production builds only. Pull request previews never change a database |
 | `npm run db:studio` | Open Prisma Studio to browse the data |
-| `npm run i18n:build-en` | Rebuild `messages/en.json` from the database |
-| `npm run i18n:translate` | Translate the English messages into the other languages |
 | `npm run check:content` | Check the lesson data for wrong or missing readings and furigana |
 | `npm run data:corrections` | Apply the hand-made N3 to N1 corrections from `data/jlpt-import/corrections-n3-n1.json` |
 | `npm run data:kana` | Rebuild `prisma/data/kana.json` |
@@ -102,12 +100,18 @@ When words are added, refresh their pitch accents first with the command at the 
 
 To serve the recordings from other storage, set `NEXT_PUBLIC_AUDIO_BASE_URL` when building.
 
+## Languages
+
+English is the language of the lesson data. The other languages in `src/lib/i18n-config.ts` each have a file in `messages`, where every text is stored under its exact English (words as `word|English meaning`). Anything without a translation is shown in English, and so is a text whose English was changed: add it again under the new English.
+
+All N5 words, kanji, example words, grammar meanings and lesson titles must have a translation in every language; `npm test` lists what is missing. The translations were written by an AI model and have not been checked by native speakers. The Burmese example sentences and N4 words are older machine translations.
+
 ## Project layout
 
 - `src/app` holds pages and API routes.
 - `src/components` holds UI components.
 - `prisma` holds the schema, migrations, seed script and seed data.
-- `messages` holds interface translations.
+- `messages` holds the lesson texts in other languages, one file per language (see "Languages").
 - `data/jlpt-import` holds raw JLPT N5 to N1 data (see its README for sources and licences).
 - `public/audio` holds the Japanese recordings, made with VOICEVOX Nemo.
 - `public/kanji` holds the stroke order of every N5 to N1 kanji, made from [KanjiVG](https://kanjivg.tagaini.net) (CC BY-SA 3.0, see `public/kanji/LICENSE.txt`).

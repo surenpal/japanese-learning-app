@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
+import { getTranslator } from "@/lib/get-translator";
 import { QuizClient } from "@/components/quiz/quiz-client";
 import { StationCode } from "@/components/brand/station";
 import { EmptyState } from "@/components/ui/empty-state";
@@ -48,7 +49,9 @@ function quizSetTitle(set: string) {
 }
 
 type Quiz = {
+  /** Saved in the learner's history, so it is always in English. */
   title: string;
+  heading?: string;
   questions: QuizQ[];
   examType: string;
   level?: string;
@@ -59,6 +62,7 @@ type Quiz = {
 };
 
 async function loadQuiz(sp: SearchParams): Promise<Quiz | null> {
+  const t = await getTranslator();
   // 1. A lesson's own quiz
   if (sp.lessonId) {
     const lesson = await prisma.lesson.findUnique({
@@ -76,19 +80,24 @@ async function loadQuiz(sp: SearchParams): Promise<Quiz | null> {
         where: { level: lesson.level, examType: lesson.examType },
         select: { id: true, word: true, reading: true, meaning: true },
       });
-      questions = wordQuestions(sample(lesson.vocabularyItems, QUIZ_LENGTH), pool);
+      const ids = new Set(lesson.vocabularyItems.map((v) => v.id));
+      const words = t.quizWords(pool);
+      questions = wordQuestions(sample(words.filter((w) => ids.has(w.id)), QUIZ_LENGTH), words);
     } else if (questions.length === 0 && lesson.kanjiItems.length > 0) {
       const pool = await prisma.kanjiItem.findMany({
         where: { level: lesson.level, examType: lesson.examType },
         select: { id: true, character: true, meaning: true, onyomi: true, kunyomi: true },
       });
-      questions = kanjiQuestions(sample(lesson.kanjiItems, QUIZ_LENGTH), pool);
+      const ids = new Set(lesson.kanjiItems.map((k) => k.id));
+      const kanji = t.quizKanji(pool);
+      questions = kanjiQuestions(sample(kanji.filter((k) => ids.has(k.id)), QUIZ_LENGTH), kanji);
     }
     const lessonHref = lesson.level
       ? `/jlpt/${lesson.level.toLowerCase()}/${lesson.contentType.toLowerCase()}/${lesson.id}`
       : "/quizzes";
     return {
       title: `Quiz: ${lesson.title}`,
+      heading: `Quiz: ${t.title(lesson.title)}`,
       questions,
       examType: lesson.examType,
       level: lesson.level ?? undefined,
@@ -135,17 +144,17 @@ async function loadQuiz(sp: SearchParams): Promise<Quiz | null> {
 
   // Words and kanji: questions made from the level's items, different each time
   if (examType === "JLPT" && level && contentType === "VOCABULARY") {
-    const pool = await prisma.vocabularyItem.findMany({
+    const pool = t.quizWords(await prisma.vocabularyItem.findMany({
       where: { level, examType },
       select: { id: true, word: true, reading: true, meaning: true },
-    });
+    }));
     if (pool.length >= 4) return { ...base, questions: wordQuestions(sample(pool, QUIZ_LENGTH), pool) };
   }
   if (examType === "JLPT" && level && contentType === "KANJI") {
-    const pool = await prisma.kanjiItem.findMany({
+    const pool = t.quizKanji(await prisma.kanjiItem.findMany({
       where: { level, examType },
       select: { id: true, character: true, meaning: true, onyomi: true, kunyomi: true },
-    });
+    }));
     if (pool.length >= 4) return { ...base, questions: kanjiQuestions(sample(pool, QUIZ_LENGTH), pool) };
   }
 
@@ -184,7 +193,7 @@ export default async function QuizzesPage({ searchParams }: { searchParams: Prom
         <Link href={quiz?.backHref ?? "/quizzes"} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-ink-soft hover:text-ink">
           <ArrowLeft aria-hidden className="h-4 w-4" /> {quiz?.backLabel ?? "Back to quizzes"}
         </Link>
-        <PageHeader title={quiz?.title ?? "Quiz"} />
+        <PageHeader title={quiz?.heading ?? quiz?.title ?? "Quiz"} />
 
         {!quiz || quiz.questions.length === 0 ? (
           <EmptyState title="No questions here yet" text="Try another quiz while we write them.">
