@@ -2,7 +2,7 @@
  * scripts/build-kanji-strokes.ts
  *
  * Builds the stroke order files the kanji cards animate (public/kanji/<code>.json),
- * one for every kanji in the N5–N2 data files, from KanjiVG (https://kanjivg.tagaini.net).
+ * one for every kanji in the N5–N1 data files, from KanjiVG (https://kanjivg.tagaini.net).
  *
  *   git clone --depth 1 https://github.com/KanjiVG/kanjivg.git /tmp/kanjivg
  *   npx tsx scripts/build-kanji-strokes.ts /tmp/kanjivg
@@ -32,13 +32,13 @@ function read<T>(file: string): T {
   return JSON.parse(fs.readFileSync(path.join(DATA, file), "utf8")) as T;
 }
 
-/** Every kanji row the seeds read, N5 to N2, with the file it came from. */
+/** Every kanji row the seeds read, N5 to N1, with the file it came from. */
 function allRows(): { file: string; row: Row }[] {
   const out: { file: string; row: Row }[] = [];
   for (const file of ["n5kanji.json", "n4kanji.json"]) for (const row of read<Row[]>(file)) out.push({ file, row });
   const themes = read<Record<string, { kanji: Row[] }[]>>("kanji-themes.json");
   for (const groups of Object.values(themes)) for (const g of groups) for (const row of g.kanji) out.push({ file: "kanji-themes.json", row });
-  for (const file of ["n3-kanji.json", "n2-kanji.json"]) {
+  for (const file of ["n3-kanji.json", "n2-kanji.json", "n1-kanji.json"]) {
     for (const lesson of read<{ items: Row[] }[]>(file)) for (const row of lesson.items) out.push({ file, row });
   }
   return out;

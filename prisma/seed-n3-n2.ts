@@ -1,10 +1,10 @@
 /**
  * prisma/seed-n3-n2.ts
  *
- * Seeds the JLPT N3 and N2 lessons: vocabulary (topic lessons), kanji (10 per
- * lesson), grammar (book lessons) and grammar quick-check quiz questions.
- * Data comes from prisma/data/n3-*.json and n2-*.json, which
- * scripts/build-n3-n2-data.ts builds from data/jlpt-import/.
+ * Seeds the JLPT N3, N2 and N1 lessons: vocabulary (topic lessons), kanji (about
+ * 10 per lesson), grammar and grammar quiz questions. Data comes from
+ * prisma/data/n3-*.json, n2-*.json and n1-*.json, which scripts/build-n3-n2-data.ts
+ * and scripts/build-n1-data.ts build from data/jlpt-import/.
  *
  * Safe to run on every deploy: it inserts missing rows in bulk, updates only
  * rows whose content changed, and removes rows that are no longer in the data
@@ -14,8 +14,8 @@ import * as fs from "fs";
 import * as path from "path";
 import type { PrismaClient, Prisma } from "@prisma/client";
 
-type Level = "N3" | "N2";
-const LEVELS: Level[] = ["N3", "N2"];
+type Level = "N3" | "N2" | "N1";
+const LEVELS: Level[] = ["N3", "N2", "N1"];
 const CHUNK = 500;
 
 interface DataLesson<T> {
@@ -123,7 +123,7 @@ async function sync<T extends { id: string } & Record<string, unknown>>(
   return { created: missing.length, updated };
 }
 
-export async function seedN3N2(prisma: PrismaClient) {
+export async function seedN3ToN1(prisma: PrismaClient) {
   for (const level of LEVELS) {
     const lv = level.toLowerCase();
     const vocabLessons = load<DataLesson<Vocab>[]>(`${lv}-vocabulary.json`);
@@ -223,7 +223,7 @@ export async function seedN3N2(prisma: PrismaClient) {
       (id, data) => prisma.grammarItem.update({ where: { id }, data })
     );
 
-    // ─── Grammar quiz (book quick checks) ───────────────────────────────────
+    // ─── Grammar quiz ───────────────────────────────────
     const lessonNo = new Map(grammarLessons.map((l) => [l.id, l.order]));
     const quizRows = quiz.map((q, i) => ({
       id: q.id,

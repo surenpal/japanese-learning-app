@@ -199,6 +199,19 @@ export default async function LessonDetailPage({
         </div>
       )}
 
+      {/* The N1 words, kanji and many of the sentences come from open data that asks for credit */}
+      {level === "N1" && contentType !== "GRAMMAR" && (
+        <p className="text-xs text-gray-400 dark:text-gray-500">
+          Meanings and kanji readings from{" "}
+          <a href="https://www.edrdg.org/edrdg/licence.html" target="_blank" rel="noopener noreferrer" className="underline">JMdict and KANJIDIC2</a>
+          {" "}(CC BY-SA 4.0). Some example sentences from{" "}
+          <a href="https://tatoeba.org" target="_blank" rel="noopener noreferrer" className="underline">Tatoeba</a>
+          {" "}(CC BY 2.0 FR,{" "}
+          <a href="/n1-sentence-credits.txt" target="_blank" className="underline">list of authors</a>
+          ).
+        </p>
+      )}
+
       {/* Actions */}
       <div className="flex flex-wrap items-start gap-3 pt-2">
         <CompleteLessonButton
