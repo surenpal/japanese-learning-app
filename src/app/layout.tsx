@@ -1,6 +1,9 @@
+import { Suspense } from "react";
 import type { Metadata, Viewport } from "next";
 import { Figtree, Klee_One, Zen_Maru_Gothic } from "next/font/google";
 import "./globals.css";
+import { ClickSound } from "@/components/effects/click-sound";
+import { WinterBackground } from "@/components/effects/winter-background";
 import { ThemeProvider } from "@/components/theme-provider";
 import { SITE_URL } from "@/lib/site";
 
@@ -32,7 +35,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${figtree.variable} ${zenMaru.variable} ${klee.variable} h-full antialiased`} suppressHydrationWarning>
       <body className="min-h-full" suppressHydrationWarning>
         <ThemeProvider>
+          <Suspense>
+            <WinterBackground />
+          </Suspense>
           {children}
+          <ClickSound />
         </ThemeProvider>
       </body>
     </html>

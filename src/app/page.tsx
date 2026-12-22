@@ -4,6 +4,8 @@ import { ArrowRight } from "lucide-react";
 import { Poko } from "@/components/brand/poko";
 import { Stamp } from "@/components/brand/stamp";
 import { StationCode } from "@/components/brand/station";
+import { EffectToggles } from "@/components/effects/effect-toggles";
+import { WinterView } from "@/components/effects/winter-background";
 import { SignPuzzle } from "@/components/home/sign-puzzle";
 import { StrokeDemo } from "@/components/home/stroke-demo";
 import { Logo } from "@/components/layout/logo";
@@ -46,7 +48,7 @@ export default async function LandingPage() {
       <header className="mx-auto flex h-18 max-w-6xl items-center justify-between gap-2 px-4 sm:px-6">
         <Logo />
         <div className="flex items-center gap-1">
-          <span className="hidden sm:block"><ThemeToggle /></span>
+          <span className="hidden items-center sm:flex"><EffectToggles /><ThemeToggle /></span>
           <Button variant="ghost" asChild className="px-3 sm:px-5">
             <Link href="/login">Sign in</Link>
           </Button>
@@ -79,6 +81,7 @@ export default async function LandingPage() {
           </div>
           <SignPuzzle />
         </section>
+        <WinterView />
 
         <section id="lines" className="scroll-mt-6 border-y border-line bg-surface">
           <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-20">
@@ -171,6 +174,8 @@ export default async function LandingPage() {
 
       <footer className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-8 text-sm text-ink-mute sm:px-6">
         <p>© {new Date().getFullYear()} Watashi No Nihongo</p>
+        {/* On phones the top bar has no room for these. */}
+        <div className="-mx-3 flex items-center sm:hidden"><EffectToggles /><ThemeToggle /></div>
         <nav aria-label="About this site" className="flex flex-wrap gap-x-5 gap-y-2">
           <Link href="/privacy" className="underline underline-offset-2">Privacy</Link>
           <Link href="/terms" className="underline underline-offset-2">Terms</Link>

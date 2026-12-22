@@ -195,7 +195,7 @@ export function ShadowTrainer({ items, level }: { items: ListeningItem[]; level:
           <div className="flex flex-wrap items-center justify-center gap-4">
             <SpeakButton text={item.text} reading={item.reading} size="lg" />
             <SpeakButton text={item.text} reading={item.reading} size="md" slow />
-            <Button size="lg" onClick={recording ? stopRecording : record} disabled={mic === "asking"} className={cn(recording && "bg-bad text-surface hover:bg-bad")}>
+            <Button data-quiet size="lg" onClick={recording ? stopRecording : record} disabled={mic === "asking"} className={cn(recording && "bg-bad text-surface hover:bg-bad")}>
               {recording ? <Square aria-hidden className="h-5 w-5 fill-current" /> : <Mic aria-hidden className="h-5 w-5" />}
               {recording ? "Stop recording" : mic === "asking" ? "Allow the microphone" : take ? "Record again" : "Record yourself"}
             </Button>
