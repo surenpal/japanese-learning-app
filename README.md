@@ -11,7 +11,7 @@ A web app for learning Japanese and preparing for the JLPT. Learners can:
 - Travel across Japan by train: every finished lesson moves them on, and 18 cities each have a scene, a local dish, a dialect phrase and a stamp (see `docs/JOURNEY.md`).
 - Search words, kanji and grammar in English, romaji, kana or kanji.
 - Ask an AI assistant questions about Japanese.
-- Read the N5 lessons in Nepali, Vietnamese, Burmese, Indonesian, Korean, Filipino or Chinese.
+- Read the N5 and N4 lessons in Nepali, Vietnamese, Burmese, Indonesian, Korean, Filipino or Chinese.
 
 It is built with Next.js 16 (App Router), React 19, Tailwind CSS 4, Prisma 7 with PostgreSQL, and Auth.js (NextAuth v5) for email and password sign-in. The AI assistant uses Groq and looks up related words, kanji and grammar in the lesson data.
 
@@ -104,7 +104,7 @@ To serve the recordings from other storage, set `NEXT_PUBLIC_AUDIO_BASE_URL` whe
 
 English is the language of the lesson data. The other languages in `src/lib/i18n-config.ts` each have a file in `messages`, where every text is stored under its exact English (words as `word|English meaning`). Anything without a translation is shown in English, and so is a text whose English was changed: add it again under the new English.
 
-All N5 words, kanji, example words, example sentences, word notes, grammar explanations, lesson guides and lesson titles must have a translation in every language; `npm test` lists what is missing. The translations were written by an AI model and have not been checked by native speakers. Most Burmese word sentences and the Burmese N4 words are older machine translations.
+All N5 and N4 words, kanji, example words, example sentences, word notes, grammar explanations, lesson guides and lesson titles must have a translation in every language; `npm test` lists what is missing. The translations were written by an AI model and have not been checked by native speakers. Most Burmese word sentences are older machine translations.
 
 ## Project layout
 

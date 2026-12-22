@@ -10,40 +10,48 @@ const read = <T>(path: string): T => JSON.parse(readFileSync(path, "utf8"));
 type Row = { word: string; reading: string; meaning: string; exampleTrans?: string; note?: string };
 type KanjiRow = { character: string; meaning: string; commonWords?: string[][]; exampleTrans?: string };
 
-const words = read<Row[]>("prisma/data/n5vocabulary.json");
-const topics = read<{ N5: { topics: { title: string }[] } }>("prisma/data/vocab-topics.json").N5.topics;
-const themes = read<{ N5: { theme: string; kanji: KanjiRow[] }[] }>("prisma/data/kanji-themes.json").N5;
 type Point = {
   pattern: string; meaning: string; usage: string; register: string; chips: string[]; nuance: string; commonMistakes: string;
   formation: { rule: string; forms: { gloss: string }[]; note: string | null };
   examples: { en: string }[];
   watchOut: { why: string }[];
 };
-const grammar = read<{ lessons: { title: string }[]; points: Point[] }>("prisma/data/grammar-book-n5.json");
-const listed = read<KanjiRow[]>("prisma/data/n5kanji.json");
-// As in the seed: the themes only add the kanji that the list does not have.
-const kanji = [...listed, ...themes.flatMap((t) => t.kanji).filter((k) => !listed.some((l) => l.character === k.character))];
+type Level = "N5" | "N4";
 
-const guides = Object.entries(read<Record<string, LessonGuideData>>("prisma/data/lesson-guides.json")).filter(([id]) => id.startsWith("n5")).map(([, g]) => g);
-/** Everything in the grammar cards, word notes and lesson guides that is not only Japanese. */
-const explanations = [
-  ...words.map((w) => w.note),
-  ...grammar.points.flatMap((p) => [
-    p.register, ...p.chips, p.nuance, p.commonMistakes, p.formation.rule, p.formation.note,
-    ...p.formation.forms.map((f) => f.gloss), ...p.watchOut.map((w) => w.why),
-  ]),
-  ...guides.flatMap((g) => [
-    g.intro, g.usage, g.link?.label, g.dialogue?.title, ...(g.culture ?? []),
-    ...(g.dialogue?.lines ?? []).map((l) => l.en), ...(g.everyday ?? []).map((e) => e.note),
-    ...(g.mistakes ?? []).flatMap((m) => [m.wrong, m.why]), ...(g.practice ?? []).flatMap((p) => [p.q, p.a]),
-  ]),
-].filter((s): s is string => !!s && /[a-z]{2}/i.test(s));
+function lessonTexts(level: Level) {
+  const id = level.toLowerCase();
+  const words = read<Row[]>(`prisma/data/${id}vocabulary.json`);
+  const topics = read<Record<Level, { topics: { title: string }[] }>>("prisma/data/vocab-topics.json")[level].topics;
+  const themes = read<Record<Level, { theme: string; kanji: KanjiRow[] }[]>>("prisma/data/kanji-themes.json")[level];
+  const grammar = read<{ lessons: { title: string }[]; points: Point[] }>(`prisma/data/grammar-book-${id}.json`);
+  const listed = read<KanjiRow[]>(`prisma/data/${id}kanji.json`);
+  // As in the seed: the themes only add the kanji that the list does not have.
+  const kanji = [...listed, ...themes.flatMap((t) => t.kanji).filter((k) => !listed.some((l) => l.character === k.character))];
+  const guides = Object.entries(read<Record<string, LessonGuideData>>("prisma/data/lesson-guides.json")).filter(([key]) => key.startsWith(id)).map(([, g]) => g);
+  /** Everything in the grammar cards, word notes and lesson guides that is not only Japanese. */
+  const explanations = [
+    ...words.map((w) => w.note),
+    ...grammar.points.flatMap((p) => [
+      p.register, ...p.chips, p.nuance, p.commonMistakes, p.formation.rule, p.formation.note,
+      ...p.formation.forms.map((f) => f.gloss), ...p.watchOut.map((w) => w.why),
+    ]),
+    ...guides.flatMap((g) => [
+      g.intro, g.usage, g.link?.label, g.dialogue?.title, ...(g.culture ?? []),
+      ...(g.dialogue?.lines ?? []).map((l) => l.en), ...(g.everyday ?? []).map((e) => e.note),
+      ...(g.mistakes ?? []).flatMap((m) => [m.wrong, m.why]), ...(g.practice ?? []).flatMap((p) => [p.q, p.a]),
+    ]),
+  ].filter((s): s is string => !!s && /[a-z]{2}/i.test(s));
+  return { level, words, topics, themes, grammar, kanji, explanations };
+}
+
+const levels = [lessonTexts("N5"), lessonTexts("N4")];
+const [{ words, topics, grammar }] = levels;
 
 const locales = LOCALE_CODES.filter((l) => l !== DEFAULT_LOCALE);
 const messages = Object.fromEntries(locales.map((l) => [l, read<Messages>(`messages/${l}.json`)]));
 
-for (const locale of locales) {
-  test(`every N5 lesson text is translated: ${locale}`, () => {
+for (const { level, words, topics, themes, grammar, kanji, explanations } of levels) for (const locale of locales) {
+  test(`every ${level} lesson text is translated: ${locale}`, () => {
     const m = messages[locale];
     const missing = [
       ...words.map((w) => `${w.word}|${w.meaning}`).filter((k) => !m.words[k]),
@@ -63,7 +71,7 @@ for (const locale of locales) {
 
 test("explanations keep their Japanese, with its readings", () => {
   for (const locale of locales) {
-    for (const english of explanations) {
+    for (const english of levels.flatMap((l) => l.explanations)) {
       const shown = messages[locale].text[english];
       for (const part of english.match(/\[[^\]|]+\|[^\]]+\]|[ぁ-んァ-ヺー]+/g) ?? []) {
         assert.ok(shown.includes(part), `${locale}: ${part} is missing in ${shown}`);
@@ -110,7 +118,7 @@ test("quizzes never mix languages", () => {
 });
 
 test("translated quizzes have four different answers and the right one", () => {
-  for (const locale of locales) {
+  for (const { words, kanji } of levels) for (const locale of locales) {
     const t = translator(locale, messages[locale]);
     const pool: Word[] = t.quizWords(words.map((w, i) => ({ ...w, id: String(i) })));
     for (const w of pool.filter((_, i) => i % 10 === 0)) {
