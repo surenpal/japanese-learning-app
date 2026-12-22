@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Figtree, Klee_One, Zen_Maru_Gothic } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
+import { SITE_URL } from "@/lib/site";
 
 const figtree = Figtree({ variable: "--font-figtree", subsets: ["latin"] });
 // Headings, in English and Japanese. The rounded shapes are close to old station signs.
@@ -10,10 +11,7 @@ const zenMaru = Zen_Maru_Gothic({ variable: "--font-zen-maru", weight: ["900"], 
 const klee = Klee_One({ variable: "--font-klee", weight: "600", preload: false });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ??
-      (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000"),
-  ),
+  metadataBase: new URL(SITE_URL),
   title: { default: "Watashi No Nihongo: learn Japanese one stop at a time", template: "%s | Watashi No Nihongo" },
   description:
     "Learn Japanese from hiragana to JLPT N1 with short lessons laid out like a train line. Words, kanji stroke order, grammar with common mistakes, review cards and mock tests.",

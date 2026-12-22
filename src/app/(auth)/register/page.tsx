@@ -55,6 +55,9 @@ export default function RegisterPage() {
         <Field label="Email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
         <Field label="Password" type="password" autoComplete="new-password" hint="At least 6 characters" minLength={6} value={password} onChange={(e) => setPassword(e.target.value)} required />
         <Button type="submit" size="lg" disabled={loading} className="mt-2 w-full">{loading ? "Creating account" : "Create account"}</Button>
+        <p className="text-center text-sm text-ink-mute">
+          By creating an account you agree to the <Link href="/terms" className="underline underline-offset-2">terms</Link>. The <Link href="/privacy" className="underline underline-offset-2">privacy page</Link> says what we store.
+        </p>
       </form>
     </AuthShell>
   );

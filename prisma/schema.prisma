@@ -9,19 +9,21 @@ datasource db {
 // ─── Auth ────────────────────────────────────────────────────────────────────
 
 model User {
-  id            String     @id @default(cuid())
-  name          String?
-  email         String     @unique
-  emailVerified DateTime?
-  image         String?
-  password      String?
+  id                String     @id @default(cuid())
+  name              String?
+  email             String     @unique
+  emailVerified     DateTime?
+  image             String?
+  password          String?
+  // Set by a password reset. Sign-ins from before it stop working (see src/lib/auth.ts).
+  passwordChangedAt DateTime?
   // Answers from the welcome questions. onboardedAt is empty until they are answered or skipped.
-  goal          String?
-  startLevel    JLPTLevel?
-  dailyMinutes  Int        @default(10)
-  onboardedAt   DateTime?
-  createdAt     DateTime   @default(now())
-  updatedAt     DateTime   @updatedAt
+  goal              String?
+  startLevel        JLPTLevel?
+  dailyMinutes      Int        @default(10)
+  onboardedAt       DateTime?
+  createdAt         DateTime   @default(now())
+  updatedAt         DateTime   @updatedAt
 
   accounts     Account[]
   sessions     Session[]
@@ -38,6 +40,22 @@ model User {
   storyRuns     StoryRun[]
   puzzleRuns    PuzzleRun[]
   gameScores    GameScore[]
+
+  passwordResets PasswordResetToken[]
+}
+
+// A "forgot password" link. Only a hash of the link's secret is kept, so the table can't be used to get in.
+model PasswordResetToken {
+  id        String   @id @default(cuid())
+  userId    String
+  tokenHash String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([createdAt])
 }
 
 model Account {
