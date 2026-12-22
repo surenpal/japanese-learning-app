@@ -104,7 +104,7 @@ To serve the recordings from other storage, set `NEXT_PUBLIC_AUDIO_BASE_URL` whe
 
 English is the language of the lesson data. The other languages in `src/lib/i18n-config.ts` each have a file in `messages`, where every text is stored under its exact English (words as `word|English meaning`). Anything without a translation is shown in English, and so is a text whose English was changed: add it again under the new English.
 
-All N5 words, kanji, example words, example sentences, grammar meanings and lesson titles must have a translation in every language; `npm test` lists what is missing. The translations were written by an AI model and have not been checked by native speakers. Most Burmese word sentences and the Burmese N4 words are older machine translations.
+All N5 words, kanji, example words, example sentences, word notes, grammar explanations, lesson guides and lesson titles must have a translation in every language; `npm test` lists what is missing. The translations were written by an AI model and have not been checked by native speakers. Most Burmese word sentences and the Burmese N4 words are older machine translations.
 
 ## Project layout
 

@@ -182,7 +182,7 @@ export default async function LessonDetailPage({ params }: Props) {
                     )}
                   </div>
                 )}
-                <WordNote note={v.note} />
+                <WordNote t={t} note={v.note} />
               </CardContent>
             </Card>
             );
@@ -254,7 +254,7 @@ export default async function LessonDetailPage({ params }: Props) {
         </p>
       )}
 
-      <LessonGuide guide={lesson.guide as LessonGuideData | null} />
+      <LessonGuide t={t} guide={lesson.guide as LessonGuideData | null} />
 
       {userId ? (
         <CompleteLessonButton
