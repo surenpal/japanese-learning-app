@@ -27,6 +27,21 @@ const fileOf = (id: string) => path.join(DIR, id.slice(-2), `${id}.mp3`);
 const SENTENCE_VOICES: Voice[] = ["female1", "male1", "female2", "male2"];
 const SPEED: Record<string, number> = { kana: 0.85, N5: 0.9, N4: 0.95 };
 
+const LETTERS: Record<string, string> = {
+  A: "エー", B: "ビー", C: "シー", D: "ディー", E: "イー", F: "エフ", G: "ジー", H: "エイチ", I: "アイ", J: "ジェー", K: "ケー", L: "エル", M: "エム",
+  N: "エヌ", O: "オー", P: "ピー", Q: "キュー", R: "アール", S: "エス", T: "ティー", U: "ユー", V: "ブイ", W: "ダブリュー", X: "エックス", Y: "ワイ", Z: "ゼット",
+};
+const DIGITS = ["ゼロ", "イチ", "ニ", "サン", "ヨン", "ゴ"];
+
+/** Latin letters as Japanese says them: N3 → エヌサン, SNS → エスエヌエス. */
+const spell = (text: string) =>
+  text
+    .replace(/[Ａ-Ｚａ-ｚ．]/g, (c) => c.normalize("NFKC"))
+    .replace(/April|Apr\./g, "エイプリル")
+    .replace(/N([1-5])/g, (_, n) => `エヌ${DIGITS[n]}`)
+    .replace(/([A-Za-z])\.?/g, (_, c) => LETTERS[c.toUpperCase()])
+    .replace(/笑$/, "");
+
 const accents = JSON.parse(fs.readFileSync(path.join(__dirname, "audio/accents.json"), "utf-8")) as Record<string, number[]>;
 
 async function record(clip: Clip): Promise<boolean> {
@@ -38,7 +53,7 @@ async function record(clip: Clip): Promise<boolean> {
     const turns = clip.text.match(/^(「[^」]+」){2,}$/) ? clip.text.match(/「[^」]+」/g)! : [clip.text];
     const readings = turns.length > 1 ? clip.reading?.match(/「[^」]+」/g) : [clip.reading];
     if (clip.reading && readings?.length !== turns.length) return false;
-    turns.forEach((text, i) => lines.push({ text, reading: readings?.[i] ?? undefined, voice: SENTENCE_VOICES[(pick + i) % SENTENCE_VOICES.length] }));
+    turns.forEach((text, i) => lines.push({ text: spell(text), reading: readings?.[i] && spell(readings[i]), voice: SENTENCE_VOICES[(pick + i) % SENTENCE_VOICES.length] }));
   } else {
     // "～円" is said as えん; "四" (し／よん) as both readings, one after the other.
     const readings = (clip.reading ?? clip.text).replace(/[～〜…]/g, "").split(/[／/]/);
