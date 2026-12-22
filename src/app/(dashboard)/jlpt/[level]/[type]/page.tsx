@@ -54,9 +54,16 @@ export default async function TrackPage({ params }: Props) {
         title={`${level} ${track.short}`}
         actions={
           lessons.length > 0 && (
-            <Button variant="secondary" asChild>
-              <Link href={`/quizzes?examType=JLPT&level=${level}&contentType=${track.contentType}`}>Quiz on all {track.short}</Link>
-            </Button>
+            <>
+              {level === "N5" && type === "grammar" && (
+                <Button variant="secondary" asChild>
+                  <Link href="/particles">Particles on one page</Link>
+                </Button>
+              )}
+              <Button variant="secondary" asChild>
+                <Link href={`/quizzes?examType=JLPT&level=${level}&contentType=${track.contentType}`}>Quiz on all {track.short}</Link>
+              </Button>
+            </>
           )
         }
       >

@@ -12,6 +12,14 @@ export function plainText(text: string): string {
     .replace(/\s+/g, "");
 }
 
+/** The reading written in the markup: [漢字|かんじ]です → かんじです. null when there is no markup. */
+export function markupReading(text: string): string | null {
+  return /\[[^\[\]|]+\|[^\[\]|]+\]/.test(text) ? plainText(text.replace(/\[[^\[\]|]+\|([^\[\]|]+)\]/g, "$1")) : null;
+}
+
+/** True for text that is only Japanese, so it can be read aloud as it stands. */
+export const isSpeakable = (text: string) => /[ぁ-んァ-ヶ一-龯]/.test(text) && !/[A-Za-z()（）→~～]/.test(text);
+
 /** cyrb53: a small, fast 53-bit hash. The build script checks that no two clips share a name. */
 function hash53(s: string): string {
   let h1 = 0xdeadbeef;
@@ -28,7 +36,7 @@ function hash53(s: string): string {
 
 export function clipId(text: string, reading?: string | null): string {
   const t = plainText(text);
-  const r = reading ? plainText(reading) : "";
+  const r = plainText(reading ?? markupReading(text) ?? "");
   // A kana word given with or without its reading is the same recording.
   return hash53(r === t ? t : `${t}|${r}`);
 }

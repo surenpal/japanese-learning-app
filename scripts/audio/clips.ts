@@ -1,9 +1,10 @@
 /** Lists every word and sentence of the lessons that should have a recording. */
 import * as fs from "fs";
 import * as path from "path";
-import { clipId, plainText } from "../../src/lib/audio/key";
+import { CONTRASTS, PARTICLES } from "../../src/lib/content/particles";
+import { clipId, isSpeakable, markupReading, plainText } from "../../src/lib/audio/key";
 
-export type Clip = { id: string; kind: "kana" | "word" | "sentence"; level: string; text: string; reading?: string };
+export type Clip = { id: string; kind: "kana" | "word" | "sentence"; level: string; text: string; reading?: string; speaker?: number };
 
 const ROOT = path.join(__dirname, "../..");
 const read = <T>(name: string): T => JSON.parse(fs.readFileSync(path.join(ROOT, "prisma/data", name), "utf-8")) as T;
@@ -12,18 +13,20 @@ type Vocab = { word: string; reading: string; example?: string; Hiragana?: strin
 type Kanji = { commonWords?: string[][]; example?: string; Hiragana?: string; hiragana?: string };
 type Example = { jp: string; hiragana?: string };
 
-export const KANA_ROWS =
-  "あいうえお かきくけこ さしすせそ たちつてと なにぬねの はひふへほ まみむめも やゆよ らりるれろ わをん " +
-  "がぎぐげご ざじずぜぞ だぢづでど ばびぶべぼ ぱぴぷぺぽ " +
-  "きゃ きゅ きょ しゃ しゅ しょ ちゃ ちゅ ちょ にゃ にゅ にょ ひゃ ひゅ ひょ みゃ みゅ みょ りゃ りゅ りょ " +
-  "ぎゃ ぎゅ ぎょ じゃ じゅ じょ びゃ びゅ びょ ぴゃ ぴゅ ぴょ";
+type Kana = { character: string; details?: { examples?: { word: string; kana: string }[] } };
+type Guide = {
+  dialogue?: { lines: { who: string; jp: string }[] };
+  everyday?: { textbook: string; everyday: string }[];
+  mistakes?: { right: string }[];
+};
 
 export function listClips(levels: string[]): Clip[] {
   const clips = new Map<string, Clip>();
-  const add = (kind: Clip["kind"], level: string, text?: string | null, reading?: string | null) => {
+  const add = (kind: Clip["kind"], level: string, text?: string | null, reading?: string | null, speaker?: number) => {
     if (!text || !/[ぁ-んァ-ヶ一-龯々]/.test(text)) return;
     const id = clipId(text, reading);
-    const clip: Clip = { id, kind, level, text: plainText(text), ...(reading ? { reading: plainText(reading) } : {}) };
+    const said = reading ?? markupReading(text);
+    const clip: Clip = { id, kind, level, text: plainText(text), ...(said ? { reading: plainText(said) } : {}), ...(speaker === undefined ? {} : { speaker }) };
     const old = clips.get(id);
     if (old && (old.text !== clip.text || (old.reading ?? old.text) !== (clip.reading ?? clip.text))) {
       throw new Error(`Two clips share the name ${id}: ${old.text} and ${clip.text}`);
@@ -31,10 +34,23 @@ export function listClips(levels: string[]): Clip[] {
     if (!old) clips.set(id, clip);
   };
 
-  const units = KANA_ROWS.split(" ").flatMap((r) => (/[ゃゅょ]/.test(r) ? [r] : [...r]));
-  for (const k of units) {
-    add("kana", "kana", k);
-    add("kana", "kana", k.replace(/[ぁ-ゖ]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 0x60)));
+  // Dialogues first: their lines need the voices of the people talking.
+  for (const [lesson, guide] of Object.entries(read<Record<string, Guide>>("lesson-guides.json"))) {
+    const level = lesson.slice(0, 2).toUpperCase();
+    if (!levels.includes(level)) continue;
+    const people = [...new Set(guide.dialogue?.lines.map((l) => l.who))];
+    for (const line of guide.dialogue?.lines ?? []) add("sentence", level, line.jp, null, people.indexOf(line.who));
+    for (const text of [...(guide.everyday ?? []).flatMap((e) => [e.textbook, e.everyday]), ...(guide.mistakes ?? []).map((m) => m.right)]) {
+      if (isSpeakable(text)) add("sentence", level, text);
+    }
+  }
+
+  for (const k of read<Kana[]>("kana.json")) {
+    add("kana", "kana", k.character);
+    for (const e of k.details?.examples ?? []) add("word", "N5", e.word, e.kana);
+  }
+  if (levels.includes("N5")) {
+    for (const { jp } of [...PARTICLES.flatMap((p) => p.uses.map((u) => u.example)), ...CONTRASTS.flatMap((c) => c.pairs)]) add("sentence", "N5", jp);
   }
 
   for (const level of levels) {

@@ -101,6 +101,7 @@ model Lesson {
   level       JLPTLevel?
   contentType ContentType
   order       Int
+  guide       Json? // dialogue, everyday Japanese, mistakes, culture, practice (see src/components/lessons/lesson-guide.tsx)
   createdAt   DateTime    @default(now())
   updatedAt   DateTime    @updatedAt
 
@@ -121,6 +122,7 @@ model VocabularyItem {
   example      String?    @db.Text
   hiragana     String?    @db.Text
   exampleTrans String?    @db.Text
+  note         String?    @db.Text // when and how to use the word, with [漢字|かんじ] furigana
   examType     ExamType
   level        JLPTLevel?
   lessonId     String?
@@ -181,6 +183,7 @@ model KanaItem {
   type      ContentType
   group     String
   order     Int
+  details   Json? // set, mnemonic, look-alikes, notes, example words
 }
 
 // ─── Quizzes ──────────────────────────────────────────────────────────────────

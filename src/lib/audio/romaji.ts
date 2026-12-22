@@ -1,4 +1,7 @@
-/** Turns typed romaji into hiragana, for learners without a Japanese keyboard. Kana and kanji are kept. */
+/**
+ * Turns romaji into hiragana while it is being typed, for learners without a Japanese keyboard. Kana,
+ * kanji and unfinished letters are kept. To turn a finished word into kana, see src/lib/romaji.ts.
+ */
 const VOWELS = ["a", "i", "u", "e", "o"];
 const ROWS: Record<string, string> = {
   "": "あいうえお", k: "かきくけこ", g: "がぎぐげご", s: "さしすせそ", z: "ざじずぜぞ", t: "たちつてと", d: "だぢづでど",

@@ -29,7 +29,8 @@
         "meaning": "to go",
         "example": "学校に行きます。",
         "Hiragana": "がっこうにいきます。",
-        "exampleTrans": "I go to school."
+        "exampleTrans": "I go to school.",
+        "note": "The て-form is irregular: [行|い]って, not [行|い]いて. Use [来|く]る only for coming to where the speaker is."
     },
     {
         "word": "来る",
@@ -37,7 +38,8 @@
         "meaning": "to come",
         "example": "友達が来ます。",
         "Hiragana": "ともだちがきます。",
-        "exampleTrans": "A friend is coming."
+        "exampleTrans": "A friend is coming.",
+        "note": "Irregular, and the reading of the kanji changes: [来|く]る, [来|き]ます, [来|こ]ない."
     },
     {
         "word": "見る",
@@ -53,7 +55,8 @@
         "meaning": "to listen; to ask",
         "example": "音楽を聞きます。",
         "Hiragana": "おんがくをききます。",
-        "exampleTrans": "I listen to music."
+        "exampleTrans": "I listen to music.",
+        "note": "Means both \"to listen\" and \"to ask\". [先生|せんせい]に[聞|き]く is \"to ask the teacher\"; [音楽|おんがく]を[聞|き]く is \"to listen to music\"."
     },
     {
         "word": "話す",
@@ -75,23 +78,25 @@
         "word": "開く",
         "reading": "あく",
         "meaning": "to open; to become open",
-        "example": "ドアが開く。",
+        "example": "ドアが開きます。",
         "Hiragana": "ドアがあきます。",
-        "exampleTrans": "The door opens."
+        "exampleTrans": "The door opens.",
+        "note": "The door opens by itself: ドアが[開|あ]く. When a person opens it, use [開|あ]ける with を."
     },
     {
         "word": "開ける",
         "reading": "あける",
         "meaning": "to open",
-        "example": "窓を開ける。",
+        "example": "窓を開けます。",
         "Hiragana": "まどをあけます。",
-        "exampleTrans": "I open the window."
+        "exampleTrans": "I open the window.",
+        "note": "A person opens something: ドアを[開|あ]ける. When it opens by itself, use [開|あ]く with が."
     },
     {
         "word": "遊ぶ",
         "reading": "あそぶ",
         "meaning": "to play; to make a visit",
-        "example": "友だちと遊ぶ。",
+        "example": "友だちと遊びます。",
         "Hiragana": "ともだちとあそびます。",
         "exampleTrans": "I play with a friend."
     },
@@ -117,7 +122,8 @@
         "meaning": "you",
         "example": "あなたは学生ですか。",
         "Hiragana": "あなたはがくせいですか。",
-        "exampleTrans": "Are you a student?"
+        "exampleTrans": "Are you a student?",
+        "note": "Textbooks use あなた for \"you\", but Japanese people rarely say it to someone they know. Use the person's name with さん: [田中|たなか]さんは[学生|がくせい]ですか。 Often you can leave \"you\" out completely."
     },
     {
         "word": "兄",
@@ -125,7 +131,8 @@
         "meaning": "(humble) older brother",
         "example": "兄は会社員です。",
         "Hiragana": "あにはかいしゃいんです。",
-        "exampleTrans": "My older brother is an office worker."
+        "exampleTrans": "My older brother is an office worker.",
+        "note": "Use [兄|あに] when you talk about your own older brother to other people. For someone else's brother, or to call your own, say お[兄|にい]さん."
     },
     {
         "word": "姉",
@@ -133,7 +140,8 @@
         "meaning": "(humble) older sister",
         "example": "姉は先生です。",
         "Hiragana": "あねはせんせいです。",
-        "exampleTrans": "My older sister is a teacher."
+        "exampleTrans": "My older sister is a teacher.",
+        "note": "Use [姉|あね] when you talk about your own older sister to other people. For someone else's sister, or to call your own, say お[姉|ねえ]さん."
     },
     {
         "word": "あの",
@@ -157,7 +165,8 @@
         "meaning": "apartment",
         "example": "アパートに住んでいます。",
         "Hiragana": "アパートにすんでいます。",
-        "exampleTrans": "I live in an apartment."
+        "exampleTrans": "I live in an apartment.",
+        "note": "A flat in a small building, usually two floors. A larger modern one is called マンション."
     },
     {
         "word": "危ない",
@@ -181,7 +190,8 @@
         "meaning": "no",
         "example": "いいえ、違います。",
         "Hiragana": "いいえ、ちがいます。",
-        "exampleTrans": "No, that's not correct."
+        "exampleTrans": "No, that's not correct.",
+        "note": "A flat いいえ can sound cold. To say no to an offer, say [大丈夫|だいじょうぶ]です or けっこうです. Friends say ううん."
     },
     {
         "word": "言う",
@@ -197,12 +207,13 @@
         "meaning": "house",
         "example": "家に帰ります。",
         "Hiragana": "いえにかえります。",
-        "exampleTrans": "I go home."
+        "exampleTrans": "I go home.",
+        "note": "[家|いえ] is the building. For \"my home\", people usually say うち."
     },
     {
         "word": "忙しい",
         "reading": "いそがしい",
-        "meaning": "busy; irritated",
+        "meaning": "busy",
         "example": "今日は忙しいです。",
         "Hiragana": "きょうはいそがしいです。",
         "exampleTrans": "I am busy today."
@@ -219,9 +230,9 @@
         "word": "一",
         "reading": "いち",
         "meaning": "one",
-        "example": "りんごを一つください。",
-        "Hiragana": "りんごをひとつください。",
-        "exampleTrans": "Please give me one apple."
+        "example": "一から十まで数えます。",
+        "Hiragana": "いちからじゅうまでかぞえます。",
+        "exampleTrans": "I count from one to ten."
     },
     {
         "word": "犬",
@@ -275,17 +286,19 @@
         "word": "居る",
         "reading": "いる",
         "meaning": "to be; to exist (people/animals)",
-        "example": "猫が居ます。",
+        "example": "猫がいます。",
         "Hiragana": "ねこがいます。",
-        "exampleTrans": "There is a cat."
+        "exampleTrans": "There is a cat.",
+        "note": "For people and animals, which move by themselves. For things and plants, use ある. Usually written in hiragana."
     },
     {
         "word": "要る",
         "reading": "いる",
         "meaning": "to need",
-        "example": "水が必要です。",
-        "Hiragana": "みずがひつようです。",
-        "exampleTrans": "I need water."
+        "example": "水が要ります。",
+        "Hiragana": "みずがいります。",
+        "exampleTrans": "I need water.",
+        "note": "\"To need\" takes が: お[金|かね]が[要|い]ります. It looks like a る-verb but it is a う-verb: [要|い]らない."
     },
     {
         "word": "上着",
@@ -293,7 +306,8 @@
         "meaning": "jacket",
         "example": "上着を着ます。",
         "Hiragana": "うわぎをきます。",
-        "exampleTrans": "I put on a jacket."
+        "exampleTrans": "I put on a jacket.",
+        "note": "A special reading: うわ, not うえ."
     },
     {
         "word": "絵",
@@ -309,7 +323,8 @@
         "meaning": "movie",
         "example": "映画を見ます。",
         "Hiragana": "えいがをみます。",
-        "exampleTrans": "I watch a movie."
+        "exampleTrans": "I watch a movie.",
+        "note": "\"To watch a film\" can be written [見|み]る or [観|み]る."
     },
     {
         "word": "映画館",
@@ -349,7 +364,8 @@
         "meaning": "many",
         "example": "人が多いです。",
         "exampleTrans": "There are many people.",
-        "Hiragana": "ひとがおおいです。"
+        "Hiragana": "ひとがおおいです。",
+        "note": "Comes after the noun: [人|ひと]が[多|おお]いです. Before a noun, use たくさんの[人|ひと] instead."
     },
     {
         "word": "大きい",
@@ -373,7 +389,7 @@
         "meaning": "a great number of people",
         "example": "大勢の人が来ました。",
         "exampleTrans": "A large number of people came.",
-        "Hiragana": "たいせいのひとがきました。"
+        "Hiragana": "おおぜいのひとがきました。"
     },
     {
         "word": "お母さん",
@@ -381,7 +397,8 @@
         "meaning": "(honorable) mother",
         "example": "お母さんは優しいです。",
         "exampleTrans": "My mother is kind.",
-        "Hiragana": "おかあさんはやさしいです。"
+        "Hiragana": "おかあさんはやさしいです。",
+        "note": "For someone else's mother, or to call your own mother at home. When you talk about your own mother to others, say [母|はは]."
     },
     {
         "word": "お菓子",
@@ -405,7 +422,7 @@
         "meaning": "to get up",
         "example": "毎朝6時に起きます。",
         "exampleTrans": "I get up at 6 every morning.",
-        "Hiragana": "まいあさ6じにおきます。"
+        "Hiragana": "まいあさろくじにおきます。"
     },
     {
         "word": "置く",
@@ -421,7 +438,8 @@
         "meaning": "(honorable) wife",
         "example": "田中さんの奥さんは親切です。",
         "exampleTrans": "Mr. Tanaka’s wife is kind.",
-        "Hiragana": "たなかさんのおくさんはしんせつです。"
+        "Hiragana": "たなかさんのおくさんはしんせつです。",
+        "note": "For someone else's wife. For your own wife, say [妻|つま]."
     },
     {
         "word": "お酒",
@@ -429,7 +447,8 @@
         "meaning": "alcohol; rice wine",
         "example": "お酒をあまり飲みません。",
         "exampleTrans": "I don't drink much alcohol.",
-        "Hiragana": "おさけをあまりのみません。"
+        "Hiragana": "おさけをあまりのみません。",
+        "note": "Any alcohol. What English calls \"sake\" is [日本酒|にほんしゅ]."
     },
     {
         "word": "お皿",
@@ -445,7 +464,8 @@
         "meaning": "grandfather; elderly man",
         "example": "おじいさんは元気です。",
         "exampleTrans": "My grandfather is healthy.",
-        "Hiragana": "おじいさんはげんきです。"
+        "Hiragana": "おじいさんはげんきです。",
+        "note": "Long い sound: \"grandfather\" or \"old man\". With a short い, おじさん means \"uncle\"."
     },
     {
         "word": "教える",
@@ -461,7 +481,8 @@
         "meaning": "uncle; middle‑aged man",
         "example": "おじさんは東京に住んでいます。",
         "exampleTrans": "My uncle lives in Tokyo.",
-        "Hiragana": "おじさんはとうきょうにすんでいます。"
+        "Hiragana": "おじさんはとうきょうにすんでいます。",
+        "note": "Short い sound: \"uncle\" or \"middle-aged man\". With a long い, おじいさん means \"grandfather\" or \"old man\", so watch the length."
     },
     {
         "word": "押す",
@@ -493,7 +514,8 @@
         "meaning": "bathroom",
         "example": "お手洗いはどこですか。",
         "exampleTrans": "Where is the bathroom?",
-        "Hiragana": "おてあらいはどこですか。"
+        "Hiragana": "おてあらいはどこですか。",
+        "note": "A polite word for the toilet, literally \"hand washing\". トイレ is fine with friends."
     },
     {
         "word": "お父さん",
@@ -501,7 +523,8 @@
         "meaning": "(honorable) father",
         "example": "お父さんは会社にいます。",
         "exampleTrans": "My father is at the office.",
-        "Hiragana": "おとうさんはかいしゃにいます。"
+        "Hiragana": "おとうさんはかいしゃにいます。",
+        "note": "For someone else's father, or to call your own father at home. When you talk about your own father to others, say [父|ちち]."
     },
     {
         "word": "弟",
@@ -515,9 +538,10 @@
         "word": "男",
         "reading": "おとこ",
         "meaning": "man",
-        "example": "あの男は先生です。",
-        "exampleTrans": "That man is a teacher.",
-        "Hiragana": "あのおとこはせんせいです。"
+        "example": "駅の前に男の人がいます。",
+        "exampleTrans": "There is a man in front of the station.",
+        "Hiragana": "えきのまえにおとこのひとがいます。",
+        "note": "On its own, [男|おとこ] can sound rough, like a police report. To talk about a person politely, say [男|おとこ]の[人|ひと]."
     },
     {
         "word": "男の子",
@@ -541,7 +565,8 @@
         "meaning": "stomach",
         "example": "お腹がすきました。",
         "exampleTrans": "I am hungry.",
-        "Hiragana": "おなかがすきました。"
+        "Hiragana": "おなかがすきました。",
+        "note": "\"I'm hungry\" is おなかがすきました. Friends say おなかすいた."
     },
     {
         "word": "同じ",
@@ -549,7 +574,8 @@
         "meaning": "same",
         "example": "同じ本を持っています。",
         "exampleTrans": "I have the same book.",
-        "Hiragana": "おなじほんをもっています。"
+        "Hiragana": "おなじほんをもっています。",
+        "note": "No な before a noun: [同|おな]じ[人|ひと], not [同|おな]じな[人|ひと]."
     },
     {
         "word": "お兄さん",
@@ -557,7 +583,8 @@
         "meaning": "(honorable) older brother",
         "example": "お兄さんはどこですか。",
         "exampleTrans": "Where is your older brother?",
-        "Hiragana": "おにいさんはどこですか。"
+        "Hiragana": "おにいさんはどこですか。",
+        "note": "For someone else's older brother, or to call your own. It is also a friendly way to address a young man. About your own brother, say [兄|あに]."
     },
     {
         "word": "お姉さん",
@@ -565,7 +592,8 @@
         "meaning": "(honorable) older sister",
         "example": "お姉さんは学生ですか。",
         "exampleTrans": "Is your older sister a student?",
-        "Hiragana": "おねえさんはがくせいですか。"
+        "Hiragana": "おねえさんはがくせいですか。",
+        "note": "For someone else's older sister, or to call your own. It is also a friendly way to address a young woman. About your own sister, say [姉|あね]."
     },
     {
         "word": "おばあさん",
@@ -573,7 +601,8 @@
         "meaning": "grandmother; elderly woman",
         "example": "おばあさんは元気です。",
         "exampleTrans": "My grandmother is healthy.",
-        "Hiragana": "おばあさんはげんきです。"
+        "Hiragana": "おばあさんはげんきです。",
+        "note": "Long あ sound: \"grandmother\" or \"old woman\". With a short あ, おばさん means \"aunt\"."
     },
     {
         "word": "おばさん",
@@ -581,7 +610,8 @@
         "meaning": "aunt",
         "example": "おばさんは料理が上手です。",
         "exampleTrans": "My aunt is good at cooking.",
-        "Hiragana": "おばさんはりょうりがじょうずです。"
+        "Hiragana": "おばさんはりょうりがじょうずです。",
+        "note": "Short あ sound: \"aunt\" or \"middle-aged woman\". With a long あ, おばあさん means \"grandmother\" or \"old woman\"."
     },
     {
         "word": "お風呂",
@@ -589,7 +619,8 @@
         "meaning": "bath",
         "example": "お風呂に入ります。",
         "exampleTrans": "I take a bath.",
-        "Hiragana": "おふろにはいります。"
+        "Hiragana": "おふろにはいります。",
+        "note": "Wash your body before you get into the bath. Families share the same hot water."
     },
     {
         "word": "お弁当",
@@ -597,7 +628,8 @@
         "meaning": "boxed lunch",
         "example": "お弁当を持って行きます。",
         "exampleTrans": "I will bring a boxed lunch.",
-        "Hiragana": "おべんとうをもっていきます。"
+        "Hiragana": "おべんとうをもっていきます。",
+        "note": "Sold everywhere, from convenience stores to train stations. A lunch box for a train trip is called [駅弁|えきべん]."
     },
     {
         "word": "覚える",
@@ -667,9 +699,10 @@
         "word": "女",
         "reading": "おんな",
         "meaning": "woman",
-        "example": "あの女は先生です。",
+        "example": "あの女の人は先生です。",
         "exampleTrans": "That woman is a teacher.",
-        "Hiragana": "あのおんなはせんせいです。"
+        "Hiragana": "あのおんなのひとはせんせいです。",
+        "note": "On its own, [女|おんな] can sound rude. To talk about a person politely, say [女|おんな]の[人|ひと]."
     },
     {
         "word": "女の子",
@@ -741,7 +774,8 @@
         "meaning": "to go back; to return",
         "example": "家に帰ります。",
         "exampleTrans": "I go home.",
-        "Hiragana": "いえにかえります。"
+        "Hiragana": "いえにかえります。",
+        "note": "To go back to where you belong: home, your country. It looks like a る-verb but it is a う-verb: [帰|かえ]ります."
     },
     {
         "word": "かかる",
@@ -749,7 +783,7 @@
         "meaning": "to take (time or money)",
         "example": "駅まで30分かかります。",
         "exampleTrans": "It takes 30 minutes to the station.",
-        "Hiragana": "えきまで30ふんかかります。"
+        "Hiragana": "えきまでさんじゅっぷんかかります。"
     },
     {
         "word": "鍵",
@@ -781,7 +815,8 @@
         "meaning": "to call (by phone)",
         "example": "友だちに電話をかけます。",
         "exampleTrans": "I call a friend.",
-        "Hiragana": "ともだちにでんわをかけます。"
+        "Hiragana": "ともだちにでんわをかけます。",
+        "note": "Glasses go with かける: [眼鏡|めがね]をかける. So does the phone: [電話|でんわ]をかける."
     },
     {
         "word": "傘",
@@ -797,7 +832,8 @@
         "meaning": "to lend",
         "example": "お金を貸します。",
         "exampleTrans": "I lend money.",
-        "Hiragana": "おかねをかします。"
+        "Hiragana": "おかねをかします。",
+        "note": "You give it for a while. The other direction is [借|か]りる, to borrow. To ask for something, say [貸|か]してください."
     },
     {
         "word": "風",
@@ -805,7 +841,8 @@
         "meaning": "wind",
         "example": "今日は風が強いです。",
         "exampleTrans": "The wind is strong today.",
-        "Hiragana": "きょうはかぜがつよいです。"
+        "Hiragana": "きょうはかぜがつよいです。",
+        "note": "Same sound as [風邪|かぜ], \"a cold\"."
     },
     {
         "word": "風邪",
@@ -813,7 +850,8 @@
         "meaning": "a cold (illness)",
         "example": "風邪をひきました。",
         "exampleTrans": "I caught a cold.",
-        "Hiragana": "かぜをひきました。"
+        "Hiragana": "かぜをひきました。",
+        "note": "\"To catch a cold\" is [風邪|かぜ]をひく. [風|かぜ] with one kanji is \"wind\", with the same sound."
     },
     {
         "word": "家族",
@@ -829,7 +867,8 @@
         "meaning": "person; way of doing",
         "example": "あの方は先生です。",
         "exampleTrans": "That person is a teacher.",
-        "Hiragana": "あのほうはせんせいです。"
+        "Hiragana": "あのかたはせんせいです。",
+        "note": "The polite word for \"person\". あの[方|かた] is politer than あの[人|ひと]."
     },
     {
         "word": "学校",
@@ -869,7 +908,8 @@
         "meaning": "medicine",
         "example": "薬を飲みます。",
         "exampleTrans": "I take medicine.",
-        "Hiragana": "くすりをのみます。"
+        "Hiragana": "くすりをのみます。",
+        "note": "You \"drink\" medicine in Japanese, even tablets: [薬|くすり]を[飲|の]む."
     },
     {
         "word": "ください",
@@ -877,7 +917,8 @@
         "meaning": "please (give me)",
         "example": "水をください。",
         "exampleTrans": "Water, please.",
-        "Hiragana": "みずをください。"
+        "Hiragana": "みずをください。",
+        "note": "For things: [水|みず]をください. For actions, use the て-form: [待|ま]ってください."
     },
     {
         "word": "果物",
@@ -949,7 +990,7 @@
         "meaning": "class",
         "example": "クラスは9時に始まります。",
         "exampleTrans": "Class starts at 9.",
-        "Hiragana": "クラスは9じにはじまります。"
+        "Hiragana": "クラスはくじにはじまります。"
     },
     {
         "word": "グラム",
@@ -957,7 +998,7 @@
         "meaning": "gram",
         "example": "砂糖を100グラム使います。",
         "exampleTrans": "I use 100 grams of sugar.",
-        "Hiragana": "さとうを100グラムつかいます。"
+        "Hiragana": "さとうをひゃくグラムつかいます。"
     },
     {
         "word": "来る",
@@ -965,7 +1006,8 @@
         "meaning": "to come",
         "example": "友だちが来ます。",
         "exampleTrans": "A friend is coming.",
-        "Hiragana": "ともだちがきます。"
+        "Hiragana": "ともだちがきます。",
+        "note": "Irregular, and the reading of the kanji changes: [来|く]る, [来|き]ます, [来|こ]ない."
     },
     {
         "word": "車",
@@ -1013,7 +1055,8 @@
         "meaning": "to erase; to turn off",
         "example": "電気を消します。",
         "exampleTrans": "I turn off the light.",
-        "Hiragana": "でんきをけします。"
+        "Hiragana": "でんきをけします。",
+        "note": "A person turns it off or rubs it out: [電気|でんき]を[消|け]す. When it goes off by itself, use [消|き]える."
     },
     {
         "word": "結構",
@@ -1021,7 +1064,8 @@
         "meaning": "fine; enough",
         "example": "結構です、ありがとう。",
         "exampleTrans": "No thank you, I'm fine.",
-        "Hiragana": "けっこうです、ありがとう。"
+        "Hiragana": "けっこうです、ありがとう。",
+        "note": "けっこうです after an offer means \"no, thank you\". Say it with a small wave of the hand to be clear."
     },
     {
         "word": "結婚",
@@ -1029,7 +1073,8 @@
         "meaning": "marriage",
         "example": "来月結婚します。",
         "exampleTrans": "I will get married next month.",
-        "Hiragana": "らいげつけっこんします。"
+        "Hiragana": "らいげつけっこんします。",
+        "note": "\"I am married\" is [結婚|けっこん]しています. \"To marry someone\" takes と: [田中|たなか]さんと[結婚|けっこん]する."
     },
     {
         "word": "月曜日",
@@ -1059,9 +1104,9 @@
         "word": "五",
         "reading": "ご",
         "meaning": "five",
-        "example": "りんごを五つ買いました。",
-        "exampleTrans": "I bought five apples.",
-        "Hiragana": "りんごをいつつかいました。"
+        "example": "五時に帰ります。",
+        "exampleTrans": "I go home at five o'clock.",
+        "Hiragana": "ごじにかえります。"
     },
     {
         "word": "公園",
@@ -1093,7 +1138,8 @@
         "meaning": "police box",
         "example": "交番で道を聞きます。",
         "exampleTrans": "I ask for directions at the police box.",
-        "Hiragana": "こうばんでみちをききます。"
+        "Hiragana": "こうばんでみちをききます。",
+        "note": "A small police box. You can ask the way there or hand in something you have found."
     },
     {
         "word": "声",
@@ -1141,7 +1187,7 @@
         "meaning": "nine days; ninth day",
         "example": "九日は休みです。",
         "exampleTrans": "The ninth is a holiday.",
-        "Hiragana": "きゅうにちはやすみです。"
+        "Hiragana": "ここのかはやすみです。"
     },
     {
         "word": "九つ",
@@ -1173,7 +1219,8 @@
         "meaning": "this person/way",
         "example": "こちらへどうぞ。",
         "exampleTrans": "This way, please.",
-        "Hiragana": "こちらへどうぞ。"
+        "Hiragana": "こちらへどうぞ。",
+        "note": "Polite for \"here\" and \"this person\": こちらは[田中|たなか]さんです."
     },
     {
         "word": "こっち",
@@ -1197,7 +1244,7 @@
         "meaning": "this year",
         "example": "今年日本へ行きます。",
         "exampleTrans": "I will go to Japan this year.",
-        "Hiragana": "ことしにっぽんへいきます。"
+        "Hiragana": "ことしにほんへいきます。"
     },
     {
         "word": "言葉",
@@ -1229,7 +1276,8 @@
         "meaning": "cooked rice; meal",
         "example": "ご飯を食べましょう。",
         "exampleTrans": "Let’s eat a meal.",
-        "Hiragana": "ごはんをたべましょう。"
+        "Hiragana": "ごはんをたべましょう。",
+        "note": "Means both \"cooked rice\" and \"meal\"."
     },
     {
         "word": "コピーする",
@@ -1365,7 +1413,8 @@
         "meaning": "cold",
         "example": "今日はとても寒いです。",
         "exampleTrans": "It is very cold today.",
-        "Hiragana": "きょうはとてもさむいです。"
+        "Hiragana": "きょうはとてもさむいです。",
+        "note": "Cold weather. A cold drink or cold hands are [冷|つめ]たい."
     },
     {
         "word": "さ来年",
@@ -1373,15 +1422,15 @@
         "meaning": "year after next",
         "example": "さ来年日本へ行きます。",
         "exampleTrans": "I will go to Japan the year after next.",
-        "Hiragana": "さらいねんにっぽんへいきます。"
+        "Hiragana": "さらいねんにほんへいきます。"
     },
     {
         "word": "三",
         "reading": "さん",
         "meaning": "three",
-        "example": "りんごを三つ買いました。",
-        "exampleTrans": "I bought three apples.",
-        "Hiragana": "りんごをみっつかいました。"
+        "example": "三時に会いましょう。",
+        "exampleTrans": "Let's meet at three o'clock.",
+        "Hiragana": "さんじにあいましょう。"
     },
     {
         "word": "散歩する",
@@ -1395,9 +1444,10 @@
         "word": "四",
         "reading": "し／よん",
         "meaning": "four",
-        "example": "四人の家族です。",
+        "example": "四人家族です。",
         "exampleTrans": "We are a family of four.",
-        "Hiragana": "よんにんのかぞくです。"
+        "Hiragana": "よにんかぞくです。",
+        "note": "Two readings. よん is more common, because し sounds like [死|し] (death). But: [四月|しがつ], [四時|よじ], [四人|よにん]."
     },
     {
         "word": "塩",
@@ -1413,7 +1463,8 @@
         "meaning": "however",
         "example": "雨です。しかし出かけます。",
         "exampleTrans": "It is raining. However, I will go out.",
-        "Hiragana": "あめです。しかしでかけます。"
+        "Hiragana": "あめです。しかしでかけます。",
+        "note": "For writing and speeches. In conversation, say でも or けど."
     },
     {
         "word": "時間",
@@ -1461,7 +1512,8 @@
         "meaning": "seven",
         "example": "七時に起きます。",
         "exampleTrans": "I wake up at seven.",
-        "Hiragana": "ななじにおきます。"
+        "Hiragana": "しちじにおきます。",
+        "note": "Two readings. なな is more common, and easier to hear than しち. But: [七時|しちじ], [七月|しちがつ]."
     },
     {
         "word": "質問",
@@ -1493,7 +1545,8 @@
         "meaning": "to die",
         "example": "魚が死にました。",
         "exampleTrans": "The fish died.",
-        "Hiragana": "さかながしにました。"
+        "Hiragana": "さかながしにました。",
+        "note": "The only verb that ends in ぬ. For a person, say [亡|な]くなりました, which is softer."
     },
     {
         "word": "字引",
@@ -1517,7 +1570,8 @@
         "meaning": "to close; be closed",
         "example": "ドアが閉まります。",
         "exampleTrans": "The door closes.",
-        "Hiragana": "ドアがしまります。"
+        "Hiragana": "ドアがしまります。",
+        "note": "The door closes by itself: ドアが[閉|し]まる. When a person closes it, use [閉|し]める."
     },
     {
         "word": "閉める",
@@ -1525,7 +1579,8 @@
         "meaning": "to close something",
         "example": "窓を閉めてください。",
         "exampleTrans": "Please close the window.",
-        "Hiragana": "まどをしめてください。"
+        "Hiragana": "まどをしめてください。",
+        "note": "A person closes something: ドアを[閉|し]める. When it closes by itself, use [閉|し]まる."
     },
     {
         "word": "締める",
@@ -1541,7 +1596,8 @@
         "meaning": "well then…",
         "example": "じゃ、また明日。",
         "exampleTrans": "Well then, see you tomorrow.",
-        "Hiragana": "じゃ、またあした。"
+        "Hiragana": "じゃ、またあした。",
+        "note": "The spoken form of では. じゃあ、また is a natural way to say goodbye to a friend."
     },
     {
         "word": "写真",
@@ -1573,7 +1629,7 @@
         "meaning": "ten",
         "example": "りんごが十個あります。",
         "exampleTrans": "There are ten apples.",
-        "Hiragana": "りんごがじゅうこあります。"
+        "Hiragana": "りんごがじゅっこあります。"
     },
     {
         "word": "授業",
@@ -1581,7 +1637,7 @@
         "meaning": "lesson; class",
         "example": "九時から授業があります。",
         "exampleTrans": "I have a class from nine o’clock.",
-        "Hiragana": "きゅうじからじゅぎょうがあります。"
+        "Hiragana": "くじからじゅぎょうがあります。"
     },
     {
         "word": "宿題",
@@ -1597,7 +1653,8 @@
         "meaning": "skillful",
         "example": "彼は日本語が上手です。",
         "exampleTrans": "He is good at Japanese.",
-        "Hiragana": "かれはにほんごがじょうずです。"
+        "Hiragana": "かれはにほんごがじょうずです。",
+        "note": "Use it about other people. Saying it about yourself sounds like bragging; say [得意|とくい]です instead. If someone tells you [日本語|にほんご]が[上手|じょうず]ですね, a common reply is いいえ、まだまだです."
     },
     {
         "word": "丈夫",
@@ -1629,7 +1686,8 @@
         "meaning": "to know",
         "example": "その人を知っています。",
         "exampleTrans": "I know that person.",
-        "Hiragana": "そのひとをしっています。"
+        "Hiragana": "そのひとをしっています。",
+        "note": "\"I know\" is [知|し]っています, but \"I don't know\" is [知|し]りません, not [知|し]っていません."
     },
     {
         "word": "白",
@@ -1669,7 +1727,8 @@
         "meaning": "to smoke; to inhale",
         "example": "タバコを吸いません。",
         "exampleTrans": "I do not smoke.",
-        "Hiragana": "タバコをすいません。"
+        "Hiragana": "タバコをすいません。",
+        "note": "\"To smoke\" is たばこを[吸|す]う. Smoking on the street is not allowed in many city areas."
     },
     {
         "word": "スカート",
@@ -1685,7 +1744,8 @@
         "meaning": "likeable; to like",
         "example": "私は犬が好きです。",
         "exampleTrans": "I like dogs.",
-        "Hiragana": "わたしはいぬがすきです。"
+        "Hiragana": "わたしはいぬがすきです。",
+        "note": "[好|す]き works like an adjective, so the thing you like takes が, not を: [猫|ねこ]が[好|す]きです."
     },
     {
         "word": "少ない",
@@ -1693,7 +1753,8 @@
         "meaning": "few; little",
         "example": "お金が少ないです。",
         "exampleTrans": "I have little money.",
-        "Hiragana": "おかねがすくないです。"
+        "Hiragana": "おかねがすくないです。",
+        "note": "Comes after the noun: [人|ひと]が[少|すく]ないです."
     },
     {
         "word": "すぐに",
@@ -1757,7 +1818,8 @@
         "meaning": "to live",
         "example": "東京に住んでいます。",
         "exampleTrans": "I live in Tokyo.",
-        "Hiragana": "とうきょうにすんでいます。"
+        "Hiragana": "とうきょうにすんでいます。",
+        "note": "Takes に, and \"I live\" is ている: [東京|とうきょう]に[住|す]んでいます."
     },
     {
         "word": "スリッパ",
@@ -1773,7 +1835,8 @@
         "meaning": "to do",
         "example": "宿題をします。",
         "exampleTrans": "I do my homework.",
-        "Hiragana": "しゅくだいをします。"
+        "Hiragana": "しゅくだいをします。",
+        "note": "Turns many nouns into verbs: [勉強|べんきょう]する, [電話|でんわ]する, コピーする."
     },
     {
         "word": "座る",
@@ -1789,7 +1852,8 @@
         "meaning": "height; back",
         "example": "彼は背が高いです。",
         "exampleTrans": "He is tall.",
-        "Hiragana": "かれはせがたかいです。"
+        "Hiragana": "かれはせがたかいです。",
+        "note": "\"Tall\" is [背|せ]が[高|たか]い, and \"short\" is [背|せ]が[低|ひく]い. Do not use [大|おお]きい or [小|ちい]さい for this."
     },
     {
         "word": "生徒",
@@ -1869,7 +1933,8 @@
         "meaning": "teacher; doctor",
         "example": "先生に質問します。",
         "exampleTrans": "I ask the teacher a question.",
-        "Hiragana": "せんせいにしつもんします。"
+        "Hiragana": "せんせいにしつもんします。",
+        "note": "For teachers, and also for doctors. You can call a teacher just [先生|せんせい]. Do not use it for yourself; say [教師|きょうし]."
     },
     {
         "word": "洗濯",
@@ -1916,7 +1981,7 @@
         "reading": "そちら",
         "meaning": "over there",
         "example": "そちらへどうぞ。",
-        "exampleTrans": "This way, please.",
+        "exampleTrans": "Please go that way.",
         "Hiragana": "そちらへどうぞ。"
     },
     {
@@ -2005,7 +2070,8 @@
         "meaning": "all right",
         "example": "はい、大丈夫です。",
         "exampleTrans": "Yes, it’s all right.",
-        "Hiragana": "はい、だいじょうぶです。"
+        "Hiragana": "はい、だいじょうぶです。",
+        "note": "Very common in conversation. \"Are you OK?\" and also \"no thanks, I'm fine\" when staff ask if you want a bag."
     },
     {
         "word": "大好き",
@@ -2053,15 +2119,16 @@
         "meaning": "tall; expensive",
         "example": "この店は少し高いです。",
         "exampleTrans": "This shop is a bit expensive.",
-        "Hiragana": "このみせはすこしたかいです。"
+        "Hiragana": "このみせはすこしたかいです。",
+        "note": "Two opposites: [安|やす]い for price and [低|ひく]い for height."
     },
     {
         "word": "たくさん",
         "reading": "たくさん",
         "meaning": "many",
-        "example": "たくさん人がいます。",
+        "example": "人がたくさんいます。",
         "exampleTrans": "There are many people.",
-        "Hiragana": "たくさんじんがいます。"
+        "Hiragana": "ひとがたくさんいます。"
     },
     {
         "word": "タクシー",
@@ -2115,9 +2182,9 @@
         "word": "頼む",
         "reading": "たのむ",
         "meaning": "to ask",
-        "example": "先生に助けを頼みました。",
-        "exampleTrans": "I asked the teacher for help.",
-        "Hiragana": "せんせいにたすけをたのみました。"
+        "example": "友だちに仕事を頼みました。",
+        "exampleTrans": "I asked a friend to do a job for me.",
+        "Hiragana": "ともだちにしごとをたのみました。"
     },
     {
         "word": "たばこ",
@@ -2133,7 +2200,8 @@
         "meaning": "probably",
         "example": "たぶん雨が降ります。",
         "exampleTrans": "It will probably rain.",
-        "Hiragana": "たぶんあめがおります。"
+        "Hiragana": "たぶんあめがふります。",
+        "note": "Often goes with でしょう or だろう at the end: たぶん[来|く]るでしょう."
     },
     {
         "word": "食べ物",
@@ -2141,7 +2209,7 @@
         "meaning": "food",
         "example": "日本の食べ物が好きです。",
         "exampleTrans": "I like Japanese food.",
-        "Hiragana": "にっぽんのたべものがすきです。"
+        "Hiragana": "にほんのたべものがすきです。"
     },
     {
         "word": "食べる",
@@ -2165,7 +2233,8 @@
         "meaning": "who",
         "example": "あの人は誰ですか。",
         "exampleTrans": "Who is that person?",
-        "Hiragana": "あのひとはだれですか。"
+        "Hiragana": "あのひとはだれですか。",
+        "note": "The polite form is どなた."
     },
     {
         "word": "誰か",
@@ -2277,7 +2346,8 @@
         "meaning": "a little; somewhat",
         "example": "今日はちょっと忙しいです。",
         "exampleTrans": "I am a little busy today.",
-        "Hiragana": "きょうはちょっといそがしいです。"
+        "Hiragana": "きょうはちょっといそがしいです。",
+        "note": "Also a soft way to say no. [明日|あした]はちょっと… means \"tomorrow is a bit difficult\". The rest is left unsaid."
     },
     {
         "word": "一日",
@@ -2285,7 +2355,8 @@
         "meaning": "first of the month",
         "example": "今日は一日です。",
         "exampleTrans": "Today is the first of the month.",
-        "Hiragana": "きょうはいちにちです。"
+        "Hiragana": "きょうはついたちです。",
+        "note": "The first of the month is ついたち. The same kanji read いちにち means \"one day\"."
     },
     {
         "word": "使う",
@@ -2365,7 +2436,8 @@
         "meaning": "cold (to the touch)",
         "example": "冷たい水を飲みます。",
         "exampleTrans": "I drink cold water.",
-        "Hiragana": "つめたいみずをのみます。"
+        "Hiragana": "つめたいみずをのみます。",
+        "note": "Cold to touch: water, hands. It can also describe an unkind person. For cold weather, say [寒|さむ]い."
     },
     {
         "word": "強い",
@@ -2453,7 +2525,8 @@
         "meaning": "well then; with that",
         "example": "では、また会いましょう。",
         "exampleTrans": "Well then, let’s meet again.",
-        "Hiragana": "では、またあいましょう。"
+        "Hiragana": "では、またあいましょう。",
+        "note": "In conversation it becomes じゃ or じゃあ."
     },
     {
         "word": "デパート",
@@ -2485,7 +2558,8 @@
         "meaning": "television",
         "example": "テレビを見ています。",
         "exampleTrans": "I am watching TV.",
-        "Hiragana": "テレビをみています。"
+        "Hiragana": "テレビをみています。",
+        "note": "Many loanwords are shortened: テレビ, パソコン, エアコン, コンビニ."
     },
     {
         "word": "天気",
@@ -2541,7 +2615,8 @@
         "meaning": "toilet",
         "example": "トイレはどこですか。",
         "exampleTrans": "Where is the toilet?",
-        "Hiragana": "トイレはどこですか。"
+        "Hiragana": "トイレはどこですか。",
+        "note": "The everyday word. お[手洗|てあら]い is politer and best with strangers."
     },
     {
         "word": "どう",
@@ -2557,7 +2632,8 @@
         "meaning": "why; for what reason",
         "example": "どうして来なかったのですか。",
         "exampleTrans": "Why didn’t you come?",
-        "Hiragana": "どうしてこなかったのですか。"
+        "Hiragana": "どうしてこなかったのですか。",
+        "note": "\"Why\". Friends often say なんで."
     },
     {
         "word": "どうぞ",
@@ -2565,7 +2641,8 @@
         "meaning": "please",
         "example": "どうぞ入ってください。",
         "exampleTrans": "Please come in.",
-        "Hiragana": "どうぞはいってください。"
+        "Hiragana": "どうぞはいってください。",
+        "note": "Use it when you offer something: a seat, a drink, or to go first. It is not the \"please\" for asking; that is ください or お[願|ねが]いします."
     },
     {
         "word": "動物",
@@ -2581,7 +2658,8 @@
         "meaning": "thanks",
         "example": "どうもありがとう。",
         "exampleTrans": "Thank you very much.",
-        "Hiragana": "どうもありがとう。"
+        "Hiragana": "どうもありがとう。",
+        "note": "A short, light \"thanks\" or \"hi\". To strangers, the full どうもありがとうございます is politer."
     },
     {
         "word": "遠い",
@@ -2597,7 +2675,7 @@
         "meaning": "ten days; the tenth day",
         "example": "十日は私の誕生日です。",
         "exampleTrans": "The tenth is my birthday.",
-        "Hiragana": "じゅうにちはわたしのたんじょうびです。"
+        "Hiragana": "とおかはわたしのたんじょうびです。"
     },
     {
         "word": "時々",
@@ -2605,7 +2683,8 @@
         "meaning": "sometimes",
         "example": "時々映画を見ます。",
         "exampleTrans": "I sometimes watch movies.",
-        "Hiragana": "ときどきえいがをみます。"
+        "Hiragana": "ときどきえいがをみます。",
+        "note": "The second kanji is the \"repeat the last one\" mark, and the second と becomes ど."
     },
     {
         "word": "時計",
@@ -2627,9 +2706,9 @@
         "word": "所",
         "reading": "ところ",
         "meaning": "place",
-        "example": "このところは静かです。",
-        "exampleTrans": "This place is quiet.",
-        "Hiragana": "このところはしずかです。"
+        "example": "静かな所で勉強します。",
+        "exampleTrans": "I study in a quiet place.",
+        "Hiragana": "しずかなところでべんきょうします。"
     },
     {
         "word": "年",
@@ -2653,7 +2732,8 @@
         "meaning": "which (of two)",
         "example": "どちらが好きですか。",
         "exampleTrans": "Which do you like?",
-        "Hiragana": "どちらがすきですか。"
+        "Hiragana": "どちらがすきですか。",
+        "note": "Polite for \"where\" and \"which of two\". お[国|くに]はどちらですか is \"Where are you from?\"."
     },
     {
         "word": "どっち",
@@ -2677,7 +2757,8 @@
         "meaning": "who (polite)",
         "example": "どなたですか。",
         "exampleTrans": "Who is it?",
-        "Hiragana": "どなたですか。"
+        "Hiragana": "どなたですか。",
+        "note": "The polite word for \"who\". Use it for customers and people you do not know."
     },
     {
         "word": "隣",
@@ -2747,9 +2828,9 @@
         "word": "取る",
         "reading": "とる",
         "meaning": "to take",
-        "example": "ノートを取ってください。",
-        "exampleTrans": "Please take the notebook.",
-        "Hiragana": "ノートをとってください。"
+        "example": "塩を取ってください。",
+        "exampleTrans": "Please pass me the salt.",
+        "Hiragana": "しおをとってください。"
     },
     {
         "word": "撮る",
@@ -2813,7 +2894,8 @@
         "meaning": "why",
         "example": "なぜ来なかったのですか。",
         "exampleTrans": "Why didn’t you come?",
-        "Hiragana": "なぜこなかったのですか。"
+        "Hiragana": "なぜこなかったのですか。",
+        "note": "Sounds a little formal. In conversation, どうして or なんで is more common."
     },
     {
         "word": "夏",
@@ -2843,9 +2925,9 @@
         "word": "七つ",
         "reading": "ななつ",
         "meaning": "seven (things)",
-        "example": "七つ数えてください。",
-        "exampleTrans": "Please count to seven.",
-        "Hiragana": "ななつかぞえてください。"
+        "example": "りんごが七つあります。",
+        "exampleTrans": "There are seven apples.",
+        "Hiragana": "りんごがななつあります。"
     },
     {
         "word": "七日",
@@ -2853,7 +2935,7 @@
         "meaning": "seven days; the seventh day",
         "example": "七日は母の誕生日です。",
         "exampleTrans": "The seventh is my mother’s birthday.",
-        "Hiragana": "ななにちはははのたんじょうびです。"
+        "Hiragana": "なのかはははのたんじょうびです。"
     },
     {
         "word": "名前",
@@ -2861,7 +2943,7 @@
         "meaning": "name",
         "example": "あなたの名前は何ですか。",
         "exampleTrans": "What is your name?",
-        "Hiragana": "あなたのなまえはなにですか。"
+        "Hiragana": "あなたのなまえはなんですか。"
     },
     {
         "word": "習う",
@@ -2869,7 +2951,8 @@
         "meaning": "to learn",
         "example": "ピアノを習っています。",
         "exampleTrans": "I am learning piano.",
-        "Hiragana": "ピアノをならっています。"
+        "Hiragana": "ピアノをならっています。",
+        "note": "To learn from a teacher. To study by yourself is [勉強|べんきょう]する."
     },
     {
         "word": "並ぶ",
@@ -2901,15 +2984,15 @@
         "meaning": "what",
         "example": "これは何ですか。",
         "exampleTrans": "What is this?",
-        "Hiragana": "これはなにですか。"
+        "Hiragana": "これはなんですか。"
     },
     {
         "word": "二",
         "reading": "に",
         "meaning": "two",
-        "example": "りんごを二つください。",
-        "exampleTrans": "Two apples, please.",
-        "Hiragana": "りんごをふたつください。"
+        "example": "日本に二年います。",
+        "exampleTrans": "I have been in Japan for two years.",
+        "Hiragana": "にほんににねんいます。"
     },
     {
         "word": "賑やか",
@@ -2981,7 +3064,7 @@
         "meaning": "lukewarm",
         "example": "このお茶は少し温いです。",
         "exampleTrans": "This tea is a little lukewarm.",
-        "Hiragana": "このおちゃはすこしぬくいです。"
+        "Hiragana": "このおちゃはすこしぬるいです。"
     },
     {
         "word": "ネクタイ",
@@ -3045,7 +3128,8 @@
         "meaning": "to ride; to get on",
         "example": "バスに乗ります。",
         "exampleTrans": "I get on the bus.",
-        "Hiragana": "バスにのります。"
+        "Hiragana": "バスにのります。",
+        "note": "Takes に: [電車|でんしゃ]に[乗|の]ります. To get off, use を: [電車|でんしゃ]を[降|お]ります."
     },
     {
         "word": "歯",
@@ -3069,7 +3153,8 @@
         "meaning": "yes",
         "example": "はい、わかりました。",
         "exampleTrans": "Yes, I understand.",
-        "Hiragana": "はい、わかりました。"
+        "Hiragana": "はい、わかりました。",
+        "note": "Also means \"I'm listening\". When someone says はい while you talk, it does not always mean they agree. Friends say うん."
     },
     {
         "word": "灰皿",
@@ -3085,7 +3170,8 @@
         "meaning": "to enter",
         "example": "部屋に入ってください。",
         "exampleTrans": "Please enter the room.",
-        "Hiragana": "へやにはいってください。"
+        "Hiragana": "へやにはいってください。",
+        "note": "Takes に: [部屋|へや]に[入|はい]ります. It looks like a る-verb but it is a う-verb. \"To take a bath\" is お[風呂|ふろ]に[入|はい]る."
     },
     {
         "word": "葉書",
@@ -3101,7 +3187,8 @@
         "meaning": "to wear (lower body)",
         "example": "ズボンをはきます。",
         "exampleTrans": "I wear trousers.",
-        "Hiragana": "ズボンをはきます。"
+        "Hiragana": "ズボンをはきます。",
+        "note": "For the lower body: trousers, skirts, socks and shoes."
     },
     {
         "word": "箱",
@@ -3149,7 +3236,7 @@
         "meaning": "for the first time",
         "example": "日本へ初めて来ました。",
         "exampleTrans": "I came to Japan for the first time.",
-        "Hiragana": "にっぽんへはじめてきました。"
+        "Hiragana": "にほんへはじめてきました。"
     },
     {
         "word": "走る",
@@ -3181,7 +3268,8 @@
         "meaning": "20 years old",
         "example": "彼は二十歳です。",
         "exampleTrans": "He is twenty years old.",
-        "Hiragana": "かれはにじゅうさいです。"
+        "Hiragana": "かれははたちです。",
+        "note": "A special reading. You can legally drink and smoke at twenty in Japan, though you become an adult at eighteen."
     },
     {
         "word": "働く",
@@ -3195,9 +3283,9 @@
         "word": "八",
         "reading": "はち",
         "meaning": "eight",
-        "example": "八つ数えてください。",
-        "exampleTrans": "Please count to eight.",
-        "Hiragana": "やっつかぞえてください。"
+        "example": "八時に起きます。",
+        "exampleTrans": "I get up at eight o'clock.",
+        "Hiragana": "はちじにおきます。"
     },
     {
         "word": "二十日",
@@ -3205,7 +3293,7 @@
         "meaning": "twenty days; twentieth",
         "example": "二十日は休みです。",
         "exampleTrans": "The twentieth is a holiday.",
-        "Hiragana": "にじゅうにちはやすみです。"
+        "Hiragana": "はつかはやすみです。"
     },
     {
         "word": "花",
@@ -3245,7 +3333,8 @@
         "meaning": "early",
         "example": "今日は早く起きました。",
         "exampleTrans": "I woke up early today.",
-        "Hiragana": "きょうははやくおきました。"
+        "Hiragana": "きょうははやくおきました。",
+        "note": "Early. For speed, the kanji is [速|はや]い."
     },
     {
         "word": "速い",
@@ -3253,7 +3342,8 @@
         "meaning": "fast",
         "example": "彼は走るのが速いです。",
         "exampleTrans": "He runs fast.",
-        "Hiragana": "かれははしるのがはやいです。"
+        "Hiragana": "かれははしるのがはやいです。",
+        "note": "Fast. For early in time, the kanji is [早|はや]い."
     },
     {
         "word": "春",
@@ -3293,7 +3383,7 @@
         "meaning": "half",
         "example": "九時半に会いましょう。",
         "exampleTrans": "Let's meet at 9:30.",
-        "Hiragana": "きゅうじはんにあいましょう。"
+        "Hiragana": "くじはんにあいましょう。"
     },
     {
         "word": "晩",
@@ -3365,7 +3455,7 @@
         "meaning": "to play (string instrument)",
         "example": "ピアノを弾きます。",
         "exampleTrans": "I play the piano.",
-        "Hiragana": "ピアノをはじきます。"
+        "Hiragana": "ピアノをひきます。"
     },
     {
         "word": "低い",
@@ -3413,7 +3503,7 @@
         "meaning": "one month",
         "example": "日本に一月います。",
         "exampleTrans": "I will stay in Japan for one month.",
-        "Hiragana": "にっぽんにいちがついます。"
+        "Hiragana": "にほんにひとつきいます。"
     },
     {
         "word": "一人",
@@ -3421,7 +3511,7 @@
         "meaning": "one person",
         "example": "一人で行きます。",
         "exampleTrans": "I will go alone.",
-        "Hiragana": "いちにんでいきます。"
+        "Hiragana": "ひとりでいきます。"
     },
     {
         "word": "暇",
@@ -3445,7 +3535,8 @@
         "meaning": "hospital",
         "example": "母は病院にいます。",
         "exampleTrans": "My mother is in the hospital.",
-        "Hiragana": "はははびょういんにいます。"
+        "Hiragana": "はははびょういんにいます。",
+        "note": "Listen carefully: [病院|びょういん] is a hospital, and [美容院|びよういん] is a hair salon."
     },
     {
         "word": "病気",
@@ -3549,7 +3640,7 @@
         "meaning": "two people",
         "example": "二人で映画を見ました。",
         "exampleTrans": "Two of us watched a movie.",
-        "Hiragana": "ににんでえいがをみました。"
+        "Hiragana": "ふたりでえいがをみました。"
     },
     {
         "word": "二日",
@@ -3557,7 +3648,7 @@
         "meaning": "two days; second day",
         "example": "二日は休みです。",
         "exampleTrans": "The second day is a holiday.",
-        "Hiragana": "ににちはやすみです。"
+        "Hiragana": "ふつかはやすみです。"
     },
     {
         "word": "太い",
@@ -3581,7 +3672,7 @@
         "meaning": "to fall (rain/snow)",
         "example": "明日雪が降ります。",
         "exampleTrans": "It will snow tomorrow.",
-        "Hiragana": "あしたゆきがおります。"
+        "Hiragana": "あしたゆきがふります。"
     },
     {
         "word": "古い",
@@ -3621,7 +3712,8 @@
         "meaning": "unskillful",
         "example": "私は歌が下手です。",
         "exampleTrans": "I am bad at singing.",
-        "Hiragana": "わたしはうたがへたです。"
+        "Hiragana": "わたしはうたがへたです。",
+        "note": "Takes が, not を: [料理|りょうり]が[下手|へた]です."
     },
     {
         "word": "ベッド",
@@ -3653,7 +3745,7 @@
         "meaning": "area",
         "example": "この辺は静かです。",
         "exampleTrans": "This area is quiet.",
-        "Hiragana": "このあたりはしずかです。"
+        "Hiragana": "このへんはしずかです。"
     },
     {
         "word": "ペン",
@@ -3853,7 +3945,8 @@
         "meaning": "again; and",
         "example": "また会いましょう。",
         "exampleTrans": "Let’s meet again.",
-        "Hiragana": "またあいましょう。"
+        "Hiragana": "またあいましょう。",
+        "note": "\"Again\". Do not mix it up with まだ, \"still\" or \"not yet\"."
     },
     {
         "word": "まだ",
@@ -3861,7 +3954,8 @@
         "meaning": "still; yet",
         "example": "まだ時間があります。",
         "exampleTrans": "There is still time.",
-        "Hiragana": "まだじかんがあります。"
+        "Hiragana": "まだじかんがあります。",
+        "note": "\"Still\", and with a negative \"not yet\": まだ[食|た]べていません. Do not mix it up with また, \"again\"."
     },
     {
         "word": "町",
@@ -3989,7 +4083,7 @@
         "meaning": "three days; third day",
         "example": "三日は休みです。",
         "exampleTrans": "The third is a holiday.",
-        "Hiragana": "さんにちはやすみです。"
+        "Hiragana": "みっかはやすみです。"
     },
     {
         "word": "三つ",
@@ -4021,7 +4115,7 @@
         "meaning": "south",
         "example": "日本の南は暖かいです。",
         "exampleTrans": "The south of Japan is warm.",
-        "Hiragana": "にっぽんのみなみはあたたかいです。"
+        "Hiragana": "にほんのみなみはあたたかいです。"
     },
     {
         "word": "耳",
@@ -4053,7 +4147,7 @@
         "meaning": "six days; sixth day",
         "example": "六日はテストがあります。",
         "exampleTrans": "There is a test on the sixth.",
-        "Hiragana": "ろくにちはテストがあります。"
+        "Hiragana": "むいかはテストがあります。"
     },
     {
         "word": "向こう",
@@ -4075,9 +4169,9 @@
         "word": "六つ",
         "reading": "むっつ",
         "meaning": "six (things)",
-        "example": "六つ数えてください。",
-        "exampleTrans": "Please count to six.",
-        "Hiragana": "むっつかぞえてください。"
+        "example": "卵を六つ使います。",
+        "exampleTrans": "I use six eggs.",
+        "Hiragana": "たまごをむっつつかいます。"
     },
     {
         "word": "村",
@@ -4117,7 +4211,8 @@
         "meaning": "already",
         "example": "もう終わりました。",
         "exampleTrans": "I already finished.",
-        "Hiragana": "もうおわりました。"
+        "Hiragana": "もうおわりました。",
+        "note": "\"Already\" with a past verb, and \"any more\" with a negative: もう[食|た]べました, もう[食|た]べません."
     },
     {
         "word": "もう一度",
@@ -4245,7 +4340,8 @@
         "meaning": "to do",
         "example": "宿題をやります。",
         "exampleTrans": "I do my homework.",
-        "Hiragana": "しゅくだいをやります。"
+        "Hiragana": "しゅくだいをやります。",
+        "note": "A casual する. Also used for giving water to plants or food to pets."
     },
     {
         "word": "夕方",
@@ -4277,7 +4373,8 @@
         "meaning": "last night",
         "example": "昨夜映画を見ました。",
         "exampleTrans": "I watched a movie last night.",
-        "Hiragana": "さくやえいがをみました。"
+        "Hiragana": "ゆうべえいがをみました。",
+        "note": "Also read さくや in writing and the news. ゆうべ is more natural in conversation."
     },
     {
         "word": "有名",
@@ -4285,7 +4382,8 @@
         "meaning": "famous",
         "example": "この町は有名です。",
         "exampleTrans": "This town is famous.",
-        "Hiragana": "このまちはゆうめいです。"
+        "Hiragana": "このまちはゆうめいです。",
+        "note": "A な-adjective: [有名|ゆうめい]な[人|ひと]."
     },
     {
         "word": "雪",
@@ -4299,9 +4397,9 @@
         "word": "行く",
         "reading": "ゆく",
         "meaning": "to go",
-        "example": "学校へ行きます。",
-        "exampleTrans": "I go to school.",
-        "Hiragana": "がっこうへいきます。"
+        "example": "この電車は東京へ行く電車です。",
+        "exampleTrans": "This is the train that goes to Tokyo.",
+        "Hiragana": "このでんしゃはとうきょうへゆくでんしゃです。"
     },
     {
         "word": "ゆっくりと",
@@ -4317,7 +4415,8 @@
         "meaning": "eight days; eighth day",
         "example": "八日は休みです。",
         "exampleTrans": "The eighth is a holiday.",
-        "Hiragana": "はちにちはやすみです。"
+        "Hiragana": "ようかはやすみです。",
+        "note": "Easy to mix up with [四日|よっか], the fourth."
     },
     {
         "word": "洋服",
@@ -4349,15 +4448,16 @@
         "meaning": "four days; fourth day",
         "example": "四日はテストがあります。",
         "exampleTrans": "There is a test on the fourth.",
-        "Hiragana": "よんにちはテストがあります。"
+        "Hiragana": "よっかはテストがあります。",
+        "note": "Easy to mix up with [八日|ようか], the eighth."
     },
     {
         "word": "四つ",
         "reading": "よっつ",
         "meaning": "four (things)",
-        "example": "四つ数えてください。",
-        "exampleTrans": "Please count to four.",
-        "Hiragana": "よっつかぞえてください。"
+        "example": "いすが四つあります。",
+        "exampleTrans": "There are four chairs.",
+        "Hiragana": "いすがよっつあります。"
     },
     {
         "word": "呼ぶ",
@@ -4413,7 +4513,7 @@
         "meaning": "next year",
         "example": "来年日本へ行きます。",
         "exampleTrans": "I will go to Japan next year.",
-        "Hiragana": "らいねんにっぽんへいきます。"
+        "Hiragana": "らいねんにほんへいきます。"
     },
     {
         "word": "ラジオ",
@@ -4461,7 +4561,7 @@
         "meaning": "cooking; cuisine",
         "example": "日本料理が好きです。",
         "exampleTrans": "I like Japanese food.",
-        "Hiragana": "にっぽんりょうりがすきです。"
+        "Hiragana": "にほんりょうりがすきです。"
     },
     {
         "word": "旅行",
@@ -4523,9 +4623,9 @@
         "word": "六",
         "reading": "ろく",
         "meaning": "six",
-        "example": "六つ数えてください。",
-        "exampleTrans": "Please count to six.",
-        "Hiragana": "むっつかぞえてください。"
+        "example": "六時に起きます。",
+        "exampleTrans": "I get up at six o'clock.",
+        "Hiragana": "ろくじにおきます。"
     },
     {
         "word": "ワイシャツ",
@@ -4541,7 +4641,8 @@
         "meaning": "young",
         "example": "彼はとても若いです。",
         "exampleTrans": "He is very young.",
-        "Hiragana": "かれはとてもわかいです。"
+        "Hiragana": "かれはとてもわかいです。",
+        "note": "For teenagers and adults. For small children, say [小|ちい]さい."
     },
     {
         "word": "分かる",
@@ -4549,7 +4650,8 @@
         "meaning": "to understand",
         "example": "日本語が少し分かります。",
         "exampleTrans": "I understand a little Japanese.",
-        "Hiragana": "にほんごがすこしわかります。"
+        "Hiragana": "にほんごがすこしわかります。",
+        "note": "Takes が, not を: [日本語|にほんご]が[分|わ]かります. It is \"to understand\", while [知|し]る is \"to know\"."
     },
     {
         "word": "忘れる",
@@ -4557,7 +4659,8 @@
         "meaning": "to forget",
         "example": "宿題を忘れました。",
         "exampleTrans": "I forgot my homework.",
-        "Hiragana": "しゅくだいをわすれました。"
+        "Hiragana": "しゅくだいをわすれました。",
+        "note": "To leave something behind is also [忘|わす]れる: [傘|かさ]を[忘|わす]れました."
     },
     {
         "word": "私",
@@ -4565,7 +4668,8 @@
         "meaning": "I; myself (humble)",
         "example": "わたくしは留学生です。",
         "exampleTrans": "I am an international student.",
-        "Hiragana": "わたくしはりゅうがくせいです。"
+        "Hiragana": "わたくしはりゅうがくせいです。",
+        "note": "The very formal \"I\", used in speeches and job interviews. In daily life, say わたし."
     },
     {
         "word": "私",
@@ -4573,7 +4677,8 @@
         "meaning": "I; myself",
         "example": "私は学生です。",
         "exampleTrans": "I am a student.",
-        "Hiragana": "わたしはがくせいです。"
+        "Hiragana": "わたしはがくせいです。",
+        "note": "わたし is the safe \"I\" for everyone. You will also hear わたくし (very formal), ぼく (men and boys) and おれ (men, casual). Japanese often leaves \"I\" out."
     },
     {
         "word": "渡す",
@@ -4614,7 +4719,8 @@
         "meaning": "to meet",
         "example": "友だちに会う。",
         "Hiragana": "ともだちにあう。",
-        "exampleTrans": "I meet a friend."
+        "exampleTrans": "I meet a friend.",
+        "note": "Takes に, not を: [友|とも]だちに[会|あ]います."
     },
     {
         "id": "n5-v-青-あお",
@@ -4623,7 +4729,8 @@
         "meaning": "blue",
         "example": "青が好きです。",
         "Hiragana": "あおがすきです。",
-        "exampleTrans": "I like blue."
+        "exampleTrans": "I like blue.",
+        "note": "The green traffic light is called [青|あお] in Japanese."
     },
     {
         "id": "n5-v-青い-あおい",
@@ -4632,16 +4739,17 @@
         "meaning": "blue",
         "example": "青い空があります。",
         "Hiragana": "あおいそらがあります。",
-        "exampleTrans": "There is a blue sky."
+        "exampleTrans": "There is a blue sky.",
+        "note": "Also used for the green traffic light: [青信号|あおしんごう]."
     },
     {
         "id": "n5-v-赤-あか",
         "word": "赤",
         "reading": "あか",
         "meaning": "red",
-        "example": "赤が見えます。",
-        "Hiragana": "あかがみえます。",
-        "exampleTrans": "I can see red."
+        "example": "赤が好きです。",
+        "Hiragana": "あかがすきです。",
+        "exampleTrans": "I like red."
     },
     {
         "id": "n5-v-赤い-あかい",
@@ -4657,9 +4765,9 @@
         "word": "朝",
         "reading": "あさ",
         "meaning": "morning",
-        "example": "朝に起きます。",
-        "Hiragana": "あさにおきます。",
-        "exampleTrans": "I wake up in the morning."
+        "example": "朝、コーヒーを飲みます。",
+        "Hiragana": "あさ、コーヒーをのみます。",
+        "exampleTrans": "I drink coffee in the morning."
     },
     {
         "id": "n5-v-朝御飯-あさごはん",
@@ -4695,7 +4803,8 @@
         "meaning": "tomorrow",
         "example": "明日行きます。",
         "Hiragana": "あしたいきます。",
-        "exampleTrans": "I will go tomorrow."
+        "exampleTrans": "I will go tomorrow.",
+        "note": "Also read あす in the news and formal situations."
     },
     {
         "id": "n5-v-あそこ-あそこ",
@@ -4731,7 +4840,8 @@
         "meaning": "hot (weather)",
         "example": "今日は暑いです。",
         "Hiragana": "きょうはあついです。",
-        "exampleTrans": "It is hot today."
+        "exampleTrans": "It is hot today.",
+        "note": "Hot weather. For hot things such as tea, the kanji is [熱|あつ]い, and [厚|あつ]い means thick. All three are said あつい."
     },
     {
         "id": "n5-v-熱い-あつい",
@@ -4740,7 +4850,8 @@
         "meaning": "hot (to the touch)",
         "example": "このスープは熱いです。",
         "Hiragana": "このスープはあついです。",
-        "exampleTrans": "This soup is hot."
+        "exampleTrans": "This soup is hot.",
+        "note": "Hot to touch: tea, soup, a bath. For hot weather, the kanji is [暑|あつ]い."
     },
     {
         "id": "n5-v-厚い-あつい",
@@ -4749,7 +4860,8 @@
         "meaning": "thick; deep; kind",
         "example": "厚い本を読みます。",
         "Hiragana": "あついほんをよみます。",
-        "exampleTrans": "I read a thick book."
+        "exampleTrans": "I read a thick book.",
+        "note": "Thick, such as a book. Same sound as [暑|あつ]い (hot weather) and [熱|あつ]い (hot to touch)."
     },
     {
         "id": "n5-v-あっち-あっち",
@@ -4785,7 +4897,8 @@
         "meaning": "not very",
         "example": "今日はあまり寒くないです。",
         "Hiragana": "きょうはあまりさむくないです。",
-        "exampleTrans": "It is not very cold today."
+        "exampleTrans": "It is not very cold today.",
+        "note": "Needs a negative: あまり[高|たか]くないです. Friends say あんまり."
     },
     {
         "id": "n5-v-雨-あめ",
@@ -4821,7 +4934,8 @@
         "meaning": "to exist; to have (inanimate)",
         "example": "机の上に本がある。",
         "Hiragana": "つくえのうえにほんがある。",
-        "exampleTrans": "There is a book on the desk."
+        "exampleTrans": "There is a book on the desk.",
+        "note": "For things, plants and events. For people and animals, use いる. The negative is ない, not あらない."
     },
     {
         "id": "n5-v-歩く-あるく",
@@ -5044,9 +5158,9 @@
         "word": "売る",
         "reading": "うる",
         "meaning": "to sell",
-        "example": "店で野菜を売ります。",
-        "Hiragana": "みせでやさいをうります。",
-        "exampleTrans": "They sell vegetables at the store."
+        "example": "あの店は野菜を売っています。",
+        "Hiragana": "あのみせはやさいをうっています。",
+        "exampleTrans": "That shop sells vegetables."
     },
     {
         "id": "n5-v-ええ-ええ",
@@ -5055,7 +5169,8 @@
         "meaning": "yes",
         "example": "ええ、分かります。",
         "Hiragana": "ええ、わかります。",
-        "exampleTrans": "Yes, I understand."
+        "exampleTrans": "Yes, I understand.",
+        "note": "A softer はい. Friends say うん."
     },
     {
         "id": "n5-v-駅-えき",
@@ -5091,7 +5206,8 @@
         "meaning": "adult",
         "example": "彼は大人です。",
         "Hiragana": "かれはおとなです。",
-        "exampleTrans": "He is an adult."
+        "exampleTrans": "He is an adult.",
+        "note": "A special reading. You cannot split it into the two kanji."
     },
     {
         "id": "n5-v-明るい-あかるい",
@@ -5118,7 +5234,8 @@
         "meaning": "good (also よい)",
         "example": "この映画はいいです。",
         "Hiragana": "このえいがはいいです。",
-        "exampleTrans": "This movie is good."
+        "exampleTrans": "This movie is good.",
+        "note": "Changes from よい: よくない, よかった, not いくない or いかった."
     },
     {
         "id": "n5-v-あげる-あげる",
@@ -5127,7 +5244,8 @@
         "meaning": "to give (to someone)",
         "example": "友だちにプレゼントをあげます。",
         "Hiragana": "ともだちにプレゼントをあげます。",
-        "exampleTrans": "I give my friend a present."
+        "exampleTrans": "I give my friend a present.",
+        "note": "You give to someone. When someone gives to you, the verb is くれる."
     },
     {
         "id": "n5-v-ああ-ああ",
@@ -5145,7 +5263,8 @@
         "meaning": "yesterday",
         "example": "昨日、映画を見ました。",
         "Hiragana": "きのう、えいがをみました。",
-        "exampleTrans": "I watched a movie yesterday."
+        "exampleTrans": "I watched a movie yesterday.",
+        "note": "Read さくじつ in formal situations."
     },
     {
         "id": "n5-v-今日-きょう",
@@ -5154,7 +5273,8 @@
         "meaning": "today",
         "example": "今日は休みです。",
         "Hiragana": "きょうはやすみです。",
-        "exampleTrans": "Today is a day off."
+        "exampleTrans": "Today is a day off.",
+        "note": "A special reading. Read こんにち in formal writing, it means \"these days\"."
     },
     {
         "id": "n5-v-去年-きょねん",
@@ -5244,7 +5364,8 @@
         "meaning": "New Year",
         "example": "お正月に家族と会います。",
         "Hiragana": "おしょうがつにかぞくとあいます。",
-        "exampleTrans": "I see my family at New Year."
+        "exampleTrans": "I see my family at New Year.",
+        "note": "The biggest family holiday. Many shops close, families eat おせち, and people visit a shrine or temple."
     },
     {
         "id": "n5-v-～円-えん",
@@ -5253,7 +5374,8 @@
         "meaning": "yen (Japanese money)",
         "example": "このパンは百円です。",
         "Hiragana": "このパンはひゃくえんです。",
-        "exampleTrans": "This bread is 100 yen."
+        "exampleTrans": "This bread is 100 yen.",
+        "note": "[四円|よえん] and [四百円|よんひゃくえん]. The money sign ¥ goes before the number, but you say えん after it."
     },
     {
         "id": "n5-v-～回-かい",
@@ -5262,7 +5384,8 @@
         "meaning": "counter for times (how often)",
         "example": "一日に三回、薬を飲みます。",
         "Hiragana": "いちにちにさんかい、くすりをのみます。",
-        "exampleTrans": "I take medicine three times a day."
+        "exampleTrans": "I take medicine three times a day.",
+        "note": "\"Times\". [一回|いっかい], [六回|ろっかい], [十回|じゅっかい]."
     },
     {
         "id": "n5-v-～階-かい",
@@ -5271,7 +5394,8 @@
         "meaning": "counter for floors of a building",
         "example": "トイレは二階です。",
         "Hiragana": "トイレはにかいです。",
-        "exampleTrans": "The toilet is on the second floor."
+        "exampleTrans": "The toilet is on the second floor.",
+        "note": "For floors. The ground floor is [一階|いっかい]. [三階|さんがい] is most common, though さんかい is also heard."
     },
     {
         "id": "n5-v-～か月-かげつ",
@@ -5280,7 +5404,8 @@
         "meaning": "counter for months",
         "example": "日本語を六か月勉強しました。",
         "Hiragana": "にほんごをろっかげつべんきょうしました。",
-        "exampleTrans": "I studied Japanese for six months."
+        "exampleTrans": "I studied Japanese for six months.",
+        "note": "A length of time. [一月|いちがつ] is January, but [一|いっ]か[月|げつ] is one month long."
     },
     {
         "id": "n5-v-～月-がつ",
@@ -5289,7 +5414,8 @@
         "meaning": "month of the year",
         "example": "私の誕生日は四月です。",
         "Hiragana": "わたしのたんじょうびはしがつです。",
-        "exampleTrans": "My birthday is in April."
+        "exampleTrans": "My birthday is in April.",
+        "note": "Months: [四月|しがつ], [七月|しちがつ], [九月|くがつ]. For \"how many months\" use か[月|げつ]."
     },
     {
         "id": "n5-v-～日-にち",
@@ -5316,7 +5442,8 @@
         "meaning": "o'clock",
         "example": "九時に寝ます。",
         "Hiragana": "くじにねます。",
-        "exampleTrans": "I go to bed at nine o'clock."
+        "exampleTrans": "I go to bed at nine o'clock.",
+        "note": "Three to remember: [四時|よじ], [七時|しちじ], [九時|くじ]."
     },
     {
         "id": "n5-v-～分-ふん",
@@ -5325,7 +5452,8 @@
         "meaning": "counter for minutes",
         "example": "駅まで五分です。",
         "Hiragana": "えきまでごふんです。",
-        "exampleTrans": "It is five minutes to the station."
+        "exampleTrans": "It is five minutes to the station.",
+        "note": "Changes sound: ふん after 2, 5, 7, 9 and ぷん after 1, 3, 4, 6, 8, 10. [五分|ごふん], [三分|さんぷん], [十分|じゅっぷん]."
     },
     {
         "id": "n5-v-～個-こ",
@@ -5334,7 +5462,8 @@
         "meaning": "counter for small things",
         "example": "卵を三個買いました。",
         "Hiragana": "たまごをさんこかいました。",
-        "exampleTrans": "I bought three eggs."
+        "exampleTrans": "I bought three eggs.",
+        "note": "For small things such as eggs, sweets and apples. [一個|いっこ], [六個|ろっこ], [八個|はっこ], [十個|じゅっこ]."
     },
     {
         "id": "n5-v-～歳-さい",
@@ -5343,7 +5472,8 @@
         "meaning": "counter for years of age",
         "example": "妹は十歳です。",
         "Hiragana": "いもうとはじゅっさいです。",
-        "exampleTrans": "My little sister is ten years old."
+        "exampleTrans": "My little sister is ten years old.",
+        "note": "[一歳|いっさい], [八歳|はっさい], [十歳|じゅっさい]. Twenty is special: [二十歳|はたち]."
     },
     {
         "id": "n5-v-～冊-さつ",
@@ -5352,7 +5482,8 @@
         "meaning": "counter for books",
         "example": "本を二冊読みました。",
         "Hiragana": "ほんをにさつよみました。",
-        "exampleTrans": "I read two books."
+        "exampleTrans": "I read two books.",
+        "note": "For books and magazines. [一冊|いっさつ], [八冊|はっさつ], [十冊|じゅっさつ]."
     },
     {
         "id": "n5-v-～台-だい",
@@ -5361,7 +5492,8 @@
         "meaning": "counter for machines and vehicles",
         "example": "車が三台あります。",
         "Hiragana": "くるまがさんだいあります。",
-        "exampleTrans": "There are three cars."
+        "exampleTrans": "There are three cars.",
+        "note": "For machines and vehicles: cars, computers, bicycles."
     },
     {
         "id": "n5-v-～度-ど",
@@ -5379,7 +5511,8 @@
         "meaning": "counter for cups and glasses",
         "example": "コーヒーを二杯飲みました。",
         "Hiragana": "コーヒーをにはいのみました。",
-        "exampleTrans": "I drank two cups of coffee."
+        "exampleTrans": "I drank two cups of coffee.",
+        "note": "For cups, glasses and bowls. Changes sound: [一杯|いっぱい], [三杯|さんばい], [六杯|ろっぱい]."
     },
     {
         "id": "n5-v-～番-ばん",
@@ -5397,7 +5530,8 @@
         "meaning": "counter for small animals",
         "example": "猫が二匹います。",
         "Hiragana": "ねこがにひきいます。",
-        "exampleTrans": "There are two cats."
+        "exampleTrans": "There are two cats.",
+        "note": "For small animals. Changes sound: [一匹|いっぴき], [三匹|さんびき], [六匹|ろっぴき]. For large animals such as cows, use [頭|とう]."
     },
     {
         "id": "n5-v-～枚-まい",
@@ -5406,7 +5540,8 @@
         "meaning": "counter for flat things",
         "example": "切手を五枚ください。",
         "Hiragana": "きってをごまいください。",
-        "exampleTrans": "Five stamps, please."
+        "exampleTrans": "Five stamps, please.",
+        "note": "For flat things: paper, shirts, plates, tickets. The number never changes sound, so it is the easiest counter."
     },
     {
         "id": "n5-v-～語-ご",
@@ -5415,7 +5550,8 @@
         "meaning": "language",
         "example": "日本語と英語を話します。",
         "Hiragana": "にほんごとえいごをはなします。",
-        "exampleTrans": "I speak Japanese and English."
+        "exampleTrans": "I speak Japanese and English.",
+        "note": "Country + [語|ご] is the language: [中国語|ちゅうごくご]. English is [英語|えいご]."
     },
     {
         "id": "n5-v-～屋-や",
@@ -5424,7 +5560,8 @@
         "meaning": "shop; store",
         "example": "駅の前に花屋があります。",
         "Hiragana": "えきのまえにはなやがあります。",
-        "exampleTrans": "There is a flower shop in front of the station."
+        "exampleTrans": "There is a flower shop in front of the station.",
+        "note": "A shop or the person who runs it: パン[屋|や], [花屋|はなや]. People often add さん: パン[屋|や]さん."
     },
     {
         "id": "n5-v-～さん-さん",
@@ -5433,7 +5570,8 @@
         "meaning": "Mr.; Mrs.; Ms.",
         "example": "田中さんは先生です。",
         "Hiragana": "たなかさんはせんせいです。",
-        "exampleTrans": "Ms. Tanaka is a teacher."
+        "exampleTrans": "Ms. Tanaka is a teacher.",
+        "note": "Add さん to other people's names, never to your own. My name is Tanaka: [田中|たなか]です, not [田中|たなか]さんです."
     },
     {
         "id": "n5-v-～たち-たち",
@@ -5442,7 +5580,8 @@
         "meaning": "ending that makes people plural",
         "example": "子供たちが公園で遊んでいます。",
         "Hiragana": "こどもたちがこうえんであそんでいます。",
-        "exampleTrans": "The children are playing in the park."
+        "exampleTrans": "The children are playing in the park.",
+        "note": "Makes a group of people: [私|わたし]たち, [子|こ]どもたち. Japanese nouns normally have no plural, so you do not need it for things."
     },
     {
         "id": "n5-v-ずつ-ずつ",
@@ -5478,7 +5617,8 @@
         "meaning": "father (one's own)",
         "example": "父は銀行で働いています。",
         "Hiragana": "ちちはぎんこうではたらいています。",
-        "exampleTrans": "My father works at a bank."
+        "exampleTrans": "My father works at a bank.",
+        "note": "For your own father when you talk to other people. For someone else's father, or to call your own, say お[父|とう]さん."
     },
     {
         "id": "n5-v-母-はは",
@@ -5487,7 +5627,8 @@
         "meaning": "mother (one's own)",
         "example": "母は料理が上手です。",
         "Hiragana": "はははりょうりがじょうずです。",
-        "exampleTrans": "My mother is good at cooking."
+        "exampleTrans": "My mother is good at cooking.",
+        "note": "For your own mother when you talk to other people. For someone else's mother, or to call your own, say お[母|かあ]さん."
     },
     {
         "id": "n5-v-兄弟-きょうだい",
@@ -5514,7 +5655,8 @@
         "meaning": "he; boyfriend",
         "example": "彼は学生です。",
         "Hiragana": "かれはがくせいです。",
-        "exampleTrans": "He is a student."
+        "exampleTrans": "He is a student.",
+        "note": "[彼|かれ] is \"he\", and also \"boyfriend\". In conversation people usually repeat the name instead: [田中|たなか]さん."
     },
     {
         "id": "n5-v-彼女-かのじょ",
@@ -5523,7 +5665,8 @@
         "meaning": "she; girlfriend",
         "example": "彼女は歌が上手です。",
         "Hiragana": "かのじょはうたがじょうずです。",
-        "exampleTrans": "She is good at singing."
+        "exampleTrans": "She is good at singing.",
+        "note": "[彼女|かのじょ] is \"she\", and also \"girlfriend\". In conversation people usually repeat the name instead."
     },
     {
         "id": "n5-v-赤ちゃん-あかちゃん",
@@ -5946,7 +6089,8 @@
         "meaning": "to wear (on the upper body)",
         "example": "今日はセーターを着ます。",
         "Hiragana": "きょうはセーターをきます。",
-        "exampleTrans": "I am going to wear a sweater today."
+        "exampleTrans": "I am going to wear a sweater today.",
+        "note": "For the upper body or the whole body: shirts, coats, dresses. For trousers and shoes use はく, for hats use かぶる."
     },
     {
         "id": "n5-v-かぶる-かぶる",
@@ -5955,7 +6099,8 @@
         "meaning": "to put on (a hat)",
         "example": "帽子をかぶります。",
         "Hiragana": "ぼうしをかぶります。",
-        "exampleTrans": "I put on a hat."
+        "exampleTrans": "I put on a hat.",
+        "note": "For things on the head: hats and caps."
     },
     {
         "id": "n5-v-黄色-きいろ",
@@ -6072,7 +6217,8 @@
         "meaning": "part-time job",
         "example": "コンビニでアルバイトをしています。",
         "Hiragana": "コンビニでアルバイトをしています。",
-        "exampleTrans": "I work part-time at a convenience store."
+        "exampleTrans": "I work part-time at a convenience store.",
+        "note": "From German \"Arbeit\". Usually shortened to バイト."
     },
     {
         "id": "n5-v-日本-にほん",
@@ -6180,7 +6326,8 @@
         "meaning": "souvenir",
         "example": "友だちにお土産を買いました。",
         "Hiragana": "ともだちにおみやげをかいました。",
-        "exampleTrans": "I bought a souvenir for my friend."
+        "exampleTrans": "I bought a souvenir for my friend.",
+        "note": "Often sweets that you bring back for family and colleagues after a trip. People open and share them at work."
     },
     {
         "id": "n5-v-プレゼント-プレゼント",
@@ -6198,7 +6345,8 @@
         "meaning": "to receive",
         "example": "友だちに本をもらいました。",
         "Hiragana": "ともだちにほんをもらいました。",
-        "exampleTrans": "I got a book from my friend."
+        "exampleTrans": "I got a book from my friend.",
+        "note": "The person who gives takes に or から: [母|はは]にもらいました."
     },
     {
         "id": "n5-v-くれる-くれる",
@@ -6207,7 +6355,8 @@
         "meaning": "to give (to me)",
         "example": "姉が時計をくれました。",
         "Hiragana": "あねがとけいをくれました。",
-        "exampleTrans": "My older sister gave me a watch."
+        "exampleTrans": "My older sister gave me a watch.",
+        "note": "Someone gives to me or my family. When I give to others, the verb is あげる."
     },
     {
         "id": "n5-v-借りる-かりる",
@@ -6216,7 +6365,8 @@
         "meaning": "to borrow",
         "example": "図書館で本を借ります。",
         "Hiragana": "としょかんでほんをかります。",
-        "exampleTrans": "I borrow books from the library."
+        "exampleTrans": "I borrow books from the library.",
+        "note": "You take it for a while. The other direction is [貸|か]す, to lend."
     },
     {
         "id": "n5-v-川-かわ",
@@ -6324,7 +6474,8 @@
         "meaning": "cherry blossom viewing",
         "example": "春にお花見をします。",
         "Hiragana": "はるにおはなみをします。",
-        "exampleTrans": "We go cherry blossom viewing in spring."
+        "exampleTrans": "We go cherry blossom viewing in spring.",
+        "note": "People sit on sheets under the cherry trees to eat and drink with friends, usually in late March and April."
     },
     {
         "id": "n5-v-北-きた",
@@ -6351,7 +6502,8 @@
         "meaning": "disliked; to dislike",
         "example": "魚が嫌いです。",
         "Hiragana": "さかながきらいです。",
-        "exampleTrans": "I don't like fish."
+        "exampleTrans": "I don't like fish.",
+        "note": "[嫌|きら]い is strong. To be softer, say あまり[好|す]きじゃないです."
     },
     {
         "id": "n5-v-思う-おもう",
@@ -6378,7 +6530,8 @@
         "meaning": "to go out; to disappear",
         "example": "電気が消えました。",
         "Hiragana": "でんきがきえました。",
-        "exampleTrans": "The light went out."
+        "exampleTrans": "The light went out.",
+        "note": "It goes off by itself: [電気|でんき]が[消|き]える. When a person turns it off, use [消|け]す."
     },
     {
         "id": "n5-v-切る-きる",
@@ -6423,7 +6576,8 @@
         "meaning": "beautiful; clean",
         "example": "この花はきれいです。",
         "Hiragana": "このはなはきれいです。",
-        "exampleTrans": "This flower is beautiful."
+        "exampleTrans": "This flower is beautiful.",
+        "note": "Ends in い but it is a な-adjective: きれいな[花|はな], きれいじゃない. It means both \"pretty\" and \"clean\"."
     },
     {
         "id": "n5-v-簡単-かんたん",
@@ -6477,7 +6631,8 @@
         "meaning": "not at all",
         "example": "ぜんぜん分かりません。",
         "Hiragana": "ぜんぜんわかりません。",
-        "exampleTrans": "I don't understand at all."
+        "exampleTrans": "I don't understand at all.",
+        "note": "Needs a negative in textbooks: ぜんぜん[分|わ]かりません. In casual talk you also hear ぜんぜん[大丈夫|だいじょうぶ], \"totally fine\"."
     },
     {
         "id": "n5-v-特に-とくに",
@@ -6513,7 +6668,8 @@
         "meaning": "but (casual)",
         "example": "高いけど、買います。",
         "Hiragana": "たかいけど、かいます。",
-        "exampleTrans": "It is expensive, but I will buy it."
+        "exampleTrans": "It is expensive, but I will buy it.",
+        "note": "The everyday \"but\". Written Japanese uses が or しかし. Ending a sentence with けど… makes it softer."
     },
     {
         "id": "n5-v-音-おと",
@@ -6549,7 +6705,8 @@
         "meaning": "thank you",
         "example": "プレゼントをありがとうございます。",
         "Hiragana": "プレゼントをありがとうございます。",
-        "exampleTrans": "Thank you for the present."
+        "exampleTrans": "Thank you for the present.",
+        "note": "To friends and family, ありがとう is enough. After the event is over, people often say ありがとうございました."
     },
     {
         "id": "n5-v-すみません-すみません",
@@ -6558,7 +6715,8 @@
         "meaning": "excuse me; I'm sorry",
         "example": "すみません、駅はどこですか。",
         "Hiragana": "すみません、えきはどこですか。",
-        "exampleTrans": "Excuse me, where is the station?"
+        "exampleTrans": "Excuse me, where is the station?",
+        "note": "Does three jobs: \"excuse me\", \"sorry\" and \"thank you for the trouble\". It is the best word to call a waiter or stop someone on the street."
     },
     {
         "id": "n5-v-ごめんなさい-ごめんなさい",
@@ -6567,7 +6725,8 @@
         "meaning": "I'm sorry",
         "example": "遅くなって、ごめんなさい。",
         "Hiragana": "おそくなって、ごめんなさい。",
-        "exampleTrans": "I'm sorry I'm late."
+        "exampleTrans": "I'm sorry I'm late.",
+        "note": "A personal \"I'm sorry\", for family and friends (ごめん is casual). To strangers and at work, use すみません."
     },
     {
         "id": "n5-v-お願いします-おねがいします",
@@ -6576,7 +6735,8 @@
         "meaning": "please (asking for something)",
         "example": "コーヒーをお願いします。",
         "Hiragana": "コーヒーをおねがいします。",
-        "exampleTrans": "Coffee, please."
+        "exampleTrans": "Coffee, please.",
+        "note": "Put it after what you want: コーヒーをお[願|ねが]いします. Works in any shop or restaurant."
     },
     {
         "id": "n5-v-おはようございます-おはようございます",
@@ -6585,7 +6745,8 @@
         "meaning": "good morning",
         "example": "先生、おはようございます。",
         "Hiragana": "せんせい、おはようございます。",
-        "exampleTrans": "Good morning, teacher."
+        "exampleTrans": "Good morning, teacher.",
+        "note": "Until about 11 a.m. Friends say おはよう. At many jobs people say it at the start of a shift, even in the evening."
     },
     {
         "id": "n5-v-こんにちは-こんにちは",
@@ -6594,7 +6755,8 @@
         "meaning": "hello; good afternoon",
         "example": "こんにちは。いい天気ですね。",
         "Hiragana": "こんにちは。いいてんきですね。",
-        "exampleTrans": "Hello. Nice weather, isn't it?"
+        "exampleTrans": "Hello. Nice weather, isn't it?",
+        "note": "Written with は but said \"wa\". Use it from late morning until evening. It is not usual between family members or close colleagues."
     },
     {
         "id": "n5-v-こんばんは-こんばんは",
@@ -6603,7 +6765,8 @@
         "meaning": "good evening",
         "example": "こんばんは。今日は寒いですね。",
         "Hiragana": "こんばんは。きょうはさむいですね。",
-        "exampleTrans": "Good evening. It's cold today, isn't it?"
+        "exampleTrans": "Good evening. It's cold today, isn't it?",
+        "note": "Written with は but said \"wa\". A greeting when you meet in the evening. When you leave or go to bed, say おやすみなさい."
     },
     {
         "id": "n5-v-おやすみなさい-おやすみなさい",
@@ -6621,7 +6784,8 @@
         "meaning": "goodbye",
         "example": "先生、さようなら。",
         "Hiragana": "せんせい、さようなら。",
-        "exampleTrans": "Goodbye, teacher."
+        "exampleTrans": "Goodbye, teacher.",
+        "note": "Sounds like a long goodbye. Friends say じゃあね or またね, and people leaving work say お[先|さき]に[失礼|しつれい]します."
     },
     {
         "id": "n5-v-はじめまして-はじめまして",
@@ -6630,7 +6794,8 @@
         "meaning": "nice to meet you",
         "example": "はじめまして。私は田中です。",
         "Hiragana": "はじめまして。わたしはたなかです。",
-        "exampleTrans": "Nice to meet you. I'm Tanaka."
+        "exampleTrans": "Nice to meet you. I'm Tanaka.",
+        "note": "Only for the first time you meet someone."
     },
     {
         "id": "n5-v-よろしくお願いします-よろしくおねがいします",
@@ -6639,7 +6804,8 @@
         "meaning": "pleased to meet you; I'm counting on you",
         "example": "今日からよろしくお願いします。",
         "Hiragana": "きょうからよろしくおねがいします。",
-        "exampleTrans": "I look forward to working with you from today."
+        "exampleTrans": "I look forward to working with you from today.",
+        "note": "There is no one English translation. It means \"please treat me well\" when you meet, and \"thank you in advance\" when you ask for something."
     },
     {
         "id": "n5-v-どういたしまして-どういたしまして",
@@ -6648,7 +6814,8 @@
         "meaning": "you're welcome",
         "example": "「ありがとうございます。」「どういたしまして。」",
         "Hiragana": "「ありがとうございます。」「どういたしまして。」",
-        "exampleTrans": "\"Thank you.\" \"You're welcome.\""
+        "exampleTrans": "\"Thank you.\" \"You're welcome.\"",
+        "note": "Correct but a little textbook-like. In daily life people often say いえいえ or いいえ."
     },
     {
         "id": "n5-v-いただきます-いただきます",
@@ -6657,7 +6824,8 @@
         "meaning": "said before eating",
         "example": "「いただきます」と言って、食べます。",
         "Hiragana": "「いただきます」といって、たべます。",
-        "exampleTrans": "I say \"itadakimasu\" and then eat."
+        "exampleTrans": "I say \"itadakimasu\" and then eat.",
+        "note": "Said before eating, often with the hands together. It thanks the people and the food behind the meal."
     },
     {
         "id": "n5-v-ごちそうさまでした-ごちそうさまでした",
@@ -6666,7 +6834,8 @@
         "meaning": "said after eating; thank you for the meal",
         "example": "おいしかったです。ごちそうさまでした。",
         "Hiragana": "おいしかったです。ごちそうさまでした。",
-        "exampleTrans": "It was delicious. Thank you for the meal."
+        "exampleTrans": "It was delicious. Thank you for the meal.",
+        "note": "Said after eating. You can also say it to the staff when you leave a restaurant."
     },
     {
         "id": "n5-v-いらっしゃいませ-いらっしゃいませ",
@@ -6675,7 +6844,8 @@
         "meaning": "welcome (said in shops)",
         "example": "いらっしゃいませ。何名ですか。",
         "Hiragana": "いらっしゃいませ。なんめいですか。",
-        "exampleTrans": "Welcome. How many people?"
+        "exampleTrans": "Welcome. How many people?",
+        "note": "Staff say this when you enter a shop. You do not need to answer; a small nod is fine."
     },
     {
         "id": "n5-v-いってきます-いってきます",
@@ -6684,7 +6854,8 @@
         "meaning": "I'm off (said when leaving home)",
         "example": "「いってきます」と言って、家を出ます。",
         "Hiragana": "「いってきます」といって、いえをでます。",
-        "exampleTrans": "I say \"ittekimasu\" and leave the house."
+        "exampleTrans": "I say \"ittekimasu\" and leave the house.",
+        "note": "You say it when you leave home. The person who stays answers いってらっしゃい."
     },
     {
         "id": "n5-v-いってらっしゃい-いってらっしゃい",
@@ -6702,7 +6873,8 @@
         "meaning": "I'm home",
         "example": "ただいま。今日は疲れました。",
         "Hiragana": "ただいま。きょうはつかれました。",
-        "exampleTrans": "I'm home. I got tired today."
+        "exampleTrans": "I'm home. I got tired today.",
+        "note": "You say it when you come home. The person at home answers おかえりなさい."
     },
     {
         "id": "n5-v-おかえりなさい-おかえりなさい",
@@ -6720,7 +6892,8 @@
         "meaning": "excuse me (entering or leaving)",
         "example": "失礼します。入ってもいいですか。",
         "Hiragana": "しつれいします。はいってもいいですか。",
-        "exampleTrans": "Excuse me. May I come in?"
+        "exampleTrans": "Excuse me. May I come in?",
+        "note": "Say it when you enter or leave an office or a teacher's room, and before you hang up the phone."
     },
     {
         "id": "n5-v-お元気ですか-おげんきですか",
@@ -6729,7 +6902,8 @@
         "meaning": "how are you?",
         "example": "お久しぶりです。お元気ですか。",
         "Hiragana": "おひさしぶりです。おげんきですか。",
-        "exampleTrans": "It's been a long time. How are you?"
+        "exampleTrans": "It's been a long time. How are you?",
+        "note": "For someone you have not seen for a while. It is not an everyday \"how are you?\". Do not ask it every morning."
     },
     {
         "id": "n5-v-もしもし-もしもし",
@@ -6738,7 +6912,8 @@
         "meaning": "hello (on the phone)",
         "example": "もしもし、田中さんですか。",
         "Hiragana": "もしもし、たなかさんですか。",
-        "exampleTrans": "Hello, is this Mr. Tanaka?"
+        "exampleTrans": "Hello, is this Mr. Tanaka?",
+        "note": "Only for the phone, mostly on private calls. Do not use it when you meet someone."
     },
     {
         "id": "n5-v-九-きゅう／く",
@@ -6747,6 +6922,7 @@
         "meaning": "nine",
         "example": "九時に学校へ行きます。",
         "Hiragana": "くじにがっこうへいきます。",
-        "exampleTrans": "I go to school at nine o'clock."
+        "exampleTrans": "I go to school at nine o'clock.",
+        "note": "Two readings. Usually きゅう. But: [九時|くじ], [九月|くがつ]."
     }
 ]

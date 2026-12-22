@@ -1039,7 +1039,7 @@
     "examples": [
      {
       "jp": "彼は六十歳にして初めて海外へ行った。",
-      "hiragana": "かれはろくじゅうさいにしてはじめてかいがいへいった。",
+      "hiragana": "かれはろくじゅっさいにしてはじめてかいがいへいった。",
       "en": "He went abroad for the first time at sixty."
      },
      {
@@ -1322,7 +1322,7 @@
      },
      {
       "jp": "古びた家が一軒建っていた。",
-      "hiragana": "ふるびたいえがいちけんたっていた。",
+      "hiragana": "ふるびたいえがいっけんたっていた。",
       "en": "There stood a single old, worn-down house."
      },
      {

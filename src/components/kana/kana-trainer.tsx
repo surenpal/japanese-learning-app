@@ -8,8 +8,10 @@ import { SpeakButton } from "@/components/audio/speak-button";
 import { playJapanese } from "@/lib/audio/player";
 import { shuffle } from "@/lib/quiz";
 import { cn } from "@/lib/utils";
+import { KanaDetailsCard } from "@/components/kana/kana-details";
+import { KANA_SETS, type KanaDetails, type KanaSet } from "@/components/kana/kana-types";
 
-type KanaItem = { id: string; character: string; romaji: string; group: string; type: string };
+type KanaItem = { id: string; character: string; romaji: string; group: string; type: string; details: KanaDetails | null };
 type Script = "hiragana" | "katakana";
 
 /** Other common ways to type the same sound. */
@@ -29,7 +31,14 @@ export function KanaTrainer({ hiragana, katakana }: { hiragana: KanaItem[]; kata
   const [script, setScript] = useState<Script>("hiragana");
   const [quiz, setQuiz] = useState<KanaItem[] | null>(null);
 
-  const items = script === "hiragana" ? hiragana : katakana;
+  const [chosenSet, setChosenSet] = useState<KanaSet>("basic");
+  const [openId, setOpenId] = useState<string | null>(null);
+
+  const all = script === "hiragana" ? hiragana : katakana;
+  const setOf = (k: KanaItem) => k.details?.set ?? "basic";
+  const sets = KANA_SETS.filter((s) => all.some((k) => setOf(k) === s.set));
+  const set = sets.some((s) => s.set === chosenSet) ? chosenSet : "basic"; // Hiragana has no loanword sounds
+  const items = all.filter((k) => setOf(k) === set);
   const groups = [...new Set(items.map((k) => k.group))].map((group) => ({ group, chars: items.filter((k) => k.group === group) }));
 
   if (quiz) return <KanaQuiz key={quiz.map((k) => k.id).join()} items={quiz} onRestart={setQuiz} onClose={() => setQuiz(null)} />;
@@ -53,10 +62,25 @@ export function KanaTrainer({ hiragana, katakana }: { hiragana: KanaItem[]; kata
         <Button onClick={() => setQuiz(shuffle(items))}>Quiz on all {items.length}</Button>
       </div>
 
-      <p className="text-sm text-ink-mute">Press a character to hear it.</p>
+      <div role="group" aria-label="Kind of kana" className="flex flex-wrap gap-2">
+        {sets.map((s) => (
+          <button
+            key={s.set}
+            type="button"
+            aria-pressed={s.set === set}
+            onClick={() => setChosenSet(s.set)}
+            className={cn("min-h-11 rounded-xl border px-4 font-semibold", s.set === set ? "border-ink bg-surface text-ink" : "border-line text-ink-soft hover:text-ink")}
+          >
+            {s.label}
+          </button>
+        ))}
+      </div>
+      <p className="text-ink-soft">Tap a character to hear it and see how to remember, write and use it.</p>
 
       <div className="grid gap-4 md:grid-cols-2">
-        {groups.map(({ group, chars }) => (
+        {groups.map(({ group, chars }) => {
+          const open = chars.find((k) => k.id === openId);
+          return (
           <section key={group} className="rounded-2xl border border-line bg-surface p-4">
             <div className="mb-2 flex items-center justify-between">
               <h2 className="font-display font-black">{groupName(group)}</h2>
@@ -69,18 +93,23 @@ export function KanaTrainer({ hiragana, katakana }: { hiragana: KanaItem[]; kata
                 <li key={k.id}>
                   <button
                     type="button"
-                    onClick={() => void playJapanese(k.character)}
-                    className="flex w-full flex-col items-center rounded-xl border border-transparent bg-paper py-2.5 transition-colors hover:border-info active:bg-info-tint"
+                    aria-expanded={k.id === openId}
+                    onClick={() => {
+                      setOpenId(k.id === openId ? null : k.id);
+                      if (k.id !== openId) void playJapanese(k.character);
+                    }}
+                    className="flex w-full flex-col items-center rounded-xl border border-transparent bg-paper py-2.5 hover:border-line aria-expanded:border-ink"
                   >
-                    <span className="sr-only">Play </span>
-                    <span lang="ja" className="font-study text-3xl leading-tight sm:text-4xl">{k.character}</span>
+                    <span lang="ja" className={cn("whitespace-nowrap font-study leading-tight", k.character.length > 1 ? "text-2xl sm:text-3xl" : "text-3xl sm:text-4xl")}>{k.character}</span>
                     <span className="mt-0.5 text-sm text-ink-mute">{k.romaji}</span>
                   </button>
                 </li>
               ))}
             </ul>
+            {open?.details && <KanaDetailsCard character={open.character} details={open.details} />}
           </section>
-        ))}
+          );
+        })}
       </div>
     </div>
   );

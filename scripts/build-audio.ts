@@ -33,7 +33,7 @@ async function record(clip: Clip): Promise<boolean> {
   const speed = SPEED[clip.level] ?? 1;
   const lines: { text: string; reading?: string; voice: Voice; fallback?: string }[] = [];
   if (clip.kind === "sentence") {
-    const pick = [...clip.id].reduce((n, c) => n + c.charCodeAt(0), 0) % SENTENCE_VOICES.length;
+    const pick = clip.speaker ?? [...clip.id].reduce((n, c) => n + c.charCodeAt(0), 0) % SENTENCE_VOICES.length;
     // 「…」「…」 is a short exchange: one voice each.
     const turns = clip.text.match(/^(「[^」]+」){2,}$/) ? clip.text.match(/「[^」]+」/g)! : [clip.text];
     const readings = turns.length > 1 ? clip.reading?.match(/「[^」]+」/g) : [clip.reading];

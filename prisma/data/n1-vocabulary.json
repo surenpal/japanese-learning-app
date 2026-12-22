@@ -738,7 +738,7 @@
     "reading": "なさけ",
     "meaning": "pity; sympathy; compassion",
     "example": "旅は道連れ世は情け。",
-    "hiragana": "たびはみちづれせいはなさけ。",
+    "hiragana": "たびはみちづれよはなさけ。",
     "exampleTrans": "No road is long with good company."
    },
    {
@@ -2236,7 +2236,7 @@
     "reading": "たっしゃ",
     "meaning": "in good health; healthy; well",
     "example": "祖父は九十歳だが、まだ達者だ。",
-    "hiragana": "そふはきゅうじゅうさいだが、まだたっしゃだ。",
+    "hiragana": "そふはきゅうじゅっさいだが、まだたっしゃだ。",
     "exampleTrans": "My grandfather is ninety, but still in good health."
    },
    {
@@ -2811,7 +2811,7 @@
     "reading": "がいらい",
     "meaning": "outpatient; foreign; imported",
     "example": "外来の受付は一階にあります。",
-    "hiragana": "がいらいのうけつけはいちかいにあります。",
+    "hiragana": "がいらいのうけつけはいっかいにあります。",
     "exampleTrans": "The outpatient reception is on the first floor."
    },
    {
@@ -4606,7 +4606,7 @@
     "reading": "しゅしょく",
     "meaning": "staple food",
     "example": "日本では米が主食です。",
-    "hiragana": "にほんではべいがしゅしょくです。",
+    "hiragana": "にほんではこめがしゅしょくです。",
     "exampleTrans": "The main diet in Japan is rice."
    },
    {
@@ -5117,7 +5117,7 @@
     "reading": "かけ～",
     "meaning": "credit (buying on credit)",
     "example": "昔は近所の店で掛けで買うことができた。",
-    "hiragana": "むかしはきんじょのみせでかけけでかうことができた。",
+    "hiragana": "むかしはきんじょのみせでかけでかうことができた。",
     "exampleTrans": "In the old days you could buy on credit at the local shop."
    },
    {
@@ -5871,7 +5871,7 @@
     "reading": "うけもち",
     "meaning": "charge (of something); matter in one's charge; (one's) assignment",
     "example": "三年生の受持ちの先生が変わった。",
-    "hiragana": "さんねんなまのうけもちのせんせいがかわった。",
+    "hiragana": "さんねんせいのうけもちのせんせいがかわった。",
     "exampleTrans": "The teacher in charge of the third-year class changed."
    },
    {
@@ -5979,7 +5979,7 @@
     "reading": "ぎょうむ",
     "meaning": "business; affairs; duties",
     "example": "四月から新しい業務を担当する。",
-    "hiragana": "よんがつからあたらしいぎょうむをたんとうする。",
+    "hiragana": "しがつからあたらしいぎょうむをたんとうする。",
     "exampleTrans": "From April I will be in charge of new duties."
    },
    {
@@ -5997,7 +5997,7 @@
     "reading": "きんろう",
     "meaning": "labor; labour; exertion",
     "example": "勤労によって日本は今日の日本になった。",
-    "hiragana": "きんろうによってにほんはきょうのにほんになった。",
+    "hiragana": "きんろうによってにほんはこんにちのにほんになった。",
     "exampleTrans": "Hard work has made Japan what it is today."
    },
    {
@@ -9865,9 +9865,9 @@
     "word": "溝",
     "reading": "どぶ",
     "meaning": "ditch; drain; gutter",
-    "example": "彼はその浅い溝を飛び越えた。",
-    "hiragana": "かれはそのあさいどぶをとびこえた。",
-    "exampleTrans": "He leaped over the shallow ditch."
+    "example": "夏は、溝の水がひどくにおう。",
+    "hiragana": "なつは、どぶのみずがひどくにおう。",
+    "exampleTrans": "In summer the water in the gutter smells awful."
    },
    {
     "id": "n1-v-内部-ないぶ",
@@ -10638,7 +10638,7 @@
     "reading": "かいばつ",
     "meaning": "height above sea level",
     "example": "エヴェレスト山は海抜29,002フィートです。",
-    "hiragana": "エヴェレストやまはかいばつにまんきゅうせんにフィートです。",
+    "hiragana": "エヴェレストさんはかいばつにまんきゅうせんにフィートです。",
     "exampleTrans": "Mt. Everest is 29,002 feet above sea level."
    },
    {
@@ -10710,7 +10710,7 @@
     "reading": "きりゅう",
     "meaning": "atmospheric current; air current; airflow",
     "example": "ただ今気流の関係で揺れております。",
-    "hiragana": "ただこんきりゅうのかんけいでゆれております。",
+    "hiragana": "ただいまきりゅうのかんけいでゆれております。",
     "exampleTrans": "We are currently experiencing some turbulence."
    },
    {
@@ -11741,7 +11741,7 @@
     "reading": "しかけ",
     "meaning": "device; contrivance; mechanism",
     "example": "この仕掛けはスイッチで動く。",
-    "hiragana": "このしかけけはスイッチでうごく。",
+    "hiragana": "このしかけはスイッチでうごく。",
     "exampleTrans": "This device is actuated by a switch."
    },
    {
@@ -11840,7 +11840,7 @@
     "reading": "なまり",
     "meaning": "lead (Pb)",
     "example": "鉛と金とでは、どちらが重いんですか。",
-    "hiragana": "なまりとかねとでは、どちらがおもいんですか。",
+    "hiragana": "なまりときんとでは、どちらがおもいんですか。",
     "exampleTrans": "Which is heavier, lead or gold?"
    },
    {
@@ -11858,7 +11858,7 @@
     "reading": "ねんしょう",
     "meaning": "burning; combustion",
     "example": "この種の汚染物質は主として自動車エンジンの燃焼から生まれる。",
-    "hiragana": "このしゅのおせんぶっしつはぬしとしてじどうしゃエンジンのねんしょうからうまれる。",
+    "hiragana": "このしゅのおせんぶっしつはしゅとしてじどうしゃエンジンのねんしょうからうまれる。",
     "exampleTrans": "Pollutants like this derive mainly from the combustion of fuel in car engines."
    },
    {
@@ -12109,7 +12109,7 @@
     "reading": "しくみ",
     "meaning": "structure; construction; arrangement",
     "example": "経済学は経済の仕組みを研究する学問である。",
-    "hiragana": "けいざいがくはけいざいのしくみみをけんきゅうするがくもんである。",
+    "hiragana": "けいざいがくはけいざいのしくみをけんきゅうするがくもんである。",
     "exampleTrans": "Economics is the study of economic mechanisms."
    },
    {
@@ -12576,7 +12576,7 @@
     "reading": "めもり",
     "meaning": "gradations (on a ruler, thermometer, etc.); division; scale",
     "example": "この定規にはミリメートルの目盛りがある。",
-    "hiragana": "このじょうぎにはミリメートルのめもりりがある。",
+    "hiragana": "このじょうぎにはミリメートルのめもりがある。",
     "exampleTrans": "This ruler has the scale in millimeters."
    },
    {
@@ -12621,7 +12621,7 @@
     "reading": "はれつ",
     "meaning": "explosion; rupture; break off",
     "example": "水道管が凍って破裂したんです。",
-    "hiragana": "みずどうかんがこおってはれつしたんです。",
+    "hiragana": "すいどうかんがこおってはれつしたんです。",
     "exampleTrans": "The water pipes froze and then burst."
    },
    {
@@ -14766,7 +14766,7 @@
     "reading": "しょくみんち",
     "meaning": "colony",
     "example": "数年後、ヨーロッパ人たちは沿岸の植民地に住み着いた。",
-    "hiragana": "すうねんご、ヨーロッパにんたちはえんがんのしょくみんちにすみついた。",
+    "hiragana": "すうねんご、ヨーロッパじんたちはえんがんのしょくみんちにすみついた。",
     "exampleTrans": "Years later, Europeans established colonies in the coastal areas."
    },
    {
@@ -15340,7 +15340,7 @@
     "reading": "かけ",
     "meaning": "bet; wager; stake",
     "example": "会社の賭けはうまくいきました。",
-    "hiragana": "かいしゃのかけけはうまくいきました。",
+    "hiragana": "かいしゃのかけはうまくいきました。",
     "exampleTrans": "The company's gamble paid off."
    },
    {
@@ -16147,7 +16147,7 @@
     "reading": "まえうり",
     "meaning": "advance sale; booking",
     "example": "予約は全て前売りである。",
-    "hiragana": "よやくはすべてまえうりりである。",
+    "hiragana": "よやくはすべてまえうりである。",
     "exampleTrans": "All the seats are sold in advance."
    },
    {
@@ -16210,7 +16210,7 @@
     "reading": "めいちゅう",
     "meaning": "(direct) hit; hitting the mark",
     "example": "戦艦ビスマルク号を海のもくずとするには、何発もの魚雷を命中させなければならなかった。",
-    "hiragana": "せんかんビスマルクごうをうみのもくずとするには、なんはつものぎょらいをめいちゅうさせなければならなかった。",
+    "hiragana": "せんかんビスマルクごうをうみのもくずとするには、なんぱつものぎょらいをめいちゅうさせなければならなかった。",
     "exampleTrans": "It took many torpedo hits to send the battleship Bismarck to Davy Jones's locker."
    },
    {
@@ -17521,7 +17521,7 @@
     "reading": "つぎめ",
     "meaning": "joint; seam; joining point",
     "example": "水道管の継目から水が漏れている。",
-    "hiragana": "みずどうかんのつぎめからみずがもれている。",
+    "hiragana": "すいどうかんのつぎめからみずがもれている。",
     "exampleTrans": "Water is leaking from the joint in the water pipe."
    },
    {
@@ -18059,7 +18059,7 @@
     "reading": "しあげ",
     "meaning": "finish; finishing; finishing touches",
     "example": "仕上げの筆を少し加える。",
-    "hiragana": "しあげげのふでをすこしくわえる。",
+    "hiragana": "しあげのふでをすこしくわえる。",
     "exampleTrans": "I add a few finishing touches."
    },
    {
@@ -19504,7 +19504,7 @@
     "reading": "いこう",
     "meaning": "intention; idea; inclination",
     "example": "私は彼を無理強いして私の意向に従わせた。",
-    "hiragana": "わたしはかれをむりつよいしてわたしのいこうにしたがわせた。",
+    "hiragana": "わたしはかれをむりじいしてわたしのいこうにしたがわせた。",
     "exampleTrans": "I forced him into complying with my wish."
    },
    {
@@ -20842,7 +20842,7 @@
     "reading": "つきなみ",
     "meaning": "trite; commonplace; conventional",
     "example": "月並みのパーティーだったよ。",
-    "hiragana": "つきなみみのパーティーだったよ。",
+    "hiragana": "つきなみのパーティーだったよ。",
     "exampleTrans": "That was just another party."
    },
    {
@@ -21246,7 +21246,7 @@
     "reading": "はるか",
     "meaning": "far; far away; distant",
     "example": "遥か遠くに富士山が見える。",
-    "hiragana": "はるかとおくにふじやまがみえる。",
+    "hiragana": "はるかとおくにふじさんがみえる。",
     "exampleTrans": "Mt. Fuji can be seen far in the distance."
    },
    {
@@ -24397,7 +24397,7 @@
     "reading": "マイ～",
     "meaning": "my ~; one's own ~",
     "example": "三十歳でマイホームを買った。",
-    "hiragana": "さんじゅうさいでマイホームをかった。",
+    "hiragana": "さんじゅっさいでマイホームをかった。",
     "exampleTrans": "I bought my own home at thirty."
    },
    {
