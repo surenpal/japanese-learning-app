@@ -1,0 +1,6407 @@
+[
+ {
+  "id": "h-1",
+  "character": "あ",
+  "romaji": "a",
+  "type": "HIRAGANA",
+  "group": "a-row",
+  "order": 1,
+  "details": {
+   "set": "basic",
+   "mnemonic": "An \"A\"pple with a stem and a big round curl.",
+   "lookalikes": [
+    "あ has a short cross stroke on top; お has a separate dot on the top right."
+   ],
+   "origin": "安",
+   "examples": [
+    {
+     "word": "あの",
+     "kana": "あの",
+     "meaning": "that over there (before noun)"
+    },
+    {
+     "word": "ある",
+     "kana": "ある",
+     "meaning": "to exist (inanimate)"
+    },
+    {
+     "word": "あれ",
+     "kana": "あれ",
+     "meaning": "that over there"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-2",
+  "character": "い",
+  "romaji": "i",
+  "type": "HIRAGANA",
+  "group": "a-row",
+  "order": 2,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Two \"ee\"ls swimming side by side.",
+   "lookalikes": [
+    "い: two strokes side by side, the right one shorter. り: two strokes side by side, the right one longer. こ: two strokes on top of each other."
+   ],
+   "notes": [
+    "Fonts may link the strokes; by hand it is 2 separate strokes."
+   ],
+   "origin": "以",
+   "examples": [
+    {
+     "word": "いつ",
+     "kana": "いつ",
+     "meaning": "when"
+    },
+    {
+     "word": "いる",
+     "kana": "いる",
+     "meaning": "to exist (animate)"
+    },
+    {
+     "word": "良い",
+     "kana": "いい",
+     "meaning": "good"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-3",
+  "character": "う",
+  "romaji": "u",
+  "type": "HIRAGANA",
+  "group": "a-row",
+  "order": 3,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A face saying \"oo!\" with a small hat.",
+   "lookalikes": [
+    "う: dot on top, curve opens to the left. ら: dot on top, curve has a vertical start. つ: no dot, a single wave.",
+    "ウ is う with a roof shape."
+   ],
+   "notes": [
+    "Lips are not rounded much; a short, relaxed \"oo\"."
+   ],
+   "origin": "宇",
+   "examples": [
+    {
+     "word": "上",
+     "kana": "うえ",
+     "meaning": "above; on top"
+    },
+    {
+     "word": "歌",
+     "kana": "うた",
+     "meaning": "song"
+    },
+    {
+     "word": "家",
+     "kana": "うち",
+     "meaning": "house; home (one's own)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-4",
+  "character": "え",
+  "romaji": "e",
+  "type": "HIRAGANA",
+  "group": "a-row",
+  "order": 4,
+  "details": {
+   "set": "basic",
+   "mnemonic": "An \"e\"nergetic dancer kicking out a leg.",
+   "origin": "衣",
+   "examples": [
+    {
+     "word": "ええ",
+     "kana": "ええ",
+     "meaning": "yes; that is correct"
+    },
+    {
+     "word": "駅",
+     "kana": "えき",
+     "meaning": "station"
+    },
+    {
+     "word": "円",
+     "kana": "えん",
+     "meaning": "yen (currency)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-5",
+  "character": "お",
+  "romaji": "o",
+  "type": "HIRAGANA",
+  "group": "a-row",
+  "order": 5,
+  "details": {
+   "set": "basic",
+   "mnemonic": "An \"o\"strich-like knot with an extra dot: \"oh!\"",
+   "lookalikes": [
+    "あ has a short cross stroke on top; お has a separate dot on the top right."
+   ],
+   "origin": "於",
+   "examples": [
+    {
+     "word": "置く",
+     "kana": "おく",
+     "meaning": "to put; to place"
+    },
+    {
+     "word": "押す",
+     "kana": "おす",
+     "meaning": "to push; to press"
+    },
+    {
+     "word": "多い",
+     "kana": "おおい",
+     "meaning": "many; much"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-6",
+  "character": "か",
+  "romaji": "ka",
+  "type": "HIRAGANA",
+  "group": "ka-row",
+  "order": 6,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"ka\"rate chop with a little shout mark.",
+   "lookalikes": [
+    "Katakana カ is hiragana か without the dot."
+   ],
+   "origin": "加",
+   "examples": [
+    {
+     "word": "回",
+     "kana": "かい",
+     "meaning": "counter for occurrences"
+    },
+    {
+     "word": "買う",
+     "kana": "かう",
+     "meaning": "to buy"
+    },
+    {
+     "word": "顔",
+     "kana": "かお",
+     "meaning": "face"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-7",
+  "character": "き",
+  "romaji": "ki",
+  "type": "HIRAGANA",
+  "group": "ka-row",
+  "order": 7,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"key\" with two teeth.",
+   "lookalikes": [
+    "き has two cross bars; さ has one.",
+    "Katakana キ is hiragana き without the bottom curve."
+   ],
+   "notes": [
+    "Many fonts join the bottom curve to the vertical stroke; by hand it is usually written as 4 separate strokes with a gap."
+   ],
+   "origin": "幾",
+   "examples": [
+    {
+     "word": "聞く",
+     "kana": "きく",
+     "meaning": "to listen; to ask"
+    },
+    {
+     "word": "北",
+     "kana": "きた",
+     "meaning": "north"
+    },
+    {
+     "word": "切る",
+     "kana": "きる",
+     "meaning": "to cut"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-8",
+  "character": "く",
+  "romaji": "ku",
+  "type": "HIRAGANA",
+  "group": "ka-row",
+  "order": 8,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A bird's beak going \"coo\".",
+   "lookalikes": [
+    "く points left like <; へ points up like a mountain."
+   ],
+   "origin": "久",
+   "examples": [
+    {
+     "word": "口",
+     "kana": "くち",
+     "meaning": "mouth"
+    },
+    {
+     "word": "靴",
+     "kana": "くつ",
+     "meaning": "shoes"
+    },
+    {
+     "word": "国",
+     "kana": "くに",
+     "meaning": "country"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-9",
+  "character": "け",
+  "romaji": "ke",
+  "type": "HIRAGANA",
+  "group": "ka-row",
+  "order": 9,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"keg\" next to a tall post.",
+   "lookalikes": [
+    "は: one cross bar with a loop. ほ: two cross bars with a loop. け: no loop, a long hook."
+   ],
+   "origin": "計",
+   "examples": [
+    {
+     "word": "今朝",
+     "kana": "けさ",
+     "meaning": "this morning"
+    },
+    {
+     "word": "消す",
+     "kana": "けす",
+     "meaning": "to turn off; to erase"
+    },
+    {
+     "word": "警官",
+     "kana": "けいかん",
+     "meaning": "policeman"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-10",
+  "character": "こ",
+  "romaji": "ko",
+  "type": "HIRAGANA",
+  "group": "ka-row",
+  "order": 10,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Two \"co\"ins lying flat.",
+   "lookalikes": [
+    "い: two strokes side by side, the right one shorter. り: two strokes side by side, the right one longer. こ: two strokes on top of each other.",
+    "に has a vertical line on the left; こ does not."
+   ],
+   "notes": [
+    "Fonts may link the strokes with a thin line; by hand it is 2 separate strokes."
+   ],
+   "origin": "己",
+   "examples": [
+    {
+     "word": "ここ",
+     "kana": "ここ",
+     "meaning": "here"
+    },
+    {
+     "word": "この",
+     "kana": "この",
+     "meaning": "this (before noun)"
+    },
+    {
+     "word": "これ",
+     "kana": "これ",
+     "meaning": "this (thing)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-11",
+  "character": "さ",
+  "romaji": "sa",
+  "type": "HIRAGANA",
+  "group": "sa-row",
+  "order": 11,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"sa\"w blade above a curved handle (like き with one bar fewer).",
+   "lookalikes": [
+    "Mirror images: さ opens to the left at the bottom, ち opens to the right.",
+    "き has two cross bars; さ has one."
+   ],
+   "notes": [
+    "Fonts often join strokes 2 and 3; by hand the last stroke is separate (3 strokes)."
+   ],
+   "origin": "左",
+   "examples": [
+    {
+     "word": "さあ",
+     "kana": "さあ",
+     "meaning": "come; come now"
+    },
+    {
+     "word": "さん",
+     "kana": "さん",
+     "meaning": "Mr, Mrs, Miss or Ms"
+    },
+    {
+     "word": "歳",
+     "kana": "さい",
+     "meaning": "-years-old"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-12",
+  "character": "し",
+  "romaji": "shi",
+  "type": "HIRAGANA",
+  "group": "sa-row",
+  "order": 12,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A fish hook: \"she\" fishes.",
+   "lookalikes": [
+    "し goes down then curves right; つ goes right then curves down."
+   ],
+   "notes": [
+    "Like English \"she\"."
+   ],
+   "origin": "之",
+   "examples": [
+    {
+     "word": "塩",
+     "kana": "しお",
+     "meaning": "salt"
+    },
+    {
+     "word": "下",
+     "kana": "した",
+     "meaning": "below; under"
+    },
+    {
+     "word": "七",
+     "kana": "しち",
+     "meaning": "seven"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-13",
+  "character": "す",
+  "romaji": "su",
+  "type": "HIRAGANA",
+  "group": "sa-row",
+  "order": 13,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A loop on a rope swing: \"su\"wing.",
+   "origin": "寸",
+   "examples": [
+    {
+     "word": "する",
+     "kana": "する",
+     "meaning": "to do"
+    },
+    {
+     "word": "吸う",
+     "kana": "すう",
+     "meaning": "to smoke; to breathe in"
+    },
+    {
+     "word": "好き",
+     "kana": "すき",
+     "meaning": "to like; favorite"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-14",
+  "character": "せ",
+  "romaji": "se",
+  "type": "HIRAGANA",
+  "group": "sa-row",
+  "order": 14,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A mouth with one big tooth, about to \"say\" something.",
+   "lookalikes": [
+    "セ is a simpler, straighter せ."
+   ],
+   "origin": "世",
+   "examples": [
+    {
+     "word": "背",
+     "kana": "せい",
+     "meaning": "height; stature"
+    },
+    {
+     "word": "千",
+     "kana": "せん",
+     "meaning": "thousand"
+    },
+    {
+     "word": "生徒",
+     "kana": "せいと",
+     "meaning": "pupil"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-15",
+  "character": "そ",
+  "romaji": "so",
+  "type": "HIRAGANA",
+  "group": "sa-row",
+  "order": 15,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A zig-zag of thread: \"so\", as in sewing.",
+   "lookalikes": [
+    "そ has zig-zags on top; て is one bar with a curve."
+   ],
+   "notes": [
+    "Written in 1 stroke in most textbooks; some people and fonts write it in 2 (a short top stroke, then the rest). Both are correct."
+   ],
+   "origin": "曽",
+   "examples": [
+    {
+     "word": "そう",
+     "kana": "そう",
+     "meaning": "so; really"
+    },
+    {
+     "word": "そこ",
+     "kana": "そこ",
+     "meaning": "there"
+    },
+    {
+     "word": "その",
+     "kana": "その",
+     "meaning": "that (before noun)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-16",
+  "character": "た",
+  "romaji": "ta",
+  "type": "HIRAGANA",
+  "group": "ta-row",
+  "order": 16,
+  "details": {
+   "set": "basic",
+   "mnemonic": "The letters \"ta\" hidden inside: t + a (こ).",
+   "lookalikes": [
+    "た has こ on the right; な has a small loop on the bottom right."
+   ],
+   "notes": [
+    "The last two strokes look like こ."
+   ],
+   "origin": "太",
+   "examples": [
+    {
+     "word": "達",
+     "kana": "たち",
+     "meaning": "pluralizing suffix (esp. for people and animals; formerly honorific)"
+    },
+    {
+     "word": "立つ",
+     "kana": "たつ",
+     "meaning": "to stand"
+    },
+    {
+     "word": "縦",
+     "kana": "たて",
+     "meaning": "the vertical; height"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-17",
+  "character": "ち",
+  "romaji": "chi",
+  "type": "HIRAGANA",
+  "group": "ta-row",
+  "order": 17,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"cheer\"leader with one arm up.",
+   "lookalikes": [
+    "Mirror images: さ opens to the left at the bottom, ち opens to the right."
+   ],
+   "notes": [
+    "Like \"chee\" in \"cheese\"."
+   ],
+   "origin": "知",
+   "examples": [
+    {
+     "word": "地図",
+     "kana": "ちず",
+     "meaning": "map"
+    },
+    {
+     "word": "父",
+     "kana": "ちち",
+     "meaning": "father (own)"
+    },
+    {
+     "word": "近い",
+     "kana": "ちかい",
+     "meaning": "near; close"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-18",
+  "character": "つ",
+  "romaji": "tsu",
+  "type": "HIRAGANA",
+  "group": "ta-row",
+  "order": 18,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A wave: \"tsu\"nami.",
+   "lookalikes": [
+    "う: dot on top, curve opens to the left. ら: dot on top, curve has a vertical start. つ: no dot, a single wave.",
+    "し goes down then curves right; つ goes right then curves down.",
+    "Small っ is a pause (doubles the next consonant); full-size つ is \"tsu\"."
+   ],
+   "notes": [
+    "\"ts\" as in \"cats\" + u."
+   ],
+   "origin": "川",
+   "examples": [
+    {
+     "word": "月",
+     "kana": "つき",
+     "meaning": "moon; month"
+    },
+    {
+     "word": "次",
+     "kana": "つぎ",
+     "meaning": "next; following"
+    },
+    {
+     "word": "着く",
+     "kana": "つく",
+     "meaning": "to arrive"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-19",
+  "character": "て",
+  "romaji": "te",
+  "type": "HIRAGANA",
+  "group": "ta-row",
+  "order": 19,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"te\"nnis racket swinging.",
+   "lookalikes": [
+    "そ has zig-zags on top; て is one bar with a curve."
+   ],
+   "origin": "天",
+   "examples": [
+    {
+     "word": "手紙",
+     "kana": "てがみ",
+     "meaning": "letter"
+    },
+    {
+     "word": "天気",
+     "kana": "てんき",
+     "meaning": "weather"
+    },
+    {
+     "word": "縦",
+     "kana": "たて",
+     "meaning": "the vertical; height"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-20",
+  "character": "と",
+  "romaji": "to",
+  "type": "HIRAGANA",
+  "group": "ta-row",
+  "order": 20,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"to\"e with a splinter in it.",
+   "origin": "止",
+   "examples": [
+    {
+     "word": "十",
+     "kana": "とお",
+     "meaning": "ten (things)"
+    },
+    {
+     "word": "時",
+     "kana": "とき",
+     "meaning": "time; hour"
+    },
+    {
+     "word": "年",
+     "kana": "とし",
+     "meaning": "year; age"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-21",
+  "character": "な",
+  "romaji": "na",
+  "type": "HIRAGANA",
+  "group": "na-row",
+  "order": 21,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"na\"vigator's compass cross with a knot of rope.",
+   "lookalikes": [
+    "た has こ on the right; な has a small loop on the bottom right."
+   ],
+   "origin": "奈",
+   "examples": [
+    {
+     "word": "ない",
+     "kana": "ない",
+     "meaning": "not (negative ending of verbs, e.g. 食べない)"
+    },
+    {
+     "word": "など",
+     "kana": "など",
+     "meaning": "etc.; and so on"
+    },
+    {
+     "word": "なる",
+     "kana": "なる",
+     "meaning": "to become"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-22",
+  "character": "に",
+  "romaji": "ni",
+  "type": "HIRAGANA",
+  "group": "na-row",
+  "order": 22,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A knee beside two lines: \"ni\".",
+   "lookalikes": [
+    "に has a vertical line on the left; こ does not.",
+    "ニ is に without the left stroke."
+   ],
+   "origin": "仁",
+   "examples": [
+    {
+     "word": "肉",
+     "kana": "にく",
+     "meaning": "meat"
+    },
+    {
+     "word": "西",
+     "kana": "にし",
+     "meaning": "west"
+    },
+    {
+     "word": "日",
+     "kana": "にち",
+     "meaning": "Sunday"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-23",
+  "character": "ぬ",
+  "romaji": "nu",
+  "type": "HIRAGANA",
+  "group": "na-row",
+  "order": 23,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Noodles on chopsticks: \"nu\"dles.",
+   "lookalikes": [
+    "ぬ ends with a small loop; め does not."
+   ],
+   "origin": "奴",
+   "examples": [
+    {
+     "word": "脱ぐ",
+     "kana": "ぬぐ",
+     "meaning": "to take off (clothes)"
+    },
+    {
+     "word": "温い",
+     "kana": "ぬるい",
+     "meaning": "lukewarm; tepid"
+    },
+    {
+     "word": "犬",
+     "kana": "いぬ",
+     "meaning": "dog"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-24",
+  "character": "ね",
+  "romaji": "ne",
+  "type": "HIRAGANA",
+  "group": "na-row",
+  "order": 24,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A cat's tail curling: \"ne\"ko.",
+   "lookalikes": [
+    "ね ends with a loop, れ ends with a tail that kicks out, わ ends with a round curve back in."
+   ],
+   "origin": "祢",
+   "examples": [
+    {
+     "word": "猫",
+     "kana": "ねこ",
+     "meaning": "cat"
+    },
+    {
+     "word": "寝る",
+     "kana": "ねる",
+     "meaning": "to sleep; to go to bed"
+    },
+    {
+     "word": "年",
+     "kana": "ねん",
+     "meaning": "year (e.g. AD)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-25",
+  "character": "の",
+  "romaji": "no",
+  "type": "HIRAGANA",
+  "group": "na-row",
+  "order": 25,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"no\" sign: one loop.",
+   "origin": "乃",
+   "examples": [
+    {
+     "word": "飲む",
+     "kana": "のむ",
+     "meaning": "to drink"
+    },
+    {
+     "word": "乗る",
+     "kana": "のる",
+     "meaning": "to ride; to get on"
+    },
+    {
+     "word": "登る",
+     "kana": "のぼる",
+     "meaning": "to climb"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-26",
+  "character": "は",
+  "romaji": "ha",
+  "type": "HIRAGANA",
+  "group": "ha-row",
+  "order": 26,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"ha\"t on a post: \"ha!\"",
+   "lookalikes": [
+    "は: one cross bar with a loop. ほ: two cross bars with a loop. け: no loop, a long hook."
+   ],
+   "notes": [
+    "Pronounced \"wa\" when it is the topic particle は; \"ha\" everywhere else."
+   ],
+   "origin": "波",
+   "examples": [
+    {
+     "word": "はい",
+     "kana": "はい",
+     "meaning": "yes"
+    },
+    {
+     "word": "履く",
+     "kana": "はく",
+     "meaning": "to put on (lower-body clothing, e.g. pants, skirt, footwear); to wear"
+    },
+    {
+     "word": "箱",
+     "kana": "はこ",
+     "meaning": "box"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-27",
+  "character": "ひ",
+  "romaji": "hi",
+  "type": "HIRAGANA",
+  "group": "ha-row",
+  "order": 27,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A big smile: \"hee hee\".",
+   "origin": "比",
+   "examples": [
+    {
+     "word": "匹",
+     "kana": "ひき",
+     "meaning": "counter for small animals"
+    },
+    {
+     "word": "引く",
+     "kana": "ひく",
+     "meaning": "to pull; to draw"
+    },
+    {
+     "word": "人",
+     "kana": "ひと",
+     "meaning": "person"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-28",
+  "character": "ふ",
+  "romaji": "fu",
+  "type": "HIRAGANA",
+  "group": "ha-row",
+  "order": 28,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Mount \"Fu\"ji with clouds.",
+   "notes": [
+    "Between English \"f\" and \"h\": blow air through slightly rounded lips; teeth do not touch the lip.",
+    "Fonts may join the top two strokes; by hand it is 4 strokes."
+   ],
+   "origin": "不",
+   "examples": [
+    {
+     "word": "吹く",
+     "kana": "ふく",
+     "meaning": "to blow"
+    },
+    {
+     "word": "冬",
+     "kana": "ふゆ",
+     "meaning": "winter"
+    },
+    {
+     "word": "降る",
+     "kana": "ふる",
+     "meaning": "to fall (rain/snow)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-29",
+  "character": "へ",
+  "romaji": "he",
+  "type": "HIRAGANA",
+  "group": "ha-row",
+  "order": 29,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A small hill: \"he\"ad up, then down.",
+   "lookalikes": [
+    "く points left like <; へ points up like a mountain.",
+    "Hiragana へ and katakana ヘ look almost the same; the script of the word tells you which."
+   ],
+   "notes": [
+    "Pronounced \"e\" when it is the direction particle へ; \"he\" everywhere else."
+   ],
+   "origin": "部",
+   "examples": [
+    {
+     "word": "下手",
+     "kana": "へた",
+     "meaning": "unskilled; bad at"
+    },
+    {
+     "word": "部屋",
+     "kana": "へや",
+     "meaning": "room"
+    },
+    {
+     "word": "辺",
+     "kana": "へん",
+     "meaning": "area; vicinity"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-30",
+  "character": "ほ",
+  "romaji": "ho",
+  "type": "HIRAGANA",
+  "group": "ha-row",
+  "order": 30,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"ho\"use with two floors, next to a post.",
+   "lookalikes": [
+    "は: one cross bar with a loop. ほ: two cross bars with a loop. け: no loop, a long hook."
+   ],
+   "origin": "保",
+   "examples": [
+    {
+     "word": "方",
+     "kana": "ほう",
+     "meaning": "direction; way"
+    },
+    {
+     "word": "外",
+     "kana": "ほか",
+     "meaning": "other (esp. places and things); the rest"
+    },
+    {
+     "word": "本",
+     "kana": "ほん",
+     "meaning": "book; counter for long things"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-31",
+  "character": "ま",
+  "romaji": "ma",
+  "type": "HIRAGANA",
+  "group": "ma-row",
+  "order": 31,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"ma\"st with a sail and a loop.",
+   "lookalikes": [
+    "ま: the vertical stroke ends in a loop and has two bars. も: the hook curves up and the bars cross a fish-hook shape.",
+    "ま has two bars; よ has one bar on the right side only."
+   ],
+   "origin": "末",
+   "examples": [
+    {
+     "word": "また",
+     "kana": "また",
+     "meaning": "again; also"
+    },
+    {
+     "word": "まだ",
+     "kana": "まだ",
+     "meaning": "still; not yet"
+    },
+    {
+     "word": "枚",
+     "kana": "まい",
+     "meaning": "counter for flat things"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-32",
+  "character": "み",
+  "romaji": "mi",
+  "type": "HIRAGANA",
+  "group": "ma-row",
+  "order": 32,
+  "details": {
+   "set": "basic",
+   "mnemonic": "It looks like the number 21: \"Me? I'm 21.\"",
+   "origin": "美",
+   "examples": [
+    {
+     "word": "右",
+     "kana": "みぎ",
+     "meaning": "right"
+    },
+    {
+     "word": "水",
+     "kana": "みず",
+     "meaning": "water"
+    },
+    {
+     "word": "店",
+     "kana": "みせ",
+     "meaning": "shop; store"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-33",
+  "character": "む",
+  "romaji": "mu",
+  "type": "HIRAGANA",
+  "group": "ma-row",
+  "order": 33,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A cow saying \"moo\".",
+   "origin": "武",
+   "examples": [
+    {
+     "word": "村",
+     "kana": "むら",
+     "meaning": "village"
+    },
+    {
+     "word": "六日",
+     "kana": "むいか",
+     "meaning": "sixth day of the month"
+    },
+    {
+     "word": "向こう",
+     "kana": "むこう",
+     "meaning": "over there; opposite side"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-34",
+  "character": "め",
+  "romaji": "me",
+  "type": "HIRAGANA",
+  "group": "ma-row",
+  "order": 34,
+  "details": {
+   "set": "basic",
+   "mnemonic": "An \"e\"ye: め means eye.",
+   "lookalikes": [
+    "ぬ ends with a small loop; め does not."
+   ],
+   "origin": "女",
+   "examples": [
+    {
+     "word": "眼鏡",
+     "kana": "めがね",
+     "meaning": "glasses"
+    },
+    {
+     "word": "雨",
+     "kana": "あめ",
+     "meaning": "rain"
+    },
+    {
+     "word": "締める",
+     "kana": "しめる",
+     "meaning": "to tie; to fasten"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-35",
+  "character": "も",
+  "romaji": "mo",
+  "type": "HIRAGANA",
+  "group": "ma-row",
+  "order": 35,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A fish hook with more bait: \"mo\"re.",
+   "lookalikes": [
+    "ま: the vertical stroke ends in a loop and has two bars. も: the hook curves up and the bars cross a fish-hook shape.",
+    "モ is a straighter も; the bars stay inside."
+   ],
+   "origin": "毛",
+   "examples": [
+    {
+     "word": "もう",
+     "kana": "もう",
+     "meaning": "already; soon"
+    },
+    {
+     "word": "持つ",
+     "kana": "もつ",
+     "meaning": "to hold; to have"
+    },
+    {
+     "word": "物",
+     "kana": "もの",
+     "meaning": "thing; object"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-36",
+  "character": "や",
+  "romaji": "ya",
+  "type": "HIRAGANA",
+  "group": "ya-row",
+  "order": 36,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"ya\"k with horns.",
+   "lookalikes": [
+    "Small ゃ joins the kana before it (きゃ = kya); full-size や is its own sound (きや = kiya).",
+    "Katakana ヤ is a straighter, simpler や."
+   ],
+   "origin": "也",
+   "examples": [
+    {
+     "word": "やる",
+     "kana": "やる",
+     "meaning": "to do (casual)"
+    },
+    {
+     "word": "山",
+     "kana": "やま",
+     "meaning": "mountain"
+    },
+    {
+     "word": "八百屋",
+     "kana": "やおや",
+     "meaning": "greengrocer"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-37",
+  "character": "ゆ",
+  "romaji": "yu",
+  "type": "HIRAGANA",
+  "group": "ya-row",
+  "order": 37,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"u\"nicorn horn in a loop: \"yu\".",
+   "lookalikes": [
+    "ゆ has a loop that crosses a vertical; よ has one short bar and a loop at the bottom."
+   ],
+   "notes": [
+    "Stroke 2 crosses stroke 1 and ends with a hook down the middle."
+   ],
+   "origin": "由",
+   "examples": [
+    {
+     "word": "雪",
+     "kana": "ゆき",
+     "meaning": "snow"
+    },
+    {
+     "word": "夕べ",
+     "kana": "ゆうべ",
+     "meaning": "evening"
+    },
+    {
+     "word": "夕方",
+     "kana": "ゆうがた",
+     "meaning": "evening; dusk"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-38",
+  "character": "よ",
+  "romaji": "yo",
+  "type": "HIRAGANA",
+  "group": "ya-row",
+  "order": 38,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"yo\"-yo on a string.",
+   "lookalikes": [
+    "ま has two bars; よ has one bar on the right side only.",
+    "ゆ has a loop that crosses a vertical; よ has one short bar and a loop at the bottom."
+   ],
+   "origin": "与",
+   "examples": [
+    {
+     "word": "よく",
+     "kana": "よく",
+     "meaning": "often; well"
+    },
+    {
+     "word": "良い",
+     "kana": "よい",
+     "meaning": "good; excellent"
+    },
+    {
+     "word": "横",
+     "kana": "よこ",
+     "meaning": "beside; side"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-39",
+  "character": "ら",
+  "romaji": "ra",
+  "type": "HIRAGANA",
+  "group": "ra-row",
+  "order": 39,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"ra\"bbit sitting with one ear up.",
+   "lookalikes": [
+    "う: dot on top, curve opens to the left. ら: dot on top, curve has a vertical start. つ: no dot, a single wave.",
+    "ら starts with a dot; ろ starts with a horizontal bar.",
+    "ラ is a straighter ら."
+   ],
+   "notes": [
+    "A light tap of the tongue behind the top teeth, between English r, l and d.",
+    "The first stroke is a short dot."
+   ],
+   "origin": "良",
+   "examples": [
+    {
+     "word": "来月",
+     "kana": "らいげつ",
+     "meaning": "next month"
+    },
+    {
+     "word": "来年",
+     "kana": "らいねん",
+     "meaning": "next year"
+    },
+    {
+     "word": "来週",
+     "kana": "らいしゅう",
+     "meaning": "next week"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-40",
+  "character": "り",
+  "romaji": "ri",
+  "type": "HIRAGANA",
+  "group": "ra-row",
+  "order": 40,
+  "details": {
+   "set": "basic",
+   "mnemonic": "\"Ree\"ds by the river.",
+   "lookalikes": [
+    "い: two strokes side by side, the right one shorter. り: two strokes side by side, the right one longer. こ: two strokes on top of each other.",
+    "Hiragana り and katakana リ look very similar."
+   ],
+   "notes": [
+    "A light tap of the tongue behind the top teeth, between English r, l and d.",
+    "Fonts often join the two strokes; by hand it is 2 strokes, the second one longer."
+   ],
+   "origin": "利",
+   "examples": [
+    {
+     "word": "立派",
+     "kana": "りっぱ",
+     "meaning": "splendid; fine"
+    },
+    {
+     "word": "鳥",
+     "kana": "とり",
+     "meaning": "bird"
+    },
+    {
+     "word": "あまり",
+     "kana": "あまり",
+     "meaning": "not very (with negative)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-41",
+  "character": "る",
+  "romaji": "ru",
+  "type": "HIRAGANA",
+  "group": "ra-row",
+  "order": 41,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"loo\"p at the end: る has a loop.",
+   "lookalikes": [
+    "る ends with a loop; ろ does not."
+   ],
+   "notes": [
+    "A light tap of the tongue behind the top teeth, between English r, l and d."
+   ],
+   "origin": "留",
+   "examples": [
+    {
+     "word": "ある",
+     "kana": "ある",
+     "meaning": "to exist (inanimate)"
+    },
+    {
+     "word": "いる",
+     "kana": "いる",
+     "meaning": "to exist (animate)"
+    },
+    {
+     "word": "する",
+     "kana": "する",
+     "meaning": "to do"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-42",
+  "character": "れ",
+  "romaji": "re",
+  "type": "HIRAGANA",
+  "group": "ra-row",
+  "order": 42,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A man kneeling, \"re\"sting.",
+   "lookalikes": [
+    "ね ends with a loop, れ ends with a tail that kicks out, わ ends with a round curve back in."
+   ],
+   "notes": [
+    "A light tap of the tongue behind the top teeth, between English r, l and d."
+   ],
+   "origin": "礼",
+   "examples": [
+    {
+     "word": "零",
+     "kana": "れい",
+     "meaning": "zero"
+    },
+    {
+     "word": "冷蔵庫",
+     "kana": "れいぞうこ",
+     "meaning": "refrigerator"
+    },
+    {
+     "word": "練習",
+     "kana": "れんしゅう",
+     "meaning": "practice"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-43",
+  "character": "ろ",
+  "romaji": "ro",
+  "type": "HIRAGANA",
+  "group": "ra-row",
+  "order": 43,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Like る without the loop: a \"ro\"ad with no end.",
+   "lookalikes": [
+    "る ends with a loop; ろ does not.",
+    "ら starts with a dot; ろ starts with a horizontal bar."
+   ],
+   "notes": [
+    "A light tap of the tongue behind the top teeth, between English r, l and d."
+   ],
+   "origin": "呂",
+   "examples": [
+    {
+     "word": "六",
+     "kana": "ろく",
+     "meaning": "six"
+    },
+    {
+     "word": "廊下",
+     "kana": "ろうか",
+     "meaning": "corridor; hallway"
+    },
+    {
+     "word": "ごろ",
+     "kana": "ごろ",
+     "meaning": "around (time)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-44",
+  "character": "わ",
+  "romaji": "wa",
+  "type": "HIRAGANA",
+  "group": "wa-row",
+  "order": 44,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Like ね without the loop: \"wa\".",
+   "lookalikes": [
+    "ね ends with a loop, れ ends with a tail that kicks out, わ ends with a round curve back in."
+   ],
+   "origin": "和",
+   "examples": [
+    {
+     "word": "若い",
+     "kana": "わかい",
+     "meaning": "young"
+    },
+    {
+     "word": "分かる",
+     "kana": "わかる",
+     "meaning": "to understand"
+    },
+    {
+     "word": "私",
+     "kana": "わたし",
+     "meaning": "I; me"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-45",
+  "character": "を",
+  "romaji": "wo",
+  "type": "HIRAGANA",
+  "group": "wa-row",
+  "order": 45,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A person bending over: \"wo\"!",
+   "notes": [
+    "Said \"o\". It is only used as the particle that marks the object. Type \"wo\" to get it."
+   ],
+   "origin": "遠",
+   "examples": [
+    {
+     "word": "本を読む",
+     "kana": "ほんをよむ",
+     "meaning": "read a book (を = object particle)"
+    },
+    {
+     "word": "水を飲む",
+     "kana": "みずをのむ",
+     "meaning": "drink water"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-46",
+  "character": "ん",
+  "romaji": "n",
+  "type": "HIRAGANA",
+  "group": "n",
+  "order": 46,
+  "details": {
+   "set": "basic",
+   "mnemonic": "The letter \"n\" in cursive.",
+   "notes": [
+    "Sounds like m before b/p/m (さんぽ sampo), like ng before k/g (げんき), and like n before t/d/n/r/z. Before a vowel or y, write n' in romaji (きんえん kin'en)."
+   ],
+   "origin": "无",
+   "examples": [
+    {
+     "word": "さん",
+     "kana": "さん",
+     "meaning": "Mr, Mrs, Miss or Ms"
+    },
+    {
+     "word": "円",
+     "kana": "えん",
+     "meaning": "yen (currency)"
+    },
+    {
+     "word": "人",
+     "kana": "じん",
+     "meaning": "-ian (e.g. Italian); -ite (e.g. Tokyoite)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-47",
+  "character": "が",
+  "romaji": "ga",
+  "type": "HIRAGANA",
+  "group": "ga-row",
+  "order": 47,
+  "details": {
+   "set": "dakuten",
+   "notes": [
+    "In the standard accent, が in the middle of a word is often softened to a nasal \"nga\"; \"ga\" is always understood."
+   ],
+   "examples": [
+    {
+     "word": "月",
+     "kana": "がつ",
+     "meaning": "month (after a number, e.g. 一月 January)"
+    },
+    {
+     "word": "外国",
+     "kana": "がいこく",
+     "meaning": "foreign country"
+    },
+    {
+     "word": "学生",
+     "kana": "がくせい",
+     "meaning": "student"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-48",
+  "character": "ぎ",
+  "romaji": "gi",
+  "type": "HIRAGANA",
+  "group": "ga-row",
+  "order": 48,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "銀行",
+     "kana": "ぎんこう",
+     "meaning": "bank"
+    },
+    {
+     "word": "鍵",
+     "kana": "かぎ",
+     "meaning": "key"
+    },
+    {
+     "word": "過ぎ",
+     "kana": "すぎ",
+     "meaning": "past; after"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-49",
+  "character": "ぐ",
+  "romaji": "gu",
+  "type": "HIRAGANA",
+  "group": "ga-row",
+  "order": 49,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ぐらい",
+     "kana": "ぐらい",
+     "meaning": "about; approximately"
+    },
+    {
+     "word": "脱ぐ",
+     "kana": "ぬぐ",
+     "meaning": "to take off (clothes)"
+    },
+    {
+     "word": "すぐに",
+     "kana": "すぐに",
+     "meaning": "instantly; immediately"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-50",
+  "character": "げ",
+  "romaji": "ge",
+  "type": "HIRAGANA",
+  "group": "ga-row",
+  "order": 50,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "元気",
+     "kana": "げんき",
+     "meaning": "healthy; energetic"
+    },
+    {
+     "word": "玄関",
+     "kana": "げんかん",
+     "meaning": "entrance; front door"
+    },
+    {
+     "word": "月曜日",
+     "kana": "げつようび",
+     "meaning": "Monday"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-51",
+  "character": "ご",
+  "romaji": "go",
+  "type": "HIRAGANA",
+  "group": "ga-row",
+  "order": 51,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ごろ",
+     "kana": "ごろ",
+     "meaning": "around (time)"
+    },
+    {
+     "word": "午後",
+     "kana": "ごご",
+     "meaning": "afternoon; PM"
+    },
+    {
+     "word": "午前",
+     "kana": "ごぜん",
+     "meaning": "morning; AM"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-52",
+  "character": "ざ",
+  "romaji": "za",
+  "type": "HIRAGANA",
+  "group": "za-row",
+  "order": 52,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "雑誌",
+     "kana": "ざっし",
+     "meaning": "magazine"
+    },
+    {
+     "word": "灰皿",
+     "kana": "はいざら",
+     "meaning": "ashtray"
+    },
+    {
+     "word": "残念",
+     "kana": "ざんねん",
+     "meaning": "unfortunate; disappointing"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-53",
+  "character": "じ",
+  "romaji": "ji",
+  "type": "HIRAGANA",
+  "group": "za-row",
+  "order": 53,
+  "details": {
+   "set": "dakuten",
+   "notes": [
+    "Same sound as ぢ (ji); じ is the usual spelling."
+   ],
+   "examples": [
+    {
+     "word": "人",
+     "kana": "じん",
+     "meaning": "-ian (e.g. Italian); -ite (e.g. Tokyoite)"
+    },
+    {
+     "word": "時間",
+     "kana": "じかん",
+     "meaning": "time; hour"
+    },
+    {
+     "word": "辞書",
+     "kana": "じしょ",
+     "meaning": "dictionary"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-54",
+  "character": "ず",
+  "romaji": "zu",
+  "type": "HIRAGANA",
+  "group": "za-row",
+  "order": 54,
+  "details": {
+   "set": "dakuten",
+   "notes": [
+    "Same sound as づ (zu); ず is the usual spelling."
+   ],
+   "examples": [
+    {
+     "word": "ずつ",
+     "kana": "ずつ",
+     "meaning": "apiece; each"
+    },
+    {
+     "word": "地図",
+     "kana": "ちず",
+     "meaning": "map"
+    },
+    {
+     "word": "水",
+     "kana": "みず",
+     "meaning": "water"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-55",
+  "character": "ぜ",
+  "romaji": "ze",
+  "type": "HIRAGANA",
+  "group": "za-row",
+  "order": 55,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "全部",
+     "kana": "ぜんぶ",
+     "meaning": "all; everything"
+    },
+    {
+     "word": "風",
+     "kana": "かぜ",
+     "meaning": "wind"
+    },
+    {
+     "word": "何故",
+     "kana": "なぜ",
+     "meaning": "why; how"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-56",
+  "character": "ぞ",
+  "romaji": "zo",
+  "type": "HIRAGANA",
+  "group": "za-row",
+  "order": 56,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "どうぞ",
+     "kana": "どうぞ",
+     "meaning": "please; go ahead"
+    },
+    {
+     "word": "家族",
+     "kana": "かぞく",
+     "meaning": "family"
+    },
+    {
+     "word": "冷蔵庫",
+     "kana": "れいぞうこ",
+     "meaning": "refrigerator"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-57",
+  "character": "だ",
+  "romaji": "da",
+  "type": "HIRAGANA",
+  "group": "da-row",
+  "order": 57,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "だけ",
+     "kana": "だけ",
+     "meaning": "only; just"
+    },
+    {
+     "word": "台",
+     "kana": "だい",
+     "meaning": "counter for machines"
+    },
+    {
+     "word": "出す",
+     "kana": "だす",
+     "meaning": "to take out; to submit"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-58",
+  "character": "ぢ",
+  "romaji": "ji",
+  "type": "HIRAGANA",
+  "group": "da-row",
+  "order": 58,
+  "details": {
+   "set": "dakuten",
+   "notes": [
+    "Same sound as じ (ji). Used only in a few words: when ち is voiced in a compound (はな+ち → はなぢ) or after ち (ちぢむ)."
+   ],
+   "examples": [
+    {
+     "word": "鼻血",
+     "kana": "はなぢ",
+     "meaning": "nosebleed"
+    },
+    {
+     "word": "縮む",
+     "kana": "ちぢむ",
+     "meaning": "to shrink"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-59",
+  "character": "づ",
+  "romaji": "zu",
+  "type": "HIRAGANA",
+  "group": "da-row",
+  "order": 59,
+  "details": {
+   "set": "dakuten",
+   "notes": [
+    "Same sound as ず (zu). Used only when つ is voiced in a compound (みか+つき → みかづき) or after つ (つづく)."
+   ],
+   "examples": [
+    {
+     "word": "続く",
+     "kana": "つづく",
+     "meaning": "to be continued"
+    },
+    {
+     "word": "続ける",
+     "kana": "つづける",
+     "meaning": "to continue doing ~"
+    },
+    {
+     "word": "片付ける",
+     "kana": "かたづける",
+     "meaning": "to (clean) tidy up (v.t.); to put away"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-60",
+  "character": "で",
+  "romaji": "de",
+  "type": "HIRAGANA",
+  "group": "da-row",
+  "order": 60,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "では",
+     "kana": "では",
+     "meaning": "then; well"
+    },
+    {
+     "word": "でも",
+     "kana": "でも",
+     "meaning": "but; however"
+    },
+    {
+     "word": "出る",
+     "kana": "でる",
+     "meaning": "to go out; to leave"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-61",
+  "character": "ど",
+  "romaji": "do",
+  "type": "HIRAGANA",
+  "group": "da-row",
+  "order": 61,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "どう",
+     "kana": "どう",
+     "meaning": "how"
+    },
+    {
+     "word": "どこ",
+     "kana": "どこ",
+     "meaning": "where"
+    },
+    {
+     "word": "どの",
+     "kana": "どの",
+     "meaning": "which (before noun)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-62",
+  "character": "ば",
+  "romaji": "ba",
+  "type": "HIRAGANA",
+  "group": "ba-row",
+  "order": 62,
+  "details": {
+   "set": "dakuten",
+   "lookalikes": [
+    "ぱ has a small circle (handakuten, p); ば has two dashes (dakuten, b)."
+   ],
+   "examples": [
+    {
+     "word": "晩",
+     "kana": "ばん",
+     "meaning": "evening; night"
+    },
+    {
+     "word": "番号",
+     "kana": "ばんごう",
+     "meaning": "number"
+    },
+    {
+     "word": "晩ご飯",
+     "kana": "ばんごはん",
+     "meaning": "dinner"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-63",
+  "character": "び",
+  "romaji": "bi",
+  "type": "HIRAGANA",
+  "group": "ba-row",
+  "order": 63,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "浴びる",
+     "kana": "あびる",
+     "meaning": "to take (a shower)"
+    },
+    {
+     "word": "花瓶",
+     "kana": "かびん",
+     "meaning": "(flower) vase"
+    },
+    {
+     "word": "字引",
+     "kana": "じびき",
+     "meaning": "dictionary"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-64",
+  "character": "ぶ",
+  "romaji": "bu",
+  "type": "HIRAGANA",
+  "group": "ba-row",
+  "order": 64,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "豚肉",
+     "kana": "ぶたにく",
+     "meaning": "pork"
+    },
+    {
+     "word": "文章",
+     "kana": "ぶんしょう",
+     "meaning": "sentence; article"
+    },
+    {
+     "word": "飛ぶ",
+     "kana": "とぶ",
+     "meaning": "to fly; to jump"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-65",
+  "character": "べ",
+  "romaji": "be",
+  "type": "HIRAGANA",
+  "group": "ba-row",
+  "order": 65,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "便利",
+     "kana": "べんり",
+     "meaning": "convenient"
+    },
+    {
+     "word": "勉強",
+     "kana": "べんきょう",
+     "meaning": "study"
+    },
+    {
+     "word": "勉強する",
+     "kana": "べんきょうする",
+     "meaning": "to study"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-66",
+  "character": "ぼ",
+  "romaji": "bo",
+  "type": "HIRAGANA",
+  "group": "ba-row",
+  "order": 66,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "帽子",
+     "kana": "ぼうし",
+     "meaning": "hat; cap"
+    },
+    {
+     "word": "登る",
+     "kana": "のぼる",
+     "meaning": "to climb"
+    },
+    {
+     "word": "覚える",
+     "kana": "おぼえる",
+     "meaning": "to remember; to memorize"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-67",
+  "character": "ぱ",
+  "romaji": "pa",
+  "type": "HIRAGANA",
+  "group": "pa-row",
+  "order": 67,
+  "details": {
+   "set": "dakuten",
+   "lookalikes": [
+    "ぱ has a small circle (handakuten, p); ば has two dashes (dakuten, b)."
+   ],
+   "examples": [
+    {
+     "word": "立派",
+     "kana": "りっぱ",
+     "meaning": "splendid; fine"
+    },
+    {
+     "word": "酸っぱい",
+     "kana": "すっぱい",
+     "meaning": "sour"
+    },
+    {
+     "word": "先輩",
+     "kana": "せんぱい",
+     "meaning": "senior members of a group"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-68",
+  "character": "ぴ",
+  "romaji": "pi",
+  "type": "HIRAGANA",
+  "group": "pa-row",
+  "order": 68,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "鉛筆",
+     "kana": "えんぴつ",
+     "meaning": "pencil"
+    },
+    {
+     "word": "ぴかぴか",
+     "kana": "ぴかぴか",
+     "meaning": "shiny"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-69",
+  "character": "ぷ",
+  "romaji": "pu",
+  "type": "HIRAGANA",
+  "group": "pa-row",
+  "order": 69,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "切符",
+     "kana": "きっぷ",
+     "meaning": "ticket"
+    },
+    {
+     "word": "天ぷら",
+     "kana": "てんぷら",
+     "meaning": "tempura"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-70",
+  "character": "ぺ",
+  "romaji": "pe",
+  "type": "HIRAGANA",
+  "group": "pa-row",
+  "order": 70,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ぺこぺこ",
+     "kana": "ぺこぺこ",
+     "meaning": "very hungry"
+    },
+    {
+     "word": "ぺらぺら",
+     "kana": "ぺらぺら",
+     "meaning": "fluent (speaking)"
+    },
+    {
+     "word": "一遍",
+     "kana": "いっぺん",
+     "meaning": "once"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-71",
+  "character": "ぽ",
+  "romaji": "po",
+  "type": "HIRAGANA",
+  "group": "pa-row",
+  "order": 71,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "散歩",
+     "kana": "さんぽ",
+     "meaning": "walk; stroll"
+    },
+    {
+     "word": "散歩する",
+     "kana": "さんぽする",
+     "meaning": "to take a walk"
+    },
+    {
+     "word": "文法",
+     "kana": "ぶんぽう",
+     "meaning": "grammar"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-72",
+  "character": "きゃ",
+  "romaji": "kya",
+  "type": "HIRAGANA",
+  "group": "kya-row",
+  "order": 72,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say きゃ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "客",
+     "kana": "きゃく",
+     "meaning": "guest; customer"
+    },
+    {
+     "word": "お客さん",
+     "kana": "おきゃくさん",
+     "meaning": "guest; customer (polite)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-73",
+  "character": "きゅ",
+  "romaji": "kyu",
+  "type": "HIRAGANA",
+  "group": "kya-row",
+  "order": 73,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say きゅ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "九",
+     "kana": "きゅう",
+     "meaning": "nine"
+    },
+    {
+     "word": "給料",
+     "kana": "きゅうりょう",
+     "meaning": "salary"
+    },
+    {
+     "word": "急行",
+     "kana": "きゅうこう",
+     "meaning": "express train or bus"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-74",
+  "character": "きょ",
+  "romaji": "kyo",
+  "type": "HIRAGANA",
+  "group": "kya-row",
+  "order": 74,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say きょ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "今日",
+     "kana": "きょう",
+     "meaning": "today"
+    },
+    {
+     "word": "去年",
+     "kana": "きょねん",
+     "meaning": "last year"
+    },
+    {
+     "word": "教室",
+     "kana": "きょうしつ",
+     "meaning": "classroom"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-75",
+  "character": "しゃ",
+  "romaji": "sha",
+  "type": "HIRAGANA",
+  "group": "sha-row",
+  "order": 75,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say しゃ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "写真",
+     "kana": "しゃしん",
+     "meaning": "photograph"
+    },
+    {
+     "word": "医者",
+     "kana": "いしゃ",
+     "meaning": "doctor"
+    },
+    {
+     "word": "会社",
+     "kana": "かいしゃ",
+     "meaning": "company"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-76",
+  "character": "しゅ",
+  "romaji": "shu",
+  "type": "HIRAGANA",
+  "group": "sha-row",
+  "order": 76,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say しゅ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "週間",
+     "kana": "しゅうかん",
+     "meaning": "week; weekly"
+    },
+    {
+     "word": "宿題",
+     "kana": "しゅくだい",
+     "meaning": "homework"
+    },
+    {
+     "word": "今週",
+     "kana": "こんしゅう",
+     "meaning": "this week"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-77",
+  "character": "しょ",
+  "romaji": "sho",
+  "type": "HIRAGANA",
+  "group": "sha-row",
+  "order": 77,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say しょ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "醤油",
+     "kana": "しょうゆ",
+     "meaning": "soy sauce"
+    },
+    {
+     "word": "食堂",
+     "kana": "しょくどう",
+     "meaning": "cafeteria; dining hall"
+    },
+    {
+     "word": "辞書",
+     "kana": "じしょ",
+     "meaning": "dictionary"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-78",
+  "character": "ちゃ",
+  "romaji": "cha",
+  "type": "HIRAGANA",
+  "group": "cha-row",
+  "order": 78,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ちゃ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "茶色",
+     "kana": "ちゃいろ",
+     "meaning": "light brown; tawny"
+    },
+    {
+     "word": "茶碗",
+     "kana": "ちゃわん",
+     "meaning": "rice bowl; teacup"
+    },
+    {
+     "word": "お茶",
+     "kana": "おちゃ",
+     "meaning": "tea"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-79",
+  "character": "ちゅ",
+  "romaji": "chu",
+  "type": "HIRAGANA",
+  "group": "cha-row",
+  "order": 79,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ちゅ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "中",
+     "kana": "ちゅう",
+     "meaning": "medium; average"
+    },
+    {
+     "word": "注意",
+     "kana": "ちゅうい",
+     "meaning": "attention; caution"
+    },
+    {
+     "word": "注射",
+     "kana": "ちゅうしゃ",
+     "meaning": "injection"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-80",
+  "character": "ちょ",
+  "romaji": "cho",
+  "type": "HIRAGANA",
+  "group": "cha-row",
+  "order": 80,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ちょ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "ちょっと",
+     "kana": "ちょっと",
+     "meaning": "a bit; slightly"
+    },
+    {
+     "word": "丁度",
+     "kana": "ちょうど",
+     "meaning": "just; right"
+    },
+    {
+     "word": "ちょっと待ってください",
+     "kana": "ちょっとまってください",
+     "meaning": "please wait a moment"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-81",
+  "character": "にゃ",
+  "romaji": "nya",
+  "type": "HIRAGANA",
+  "group": "nya-row",
+  "order": 81,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say にゃ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "こんにゃく",
+     "kana": "こんにゃく",
+     "meaning": "konjac (food)"
+    },
+    {
+     "word": "にゃあ",
+     "kana": "にゃあ",
+     "meaning": "meow"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-82",
+  "character": "にゅ",
+  "romaji": "nyu",
+  "type": "HIRAGANA",
+  "group": "nya-row",
+  "order": 82,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say にゅ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "牛乳",
+     "kana": "ぎゅうにゅう",
+     "meaning": "milk"
+    },
+    {
+     "word": "入学",
+     "kana": "にゅうがくする",
+     "meaning": "entry to school or university"
+    },
+    {
+     "word": "入院",
+     "kana": "にゅういんする",
+     "meaning": "hospitalization"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-83",
+  "character": "にょ",
+  "romaji": "nyo",
+  "type": "HIRAGANA",
+  "group": "nya-row",
+  "order": 83,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say にょ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "にょろにょろ",
+     "kana": "にょろにょろ",
+     "meaning": "wriggling (like a snake)"
+    },
+    {
+     "word": "女房",
+     "kana": "にょうぼう",
+     "meaning": "wife (casual, old-fashioned)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-84",
+  "character": "ひゃ",
+  "romaji": "hya",
+  "type": "HIRAGANA",
+  "group": "hya-row",
+  "order": 84,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ひゃ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "百",
+     "kana": "ひゃく",
+     "meaning": "hundred"
+    },
+    {
+     "word": "百円",
+     "kana": "ひゃくえん",
+     "meaning": "100 yen"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-85",
+  "character": "ひゅ",
+  "romaji": "hyu",
+  "type": "HIRAGANA",
+  "group": "hya-row",
+  "order": 85,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ひゅ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "ひゅうひゅう",
+     "kana": "ひゅうひゅう",
+     "meaning": "whistling (of wind)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-86",
+  "character": "ひょ",
+  "romaji": "hyo",
+  "type": "HIRAGANA",
+  "group": "hya-row",
+  "order": 86,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ひょ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "表",
+     "kana": "ひょう",
+     "meaning": "table; chart"
+    },
+    {
+     "word": "表紙",
+     "kana": "ひょうし",
+     "meaning": "book cover"
+    },
+    {
+     "word": "ひょっとして",
+     "kana": "ひょっとして",
+     "meaning": "by any chance"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-87",
+  "character": "みゃ",
+  "romaji": "mya",
+  "type": "HIRAGANA",
+  "group": "mya-row",
+  "order": 87,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say みゃ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "脈",
+     "kana": "みゃく",
+     "meaning": "pulse"
+    },
+    {
+     "word": "山脈",
+     "kana": "さんみゃく",
+     "meaning": "mountain range"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-88",
+  "character": "みゅ",
+  "romaji": "myu",
+  "type": "HIRAGANA",
+  "group": "mya-row",
+  "order": 88,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say みゅ in the time of one kana."
+   ]
+  }
+ },
+ {
+  "id": "h-89",
+  "character": "みょ",
+  "romaji": "myo",
+  "type": "HIRAGANA",
+  "group": "mya-row",
+  "order": 89,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say みょ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "名字",
+     "kana": "みょうじ",
+     "meaning": "family name"
+    },
+    {
+     "word": "明日",
+     "kana": "みょうにち",
+     "meaning": "tomorrow (formal)"
+    },
+    {
+     "word": "奇妙",
+     "kana": "きみょう",
+     "meaning": "strange"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-90",
+  "character": "りゃ",
+  "romaji": "rya",
+  "type": "HIRAGANA",
+  "group": "rya-row",
+  "order": 90,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say りゃ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "略",
+     "kana": "りゃく",
+     "meaning": "abbreviation"
+    },
+    {
+     "word": "省略",
+     "kana": "しょうりゃく",
+     "meaning": "omission"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-91",
+  "character": "りゅ",
+  "romaji": "ryu",
+  "type": "HIRAGANA",
+  "group": "rya-row",
+  "order": 91,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say りゅ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "留学生",
+     "kana": "りゅうがくせい",
+     "meaning": "exchange student"
+    },
+    {
+     "word": "竜",
+     "kana": "りゅう",
+     "meaning": "dragon"
+    },
+    {
+     "word": "流行",
+     "kana": "りゅうこう",
+     "meaning": "fashion; trend"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-92",
+  "character": "りょ",
+  "romaji": "ryo",
+  "type": "HIRAGANA",
+  "group": "rya-row",
+  "order": 92,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say りょ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "料理",
+     "kana": "りょうり",
+     "meaning": "cooking; cuisine"
+    },
+    {
+     "word": "旅行",
+     "kana": "りょこう",
+     "meaning": "travel; trip"
+    },
+    {
+     "word": "両親",
+     "kana": "りょうしん",
+     "meaning": "parents"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-93",
+  "character": "ぎゃ",
+  "romaji": "gya",
+  "type": "HIRAGANA",
+  "group": "gya-row",
+  "order": 93,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ぎゃ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "逆",
+     "kana": "ぎゃく",
+     "meaning": "reverse; opposite"
+    },
+    {
+     "word": "逆転",
+     "kana": "ぎゃくてん",
+     "meaning": "turnaround"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-94",
+  "character": "ぎゅ",
+  "romaji": "gyu",
+  "type": "HIRAGANA",
+  "group": "gya-row",
+  "order": 94,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ぎゅ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "牛肉",
+     "kana": "ぎゅうにく",
+     "meaning": "beef"
+    },
+    {
+     "word": "牛乳",
+     "kana": "ぎゅうにゅう",
+     "meaning": "milk"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-95",
+  "character": "ぎょ",
+  "romaji": "gyo",
+  "type": "HIRAGANA",
+  "group": "gya-row",
+  "order": 95,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ぎょ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "授業",
+     "kana": "じゅぎょう",
+     "meaning": "class; lesson"
+    },
+    {
+     "word": "人形",
+     "kana": "にんぎょう",
+     "meaning": "doll; figure"
+    },
+    {
+     "word": "産業",
+     "kana": "さんぎょう",
+     "meaning": "industry"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-96",
+  "character": "じゃ",
+  "romaji": "ja",
+  "type": "HIRAGANA",
+  "group": "ja-row",
+  "order": 96,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say じゃ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "じゃあ",
+     "kana": "じゃあ",
+     "meaning": "then; well"
+    },
+    {
+     "word": "神社",
+     "kana": "じんじゃ",
+     "meaning": "shrine"
+    },
+    {
+     "word": "邪魔",
+     "kana": "じゃま",
+     "meaning": "hindrance; intrusion"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-97",
+  "character": "じゅ",
+  "romaji": "ju",
+  "type": "HIRAGANA",
+  "group": "ja-row",
+  "order": 97,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say じゅ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "十",
+     "kana": "じゅう",
+     "meaning": "10; ten"
+    },
+    {
+     "word": "授業",
+     "kana": "じゅぎょう",
+     "meaning": "class; lesson"
+    },
+    {
+     "word": "準備",
+     "kana": "じゅんび",
+     "meaning": "preparation"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-98",
+  "character": "じょ",
+  "romaji": "jo",
+  "type": "HIRAGANA",
+  "group": "ja-row",
+  "order": 98,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say じょ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "上手",
+     "kana": "じょうず",
+     "meaning": "skilled; good at"
+    },
+    {
+     "word": "丈夫",
+     "kana": "じょうぶ",
+     "meaning": "durable; strong"
+    },
+    {
+     "word": "誕生日",
+     "kana": "たんじょうび",
+     "meaning": "birthday"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-99",
+  "character": "びゃ",
+  "romaji": "bya",
+  "type": "HIRAGANA",
+  "group": "bya-row",
+  "order": 99,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say びゃ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "三百",
+     "kana": "さんびゃく",
+     "meaning": "three hundred"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-100",
+  "character": "びゅ",
+  "romaji": "byu",
+  "type": "HIRAGANA",
+  "group": "bya-row",
+  "order": 100,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say びゅ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "びゅうびゅう",
+     "kana": "びゅうびゅう",
+     "meaning": "howling (of strong wind)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-101",
+  "character": "びょ",
+  "romaji": "byo",
+  "type": "HIRAGANA",
+  "group": "bya-row",
+  "order": 101,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say びょ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "病気",
+     "kana": "びょうき",
+     "meaning": "illness; sickness"
+    },
+    {
+     "word": "病院",
+     "kana": "びょういん",
+     "meaning": "hospital"
+    },
+    {
+     "word": "秒",
+     "kana": "びょう",
+     "meaning": "second (time)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-102",
+  "character": "ぴゃ",
+  "romaji": "pya",
+  "type": "HIRAGANA",
+  "group": "pya-row",
+  "order": 102,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ぴゃ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "六百",
+     "kana": "ろっぴゃく",
+     "meaning": "six hundred"
+    },
+    {
+     "word": "八百",
+     "kana": "はっぴゃく",
+     "meaning": "eight hundred"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-103",
+  "character": "ぴゅ",
+  "romaji": "pyu",
+  "type": "HIRAGANA",
+  "group": "pya-row",
+  "order": 103,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ぴゅ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "ぴゅう",
+     "kana": "ぴゅう",
+     "meaning": "whoosh"
+    }
+   ]
+  }
+ },
+ {
+  "id": "h-104",
+  "character": "ぴょ",
+  "romaji": "pyo",
+  "type": "HIRAGANA",
+  "group": "pya-row",
+  "order": 104,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ぴょ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "発表",
+     "kana": "はっぴょう",
+     "meaning": "announcement; presentation"
+    },
+    {
+     "word": "ぴょんぴょん",
+     "kana": "ぴょんぴょん",
+     "meaning": "hopping"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-1",
+  "character": "ア",
+  "romaji": "a",
+  "type": "KATAKANA",
+  "group": "a-row",
+  "order": 1,
+  "details": {
+   "set": "basic",
+   "mnemonic": "An \"a\"xe.",
+   "lookalikes": [
+    "ア has a stroke going down to the left; マ has a short dot."
+   ],
+   "origin": "阿",
+   "examples": [
+    {
+     "word": "アパート",
+     "kana": "アパート",
+     "meaning": "apartment building; apartment block"
+    },
+    {
+     "word": "ドア",
+     "kana": "ドア",
+     "meaning": "door"
+    },
+    {
+     "word": "アルバイト",
+     "kana": "アルバイト",
+     "meaning": "part-time job"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-2",
+  "character": "イ",
+  "romaji": "i",
+  "type": "KATAKANA",
+  "group": "a-row",
+  "order": 2,
+  "details": {
+   "set": "basic",
+   "mnemonic": "An \"ea\"gle on one leg.",
+   "origin": "伊",
+   "examples": [
+    {
+     "word": "トイレ",
+     "kana": "トイレ",
+     "meaning": "toilet; bathroom"
+    },
+    {
+     "word": "ナイフ",
+     "kana": "ナイフ",
+     "meaning": "knife"
+    },
+    {
+     "word": "ネクタイ",
+     "kana": "ネクタイ",
+     "meaning": "necktie"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-3",
+  "character": "ウ",
+  "romaji": "u",
+  "type": "KATAKANA",
+  "group": "a-row",
+  "order": 3,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Like う with a roof: \"u\".",
+   "lookalikes": [
+    "ウ: dot and roof. ワ: roof only. フ: one stroke, no left side. ラ: short bar on top of フ.",
+    "ウ is う with a roof shape."
+   ],
+   "notes": [
+    "Lips are not rounded much; a short, relaxed \"oo\"."
+   ],
+   "origin": "宇",
+   "examples": [
+    {
+     "word": "アナウンサー",
+     "kana": "アナウンサー",
+     "meaning": "announcer"
+    },
+    {
+     "word": "ウイスキー",
+     "kana": "ウイスキー",
+     "meaning": "whisky"
+    },
+    {
+     "word": "ウール",
+     "kana": "ウール",
+     "meaning": "wool"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-4",
+  "character": "エ",
+  "romaji": "e",
+  "type": "KATAKANA",
+  "group": "a-row",
+  "order": 4,
+  "details": {
+   "set": "basic",
+   "mnemonic": "An \"e\"levator going up and down.",
+   "lookalikes": [
+    "Katakana エ (e) vs kanji 工 (craft)."
+   ],
+   "origin": "江",
+   "examples": [
+    {
+     "word": "エレベーター",
+     "kana": "エレベーター",
+     "meaning": "elevator"
+    },
+    {
+     "word": "エアコン",
+     "kana": "エアコン",
+     "meaning": "air conditioner"
+    },
+    {
+     "word": "エスカレーター",
+     "kana": "エスカレーター",
+     "meaning": "escalator"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-5",
+  "character": "オ",
+  "romaji": "o",
+  "type": "KATAKANA",
+  "group": "a-row",
+  "order": 5,
+  "details": {
+   "set": "basic",
+   "mnemonic": "An \"o\"ar crossing a boat.",
+   "origin": "於",
+   "examples": [
+    {
+     "word": "ラジオ",
+     "kana": "ラジオ",
+     "meaning": "radio"
+    },
+    {
+     "word": "タオル",
+     "kana": "タオル",
+     "meaning": "towel"
+    },
+    {
+     "word": "ラジオカセット",
+     "kana": "ラジオカセット",
+     "meaning": "radio-cassette; tape recorder"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-6",
+  "character": "カ",
+  "romaji": "ka",
+  "type": "KATAKANA",
+  "group": "ka-row",
+  "order": 6,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Like か without the dot: \"ka\".",
+   "lookalikes": [
+    "Katakana カ is hiragana か without the dot.",
+    "Katakana カ (ka) vs kanji 力 (power); the kanji is a little bigger and taller in print."
+   ],
+   "origin": "加",
+   "examples": [
+    {
+     "word": "カップ",
+     "kana": "カップ",
+     "meaning": "cup (drinking vessel, measure, brassiere, prize, etc.)"
+    },
+    {
+     "word": "カメラ",
+     "kana": "カメラ",
+     "meaning": "camera"
+    },
+    {
+     "word": "カレー",
+     "kana": "カレー",
+     "meaning": "curry"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-7",
+  "character": "キ",
+  "romaji": "ki",
+  "type": "KATAKANA",
+  "group": "ka-row",
+  "order": 7,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"key\" with two teeth.",
+   "lookalikes": [
+    "Katakana キ is hiragana き without the bottom curve."
+   ],
+   "origin": "幾",
+   "examples": [
+    {
+     "word": "キロ",
+     "kana": "キロ",
+     "meaning": "kilo-; 10^3"
+    },
+    {
+     "word": "キログラム",
+     "kana": "キログラム",
+     "meaning": "kilogram; kilogramme"
+    },
+    {
+     "word": "キロメートル",
+     "kana": "キロメートル",
+     "meaning": "kilometer; kilometre"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-8",
+  "character": "ク",
+  "romaji": "ku",
+  "type": "KATAKANA",
+  "group": "ka-row",
+  "order": 8,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"coo\"kie with a bite taken.",
+   "lookalikes": [
+    "ク: two strokes. ケ: the second stroke crosses and a third goes down. タ: ク with a short stroke inside."
+   ],
+   "origin": "久",
+   "examples": [
+    {
+     "word": "クラス",
+     "kana": "クラス",
+     "meaning": "class"
+    },
+    {
+     "word": "タクシー",
+     "kana": "タクシー",
+     "meaning": "taxi"
+    },
+    {
+     "word": "ネクタイ",
+     "kana": "ネクタイ",
+     "meaning": "necktie"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-9",
+  "character": "ケ",
+  "romaji": "ke",
+  "type": "KATAKANA",
+  "group": "ka-row",
+  "order": 9,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"ke\"tchup bottle pouring.",
+   "lookalikes": [
+    "ク: two strokes. ケ: the second stroke crosses and a third goes down. タ: ク with a short stroke inside."
+   ],
+   "origin": "介",
+   "examples": [
+    {
+     "word": "ポケット",
+     "kana": "ポケット",
+     "meaning": "pocket"
+    },
+    {
+     "word": "ケーキ",
+     "kana": "ケーキ",
+     "meaning": "cake"
+    },
+    {
+     "word": "スーツケース",
+     "kana": "スーツケース",
+     "meaning": "suitcase"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-10",
+  "character": "コ",
+  "romaji": "ko",
+  "type": "KATAKANA",
+  "group": "ka-row",
+  "order": 10,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"co\"rner of a box.",
+   "lookalikes": [
+    "コ: open on the left. ユ: open on the top-left, with a long bottom bar. ロ: closed square."
+   ],
+   "origin": "己",
+   "examples": [
+    {
+     "word": "コップ",
+     "kana": "コップ",
+     "meaning": "cup; glass"
+    },
+    {
+     "word": "コート",
+     "kana": "コート",
+     "meaning": "coat"
+    },
+    {
+     "word": "コーヒー",
+     "kana": "コーヒー",
+     "meaning": "coffee"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-11",
+  "character": "サ",
+  "romaji": "sa",
+  "type": "KATAKANA",
+  "group": "sa-row",
+  "order": 11,
+  "details": {
+   "set": "basic",
+   "mnemonic": "\"Sa\"lad tongs.",
+   "lookalikes": [
+    "セ has one vertical with a hook; サ has two verticals."
+   ],
+   "origin": "散",
+   "examples": [
+    {
+     "word": "サッカー",
+     "kana": "サッカー",
+     "meaning": "soccer"
+    },
+    {
+     "word": "サンドイッチ",
+     "kana": "サンドイッチ",
+     "meaning": "sandwich"
+    },
+    {
+     "word": "サラダ",
+     "kana": "サラダ",
+     "meaning": "salad"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-12",
+  "character": "シ",
+  "romaji": "shi",
+  "type": "KATAKANA",
+  "group": "sa-row",
+  "order": 12,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A smiling face looking left: \"she\".",
+   "lookalikes": [
+    "シ: dots stacked on the left, long stroke goes up from the bottom. ツ: dots side by side on top, long stroke goes down from the top."
+   ],
+   "notes": [
+    "Like English \"she\".",
+    "The two dots are stacked, and the long stroke goes from bottom-left up to the right."
+   ],
+   "origin": "之",
+   "examples": [
+    {
+     "word": "タクシー",
+     "kana": "タクシー",
+     "meaning": "taxi"
+    },
+    {
+     "word": "シーツ",
+     "kana": "シーツ",
+     "meaning": "bed sheet"
+    },
+    {
+     "word": "シール",
+     "kana": "シール",
+     "meaning": "sticker"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-13",
+  "character": "ス",
+  "romaji": "su",
+  "type": "KATAKANA",
+  "group": "sa-row",
+  "order": 13,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"su\"perhero cape.",
+   "lookalikes": [
+    "ヌ has an extra short stroke crossing the middle; ス does not."
+   ],
+   "origin": "須",
+   "examples": [
+    {
+     "word": "スカート",
+     "kana": "スカート",
+     "meaning": "skirt"
+    },
+    {
+     "word": "ストーブ",
+     "kana": "ストーブ",
+     "meaning": "heater (from stove)"
+    },
+    {
+     "word": "スプーン",
+     "kana": "スプーン",
+     "meaning": "spoon"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-14",
+  "character": "セ",
+  "romaji": "se",
+  "type": "KATAKANA",
+  "group": "sa-row",
+  "order": 14,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Like せ: \"se\".",
+   "lookalikes": [
+    "セ has one vertical with a hook; サ has two verticals.",
+    "セ is a simpler, straighter せ."
+   ],
+   "origin": "世",
+   "examples": [
+    {
+     "word": "セーター",
+     "kana": "セーター",
+     "meaning": "sweater"
+    },
+    {
+     "word": "ラジカセ",
+     "kana": "ラジカセ",
+     "meaning": "radio-cassette player"
+    },
+    {
+     "word": "ラジオカセット",
+     "kana": "ラジオカセット",
+     "meaning": "radio-cassette; tape recorder"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-15",
+  "character": "ソ",
+  "romaji": "so",
+  "type": "KATAKANA",
+  "group": "sa-row",
+  "order": 15,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A needle \"sewing\": \"so\".",
+   "lookalikes": [
+    "ソ: both strokes go down, the short one on top. ン: the short one on the left, the long stroke goes up from the bottom."
+   ],
+   "notes": [
+    "Short stroke on top, long stroke from top-right down to the left."
+   ],
+   "origin": "曽",
+   "examples": [
+    {
+     "word": "パソコン",
+     "kana": "パソコン",
+     "meaning": "computer"
+    },
+    {
+     "word": "ソフト",
+     "kana": "ソフト",
+     "meaning": "soft; soft hat"
+    },
+    {
+     "word": "ガソリン",
+     "kana": "ガソリン",
+     "meaning": "gasoline; petrol"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-16",
+  "character": "タ",
+  "romaji": "ta",
+  "type": "KATAKANA",
+  "group": "ta-row",
+  "order": 16,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Like ク with an extra line: \"ta\".",
+   "lookalikes": [
+    "ク: two strokes. ケ: the second stroke crosses and a third goes down. タ: ク with a short stroke inside.",
+    "Katakana タ (ta) vs kanji 夕 (evening)."
+   ],
+   "origin": "多",
+   "examples": [
+    {
+     "word": "タクシー",
+     "kana": "タクシー",
+     "meaning": "taxi"
+    },
+    {
+     "word": "ギター",
+     "kana": "ギター",
+     "meaning": "guitar"
+    },
+    {
+     "word": "バター",
+     "kana": "バター",
+     "meaning": "butter"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-17",
+  "character": "チ",
+  "romaji": "chi",
+  "type": "KATAKANA",
+  "group": "ta-row",
+  "order": 17,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"chee\"rleader with arms out.",
+   "lookalikes": [
+    "チ: slanted top + cross bar + down stroke. テ: two flat bars + down stroke. ナ: one cross bar + slanted stroke."
+   ],
+   "notes": [
+    "Like \"chee\" in \"cheese\"."
+   ],
+   "origin": "千",
+   "examples": [
+    {
+     "word": "マッチ",
+     "kana": "マッチ",
+     "meaning": "match (for lighting)"
+    },
+    {
+     "word": "ハンカチ",
+     "kana": "ハンカチ",
+     "meaning": "handkerchief"
+    },
+    {
+     "word": "サンドイッチ",
+     "kana": "サンドイッチ",
+     "meaning": "sandwich"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-18",
+  "character": "ツ",
+  "romaji": "tsu",
+  "type": "KATAKANA",
+  "group": "ta-row",
+  "order": 18,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Two eyes on top looking up: \"tsu\".",
+   "lookalikes": [
+    "シ: dots stacked on the left, long stroke goes up from the bottom. ツ: dots side by side on top, long stroke goes down from the top."
+   ],
+   "notes": [
+    "\"ts\" as in \"cats\" + u.",
+    "The two dots are side by side, and the long stroke goes from top-right down to the left."
+   ],
+   "origin": "川",
+   "examples": [
+    {
+     "word": "シャツ",
+     "kana": "シャツ",
+     "meaning": "shirt"
+    },
+    {
+     "word": "スポーツ",
+     "kana": "スポーツ",
+     "meaning": "sports"
+    },
+    {
+     "word": "ワイシャツ",
+     "kana": "ワイシャツ",
+     "meaning": "shirt; business shirt"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-19",
+  "character": "テ",
+  "romaji": "te",
+  "type": "KATAKANA",
+  "group": "ta-row",
+  "order": 19,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"te\"lephone pole.",
+   "lookalikes": [
+    "チ: slanted top + cross bar + down stroke. テ: two flat bars + down stroke. ナ: one cross bar + slanted stroke."
+   ],
+   "origin": "天",
+   "examples": [
+    {
+     "word": "テスト",
+     "kana": "テスト",
+     "meaning": "test"
+    },
+    {
+     "word": "テープ",
+     "kana": "テープ",
+     "meaning": "tape"
+    },
+    {
+     "word": "テレビ",
+     "kana": "テレビ",
+     "meaning": "television"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-20",
+  "character": "ト",
+  "romaji": "to",
+  "type": "KATAKANA",
+  "group": "ta-row",
+  "order": 20,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"to\"tem pole with one arm.",
+   "lookalikes": [
+    "Katakana ト (to) vs kanji 卜 (divination)."
+   ],
+   "origin": "止",
+   "examples": [
+    {
+     "word": "トイレ",
+     "kana": "トイレ",
+     "meaning": "toilet; bathroom"
+    },
+    {
+     "word": "コート",
+     "kana": "コート",
+     "meaning": "coat"
+    },
+    {
+     "word": "テスト",
+     "kana": "テスト",
+     "meaning": "test"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-21",
+  "character": "ナ",
+  "romaji": "na",
+  "type": "KATAKANA",
+  "group": "na-row",
+  "order": 21,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"na\"il through a board.",
+   "lookalikes": [
+    "チ: slanted top + cross bar + down stroke. テ: two flat bars + down stroke. ナ: one cross bar + slanted stroke."
+   ],
+   "origin": "奈",
+   "examples": [
+    {
+     "word": "ナイフ",
+     "kana": "ナイフ",
+     "meaning": "knife"
+    },
+    {
+     "word": "バナナ",
+     "kana": "バナナ",
+     "meaning": "banana"
+    },
+    {
+     "word": "アナウンサー",
+     "kana": "アナウンサー",
+     "meaning": "announcer"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-22",
+  "character": "ニ",
+  "romaji": "ni",
+  "type": "KATAKANA",
+  "group": "na-row",
+  "order": 22,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Two lines, like に without the stick: \"ni\".",
+   "lookalikes": [
+    "ニ is に without the left stroke.",
+    "Katakana ニ (ni) vs kanji 二 (two)."
+   ],
+   "origin": "二",
+   "examples": [
+    {
+     "word": "テニス",
+     "kana": "テニス",
+     "meaning": "tennis"
+    },
+    {
+     "word": "ミニ",
+     "kana": "ミニ",
+     "meaning": "mini"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-23",
+  "character": "ヌ",
+  "romaji": "nu",
+  "type": "KATAKANA",
+  "group": "na-row",
+  "order": 23,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Chopsticks picking \"nu\"dles.",
+   "lookalikes": [
+    "ヌ has an extra short stroke crossing the middle; ス does not."
+   ],
+   "origin": "奴",
+   "examples": [
+    {
+     "word": "カヌー",
+     "kana": "カヌー",
+     "meaning": "canoe"
+    },
+    {
+     "word": "ヌードル",
+     "kana": "ヌードル",
+     "meaning": "noodles"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-24",
+  "character": "ネ",
+  "romaji": "ne",
+  "type": "KATAKANA",
+  "group": "na-row",
+  "order": 24,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A person wearing a \"ne\"cktie.",
+   "lookalikes": [
+    "ホ: cross with two dots at the bottom. ネ: a dot on top, and only one dot at the bottom."
+   ],
+   "notes": [
+    "4 strokes in standard textbooks."
+   ],
+   "origin": "祢",
+   "examples": [
+    {
+     "word": "ネクタイ",
+     "kana": "ネクタイ",
+     "meaning": "necktie"
+    },
+    {
+     "word": "ネット",
+     "kana": "ネット",
+     "meaning": "net; the internet"
+    },
+    {
+     "word": "ネックレス",
+     "kana": "ネックレス",
+     "meaning": "necklace"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-25",
+  "character": "ノ",
+  "romaji": "no",
+  "type": "KATAKANA",
+  "group": "na-row",
+  "order": 25,
+  "details": {
+   "set": "basic",
+   "mnemonic": "One slash: \"no!\"",
+   "lookalikes": [
+    "メ is ノ with an extra short stroke crossing it."
+   ],
+   "origin": "乃",
+   "examples": [
+    {
+     "word": "ノート",
+     "kana": "ノート",
+     "meaning": "notebook"
+    },
+    {
+     "word": "ピアノ",
+     "kana": "ピアノ",
+     "meaning": "piano"
+    },
+    {
+     "word": "ノック",
+     "kana": "ノック",
+     "meaning": "knock"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-26",
+  "character": "ハ",
+  "romaji": "ha",
+  "type": "KATAKANA",
+  "group": "ha-row",
+  "order": 26,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"ha\"t seen from the side: two lines apart.",
+   "lookalikes": [
+    "ハ: two separate strokes. ヘ: one stroke like a roof.",
+    "Katakana ハ (ha) vs kanji 八 (eight)."
+   ],
+   "origin": "八",
+   "examples": [
+    {
+     "word": "ハンカチ",
+     "kana": "ハンカチ",
+     "meaning": "handkerchief"
+    },
+    {
+     "word": "ハンバーグ",
+     "kana": "ハンバーグ",
+     "meaning": "hamburger steak"
+    },
+    {
+     "word": "ハム",
+     "kana": "ハム",
+     "meaning": "ham"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-27",
+  "character": "ヒ",
+  "romaji": "hi",
+  "type": "KATAKANA",
+  "group": "ha-row",
+  "order": 27,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"he\"el with a spike.",
+   "origin": "比",
+   "examples": [
+    {
+     "word": "コーヒー",
+     "kana": "コーヒー",
+     "meaning": "coffee"
+    },
+    {
+     "word": "ヒーター",
+     "kana": "ヒーター",
+     "meaning": "heater"
+    },
+    {
+     "word": "ヒント",
+     "kana": "ヒント",
+     "meaning": "hint"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-28",
+  "character": "フ",
+  "romaji": "fu",
+  "type": "KATAKANA",
+  "group": "ha-row",
+  "order": 28,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Mount \"Fu\"ji's top.",
+   "lookalikes": [
+    "ウ: dot and roof. ワ: roof only. フ: one stroke, no left side. ラ: short bar on top of フ."
+   ],
+   "notes": [
+    "Between English \"f\" and \"h\": blow air through slightly rounded lips; teeth do not touch the lip."
+   ],
+   "origin": "不",
+   "examples": [
+    {
+     "word": "ナイフ",
+     "kana": "ナイフ",
+     "meaning": "knife"
+    },
+    {
+     "word": "ソフト",
+     "kana": "ソフト",
+     "meaning": "soft; soft hat"
+    },
+    {
+     "word": "アフリカ",
+     "kana": "アフリカ",
+     "meaning": "Africa"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-29",
+  "character": "ヘ",
+  "romaji": "he",
+  "type": "KATAKANA",
+  "group": "ha-row",
+  "order": 29,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Same as へ: \"he\".",
+   "lookalikes": [
+    "ハ: two separate strokes. ヘ: one stroke like a roof.",
+    "Hiragana へ and katakana ヘ look almost the same; the script of the word tells you which."
+   ],
+   "origin": "部",
+   "examples": [
+    {
+     "word": "ヘア",
+     "kana": "ヘア",
+     "meaning": "hair (style)"
+    },
+    {
+     "word": "ヘリコプター",
+     "kana": "ヘリコプター",
+     "meaning": "helicopter"
+    },
+    {
+     "word": "ヘルメット",
+     "kana": "ヘルメット",
+     "meaning": "helmet"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-30",
+  "character": "ホ",
+  "romaji": "ho",
+  "type": "KATAKANA",
+  "group": "ha-row",
+  "order": 30,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A pole with wires on both sides: \"ho\"ld on!",
+   "lookalikes": [
+    "ホ: cross with two dots at the bottom. ネ: a dot on top, and only one dot at the bottom."
+   ],
+   "origin": "保",
+   "examples": [
+    {
+     "word": "ホテル",
+     "kana": "ホテル",
+     "meaning": "hotel"
+    },
+    {
+     "word": "ホーム",
+     "kana": "ホーム",
+     "meaning": "platform; home"
+    },
+    {
+     "word": "ホット",
+     "kana": "ホット",
+     "meaning": "hot (drink)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-31",
+  "character": "マ",
+  "romaji": "ma",
+  "type": "KATAKANA",
+  "group": "ma-row",
+  "order": 31,
+  "details": {
+   "set": "basic",
+   "mnemonic": "\"Ma\"'s apron.",
+   "lookalikes": [
+    "マ: the dot is in the middle, under a bar. ム: a triangle with a dot on the right.",
+    "ア has a stroke going down to the left; マ has a short dot."
+   ],
+   "origin": "万",
+   "examples": [
+    {
+     "word": "マッチ",
+     "kana": "マッチ",
+     "meaning": "match (for lighting)"
+    },
+    {
+     "word": "マスク",
+     "kana": "マスク",
+     "meaning": "mask"
+    },
+    {
+     "word": "トマト",
+     "kana": "トマト",
+     "meaning": "tomato"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-32",
+  "character": "ミ",
+  "romaji": "mi",
+  "type": "KATAKANA",
+  "group": "ma-row",
+  "order": 32,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Three lines: \"mi\"nus three times.",
+   "origin": "三",
+   "examples": [
+    {
+     "word": "ミルク",
+     "kana": "ミルク",
+     "meaning": "milk"
+    },
+    {
+     "word": "ミス",
+     "kana": "ミス",
+     "meaning": "mistake"
+    },
+    {
+     "word": "ハミング",
+     "kana": "ハミング",
+     "meaning": "humming"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-33",
+  "character": "ム",
+  "romaji": "mu",
+  "type": "KATAKANA",
+  "group": "ma-row",
+  "order": 33,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A cow's face: \"mu\".",
+   "lookalikes": [
+    "マ: the dot is in the middle, under a bar. ム: a triangle with a dot on the right."
+   ],
+   "origin": "牟",
+   "examples": [
+    {
+     "word": "グラム",
+     "kana": "グラム",
+     "meaning": "gram; gramme"
+    },
+    {
+     "word": "フィルム",
+     "kana": "フィルム",
+     "meaning": "film"
+    },
+    {
+     "word": "キログラム",
+     "kana": "キログラム",
+     "meaning": "kilogram; kilogramme"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-34",
+  "character": "メ",
+  "romaji": "me",
+  "type": "KATAKANA",
+  "group": "ma-row",
+  "order": 34,
+  "details": {
+   "set": "basic",
+   "mnemonic": "An X on a map: \"me\"et here.",
+   "lookalikes": [
+    "メ is ノ with an extra short stroke crossing it."
+   ],
+   "origin": "女",
+   "examples": [
+    {
+     "word": "カメラ",
+     "kana": "カメラ",
+     "meaning": "camera"
+    },
+    {
+     "word": "キロメートル",
+     "kana": "キロメートル",
+     "meaning": "kilometer; kilometre"
+    },
+    {
+     "word": "ラーメン",
+     "kana": "ラーメン",
+     "meaning": "ramen"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-35",
+  "character": "モ",
+  "romaji": "mo",
+  "type": "KATAKANA",
+  "group": "ma-row",
+  "order": 35,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Like も: \"mo\".",
+   "lookalikes": [
+    "モ is a straighter も; the bars stay inside."
+   ],
+   "origin": "毛",
+   "examples": [
+    {
+     "word": "メモ",
+     "kana": "メモ",
+     "meaning": "memo; note"
+    },
+    {
+     "word": "レモン",
+     "kana": "レモン",
+     "meaning": "lemon"
+    },
+    {
+     "word": "モデル",
+     "kana": "モデル",
+     "meaning": "model"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-36",
+  "character": "ヤ",
+  "romaji": "ya",
+  "type": "KATAKANA",
+  "group": "ya-row",
+  "order": 36,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Like や: \"ya\".",
+   "lookalikes": [
+    "Katakana ヤ is a straighter, simpler や."
+   ],
+   "origin": "也",
+   "examples": [
+    {
+     "word": "タイヤ",
+     "kana": "タイヤ",
+     "meaning": "tyre"
+    },
+    {
+     "word": "ダイヤ",
+     "kana": "ダイヤ",
+     "meaning": "train timetable; diamond"
+    },
+    {
+     "word": "ヤード",
+     "kana": "ヤード",
+     "meaning": "yard (length)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-37",
+  "character": "ユ",
+  "romaji": "yu",
+  "type": "KATAKANA",
+  "group": "ya-row",
+  "order": 37,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"U\"-turn arrow.",
+   "lookalikes": [
+    "コ: open on the left. ユ: open on the top-left, with a long bottom bar. ロ: closed square."
+   ],
+   "origin": "由",
+   "examples": [
+    {
+     "word": "ユニホーム",
+     "kana": "ユニホーム",
+     "meaning": "uniform"
+    },
+    {
+     "word": "ユーモア",
+     "kana": "ユーモア",
+     "meaning": "humour"
+    },
+    {
+     "word": "ユニーク",
+     "kana": "ユニーク",
+     "meaning": "unique"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-38",
+  "character": "ヨ",
+  "romaji": "yo",
+  "type": "KATAKANA",
+  "group": "ya-row",
+  "order": 38,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"yo\"-yo stack.",
+   "lookalikes": [
+    "ヨ has three bars and a vertical on the right; ヲ has two bars and a down-left stroke."
+   ],
+   "origin": "与",
+   "examples": [
+    {
+     "word": "ヨット",
+     "kana": "ヨット",
+     "meaning": "yacht"
+    },
+    {
+     "word": "ヨーグルト",
+     "kana": "ヨーグルト",
+     "meaning": "yogurt"
+    },
+    {
+     "word": "ヨーロッパ",
+     "kana": "ヨーロッパ",
+     "meaning": "Europe"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-39",
+  "character": "ラ",
+  "romaji": "ra",
+  "type": "KATAKANA",
+  "group": "ra-row",
+  "order": 39,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Like ら: \"ra\".",
+   "lookalikes": [
+    "ウ: dot and roof. ワ: roof only. フ: one stroke, no left side. ラ: short bar on top of フ.",
+    "ラ is a straighter ら."
+   ],
+   "notes": [
+    "A light tap of the tongue behind the top teeth, between English r, l and d."
+   ],
+   "origin": "良",
+   "examples": [
+    {
+     "word": "ラジオ",
+     "kana": "ラジオ",
+     "meaning": "radio"
+    },
+    {
+     "word": "カメラ",
+     "kana": "カメラ",
+     "meaning": "camera"
+    },
+    {
+     "word": "クラス",
+     "kana": "クラス",
+     "meaning": "class"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-40",
+  "character": "リ",
+  "romaji": "ri",
+  "type": "KATAKANA",
+  "group": "ra-row",
+  "order": 40,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Like り: \"ri\".",
+   "lookalikes": [
+    "Hiragana り and katakana リ look very similar."
+   ],
+   "notes": [
+    "A light tap of the tongue behind the top teeth, between English r, l and d."
+   ],
+   "origin": "利",
+   "examples": [
+    {
+     "word": "スリッパ",
+     "kana": "スリッパ",
+     "meaning": "slipper; slippers"
+    },
+    {
+     "word": "ガソリン",
+     "kana": "ガソリン",
+     "meaning": "gasoline; petrol"
+    },
+    {
+     "word": "アフリカ",
+     "kana": "アフリカ",
+     "meaning": "Africa"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-41",
+  "character": "ル",
+  "romaji": "ru",
+  "type": "KATAKANA",
+  "group": "ra-row",
+  "order": 41,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Two \"roo\"ts growing down.",
+   "lookalikes": [
+    "ル has two strokes; レ has one."
+   ],
+   "notes": [
+    "A light tap of the tongue behind the top teeth, between English r, l and d."
+   ],
+   "origin": "流",
+   "examples": [
+    {
+     "word": "プール",
+     "kana": "プール",
+     "meaning": "pool"
+    },
+    {
+     "word": "ホテル",
+     "kana": "ホテル",
+     "meaning": "hotel"
+    },
+    {
+     "word": "テーブル",
+     "kana": "テーブル",
+     "meaning": "table"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-42",
+  "character": "レ",
+  "romaji": "re",
+  "type": "KATAKANA",
+  "group": "ra-row",
+  "order": 42,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A tick: \"re\"ady.",
+   "lookalikes": [
+    "ル has two strokes; レ has one."
+   ],
+   "notes": [
+    "A light tap of the tongue behind the top teeth, between English r, l and d."
+   ],
+   "origin": "礼",
+   "examples": [
+    {
+     "word": "レコード",
+     "kana": "レコード",
+     "meaning": "record (e.g. LP)"
+    },
+    {
+     "word": "レストラン",
+     "kana": "レストラン",
+     "meaning": "restaurant"
+    },
+    {
+     "word": "カレー",
+     "kana": "カレー",
+     "meaning": "curry"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-43",
+  "character": "ロ",
+  "romaji": "ro",
+  "type": "KATAKANA",
+  "group": "ra-row",
+  "order": 43,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A \"ro\"om: a square.",
+   "lookalikes": [
+    "コ: open on the left. ユ: open on the top-left, with a long bottom bar. ロ: closed square.",
+    "Katakana ロ (ro) vs kanji 口 (mouth)."
+   ],
+   "notes": [
+    "A light tap of the tongue behind the top teeth, between English r, l and d."
+   ],
+   "origin": "呂",
+   "examples": [
+    {
+     "word": "キロ",
+     "kana": "キロ",
+     "meaning": "kilo-; 10^3"
+    },
+    {
+     "word": "キログラム",
+     "kana": "キログラム",
+     "meaning": "kilogram; kilogramme"
+    },
+    {
+     "word": "キロメートル",
+     "kana": "キロメートル",
+     "meaning": "kilometer; kilometre"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-44",
+  "character": "ワ",
+  "romaji": "wa",
+  "type": "KATAKANA",
+  "group": "wa-row",
+  "order": 44,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Like ウ without the dot: \"wa\".",
+   "lookalikes": [
+    "ウ: dot and roof. ワ: roof only. フ: one stroke, no left side. ラ: short bar on top of フ."
+   ],
+   "origin": "和",
+   "examples": [
+    {
+     "word": "ワイシャツ",
+     "kana": "ワイシャツ",
+     "meaning": "shirt; business shirt"
+    },
+    {
+     "word": "シャワー",
+     "kana": "シャワー",
+     "meaning": "shower"
+    },
+    {
+     "word": "ワープロ",
+     "kana": "ワープロ",
+     "meaning": "word processor"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-45",
+  "character": "ヲ",
+  "romaji": "wo",
+  "type": "KATAKANA",
+  "group": "wa-row",
+  "order": 45,
+  "details": {
+   "set": "basic",
+   "mnemonic": "Like フ with two bars: \"o\".",
+   "lookalikes": [
+    "ヨ has three bars and a vertical on the right; ヲ has two bars and a down-left stroke."
+   ],
+   "notes": [
+    "Said \"o\". It is only used as the particle that marks the object. Type \"wo\" to get it."
+   ],
+   "origin": "乎"
+  }
+ },
+ {
+  "id": "k-46",
+  "character": "ン",
+  "romaji": "n",
+  "type": "KATAKANA",
+  "group": "n",
+  "order": 46,
+  "details": {
+   "set": "basic",
+   "mnemonic": "A wink: a short dot on the left and a long stroke rising up to the right: \"n\".",
+   "lookalikes": [
+    "ソ: both strokes go down, the short one on top. ン: the short one on the left, the long stroke goes up from the bottom."
+   ],
+   "notes": [
+    "Same as ん: m before b/p/m, ng before k/g, n elsewhere.",
+    "Short stroke then a long stroke from bottom-left up to the right; the dot is on the left side."
+   ],
+   "examples": [
+    {
+     "word": "パン",
+     "kana": "パン",
+     "meaning": "bread"
+    },
+    {
+     "word": "ペン",
+     "kana": "ペン",
+     "meaning": "pen"
+    },
+    {
+     "word": "ズボン",
+     "kana": "ズボン",
+     "meaning": "trousers; pants"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-47",
+  "character": "ガ",
+  "romaji": "ga",
+  "type": "KATAKANA",
+  "group": "ga-row",
+  "order": 47,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ガス",
+     "kana": "ガス",
+     "meaning": "gas"
+    },
+    {
+     "word": "ガラス",
+     "kana": "ガラス",
+     "meaning": "glass; pane"
+    },
+    {
+     "word": "ガソリン",
+     "kana": "ガソリン",
+     "meaning": "gasoline; petrol"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-48",
+  "character": "ギ",
+  "romaji": "gi",
+  "type": "KATAKANA",
+  "group": "ga-row",
+  "order": 48,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ギター",
+     "kana": "ギター",
+     "meaning": "guitar"
+    },
+    {
+     "word": "ギフト",
+     "kana": "ギフト",
+     "meaning": "gift"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-49",
+  "character": "グ",
+  "romaji": "gu",
+  "type": "KATAKANA",
+  "group": "ga-row",
+  "order": 49,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "グラム",
+     "kana": "グラム",
+     "meaning": "gram; gramme"
+    },
+    {
+     "word": "キログラム",
+     "kana": "キログラム",
+     "meaning": "kilogram; kilogramme"
+    },
+    {
+     "word": "ハンバーグ",
+     "kana": "ハンバーグ",
+     "meaning": "hamburger steak"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-50",
+  "character": "ゲ",
+  "romaji": "ge",
+  "type": "KATAKANA",
+  "group": "ga-row",
+  "order": 50,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ゲーム",
+     "kana": "ゲーム",
+     "meaning": "game"
+    },
+    {
+     "word": "ゲスト",
+     "kana": "ゲスト",
+     "meaning": "guest"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-51",
+  "character": "ゴ",
+  "romaji": "go",
+  "type": "KATAKANA",
+  "group": "ga-row",
+  "order": 51,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ゴルフ",
+     "kana": "ゴルフ",
+     "meaning": "golf"
+    },
+    {
+     "word": "ゴム",
+     "kana": "ゴム",
+     "meaning": "rubber"
+    },
+    {
+     "word": "ゴール",
+     "kana": "ゴール",
+     "meaning": "goal"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-52",
+  "character": "ザ",
+  "romaji": "za",
+  "type": "KATAKANA",
+  "group": "za-row",
+  "order": 52,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "デザート",
+     "kana": "デザート",
+     "meaning": "dessert"
+    },
+    {
+     "word": "デザイン",
+     "kana": "デザイン",
+     "meaning": "design"
+    },
+    {
+     "word": "ピザ",
+     "kana": "ピザ",
+     "meaning": "pizza"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-53",
+  "character": "ジ",
+  "romaji": "ji",
+  "type": "KATAKANA",
+  "group": "za-row",
+  "order": 53,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ページ",
+     "kana": "ページ",
+     "meaning": "page"
+    },
+    {
+     "word": "ラジオ",
+     "kana": "ラジオ",
+     "meaning": "radio"
+    },
+    {
+     "word": "ラジカセ",
+     "kana": "ラジカセ",
+     "meaning": "radio-cassette player"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-54",
+  "character": "ズ",
+  "romaji": "zu",
+  "type": "KATAKANA",
+  "group": "za-row",
+  "order": 54,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ズボン",
+     "kana": "ズボン",
+     "meaning": "trousers; pants"
+    },
+    {
+     "word": "サイズ",
+     "kana": "サイズ",
+     "meaning": "size"
+    },
+    {
+     "word": "チーズ",
+     "kana": "チーズ",
+     "meaning": "cheese"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-55",
+  "character": "ゼ",
+  "romaji": "ze",
+  "type": "KATAKANA",
+  "group": "za-row",
+  "order": 55,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "プレゼント",
+     "kana": "プレゼント",
+     "meaning": "present; gift"
+    },
+    {
+     "word": "ゼロ",
+     "kana": "ゼロ",
+     "meaning": "zero"
+    },
+    {
+     "word": "ゼリー",
+     "kana": "ゼリー",
+     "meaning": "jelly"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-56",
+  "character": "ゾ",
+  "romaji": "zo",
+  "type": "KATAKANA",
+  "group": "za-row",
+  "order": 56,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ゾーン",
+     "kana": "ゾーン",
+     "meaning": "zone"
+    },
+    {
+     "word": "アマゾン",
+     "kana": "アマゾン",
+     "meaning": "the Amazon (river)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-57",
+  "character": "ダ",
+  "romaji": "da",
+  "type": "KATAKANA",
+  "group": "da-row",
+  "order": 57,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "カレンダー",
+     "kana": "カレンダー",
+     "meaning": "calendar"
+    },
+    {
+     "word": "テープレコーダー",
+     "kana": "テープレコーダー",
+     "meaning": "tape recorder"
+    },
+    {
+     "word": "サラダ",
+     "kana": "サラダ",
+     "meaning": "salad"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-58",
+  "character": "ヂ",
+  "romaji": "ji",
+  "type": "KATAKANA",
+  "group": "da-row",
+  "order": 58,
+  "details": {
+   "set": "dakuten",
+   "notes": [
+    "Same sound as ジ (ji); very rare in katakana."
+   ]
+  }
+ },
+ {
+  "id": "k-59",
+  "character": "ヅ",
+  "romaji": "zu",
+  "type": "KATAKANA",
+  "group": "da-row",
+  "order": 59,
+  "details": {
+   "set": "dakuten",
+   "notes": [
+    "Same sound as ズ (zu); very rare in katakana."
+   ]
+  }
+ },
+ {
+  "id": "k-60",
+  "character": "デ",
+  "romaji": "de",
+  "type": "KATAKANA",
+  "group": "da-row",
+  "order": 60,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "デパート",
+     "kana": "デパート",
+     "meaning": "department store"
+    },
+    {
+     "word": "デート",
+     "kana": "デート",
+     "meaning": "date (romantic)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-61",
+  "character": "ド",
+  "romaji": "do",
+  "type": "KATAKANA",
+  "group": "da-row",
+  "order": 61,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ドア",
+     "kana": "ドア",
+     "meaning": "door"
+    },
+    {
+     "word": "ベッド",
+     "kana": "ベッド",
+     "meaning": "bed"
+    },
+    {
+     "word": "レコード",
+     "kana": "レコード",
+     "meaning": "record (e.g. LP)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-62",
+  "character": "バ",
+  "romaji": "ba",
+  "type": "KATAKANA",
+  "group": "ba-row",
+  "order": 62,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "バス",
+     "kana": "バス",
+     "meaning": "bus"
+    },
+    {
+     "word": "バター",
+     "kana": "バター",
+     "meaning": "butter"
+    },
+    {
+     "word": "バナナ",
+     "kana": "バナナ",
+     "meaning": "banana"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-63",
+  "character": "ビ",
+  "romaji": "bi",
+  "type": "KATAKANA",
+  "group": "ba-row",
+  "order": 63,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "テレビ",
+     "kana": "テレビ",
+     "meaning": "television"
+    },
+    {
+     "word": "ビル",
+     "kana": "ビル",
+     "meaning": "(abbr.) building"
+    },
+    {
+     "word": "ビール",
+     "kana": "ビール",
+     "meaning": "beer"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-64",
+  "character": "ブ",
+  "romaji": "bu",
+  "type": "KATAKANA",
+  "group": "ba-row",
+  "order": 64,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ストーブ",
+     "kana": "ストーブ",
+     "meaning": "heater (from stove)"
+    },
+    {
+     "word": "テーブル",
+     "kana": "テーブル",
+     "meaning": "table"
+    },
+    {
+     "word": "ブーツ",
+     "kana": "ブーツ",
+     "meaning": "boots"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-65",
+  "character": "ベ",
+  "romaji": "be",
+  "type": "KATAKANA",
+  "group": "ba-row",
+  "order": 65,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ベッド",
+     "kana": "ベッド",
+     "meaning": "bed"
+    },
+    {
+     "word": "エレベーター",
+     "kana": "エレベーター",
+     "meaning": "elevator"
+    },
+    {
+     "word": "ベル",
+     "kana": "ベル",
+     "meaning": "bell"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-66",
+  "character": "ボ",
+  "romaji": "bo",
+  "type": "KATAKANA",
+  "group": "ba-row",
+  "order": 66,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ボタン",
+     "kana": "ボタン",
+     "meaning": "button"
+    },
+    {
+     "word": "ボールペン",
+     "kana": "ボールペン",
+     "meaning": "ball-point pen"
+    },
+    {
+     "word": "ズボン",
+     "kana": "ズボン",
+     "meaning": "trousers; pants"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-67",
+  "character": "パ",
+  "romaji": "pa",
+  "type": "KATAKANA",
+  "group": "pa-row",
+  "order": 67,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "パン",
+     "kana": "パン",
+     "meaning": "bread"
+    },
+    {
+     "word": "アパート",
+     "kana": "アパート",
+     "meaning": "apartment building; apartment block"
+    },
+    {
+     "word": "デパート",
+     "kana": "デパート",
+     "meaning": "department store"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-68",
+  "character": "ピ",
+  "romaji": "pi",
+  "type": "KATAKANA",
+  "group": "pa-row",
+  "order": 68,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ピアノ",
+     "kana": "ピアノ",
+     "meaning": "piano"
+    },
+    {
+     "word": "コピー",
+     "kana": "コピー",
+     "meaning": "copy; photocopy"
+    },
+    {
+     "word": "ピザ",
+     "kana": "ピザ",
+     "meaning": "pizza"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-69",
+  "character": "プ",
+  "romaji": "pu",
+  "type": "KATAKANA",
+  "group": "pa-row",
+  "order": 69,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "プール",
+     "kana": "プール",
+     "meaning": "pool"
+    },
+    {
+     "word": "カップ",
+     "kana": "カップ",
+     "meaning": "cup (drinking vessel, measure, brassiere, prize, etc.)"
+    },
+    {
+     "word": "コップ",
+     "kana": "コップ",
+     "meaning": "cup; glass"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-70",
+  "character": "ペ",
+  "romaji": "pe",
+  "type": "KATAKANA",
+  "group": "pa-row",
+  "order": 70,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ペン",
+     "kana": "ペン",
+     "meaning": "pen"
+    },
+    {
+     "word": "ページ",
+     "kana": "ページ",
+     "meaning": "page"
+    },
+    {
+     "word": "ペット",
+     "kana": "ペット",
+     "meaning": "pet"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-71",
+  "character": "ポ",
+  "romaji": "po",
+  "type": "KATAKANA",
+  "group": "pa-row",
+  "order": 71,
+  "details": {
+   "set": "dakuten",
+   "examples": [
+    {
+     "word": "ポスト",
+     "kana": "ポスト",
+     "meaning": "post; position"
+    },
+    {
+     "word": "ポケット",
+     "kana": "ポケット",
+     "meaning": "pocket"
+    },
+    {
+     "word": "スポーツ",
+     "kana": "スポーツ",
+     "meaning": "sports"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-72",
+  "character": "キャ",
+  "romaji": "kya",
+  "type": "KATAKANA",
+  "group": "kya-row",
+  "order": 72,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say キャ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "キャンプ",
+     "kana": "キャンプ",
+     "meaning": "camping"
+    },
+    {
+     "word": "キャベツ",
+     "kana": "キャベツ",
+     "meaning": "cabbage"
+    },
+    {
+     "word": "キャンディー",
+     "kana": "キャンディー",
+     "meaning": "candy"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-73",
+  "character": "キュ",
+  "romaji": "kyu",
+  "type": "KATAKANA",
+  "group": "kya-row",
+  "order": 73,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say キュ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "バーベキュー",
+     "kana": "バーベキュー",
+     "meaning": "barbecue"
+    },
+    {
+     "word": "キューブ",
+     "kana": "キューブ",
+     "meaning": "cube"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-74",
+  "character": "キョ",
+  "romaji": "kyo",
+  "type": "KATAKANA",
+  "group": "kya-row",
+  "order": 74,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say キョ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "キョロキョロ",
+     "kana": "キョロキョロ",
+     "meaning": "looking around nervously"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-75",
+  "character": "シャ",
+  "romaji": "sha",
+  "type": "KATAKANA",
+  "group": "sha-row",
+  "order": 75,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say シャ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "シャツ",
+     "kana": "シャツ",
+     "meaning": "shirt"
+    },
+    {
+     "word": "シャワー",
+     "kana": "シャワー",
+     "meaning": "shower"
+    },
+    {
+     "word": "ワイシャツ",
+     "kana": "ワイシャツ",
+     "meaning": "shirt; business shirt"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-76",
+  "character": "シュ",
+  "romaji": "shu",
+  "type": "KATAKANA",
+  "group": "sha-row",
+  "order": 76,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say シュ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "シューズ",
+     "kana": "シューズ",
+     "meaning": "shoes"
+    },
+    {
+     "word": "シュークリーム",
+     "kana": "シュークリーム",
+     "meaning": "cream puff"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-77",
+  "character": "ショ",
+  "romaji": "sho",
+  "type": "KATAKANA",
+  "group": "sha-row",
+  "order": 77,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ショ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "ショップ",
+     "kana": "ショップ",
+     "meaning": "shop"
+    },
+    {
+     "word": "ショー",
+     "kana": "ショー",
+     "meaning": "show"
+    },
+    {
+     "word": "ショッピング",
+     "kana": "ショッピング",
+     "meaning": "shopping"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-78",
+  "character": "チャ",
+  "romaji": "cha",
+  "type": "KATAKANA",
+  "group": "cha-row",
+  "order": 78,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say チャ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "チャンス",
+     "kana": "チャンス",
+     "meaning": "chance"
+    },
+    {
+     "word": "チャイム",
+     "kana": "チャイム",
+     "meaning": "chime; doorbell"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-79",
+  "character": "チュ",
+  "romaji": "chu",
+  "type": "KATAKANA",
+  "group": "cha-row",
+  "order": 79,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say チュ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "チューブ",
+     "kana": "チューブ",
+     "meaning": "tube"
+    },
+    {
+     "word": "シチュー",
+     "kana": "シチュー",
+     "meaning": "stew"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-80",
+  "character": "チョ",
+  "romaji": "cho",
+  "type": "KATAKANA",
+  "group": "cha-row",
+  "order": 80,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say チョ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "チョコレート",
+     "kana": "チョコレート",
+     "meaning": "chocolate"
+    },
+    {
+     "word": "チョーク",
+     "kana": "チョーク",
+     "meaning": "chalk"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-81",
+  "character": "ニャ",
+  "romaji": "nya",
+  "type": "KATAKANA",
+  "group": "nya-row",
+  "order": 81,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ニャ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "ニャー",
+     "kana": "ニャー",
+     "meaning": "meow"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-82",
+  "character": "ニュ",
+  "romaji": "nyu",
+  "type": "KATAKANA",
+  "group": "nya-row",
+  "order": 82,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ニュ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "ニュース",
+     "kana": "ニュース",
+     "meaning": "news"
+    },
+    {
+     "word": "メニュー",
+     "kana": "メニュー",
+     "meaning": "menu"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-83",
+  "character": "ニョ",
+  "romaji": "nyo",
+  "type": "KATAKANA",
+  "group": "nya-row",
+  "order": 83,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ニョ in the time of one kana."
+   ]
+  }
+ },
+ {
+  "id": "k-84",
+  "character": "ヒャ",
+  "romaji": "hya",
+  "type": "KATAKANA",
+  "group": "hya-row",
+  "order": 84,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ヒャ in the time of one kana."
+   ]
+  }
+ },
+ {
+  "id": "k-85",
+  "character": "ヒュ",
+  "romaji": "hyu",
+  "type": "KATAKANA",
+  "group": "hya-row",
+  "order": 85,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ヒュ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "ヒューズ",
+     "kana": "ヒューズ",
+     "meaning": "fuse"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-86",
+  "character": "ヒョ",
+  "romaji": "hyo",
+  "type": "KATAKANA",
+  "group": "hya-row",
+  "order": 86,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ヒョ in the time of one kana."
+   ]
+  }
+ },
+ {
+  "id": "k-87",
+  "character": "ミャ",
+  "romaji": "mya",
+  "type": "KATAKANA",
+  "group": "mya-row",
+  "order": 87,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ミャ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "ミャンマー",
+     "kana": "ミャンマー",
+     "meaning": "Myanmar"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-88",
+  "character": "ミュ",
+  "romaji": "myu",
+  "type": "KATAKANA",
+  "group": "mya-row",
+  "order": 88,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ミュ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "ミュージック",
+     "kana": "ミュージック",
+     "meaning": "music"
+    },
+    {
+     "word": "ミュージカル",
+     "kana": "ミュージカル",
+     "meaning": "musical"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-89",
+  "character": "ミョ",
+  "romaji": "myo",
+  "type": "KATAKANA",
+  "group": "mya-row",
+  "order": 89,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ミョ in the time of one kana."
+   ]
+  }
+ },
+ {
+  "id": "k-90",
+  "character": "リャ",
+  "romaji": "rya",
+  "type": "KATAKANA",
+  "group": "rya-row",
+  "order": 90,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say リャ in the time of one kana."
+   ]
+  }
+ },
+ {
+  "id": "k-91",
+  "character": "リュ",
+  "romaji": "ryu",
+  "type": "KATAKANA",
+  "group": "rya-row",
+  "order": 91,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say リュ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "リュック",
+     "kana": "リュック",
+     "meaning": "backpack"
+    },
+    {
+     "word": "ボリューム",
+     "kana": "ボリューム",
+     "meaning": "volume"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-92",
+  "character": "リョ",
+  "romaji": "ryo",
+  "type": "KATAKANA",
+  "group": "rya-row",
+  "order": 92,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say リョ in the time of one kana."
+   ]
+  }
+ },
+ {
+  "id": "k-93",
+  "character": "ギャ",
+  "romaji": "gya",
+  "type": "KATAKANA",
+  "group": "gya-row",
+  "order": 93,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ギャ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "ギャグ",
+     "kana": "ギャグ",
+     "meaning": "gag; joke"
+    },
+    {
+     "word": "ギャラリー",
+     "kana": "ギャラリー",
+     "meaning": "gallery"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-94",
+  "character": "ギュ",
+  "romaji": "gyu",
+  "type": "KATAKANA",
+  "group": "gya-row",
+  "order": 94,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ギュ in the time of one kana."
+   ]
+  }
+ },
+ {
+  "id": "k-95",
+  "character": "ギョ",
+  "romaji": "gyo",
+  "type": "KATAKANA",
+  "group": "gya-row",
+  "order": 95,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ギョ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "ギョウザ",
+     "kana": "ギョウザ",
+     "meaning": "gyoza dumpling (also ギョーザ, 餃子)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-96",
+  "character": "ジャ",
+  "romaji": "ja",
+  "type": "KATAKANA",
+  "group": "ja-row",
+  "order": 96,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ジャ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "ジャム",
+     "kana": "ジャム",
+     "meaning": "jam"
+    },
+    {
+     "word": "パジャマ",
+     "kana": "パジャマ",
+     "meaning": "pajamas"
+    },
+    {
+     "word": "ジャケット",
+     "kana": "ジャケット",
+     "meaning": "jacket"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-97",
+  "character": "ジュ",
+  "romaji": "ju",
+  "type": "KATAKANA",
+  "group": "ja-row",
+  "order": 97,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ジュ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "ジュース",
+     "kana": "ジュース",
+     "meaning": "juice"
+    },
+    {
+     "word": "スケジュール",
+     "kana": "スケジュール",
+     "meaning": "schedule"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-98",
+  "character": "ジョ",
+  "romaji": "jo",
+  "type": "KATAKANA",
+  "group": "ja-row",
+  "order": 98,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ジョ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "ジョギング",
+     "kana": "ジョギング",
+     "meaning": "jogging"
+    },
+    {
+     "word": "ジョーク",
+     "kana": "ジョーク",
+     "meaning": "joke"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-99",
+  "character": "ビャ",
+  "romaji": "bya",
+  "type": "KATAKANA",
+  "group": "bya-row",
+  "order": 99,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ビャ in the time of one kana."
+   ]
+  }
+ },
+ {
+  "id": "k-100",
+  "character": "ビュ",
+  "romaji": "byu",
+  "type": "KATAKANA",
+  "group": "bya-row",
+  "order": 100,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ビュ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "レビュー",
+     "kana": "レビュー",
+     "meaning": "review"
+    },
+    {
+     "word": "デビュー",
+     "kana": "デビュー",
+     "meaning": "debut"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-101",
+  "character": "ビョ",
+  "romaji": "byo",
+  "type": "KATAKANA",
+  "group": "bya-row",
+  "order": 101,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ビョ in the time of one kana."
+   ]
+  }
+ },
+ {
+  "id": "k-102",
+  "character": "ピャ",
+  "romaji": "pya",
+  "type": "KATAKANA",
+  "group": "pya-row",
+  "order": 102,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ピャ in the time of one kana."
+   ]
+  }
+ },
+ {
+  "id": "k-103",
+  "character": "ピュ",
+  "romaji": "pyu",
+  "type": "KATAKANA",
+  "group": "pya-row",
+  "order": 103,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ピュ in the time of one kana."
+   ],
+   "examples": [
+    {
+     "word": "コンピューター",
+     "kana": "コンピューター",
+     "meaning": "computer"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-104",
+  "character": "ピョ",
+  "romaji": "pyo",
+  "type": "KATAKANA",
+  "group": "pya-row",
+  "order": 104,
+  "details": {
+   "set": "combination",
+   "notes": [
+    "One beat, not two: say ピョ in the time of one kana."
+   ]
+  }
+ },
+ {
+  "id": "k-105",
+  "character": "ティ",
+  "romaji": "ti",
+  "type": "KATAKANA",
+  "group": "loanword sounds",
+  "order": 105,
+  "details": {
+   "set": "loanword",
+   "examples": [
+    {
+     "word": "パーティ",
+     "kana": "パーティ",
+     "meaning": "party"
+    },
+    {
+     "word": "パーティー",
+     "kana": "パーティー",
+     "meaning": "party"
+    },
+    {
+     "word": "ティッシュ",
+     "kana": "ティッシュ",
+     "meaning": "tissue"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-106",
+  "character": "ディ",
+  "romaji": "di",
+  "type": "KATAKANA",
+  "group": "loanword sounds",
+  "order": 106,
+  "details": {
+   "set": "loanword",
+   "examples": [
+    {
+     "word": "ディスク",
+     "kana": "ディスク",
+     "meaning": "disk"
+    },
+    {
+     "word": "オーディオ",
+     "kana": "オーディオ",
+     "meaning": "audio"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-107",
+  "character": "ファ",
+  "romaji": "fa",
+  "type": "KATAKANA",
+  "group": "loanword sounds",
+  "order": 107,
+  "details": {
+   "set": "loanword",
+   "examples": [
+    {
+     "word": "ファックス",
+     "kana": "ファックス",
+     "meaning": "fax"
+    },
+    {
+     "word": "ソファ",
+     "kana": "ソファ",
+     "meaning": "sofa"
+    },
+    {
+     "word": "ファイル",
+     "kana": "ファイル",
+     "meaning": "file"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-108",
+  "character": "フィ",
+  "romaji": "fi",
+  "type": "KATAKANA",
+  "group": "loanword sounds",
+  "order": 108,
+  "details": {
+   "set": "loanword",
+   "examples": [
+    {
+     "word": "フィルム",
+     "kana": "フィルム",
+     "meaning": "film"
+    },
+    {
+     "word": "オフィス",
+     "kana": "オフィス",
+     "meaning": "office"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-109",
+  "character": "フェ",
+  "romaji": "fe",
+  "type": "KATAKANA",
+  "group": "loanword sounds",
+  "order": 109,
+  "details": {
+   "set": "loanword",
+   "examples": [
+    {
+     "word": "カフェ",
+     "kana": "カフェ",
+     "meaning": "café"
+    },
+    {
+     "word": "フェリー",
+     "kana": "フェリー",
+     "meaning": "ferry"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-110",
+  "character": "フォ",
+  "romaji": "fo",
+  "type": "KATAKANA",
+  "group": "loanword sounds",
+  "order": 110,
+  "details": {
+   "set": "loanword",
+   "examples": [
+    {
+     "word": "フォーク",
+     "kana": "フォーク",
+     "meaning": "fork"
+    },
+    {
+     "word": "スマートフォン",
+     "kana": "スマートフォン",
+     "meaning": "smartphone"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-111",
+  "character": "シェ",
+  "romaji": "she",
+  "type": "KATAKANA",
+  "group": "loanword sounds",
+  "order": 111,
+  "details": {
+   "set": "loanword",
+   "examples": [
+    {
+     "word": "シェフ",
+     "kana": "シェフ",
+     "meaning": "chef"
+    },
+    {
+     "word": "シェア",
+     "kana": "シェア",
+     "meaning": "share"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-112",
+  "character": "ジェ",
+  "romaji": "je",
+  "type": "KATAKANA",
+  "group": "loanword sounds",
+  "order": 112,
+  "details": {
+   "set": "loanword",
+   "examples": [
+    {
+     "word": "ジェット",
+     "kana": "ジェット",
+     "meaning": "jet"
+    },
+    {
+     "word": "ジェスチャー",
+     "kana": "ジェスチャー",
+     "meaning": "gesture"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-113",
+  "character": "チェ",
+  "romaji": "che",
+  "type": "KATAKANA",
+  "group": "loanword sounds",
+  "order": 113,
+  "details": {
+   "set": "loanword",
+   "examples": [
+    {
+     "word": "チェック",
+     "kana": "チェック",
+     "meaning": "check"
+    },
+    {
+     "word": "チェス",
+     "kana": "チェス",
+     "meaning": "chess"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-114",
+  "character": "ウィ",
+  "romaji": "wi",
+  "type": "KATAKANA",
+  "group": "loanword sounds",
+  "order": 114,
+  "details": {
+   "set": "loanword",
+   "examples": [
+    {
+     "word": "ウィーン",
+     "kana": "ウィーン",
+     "meaning": "Vienna"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-115",
+  "character": "ウェ",
+  "romaji": "we",
+  "type": "KATAKANA",
+  "group": "loanword sounds",
+  "order": 115,
+  "details": {
+   "set": "loanword",
+   "examples": [
+    {
+     "word": "ウェブ",
+     "kana": "ウェブ",
+     "meaning": "web"
+    },
+    {
+     "word": "ウェディング",
+     "kana": "ウェディング",
+     "meaning": "wedding"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-116",
+  "character": "ウォ",
+  "romaji": "wo",
+  "type": "KATAKANA",
+  "group": "loanword sounds",
+  "order": 116,
+  "details": {
+   "set": "loanword",
+   "examples": [
+    {
+     "word": "ウォーキング",
+     "kana": "ウォーキング",
+     "meaning": "walking"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-117",
+  "character": "トゥ",
+  "romaji": "tu",
+  "type": "KATAKANA",
+  "group": "loanword sounds",
+  "order": 117,
+  "details": {
+   "set": "loanword",
+   "examples": [
+    {
+     "word": "タトゥー",
+     "kana": "タトゥー",
+     "meaning": "tattoo"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-118",
+  "character": "デュ",
+  "romaji": "dyu",
+  "type": "KATAKANA",
+  "group": "loanword sounds",
+  "order": 118,
+  "details": {
+   "set": "loanword",
+   "examples": [
+    {
+     "word": "デュエット",
+     "kana": "デュエット",
+     "meaning": "duet"
+    },
+    {
+     "word": "プロデューサー",
+     "kana": "プロデューサー",
+     "meaning": "producer"
+    }
+   ]
+  }
+ }
+]

@@ -43,7 +43,7 @@
       ]
     ],
     "example": "今日は一日です。",
-    "Hiragana": "きょうはいちにちです。",
+    "Hiragana": "きょうはついたちです。",
     "exampleTrans": "Today is the first day of the month."
   },
   {
@@ -1116,11 +1116,6 @@
         "午前零時",
         "ごぜんれいじ",
         "Midnight"
-      ],
-      [
-        "午睡",
-        "ごすい",
-        "Nap (rare but correct)"
       ]
     ],
     "example": "午後に学校へ行きます。",
@@ -1406,8 +1401,8 @@
       ]
     ],
     "example": "これは何ですか。",
-    "Hiragana": "これはなにですか。",
-    "exampleTrans": "What is this."
+    "Hiragana": "これはなんですか。",
+    "exampleTrans": "What is this?"
   },
   {
     "character": "上",
@@ -2299,7 +2294,7 @@
       ]
     ],
     "example": "先生は先に教室に入りました。",
-    "Hiragana": "せんせいはさきにきょうしつにいりました。",
+    "Hiragana": "せんせいはさきにきょうしつにはいりました。",
     "exampleTrans": "The teacher entered the classroom first."
   },
   {
@@ -3192,7 +3187,7 @@
       ]
     ],
     "example": "部屋に入ってください。",
-    "Hiragana": "へやにいってください。",
+    "Hiragana": "へやにはいってください。",
     "exampleTrans": "Please enter the room."
   },
   {
@@ -3758,5 +3753,851 @@
     "example": "小さいねこがいます。",
     "Hiragana": "ちいさいねこがいます。",
     "exampleTrans": "There is a small cat."
+  },
+  {
+    "character": "口",
+    "onyomi": "コウ",
+    "kunyomi": "くち",
+    "meaning": "mouth",
+    "strokeCount": 3,
+    "commonWords": [
+      [
+        "口",
+        "くち",
+        "mouth"
+      ],
+      [
+        "出口",
+        "でぐち",
+        "exit"
+      ],
+      [
+        "入り口",
+        "いりぐち",
+        "entrance"
+      ],
+      [
+        "人口",
+        "じんこう",
+        "population"
+      ],
+      [
+        "一口",
+        "ひとくち",
+        "a mouthful; a bite"
+      ]
+    ],
+    "example": "口を大きく開けてください。",
+    "Hiragana": "くちをおおきくあけてください。",
+    "exampleTrans": "Please open your mouth wide."
+  },
+  {
+    "character": "目",
+    "onyomi": "モク",
+    "kunyomi": "め",
+    "meaning": "eye, item, -th (order)",
+    "strokeCount": 5,
+    "commonWords": [
+      [
+        "目",
+        "め",
+        "eye"
+      ],
+      [
+        "目的",
+        "もくてき",
+        "purpose; goal"
+      ],
+      [
+        "目上",
+        "めうえ",
+        "one's senior; superior"
+      ],
+      [
+        "目覚まし",
+        "めざまし",
+        "alarm clock"
+      ],
+      [
+        "二つ目",
+        "ふたつめ",
+        "the second (one)"
+      ]
+    ],
+    "example": "妹は目が大きいです。",
+    "Hiragana": "いもうとはめがおおきいです。",
+    "exampleTrans": "My younger sister has big eyes."
+  },
+  {
+    "character": "耳",
+    "onyomi": "",
+    "kunyomi": "みみ",
+    "meaning": "ear",
+    "strokeCount": 6,
+    "commonWords": [
+      [
+        "耳",
+        "みみ",
+        "ear; hearing"
+      ],
+      [
+        "耳たぶ",
+        "みみたぶ",
+        "earlobe"
+      ],
+      [
+        "初耳",
+        "はつみみ",
+        "news to me; first time hearing it"
+      ],
+      [
+        "空耳",
+        "そらみみ",
+        "mishearing; hearing things"
+      ],
+      [
+        "両耳",
+        "りょうみみ",
+        "both ears"
+      ]
+    ],
+    "example": "うさぎは耳が長いです。",
+    "Hiragana": "うさぎはみみがながいです。",
+    "exampleTrans": "Rabbits have long ears."
+  },
+  {
+    "character": "手",
+    "onyomi": "シュ・ズ",
+    "kunyomi": "て",
+    "meaning": "hand",
+    "strokeCount": 4,
+    "commonWords": [
+      [
+        "手",
+        "て",
+        "hand"
+      ],
+      [
+        "上手",
+        "じょうず",
+        "good at; skilful"
+      ],
+      [
+        "切手",
+        "きって",
+        "postage stamp"
+      ],
+      [
+        "手紙",
+        "てがみ",
+        "letter"
+      ],
+      [
+        "歌手",
+        "かしゅ",
+        "singer"
+      ]
+    ],
+    "example": "食べる前に手を洗います。",
+    "Hiragana": "たべるまえにてをあらいます。",
+    "exampleTrans": "I wash my hands before I eat."
+  },
+  {
+    "character": "足",
+    "onyomi": "ソク",
+    "kunyomi": "あし・た(りる)",
+    "meaning": "foot, leg, be enough",
+    "strokeCount": 7,
+    "commonWords": [
+      [
+        "足",
+        "あし",
+        "foot; leg"
+      ],
+      [
+        "足りる",
+        "たりる",
+        "to be enough"
+      ],
+      [
+        "一足",
+        "いっそく",
+        "one pair (of shoes or socks)"
+      ],
+      [
+        "足す",
+        "たす",
+        "to add"
+      ],
+      [
+        "手足",
+        "てあし",
+        "hands and feet"
+      ]
+    ],
+    "example": "たくさん歩いたので、足が痛いです。",
+    "Hiragana": "たくさんあるいたので、あしがいたいです。",
+    "exampleTrans": "My feet hurt because I walked a lot."
+  },
+  {
+    "character": "立",
+    "onyomi": "リツ",
+    "kunyomi": "た(つ)",
+    "meaning": "stand",
+    "strokeCount": 5,
+    "commonWords": [
+      [
+        "立つ",
+        "たつ",
+        "to stand; to stand up"
+      ],
+      [
+        "立てる",
+        "たてる",
+        "to stand (something) up; to make (a plan)"
+      ],
+      [
+        "国立",
+        "こくりつ",
+        "national (run by the state)"
+      ],
+      [
+        "役に立つ",
+        "やくにたつ",
+        "to be useful"
+      ],
+      [
+        "私立",
+        "しりつ",
+        "private (school, etc.)"
+      ]
+    ],
+    "example": "ここに立たないでください。",
+    "Hiragana": "ここにたたないでください。",
+    "exampleTrans": "Please don't stand here."
+  },
+  {
+    "character": "多",
+    "onyomi": "タ",
+    "kunyomi": "おお(い)",
+    "meaning": "many, frequent, much",
+    "strokeCount": 6,
+    "commonWords": [
+      [
+        "多い",
+        "おおい",
+        "many; a lot"
+      ],
+      [
+        "多分",
+        "たぶん",
+        "probably; maybe"
+      ],
+      [
+        "多少",
+        "たしょう",
+        "a little; somewhat"
+      ],
+      [
+        "多く",
+        "おおく",
+        "much; a lot of; mostly"
+      ],
+      [
+        "多数",
+        "たすう",
+        "a large number"
+      ]
+    ],
+    "example": "この町は木が多いです。",
+    "Hiragana": "このまちはきがおおいです。",
+    "exampleTrans": "There are many trees in this town."
+  },
+  {
+    "character": "新",
+    "onyomi": "シン",
+    "kunyomi": "あたら(しい)",
+    "meaning": "new",
+    "strokeCount": 13,
+    "commonWords": [
+      [
+        "新しい",
+        "あたらしい",
+        "new"
+      ],
+      [
+        "新聞",
+        "しんぶん",
+        "newspaper"
+      ],
+      [
+        "新年",
+        "しんねん",
+        "New Year"
+      ],
+      [
+        "新人",
+        "しんじん",
+        "newcomer"
+      ],
+      [
+        "新車",
+        "しんしゃ",
+        "new car"
+      ]
+    ],
+    "example": "新しい靴を買いました。",
+    "Hiragana": "あたらしいくつをかいました。",
+    "exampleTrans": "I bought new shoes."
+  },
+  {
+    "character": "安",
+    "onyomi": "アン",
+    "kunyomi": "やす(い)",
+    "meaning": "cheap, peaceful, safe",
+    "strokeCount": 6,
+    "commonWords": [
+      [
+        "安い",
+        "やすい",
+        "cheap"
+      ],
+      [
+        "安心",
+        "あんしん",
+        "relief; peace of mind"
+      ],
+      [
+        "円安",
+        "えんやす",
+        "weak yen"
+      ],
+      [
+        "不安",
+        "ふあん",
+        "worry; anxiety"
+      ],
+      [
+        "安全",
+        "あんぜん",
+        "safety"
+      ]
+    ],
+    "example": "このかばんは安くて、いいです。",
+    "Hiragana": "このかばんはやすくて、いいです。",
+    "exampleTrans": "This bag is cheap and good."
+  },
+  {
+    "character": "少",
+    "onyomi": "ショウ",
+    "kunyomi": "すく(ない)・すこ(し)",
+    "meaning": "few, a little",
+    "strokeCount": 4,
+    "commonWords": [
+      [
+        "少し",
+        "すこし",
+        "a little; a few"
+      ],
+      [
+        "少ない",
+        "すくない",
+        "few; not many"
+      ],
+      [
+        "少年",
+        "しょうねん",
+        "boy; youth"
+      ],
+      [
+        "少々",
+        "しょうしょう",
+        "just a moment; a little (polite)"
+      ],
+      [
+        "少女",
+        "しょうじょ",
+        "young girl"
+      ]
+    ],
+    "example": "日本語が少し分かります。",
+    "Hiragana": "にほんごがすこしわかります。",
+    "exampleTrans": "I understand a little Japanese."
+  },
+  {
+    "character": "古",
+    "onyomi": "コ",
+    "kunyomi": "ふる(い)",
+    "meaning": "old",
+    "strokeCount": 5,
+    "commonWords": [
+      [
+        "古い",
+        "ふるい",
+        "old (not new)"
+      ],
+      [
+        "中古",
+        "ちゅうこ",
+        "used; second-hand"
+      ],
+      [
+        "古本",
+        "ふるほん",
+        "second-hand book"
+      ],
+      [
+        "古代",
+        "こだい",
+        "ancient times"
+      ],
+      [
+        "中古車",
+        "ちゅうこしゃ",
+        "used car"
+      ]
+    ],
+    "example": "古い写真を見ました。",
+    "Hiragana": "ふるいしゃしんをみました。",
+    "exampleTrans": "I looked at an old photo."
+  },
+  {
+    "character": "空",
+    "onyomi": "クウ",
+    "kunyomi": "そら・あ(く)・から",
+    "meaning": "sky, empty",
+    "strokeCount": 8,
+    "commonWords": [
+      [
+        "空",
+        "そら",
+        "sky"
+      ],
+      [
+        "空気",
+        "くうき",
+        "air"
+      ],
+      [
+        "空港",
+        "くうこう",
+        "airport"
+      ],
+      [
+        "空く",
+        "あく",
+        "to become empty; to be free"
+      ],
+      [
+        "空手",
+        "からて",
+        "karate"
+      ]
+    ],
+    "example": "今日は空が青いです。",
+    "Hiragana": "きょうはそらがあおいです。",
+    "exampleTrans": "The sky is blue today."
+  },
+  {
+    "character": "花",
+    "onyomi": "カ",
+    "kunyomi": "はな",
+    "meaning": "flower",
+    "strokeCount": 7,
+    "commonWords": [
+      [
+        "花",
+        "はな",
+        "flower"
+      ],
+      [
+        "花見",
+        "はなみ",
+        "cherry-blossom viewing"
+      ],
+      [
+        "花火",
+        "はなび",
+        "fireworks"
+      ],
+      [
+        "花びん",
+        "かびん",
+        "vase"
+      ],
+      [
+        "生け花",
+        "いけばな",
+        "ikebana (flower arranging)"
+      ]
+    ],
+    "example": "母に花をあげました。",
+    "Hiragana": "ははにはなをあげました。",
+    "exampleTrans": "I gave my mother flowers."
+  },
+  {
+    "character": "週",
+    "onyomi": "シュウ",
+    "kunyomi": "",
+    "meaning": "week",
+    "strokeCount": 11,
+    "commonWords": [
+      [
+        "今週",
+        "こんしゅう",
+        "this week"
+      ],
+      [
+        "来週",
+        "らいしゅう",
+        "next week"
+      ],
+      [
+        "週末",
+        "しゅうまつ",
+        "weekend"
+      ],
+      [
+        "毎週",
+        "まいしゅう",
+        "every week"
+      ],
+      [
+        "先週",
+        "せんしゅう",
+        "last week"
+      ]
+    ],
+    "example": "来週、友だちに会います。",
+    "Hiragana": "らいしゅう、ともだちにあいます。",
+    "exampleTrans": "I'm going to meet a friend next week."
+  },
+  {
+    "character": "言",
+    "onyomi": "ゲン",
+    "kunyomi": "い(う)・こと",
+    "meaning": "say, word",
+    "strokeCount": 7,
+    "commonWords": [
+      [
+        "言う",
+        "いう",
+        "to say"
+      ],
+      [
+        "言葉",
+        "ことば",
+        "word; language"
+      ],
+      [
+        "一言",
+        "ひとこと",
+        "a word; a few words"
+      ],
+      [
+        "方言",
+        "ほうげん",
+        "dialect"
+      ],
+      [
+        "言語",
+        "げんご",
+        "language"
+      ]
+    ],
+    "example": "もう一度言ってください。",
+    "Hiragana": "もういちどいってください。",
+    "exampleTrans": "Please say it again."
+  },
+  {
+    "character": "駅",
+    "onyomi": "エキ",
+    "kunyomi": "",
+    "meaning": "station",
+    "strokeCount": 14,
+    "commonWords": [
+      [
+        "駅",
+        "えき",
+        "station"
+      ],
+      [
+        "駅前",
+        "えきまえ",
+        "in front of the station"
+      ],
+      [
+        "駅員",
+        "えきいん",
+        "station staff"
+      ],
+      [
+        "駅長",
+        "えきちょう",
+        "station master"
+      ],
+      [
+        "各駅",
+        "かくえき",
+        "every station"
+      ]
+    ],
+    "example": "駅まで歩いて十分です。",
+    "Hiragana": "えきまであるいてじゅっぷんです。",
+    "exampleTrans": "It is ten minutes to the station on foot."
+  },
+  {
+    "character": "会",
+    "onyomi": "カイ",
+    "kunyomi": "あ(う)",
+    "meaning": "meet, meeting, society",
+    "strokeCount": 6,
+    "commonWords": [
+      [
+        "会社",
+        "かいしゃ",
+        "company"
+      ],
+      [
+        "会う",
+        "あう",
+        "to meet"
+      ],
+      [
+        "会話",
+        "かいわ",
+        "conversation"
+      ],
+      [
+        "会場",
+        "かいじょう",
+        "venue; hall"
+      ],
+      [
+        "大会",
+        "たいかい",
+        "tournament; convention"
+      ]
+    ],
+    "example": "駅で先生に会いました。",
+    "Hiragana": "えきでせんせいにあいました。",
+    "exampleTrans": "I met my teacher at the station."
+  },
+  {
+    "character": "社",
+    "onyomi": "シャ",
+    "kunyomi": "",
+    "meaning": "company, shrine",
+    "strokeCount": 7,
+    "commonWords": [
+      [
+        "会社",
+        "かいしゃ",
+        "company"
+      ],
+      [
+        "社長",
+        "しゃちょう",
+        "company president"
+      ],
+      [
+        "神社",
+        "じんじゃ",
+        "shrine"
+      ],
+      [
+        "社会",
+        "しゃかい",
+        "society"
+      ],
+      [
+        "本社",
+        "ほんしゃ",
+        "head office"
+      ]
+    ],
+    "example": "父は電車で会社へ行きます。",
+    "Hiragana": "ちちはでんしゃでかいしゃへいきます。",
+    "exampleTrans": "My father goes to work by train."
+  },
+  {
+    "character": "道",
+    "onyomi": "ドウ",
+    "kunyomi": "みち",
+    "meaning": "road, way",
+    "strokeCount": 12,
+    "commonWords": [
+      [
+        "道",
+        "みち",
+        "road; way"
+      ],
+      [
+        "水道",
+        "すいどう",
+        "water supply; tap water"
+      ],
+      [
+        "北海道",
+        "ほっかいどう",
+        "Hokkaido"
+      ],
+      [
+        "書道",
+        "しょどう",
+        "calligraphy"
+      ],
+      [
+        "歩道",
+        "ほどう",
+        "sidewalk; pavement"
+      ]
+    ],
+    "example": "この道をまっすぐ行ってください。",
+    "Hiragana": "このみちをまっすぐいってください。",
+    "exampleTrans": "Please go straight along this road."
+  },
+  {
+    "character": "店",
+    "onyomi": "テン",
+    "kunyomi": "みせ",
+    "meaning": "store, shop",
+    "strokeCount": 8,
+    "commonWords": [
+      [
+        "店",
+        "みせ",
+        "shop; store"
+      ],
+      [
+        "喫茶店",
+        "きっさてん",
+        "café"
+      ],
+      [
+        "書店",
+        "しょてん",
+        "bookshop"
+      ],
+      [
+        "店員",
+        "てんいん",
+        "shop assistant"
+      ],
+      [
+        "本店",
+        "ほんてん",
+        "main store; head office"
+      ]
+    ],
+    "example": "あの店のパンはおいしいです。",
+    "Hiragana": "あのみせのパンはおいしいです。",
+    "exampleTrans": "The bread at that shop is delicious."
+  },
+  {
+    "character": "飲",
+    "onyomi": "イン",
+    "kunyomi": "の(む)",
+    "meaning": "drink",
+    "strokeCount": 12,
+    "commonWords": [
+      [
+        "飲む",
+        "のむ",
+        "to drink"
+      ],
+      [
+        "飲み物",
+        "のみもの",
+        "drink"
+      ],
+      [
+        "飲食",
+        "いんしょく",
+        "eating and drinking"
+      ],
+      [
+        "飲み会",
+        "のみかい",
+        "drinking party"
+      ],
+      [
+        "飲食店",
+        "いんしょくてん",
+        "restaurant; eatery"
+      ]
+    ],
+    "example": "毎朝、牛乳を飲みます。",
+    "Hiragana": "まいあさ、ぎゅうにゅうをのみます。",
+    "exampleTrans": "I drink milk every morning."
+  },
+  {
+    "character": "買",
+    "onyomi": "バイ",
+    "kunyomi": "か(う)",
+    "meaning": "buy",
+    "strokeCount": 12,
+    "commonWords": [
+      [
+        "買う",
+        "かう",
+        "to buy"
+      ],
+      [
+        "買い物",
+        "かいもの",
+        "shopping"
+      ],
+      [
+        "売買",
+        "ばいばい",
+        "buying and selling"
+      ],
+      [
+        "買い手",
+        "かいて",
+        "buyer"
+      ]
+    ],
+    "example": "スーパーで野菜を買いました。",
+    "Hiragana": "スーパーでやさいをかいました。",
+    "exampleTrans": "I bought vegetables at the supermarket."
+  },
+  {
+    "character": "魚",
+    "onyomi": "ギョ",
+    "kunyomi": "さかな",
+    "meaning": "fish",
+    "strokeCount": 11,
+    "commonWords": [
+      [
+        "魚",
+        "さかな",
+        "fish"
+      ],
+      [
+        "金魚",
+        "きんぎょ",
+        "goldfish"
+      ],
+      [
+        "人魚",
+        "にんぎょ",
+        "mermaid"
+      ],
+      [
+        "魚屋",
+        "さかなや",
+        "fish shop"
+      ],
+      [
+        "小魚",
+        "こざかな",
+        "small fish"
+      ]
+    ],
+    "example": "私は肉より魚が好きです。",
+    "Hiragana": "わたしはにくよりさかながすきです。",
+    "exampleTrans": "I like fish more than meat."
   }
 ]

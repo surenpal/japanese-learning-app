@@ -1,0 +1,4478 @@
+{
+ "n5-vocab-greetings": {
+  "intro": "These phrases do more work than any other words you learn. Many have no exact English translation, so learn when to say them, not only what they mean.",
+  "everyday": [
+   {
+    "textbook": "さようなら。",
+    "everyday": "じゃあね。 / またね。",
+    "note": "さようなら sounds like a long goodbye. Friends say じゃあね or またね."
+   },
+   {
+    "textbook": "おはようございます。",
+    "everyday": "おはよう。",
+    "note": "Drop ございます with friends and family."
+   },
+   {
+    "textbook": "どういたしまして。",
+    "everyday": "いえいえ。",
+    "note": "A quick, modest \"not at all\" is more common in daily life."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "(meeting a friend every morning) お[元気|げんき]ですか。",
+    "right": "おはよう。",
+    "why": "お[元気|げんき]ですか is for someone you have not seen for a while."
+   }
+  ],
+  "culture": [
+   "People bow a little when they greet, thank or say sorry. A small nod is enough in shops and on the street.",
+   "When you leave work before others, say お[先|さき]に[失礼|しつれい]します. They answer お[疲|つか]れさまでした."
+  ],
+  "dialogue": {
+   "title": "Coming home",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "ただいま。",
+     "en": "I'm home."
+    },
+    {
+     "who": "B",
+     "jp": "おかえりなさい。[今日|きょう]は[早|はや]いですね。",
+     "en": "Welcome back. You're early today."
+    },
+    {
+     "who": "A",
+     "jp": "はい。あ、いいにおい。",
+     "en": "Yes. Oh, that smells good."
+    },
+    {
+     "who": "B",
+     "jp": "[晩|ばん]ご[飯|はん]はカレーですよ。",
+     "en": "Dinner is curry."
+    },
+    {
+     "who": "A",
+     "jp": "やった！いただきます。",
+     "en": "Great! Let's eat."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "You bump into someone on the train. What do you say?",
+    "a": "すみません。"
+   },
+   {
+    "q": "You start eating at a friend's house. What do you say first?",
+    "a": "いただきます。"
+   }
+  ]
+ },
+ "n5-vocab-numbers": {
+  "intro": "Japanese has two ways to count: いち, に, さん for numbers, and ひとつ, ふたつ, みっつ for things. To count people, days, books or animals, you add a small word called a counter.",
+  "usage": "If you forget the right counter, use ひとつ, ふたつ, みっつ. Everyone will understand, and it works from one to ten.",
+  "mistakes": [
+   {
+    "wrong": "[人|ひと]が[三|みっ]つ います。",
+    "right": "[人|ひと]が[三人|さんにん] います。",
+    "why": "People have their own counter: [一人|ひとり], [二人|ふたり], [三人|さんにん], [四人|よにん]."
+   },
+   {
+    "wrong": "まんえん",
+    "right": "[一万円|いちまんえん]",
+    "why": "For 100 and 1,000 you say [百|ひゃく] and [千|せん] alone, but for 10,000 you must say [一万|いちまん]."
+   }
+  ],
+  "culture": [
+   "Big numbers go up in groups of four zeros, not three. 100,000 is [十万|じゅうまん], \"ten ten-thousands\".",
+   "し ([四|し]) sounds like [死|し], death. Some hotels and hospitals have no room 4."
+  ],
+  "dialogue": {
+   "title": "At the bakery",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "すみません、このパンはいくらですか。",
+     "en": "Excuse me, how much is this bread?"
+    },
+    {
+     "who": "B",
+     "jp": "[二百円|にひゃくえん]です。",
+     "en": "It's 200 yen."
+    },
+    {
+     "who": "A",
+     "jp": "じゃあ、[三|みっ]つください。",
+     "en": "Then three, please."
+    },
+    {
+     "who": "B",
+     "jp": "はい、[六百円|ろっぴゃくえん]です。",
+     "en": "Here you are. That's 600 yen."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "How do you order two coffees with the general counter?",
+    "a": "コーヒーを[二|ふた]つください。"
+   },
+   {
+    "q": "How do you say \"four people\"?",
+    "a": "[四人|よにん]"
+   }
+  ]
+ },
+ "n5-vocab-time": {
+  "intro": "Time words in Japanese go near the start of the sentence. Some take に and some do not, and that is the main thing to practise here.",
+  "usage": "Use に with a clock time, a day of the week or a date: [七時|しちじ]に, [月曜日|げつようび]に, [三月|さんがつ]に. Do not use に with words that move with \"now\": [今日|きょう], [明日|あした], [来週|らいしゅう], [毎日|まいにち].",
+  "mistakes": [
+   {
+    "wrong": "[明日|あした]に[行|い]きます。",
+    "right": "[明日|あした][行|い]きます。",
+    "why": "\"Tomorrow\" depends on when you speak, so it takes no に."
+   },
+   {
+    "wrong": "[七時|しちじ][起|お]きます。",
+    "right": "[七時|しちじ]に[起|お]きます。",
+    "why": "A clock time needs に."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "いま、なんじですか。",
+    "everyday": "いま、[何時|なんじ]？",
+    "note": "With friends, a rising voice makes the question."
+   }
+  ],
+  "culture": [
+   "Trains, meetings and dates start on time. If you will be even five minutes late, people expect a message."
+  ],
+  "dialogue": {
+   "title": "Making a plan",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[土曜日|どようび]、[暇|ひま]ですか。",
+     "en": "Are you free on Saturday?"
+    },
+    {
+     "who": "B",
+     "jp": "[午前|ごぜん]は[仕事|しごと]です。でも、[午後|ごご]は[大丈夫|だいじょうぶ]です。",
+     "en": "I work in the morning, but the afternoon is fine."
+    },
+    {
+     "who": "A",
+     "jp": "じゃあ、[二時|にじ]に[駅|えき]で[会|あ]いましょう。",
+     "en": "Then let's meet at the station at two."
+    },
+    {
+     "who": "B",
+     "jp": "はい、[二時|にじ]ですね。",
+     "en": "OK, two o'clock."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I get up at six every day.\"",
+    "a": "[毎日|まいにち][六時|ろくじ]に[起|お]きます。"
+   },
+   {
+    "q": "Say \"I'm going to Tokyo next week.\"",
+    "a": "[来週|らいしゅう][東京|とうきょう]へ[行|い]きます。"
+   }
+  ]
+ },
+ "n5-vocab-people": {
+  "intro": "Japanese has two sets of family words. One is humble, for your own family when you talk to others. The other is polite, for other people's families.",
+  "usage": "My mother: [母|はは]. Your mother: お[母|かあ]さん. At home, you call your own mother お[母|かあ]さん too.",
+  "mistakes": [
+   {
+    "wrong": "[私|わたし]のお[母|かあ]さんは[先生|せんせい]です。",
+    "right": "[母|はは]は[先生|せんせい]です。",
+    "why": "To people outside the family, use the humble word. You do not need [私|わたし]の either."
+   },
+   {
+    "wrong": "[私|わたし]は[田中|たなか]さんです。",
+    "right": "[田中|たなか]です。",
+    "why": "Never put さん on your own name."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "あなたは[学生|がくせい]ですか。",
+    "everyday": "[田中|たなか]さんは[学生|がくせい]ですか。",
+    "note": "People use the name, not あなた, even when they look at the person."
+   }
+  ],
+  "culture": [
+   "Older brothers and sisters are often called お[兄|にい]ちゃん and お[姉|ねえ]ちゃん at home, not by name. Younger ones are called by name."
+  ],
+  "dialogue": {
+   "title": "A family photo",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "これは[家族|かぞく]の[写真|しゃしん]ですか。",
+     "en": "Is this a photo of your family?"
+    },
+    {
+     "who": "B",
+     "jp": "はい。[父|ちち]と[母|はは]と[兄|あに]です。",
+     "en": "Yes. My father, my mother and my older brother."
+    },
+    {
+     "who": "A",
+     "jp": "お[兄|にい]さんは[学生|がくせい]ですか。",
+     "en": "Is your brother a student?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、[兄|あに]は[会社員|かいしゃいん]です。",
+     "en": "No, he works for a company."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "You talk to your boss about your own older sister. Which word?",
+    "a": "[姉|あね]"
+   },
+   {
+    "q": "You ask a friend about their father. Which word?",
+    "a": "お[父|とう]さん"
+   }
+  ]
+ },
+ "n5-vocab-food": {
+  "intro": "Food is the easiest topic to use from day one. With を[食|た]べます, を[飲|の]みます and をください you can already order a meal.",
+  "usage": "To order, point and say これをください. For more than one, put the number after を: ビールを[二|ふた]つください.",
+  "mistakes": [
+   {
+    "wrong": "スープを[食|た]べます。",
+    "right": "スープを[飲|の]みます。",
+    "why": "In Japanese you drink soup. You also \"drink\" medicine."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "おいしいです。",
+    "everyday": "おいしい！ / うまい！",
+    "note": "うまい is casual and a little rough. おいしい is always safe."
+   }
+  ],
+  "culture": [
+   "Slurping noodles is fine. Do not stand your chopsticks upright in rice, because that is done at funerals.",
+   "There is no tipping in Japan. Say ごちそうさまでした when you leave.",
+   "Water, tea and a wet towel (おしぼり) are usually free in restaurants."
+  ],
+  "dialogue": {
+   "title": "In a restaurant",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "いらっしゃいませ。[何名様|なんめいさま]ですか。",
+     "en": "Welcome. How many people?"
+    },
+    {
+     "who": "B",
+     "jp": "[二人|ふたり]です。",
+     "en": "Two."
+    },
+    {
+     "who": "A",
+     "jp": "ご[注文|ちゅうもん]は？",
+     "en": "What would you like to order?"
+    },
+    {
+     "who": "B",
+     "jp": "ラーメンを[二|ふた]つと、[水|みず]をお[願|ねが]いします。",
+     "en": "Two ramen and some water, please."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Order one green tea.",
+    "a": "お[茶|ちゃ]を[一|ひと]つください。"
+   },
+   {
+    "q": "Say \"I don't eat meat.\"",
+    "a": "[肉|にく]は[食|た]べません。"
+   }
+  ]
+ },
+ "n5-vocab-body": {
+  "intro": "To say that something hurts, use a body word with が[痛|いた]いです. That one pattern is enough for a pharmacy or a doctor.",
+  "usage": "\"I have a cold\" is [風邪|かぜ]です or [風邪|かぜ]をひきました. \"I feel ill\" is [気分|きぶん]が[悪|わる]いです.",
+  "mistakes": [
+   {
+    "wrong": "[私|わたし]の[頭|あたま]は[痛|いた]いです。",
+    "right": "[頭|あたま]が[痛|いた]いです。",
+    "why": "Use が for the body part. You do not need \"my\"."
+   },
+   {
+    "wrong": "[薬|くすり]を[食|た]べます。",
+    "right": "[薬|くすり]を[飲|の]みます。",
+    "why": "Medicine is \"drunk\" in Japanese, even tablets."
+   }
+  ],
+  "culture": [
+   "People wear a mask when they have a cold, so that others do not catch it.",
+   "お[大事|だいじ]に means \"take care of yourself\". Doctors, pharmacists and friends say it to someone who is ill."
+  ],
+  "dialogue": {
+   "title": "Not feeling well",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "どうしましたか。",
+     "en": "What's the matter?"
+    },
+    {
+     "who": "B",
+     "jp": "おなかが[痛|いた]いです。",
+     "en": "My stomach hurts."
+    },
+    {
+     "who": "A",
+     "jp": "[薬|くすり]を[飲|の]みましたか。",
+     "en": "Did you take any medicine?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、まだです。",
+     "en": "No, not yet."
+    },
+    {
+     "who": "A",
+     "jp": "じゃあ、[今日|きょう]は[休|やす]んでください。お[大事|だいじ]に。",
+     "en": "Then please rest today. Take care."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"My tooth hurts.\"",
+    "a": "[歯|は]が[痛|いた]いです。"
+   },
+   {
+    "q": "What do you say to a friend who is ill?",
+    "a": "お[大事|だいじ]に。"
+   }
+  ]
+ },
+ "n5-vocab-home": {
+  "intro": "These are the things around you, so use them for practice. Say what is where: [机|つくえ]の[上|うえ]に[本|ほん]があります.",
+  "usage": "Put a label with the Japanese word on things in your own home for a week. It is the fastest way to learn this list.",
+  "mistakes": [
+   {
+    "wrong": "[電気|でんき]を[開|あ]けます。",
+    "right": "[電気|でんき]をつけます。",
+    "why": "You open doors and windows with [開|あ]ける, but lights, TVs and air conditioners go with つける and [消|け]す."
+   }
+  ],
+  "culture": [
+   "Take off your shoes at the entrance, the [玄関|げんかん], and turn them to face the door. Many homes have separate slippers for the toilet.",
+   "People wash outside the bathtub first and then sit in clean hot water. The next person uses the same water."
+  ],
+  "dialogue": {
+   "title": "Visiting a friend",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "おじゃまします。",
+     "en": "Excuse me for coming in."
+    },
+    {
+     "who": "B",
+     "jp": "どうぞ。スリッパをはいてください。",
+     "en": "Come in. Please put on the slippers."
+    },
+    {
+     "who": "A",
+     "jp": "きれいな[部屋|へや]ですね。",
+     "en": "What a lovely room."
+    },
+    {
+     "who": "B",
+     "jp": "ありがとう。お[茶|ちゃ]、[飲|の]みますか。",
+     "en": "Thanks. Would you like some tea?"
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"There is a cat under the table.\"",
+    "a": "テーブルの[下|した]に[猫|ねこ]がいます。"
+   },
+   {
+    "q": "Say \"Please turn off the TV.\"",
+    "a": "テレビを[消|け]してください。"
+   }
+  ]
+ },
+ "n5-vocab-clothes": {
+  "intro": "English has one verb, \"wear\". Japanese has several, and the part of the body decides which one.",
+  "usage": "Upper body or whole body: [着|き]る. Legs and feet: はく. Head: かぶる. Glasses: かける. Hat off, shoes off, anything off: [脱|ぬ]ぐ.",
+  "mistakes": [
+   {
+    "wrong": "[靴|くつ]を[着|き]ます。",
+    "right": "[靴|くつ]をはきます。",
+    "why": "Shoes, socks, trousers and skirts take はく."
+   },
+   {
+    "wrong": "[青|あお]いの[服|ふく]",
+    "right": "[青|あお]い[服|ふく]",
+    "why": "い-adjectives go straight before the noun, without の."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "[私|わたし]は[黒|くろ]いコートを[着|き]ます。",
+    "everyday": "[黒|くろ]いコートを[着|き]ています。",
+    "note": "To say what you are wearing now, use [着|き]ています."
+   }
+  ],
+  "culture": [
+   "You take off your shoes in homes, schools, some restaurants and fitting rooms, so socks without holes matter."
+  ],
+  "dialogue": {
+   "title": "In a clothes shop",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "すみません、このシャツの[青|あお]はありますか。",
+     "en": "Excuse me, do you have this shirt in blue?"
+    },
+    {
+     "who": "B",
+     "jp": "はい、こちらです。",
+     "en": "Yes, here it is."
+    },
+    {
+     "who": "A",
+     "jp": "もう[少|すこ]し[大|おお]きいのはありますか。",
+     "en": "Do you have a slightly bigger one?"
+    },
+    {
+     "who": "B",
+     "jp": "すみません、これだけです。",
+     "en": "I'm sorry, this is the only one."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Which verb? [帽子|ぼうし]を＿＿。",
+    "a": "かぶります"
+   },
+   {
+    "q": "Which verb? [眼鏡|めがね]を＿＿。",
+    "a": "かけます"
+   }
+  ]
+ },
+ "n5-vocab-school": {
+  "intro": "Many of these words turn into verbs when you add する: [勉強|べんきょう]する, [練習|れんしゅう]する, [質問|しつもん]する.",
+  "usage": "These sentences save you in any lesson: もう[一度|いちど]お[願|ねが]いします (once more, please), ゆっくりお[願|ねが]いします (slowly, please), これはどういう[意味|いみ]ですか (what does this mean?).",
+  "mistakes": [
+   {
+    "wrong": "テストを[取|と]ります。",
+    "right": "テストを[受|う]けます。",
+    "why": "You \"receive\" a test in Japanese."
+   },
+   {
+    "wrong": "[日本語|にほんご]を[話|はな]すがわかりません。",
+    "right": "[日本語|にほんご]がわかりません。",
+    "why": "わかる takes the noun directly with が."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "わかりません。",
+    "everyday": "わかんない。",
+    "note": "The casual form. Do not use it with a teacher."
+   }
+  ],
+  "culture": [
+   "The Japanese school year starts in April and ends in March, so cherry blossoms mean new classes and new friends."
+  ],
+  "dialogue": {
+   "title": "In class",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[先生|せんせい]、[質問|しつもん]があります。",
+     "en": "I have a question."
+    },
+    {
+     "who": "B",
+     "jp": "はい、どうぞ。",
+     "en": "Yes, go ahead."
+    },
+    {
+     "who": "A",
+     "jp": "この[漢字|かんじ]は[何|なん]と[読|よ]みますか。",
+     "en": "How do you read this kanji?"
+    },
+    {
+     "who": "B",
+     "jp": "「やすみ」と[読|よ]みます。",
+     "en": "You read it \"yasumi\"."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Ask the teacher to say it once more.",
+    "a": "もう[一度|いちど]お[願|ねが]いします。"
+   },
+   {
+    "q": "Say \"I do my homework every day.\"",
+    "a": "[毎日|まいにち][宿題|しゅくだい]をします。"
+   }
+  ]
+ },
+ "n5-vocab-work": {
+  "intro": "A small list, but you need it to answer the question everyone asks: お[仕事|しごと]は[何|なん]ですか, \"what do you do?\"",
+  "usage": "Say your job with です: [会社員|かいしゃいん]です. Say where you work with で[働|はたら]いています or に[勤|つと]めています.",
+  "mistakes": [
+   {
+    "wrong": "[銀行|ぎんこう]で[勤|つと]めています。",
+    "right": "[銀行|ぎんこう]に[勤|つと]めています。",
+    "why": "[勤|つと]める takes に. [働|はたら]く takes で."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "[会社|かいしゃ]で[働|はたら]いています。",
+    "everyday": "[会社員|かいしゃいん]です。",
+    "note": "Japanese people usually answer with their kind of work, not a job title."
+   }
+  ],
+  "culture": [
+   "お[疲|つか]れさまです is the all-purpose greeting between colleagues: hello, thank you and goodbye.",
+   "Business cards ([名刺|めいし]) are given and taken with both hands. Read the card before you put it down."
+  ],
+  "dialogue": {
+   "title": "Meeting someone new",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "お[仕事|しごと]は[何|なん]ですか。",
+     "en": "What do you do?"
+    },
+    {
+     "who": "B",
+     "jp": "[英語|えいご]の[教師|きょうし]です。[山田|やまだ]さんは？",
+     "en": "I'm an English teacher. And you, Yamada-san?"
+    },
+    {
+     "who": "A",
+     "jp": "[銀行|ぎんこう]で[働|はたら]いています。",
+     "en": "I work at a bank."
+    },
+    {
+     "who": "B",
+     "jp": "そうですか。",
+     "en": "I see."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I work at a hospital.\"",
+    "a": "[病院|びょういん]で[働|はたら]いています。"
+   },
+   {
+    "q": "\"に\" or \"で\"? [郵便局|ゆうびんきょく]＿[勤|つと]めています。",
+    "a": "に"
+   }
+  ]
+ },
+ "n5-vocab-places": {
+  "intro": "Learn each place with the particle you will use. Go to a place: に or へ. Do something there: で. Exist there: に.",
+  "usage": "To ask the way, start with すみません and then say the place: [駅|えき]はどこですか. You do not need a long sentence.",
+  "mistakes": [
+   {
+    "wrong": "[図書館|としょかん]に[勉強|べんきょう]します。",
+    "right": "[図書館|としょかん]で[勉強|べんきょう]します。",
+    "why": "An action happens with で."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "トイレはどこにありますか。",
+    "everyday": "トイレはどこですか。",
+    "note": "Both are right. The short one is what people say."
+   }
+  ],
+  "culture": [
+   "Streets in Japan often have no names. People explain the way with landmarks: a convenience store, a station exit, a traffic light.",
+   "Police boxes, [交番|こうばん], are near most stations. Asking the way there is normal."
+  ],
+  "dialogue": {
+   "title": "Asking the way",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "すみません、[郵便局|ゆうびんきょく]はどこですか。",
+     "en": "Excuse me, where is the post office?"
+    },
+    {
+     "who": "B",
+     "jp": "この[道|みち]をまっすぐ[行|い]ってください。[銀行|ぎんこう]の[隣|となり]です。",
+     "en": "Go straight along this road. It's next to the bank."
+    },
+    {
+     "who": "A",
+     "jp": "[遠|とお]いですか。",
+     "en": "Is it far?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、[歩|ある]いて[五分|ごふん]です。",
+     "en": "No, five minutes on foot."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Ask where the station is.",
+    "a": "[駅|えき]はどこですか。"
+   },
+   {
+    "q": "Say \"I read books in the park.\"",
+    "a": "[公園|こうえん]で[本|ほん]を[読|よ]みます。"
+   }
+  ]
+ },
+ "n5-vocab-transport": {
+  "intro": "The vehicle takes で, \"by\": [電車|でんしゃ]で[行|い]きます. Walking is different: [歩|ある]いて[行|い]きます.",
+  "usage": "Get on takes に, get off takes を: バスに[乗|の]ります, バスを[降|お]ります.",
+  "mistakes": [
+   {
+    "wrong": "[電車|でんしゃ]を[乗|の]ります。",
+    "right": "[電車|でんしゃ]に[乗|の]ります。",
+    "why": "Think \"onto the train\"."
+   },
+   {
+    "wrong": "[足|あし]で[行|い]きます。",
+    "right": "[歩|ある]いて[行|い]きます。",
+    "why": "\"On foot\" is [歩|ある]いて."
+   }
+  ],
+  "culture": [
+   "Trains are quiet. People do not take phone calls, and many put the phone on silent, called マナーモード.",
+   "An IC card such as Suica or ICOCA works on most trains and buses, and in many shops too."
+  ],
+  "dialogue": {
+   "title": "At the station",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "すみません、この[電車|でんしゃ]は[京都|きょうと]へ[行|い]きますか。",
+     "en": "Excuse me, does this train go to Kyoto?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、[行|い]きません。[二番|にばん]の[電車|でんしゃ]に[乗|の]ってください。",
+     "en": "No, it doesn't. Please take the train on platform two."
+    },
+    {
+     "who": "A",
+     "jp": "[京都|きょうと]まで[何分|なんぷん]かかりますか。",
+     "en": "How long does it take to Kyoto?"
+    },
+    {
+     "who": "B",
+     "jp": "[三十分|さんじゅっぷん]ぐらいです。",
+     "en": "About thirty minutes."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I go to work by bus.\"",
+    "a": "バスで[会社|かいしゃ]へ[行|い]きます。"
+   },
+   {
+    "q": "Say \"I get off the train at Tokyo.\"",
+    "a": "[東京|とうきょう]で[電車|でんしゃ]を[降|お]ります。"
+   }
+  ]
+ },
+ "n5-vocab-shopping": {
+  "intro": "Shopping needs only three sentences: これはいくらですか, これをください, and [大丈夫|だいじょうぶ]です.",
+  "usage": "At the till you will hear [袋|ふくろ]はいりますか (do you need a bag?). Answer お[願|ねが]いします for yes, or [大丈夫|だいじょうぶ]です for no.",
+  "mistakes": [
+   {
+    "wrong": "これはいくらがありますか。",
+    "right": "これはいくらですか。",
+    "why": "\"How much is it?\" is just いくらですか."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "これをください。",
+    "everyday": "これ、お[願|ねが]いします。",
+    "note": "Both are fine and polite."
+   }
+  ],
+  "culture": [
+   "Put your money on the small tray, not in the person's hand.",
+   "Bargaining is not usual in Japanese shops.",
+   "A gift is often a little formal: it is wrapped nicely, given with both hands, and not always opened in front of you."
+  ],
+  "dialogue": {
+   "title": "At a convenience store",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[袋|ふくろ]はいりますか。",
+     "en": "Do you need a bag?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、[大丈夫|だいじょうぶ]です。",
+     "en": "No, I'm fine."
+    },
+    {
+     "who": "A",
+     "jp": "[五百円|ごひゃくえん]です。",
+     "en": "That's 500 yen."
+    },
+    {
+     "who": "B",
+     "jp": "カードでお[願|ねが]いします。",
+     "en": "By card, please."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Ask how much the hat is.",
+    "a": "この[帽子|ぼうし]はいくらですか。"
+   },
+   {
+    "q": "Say no to a bag, politely.",
+    "a": "[大丈夫|だいじょうぶ]です。"
+   }
+  ]
+ },
+ "n5-vocab-nature": {
+  "intro": "The weather is the safest small talk in Japan. いい[天気|てんき]ですね is a complete and friendly way to start talking.",
+  "usage": "Rain and snow \"fall\": [雨|あめ]が[降|ふ]ります. Wind \"blows\": [風|かぜ]が[吹|ふ]きます. Animals take いる, plants take ある.",
+  "mistakes": [
+   {
+    "wrong": "[雨|あめ]です[降|ふ]ります。",
+    "right": "[雨|あめ]が[降|ふ]ります。",
+    "why": "Use が before [降|ふ]る."
+   },
+   {
+    "wrong": "[木|き]がいます。",
+    "right": "[木|き]があります。",
+    "why": "Plants do not walk, so they take ある."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "[今日|きょう]は[暑|あつ]いです。",
+    "everyday": "[今日|きょう]、[暑|あつ]いね。",
+    "note": "ね at the end invites the other person to agree."
+   }
+  ],
+  "culture": [
+   "The seasons matter in Japan: letters start with them, and shops change food and decorations with each one.",
+   "June and early July are the rainy season, [梅雨|つゆ]."
+  ],
+  "dialogue": {
+   "title": "Small talk",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "いい[天気|てんき]ですね。",
+     "en": "Nice weather, isn't it?"
+    },
+    {
+     "who": "B",
+     "jp": "そうですね。でも、[明日|あした]は[雨|あめ]ですよ。",
+     "en": "It is. But it's going to rain tomorrow."
+    },
+    {
+     "who": "A",
+     "jp": "そうですか。じゃあ、[傘|かさ]がいりますね。",
+     "en": "Really? Then we'll need an umbrella."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"It snows in winter.\"",
+    "a": "[冬|ふゆ]に[雪|ゆき]が[降|ふ]ります。"
+   },
+   {
+    "q": "\"います\" or \"あります\"? [公園|こうえん]に[花|はな]が＿＿。",
+    "a": "あります"
+   }
+  ]
+ },
+ "n5-vocab-free-time": {
+  "intro": "To talk about what you like doing, use が[好|す]きです with a noun: [音楽|おんがく]が[好|す]きです.",
+  "usage": "Instruments and games have their own verbs. Piano and guitar: [弾|ひ]く. Sports: する. Songs: [歌|うた]う. Photos: [撮|と]る.",
+  "mistakes": [
+   {
+    "wrong": "ピアノをします。",
+    "right": "ピアノを[弾|ひ]きます。",
+    "why": "Strings and keyboards take [弾|ひ]く."
+   }
+  ],
+  "culture": [
+   "Adults use [遊|あそ]ぶ too. [友|とも]だちと[遊|あそ]びます means \"I hang out with a friend\", not only \"I play a game\".",
+   "Many people say their hobby is [趣味|しゅみ]は＿＿です when they introduce themselves. Prepare one sentence for yours."
+  ],
+  "everyday": [
+   {
+    "textbook": "[映画|えいが]を[見|み]に[行|い]きませんか。",
+    "everyday": "[映画|えいが]、[見|み]に[行|い]かない？",
+    "note": "The casual invitation, for friends."
+   }
+  ],
+  "dialogue": {
+   "title": "Weekend plans",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[休|やす]みの[日|ひ]は[何|なに]をしますか。",
+     "en": "What do you do on your days off?"
+    },
+    {
+     "who": "B",
+     "jp": "[友|とも]だちとサッカーをします。[田中|たなか]さんは？",
+     "en": "I play soccer with friends. And you, Tanaka-san?"
+    },
+    {
+     "who": "A",
+     "jp": "[私|わたし]は[家|いえ]で[音楽|おんがく]を[聞|き]きます。",
+     "en": "I listen to music at home."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I like movies.\"",
+    "a": "[映画|えいが]が[好|す]きです。"
+   },
+   {
+    "q": "Which verb? ギターを＿＿。",
+    "a": "[弾|ひ]きます"
+   }
+  ]
+ },
+ "n5-vocab-position": {
+  "intro": "Position words are nouns in Japanese. The order is the opposite of English: thing + の + position. [机|つくえ]の[上|うえ] is \"on the desk\", word for word \"the desk's top\".",
+  "usage": "こ, そ, あ, ど is a system. こ is near me, そ is near you, あ is far from both, ど is a question: ここ, そこ, あそこ, どこ.",
+  "mistakes": [
+   {
+    "wrong": "[上|うえ]の[机|つくえ]に[本|ほん]があります。",
+    "right": "[机|つくえ]の[上|うえ]に[本|ほん]があります。",
+    "why": "The position word comes last."
+   }
+  ],
+  "culture": [
+   "こちら, そちら and あちら are the polite versions. You will hear them from staff everywhere."
+  ],
+  "dialogue": {
+   "title": "Looking for a phone",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[私|わたし]のスマホはどこですか。",
+     "en": "Where's my phone?"
+    },
+    {
+     "who": "B",
+     "jp": "かばんの[中|なか]にありますか。",
+     "en": "Is it in your bag?"
+    },
+    {
+     "who": "A",
+     "jp": "いいえ、ありません。",
+     "en": "No, it isn't."
+    },
+    {
+     "who": "B",
+     "jp": "あ、テーブルの[下|した]にありますよ。",
+     "en": "Oh, it's under the table."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"The bank is in front of the station.\"",
+    "a": "[銀行|ぎんこう]は[駅|えき]の[前|まえ]にあります。"
+   },
+   {
+    "q": "The thing is near the person you talk to. ここ or そこ?",
+    "a": "そこ"
+   }
+  ]
+ },
+ "n5-vocab-feelings": {
+  "intro": "Words for likes and feelings often work like adjectives, so the thing you like or want takes が, not を.",
+  "usage": "You can say how you feel, but be careful about other people. For someone else's feelings, Japanese adds \"it seems\" or \"they say\". You will learn this in N4.",
+  "mistakes": [
+   {
+    "wrong": "[猫|ねこ]を[好|す]きです。",
+    "right": "[猫|ねこ]が[好|す]きです。",
+    "why": "[好|す]き, [嫌|きら]い, ほしい and わかる all take が."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "[嫌|きら]いです。",
+    "everyday": "あまり[好|す]きじゃないです。 / ちょっと…",
+    "note": "[嫌|きら]い is very strong. A softer answer is safer, above all about food someone made for you."
+   }
+  ],
+  "culture": [
+   "People often show less feeling with words and more with tone: そうですね…, へえ, なるほど."
+  ],
+  "dialogue": {
+   "title": "What do you think?",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "この[歌|うた]、どう[思|おも]いますか。",
+     "en": "What do you think of this song?"
+    },
+    {
+     "who": "B",
+     "jp": "とても[好|す]きです。[楽|たの]しいですね。",
+     "en": "I like it a lot. It's fun."
+    },
+    {
+     "who": "A",
+     "jp": "[私|わたし]もです。",
+     "en": "Me too."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I want a new bag.\"",
+    "a": "[新|あたら]しいかばんがほしいです。"
+   },
+   {
+    "q": "Say softly that you don't like fish much.",
+    "a": "[魚|さかな]はあまり[好|す]きじゃないです。"
+   }
+  ]
+ },
+ "n5-vocab-verbs": {
+  "intro": "The verb comes last in a Japanese sentence. Everything before it can move or be left out, but the verb stays at the end.",
+  "usage": "Learn each verb with its particle, as one piece: を[見|み]る, に[会|あ]う, が[要|い]る. It saves you from guessing later.",
+  "mistakes": [
+   {
+    "wrong": "[友|とも]だちを[会|あ]います。",
+    "right": "[友|とも]だちに[会|あ]います。",
+    "why": "[会|あ]う takes に."
+   },
+   {
+    "wrong": "[私|わたし]は[食|た]べます[魚|さかな]を。",
+    "right": "[私|わたし]は[魚|さかな]を[食|た]べます。",
+    "why": "The verb goes last."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "[食|た]べます。",
+    "everyday": "[食|た]べる。",
+    "note": "The dictionary form is the casual form between friends."
+   }
+  ],
+  "culture": [
+   "Giving and receiving have a direction. あげる goes away from me, くれる comes toward me, もらう is what I get."
+  ],
+  "dialogue": {
+   "title": "A small favour",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "すみません、[窓|まど]を[開|あ]けてください。",
+     "en": "Excuse me, please open the window."
+    },
+    {
+     "who": "B",
+     "jp": "はい。[暑|あつ]いですね。",
+     "en": "Sure. It's hot, isn't it?"
+    },
+    {
+     "who": "A",
+     "jp": "ありがとう。[水|みず]も[持|も]ってきましょうか。",
+     "en": "Thanks. Shall I bring some water too?"
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Fix it: [先生|せんせい]を[聞|き]きます。 (I ask the teacher.)",
+    "a": "[先生|せんせい]に[聞|き]きます。"
+   },
+   {
+    "q": "Say \"My friend gave me a present.\"",
+    "a": "[友|とも]だちがプレゼントをくれました。"
+   }
+  ]
+ },
+ "n5-vocab-adjectives": {
+  "intro": "There are two kinds. い-adjectives change their own ending: [高|たか]い, [高|たか]くない, [高|たか]かった. な-adjectives act like nouns: [静|しず]かです, [静|しず]かじゃない, [静|しず]かでした.",
+  "usage": "To make an い-adjective polite, add です at the end. The adjective does the changing: [高|たか]かったです, not [高|たか]いでした.",
+  "mistakes": [
+   {
+    "wrong": "[高|たか]いでした。",
+    "right": "[高|たか]かったです。",
+    "why": "Change the adjective, not です."
+   },
+   {
+    "wrong": "きれい[花|はな]",
+    "right": "きれいな[花|はな]",
+    "why": "きれい and [有名|ゆうめい] end in an い sound, but they are な-adjectives."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "とても[大|おお]きいです。",
+    "everyday": "すごく[大|おお]きい。",
+    "note": "すごく is the everyday \"very\"."
+   }
+  ],
+  "culture": [
+   "\"Good\" is いい, but its other forms come from よい: よくない, よかった. よかった！ alone also means \"I'm so glad!\""
+  ],
+  "dialogue": {
+   "title": "A new flat",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[新|あたら]しいアパートはどうですか。",
+     "en": "How's your new flat?"
+    },
+    {
+     "who": "B",
+     "jp": "[駅|えき]から[近|ちか]くて、とても[便利|べんり]です。",
+     "en": "It's near the station and very convenient."
+    },
+    {
+     "who": "A",
+     "jp": "[高|たか]いですか。",
+     "en": "Is it expensive?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、あまり[高|たか]くないです。でも、ちょっと[狭|せま]いです。",
+     "en": "No, not very. But it's a bit small."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Make it past: おいしいです。",
+    "a": "おいしかったです。"
+   },
+   {
+    "q": "Join them: [安|やす]い + おいしい",
+    "a": "[安|やす]くて、おいしいです。"
+   }
+  ]
+ },
+ "n5-vocab-little-words": {
+  "intro": "Small words, big effect. They say how much, how often and how the ideas connect, and they make short sentences sound natural.",
+  "usage": "Some of these need a negative verb after them: あまり and ぜんぜん. あまり[食|た]べません is \"I don't eat much\".",
+  "mistakes": [
+   {
+    "wrong": "あまり[好|す]きです。",
+    "right": "あまり[好|す]きじゃないです。",
+    "why": "あまり always looks for a negative ending."
+   },
+   {
+    "wrong": "しかし、[私|わたし]も[行|い]く！ (to a friend)",
+    "right": "でも、[私|わたし]も[行|い]く！",
+    "why": "しかし is for writing. Say でも or けど."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "ちょっと[難|むずか]しいです。",
+    "everyday": "ちょっと…",
+    "note": "A trailing ちょっと… is the polite Japanese \"no\"."
+   }
+  ],
+  "culture": [
+   "A listener makes small sounds all the time: はい, ええ, そうですね. It is called [相|あい]づち and it means \"I'm listening\", not \"I agree\"."
+  ],
+  "dialogue": {
+   "title": "A soft no",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[明日|あした]、いっしょに[映画|えいが]を[見|み]ませんか。",
+     "en": "Would you like to see a film with me tomorrow?"
+    },
+    {
+     "who": "B",
+     "jp": "[明日|あした]はちょっと…。",
+     "en": "Tomorrow is a bit..."
+    },
+    {
+     "who": "A",
+     "jp": "そうですか。じゃあ、また[今度|こんど]。",
+     "en": "I see. Another time, then."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Fill in: コーヒーは＿＿[飲|の]みません。 (not much)",
+    "a": "あまり"
+   },
+   {
+    "q": "You want to say \"but\" to a friend. しかし or でも?",
+    "a": "でも"
+   }
+  ]
+ },
+ "n5-grammar-1": {
+  "everyday": [
+   {
+    "textbook": "これは[水|みず]ではありません。",
+    "everyday": "これは[水|みず]じゃないです。",
+    "note": "じゃないです is what you hear most. ではありません is for writing and speeches."
+   }
+  ],
+  "culture": [
+   "Japanese leaves out what everyone already knows. \"I'm a student\" is usually just [学生|がくせい]です, without [私|わたし]は."
+  ],
+  "dialogue": {
+   "title": "First day",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "はじめまして。アンナです。[学生|がくせい]です。",
+     "en": "Nice to meet you. I'm Anna. I'm a student."
+    },
+    {
+     "who": "B",
+     "jp": "はじめまして。[山田|やまだ]です。",
+     "en": "Nice to meet you. I'm Yamada."
+    },
+    {
+     "who": "A",
+     "jp": "[山田|やまだ]さんも[学生|がくせい]ですか。",
+     "en": "Are you a student too?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、[学生|がくせい]じゃないです。[会社員|かいしゃいん]です。",
+     "en": "No, I'm not a student. I work for a company."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I am not a teacher.\"",
+    "a": "[先生|せんせい]じゃないです。"
+   },
+   {
+    "q": "Introduce yourself in one sentence with your name.",
+    "a": "(your name)です。"
+   }
+  ]
+ },
+ "n5-grammar-2": {
+  "usage": "これ, それ and あれ stand alone. この, その and あの always need a noun after them: このかばん.",
+  "everyday": [
+   {
+    "textbook": "あれは[何|なん]ですか。",
+    "everyday": "あれ、[何|なに]？",
+    "note": "With friends, the particle and the ですか both disappear."
+   }
+  ],
+  "dialogue": {
+   "title": "At a market",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "それは[何|なん]ですか。",
+     "en": "What's that?"
+    },
+    {
+     "who": "B",
+     "jp": "これですか。[日本|にほん]のお[菓子|かし]ですよ。",
+     "en": "This? It's a Japanese sweet."
+    },
+    {
+     "who": "A",
+     "jp": "その[赤|あか]いのはいくらですか。",
+     "en": "How much is that red one?"
+    },
+    {
+     "who": "B",
+     "jp": "[百円|ひゃくえん]です。",
+     "en": "It's 100 yen."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "The bag is near you. \"This bag is mine.\"",
+    "a": "このかばんは[私|わたし]のです。"
+   },
+   {
+    "q": "これ or この? ＿＿[本|ほん]は[高|たか]いです。",
+    "a": "この"
+   }
+  ]
+ },
+ "n5-grammar-3": {
+  "usage": "は sets the topic: \"as for this…\". が points at the one thing that is the answer. A question word such as [誰|だれ] or [何|なに] always takes が, never は.",
+  "everyday": [
+   {
+    "textbook": "[私|わたし]は[行|い]きます。",
+    "everyday": "[私|わたし]、[行|い]く。",
+    "note": "Friends drop は all the time."
+   }
+  ],
+  "dialogue": {
+   "title": "Who is it?",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[誰|だれ]が[来|き]ますか。",
+     "en": "Who is coming?"
+    },
+    {
+     "who": "B",
+     "jp": "[田中|たなか]さんが[来|き]ます。",
+     "en": "Tanaka-san is coming."
+    },
+    {
+     "who": "A",
+     "jp": "[山田|やまだ]さんは？",
+     "en": "And Yamada-san?"
+    },
+    {
+     "who": "B",
+     "jp": "[山田|やまだ]さんも[来|き]ますよ。",
+     "en": "Yamada-san is coming too."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "は or が? [誰|だれ]＿[先生|せんせい]ですか。",
+    "a": "が"
+   },
+   {
+    "q": "Say \"I'm a student too.\"",
+    "a": "[私|わたし]も[学生|がくせい]です。"
+   }
+  ],
+  "link": {
+   "href": "/particles",
+   "label": "All the N5 particles on one page"
+  }
+ },
+ "n5-grammar-4": {
+  "usage": "To ask, keep the word order and add か. There is no question mark in formal writing, because か already does the job.",
+  "everyday": [
+   {
+    "textbook": "どんな[音楽|おんがく]が[好|す]きですか。",
+    "everyday": "どんな[音楽|おんがく]が[好|す]き？",
+    "note": "A rising voice replaces ですか."
+   }
+  ],
+  "culture": [
+   "Direct questions about age, salary or marriage can feel too personal the first time you meet, just as in English."
+  ],
+  "dialogue": {
+   "title": "Getting to know you",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "お[国|くに]はどちらですか。",
+     "en": "Where are you from?"
+    },
+    {
+     "who": "B",
+     "jp": "カナダです。",
+     "en": "Canada."
+    },
+    {
+     "who": "A",
+     "jp": "いつ[日本|にほん]へ[来|き]ましたか。",
+     "en": "When did you come to Japan?"
+    },
+    {
+     "who": "B",
+     "jp": "[去年|きょねん]の[春|はる]です。",
+     "en": "Last spring."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Ask \"What kind of films do you like?\"",
+    "a": "どんな[映画|えいが]が[好|す]きですか。"
+   },
+   {
+    "q": "Ask \"Coffee or tea?\"",
+    "a": "コーヒーですか、[紅茶|こうちゃ]ですか。"
+   }
+  ]
+ },
+ "n5-grammar-5": {
+  "usage": "One verb, two styles. [食|た]べます is polite, for people you do not know well. [食|た]べる is plain, for friends and family, and inside longer sentences.",
+  "everyday": [
+   {
+    "textbook": "[昨日|きのう]、[映画|えいが]を[見|み]ました。",
+    "everyday": "[昨日|きのう]、[映画|えいが][見|み]た。",
+    "note": "Friends use the plain past and drop を."
+   }
+  ],
+  "culture": [
+   "If you are not sure, use ます. It is never wrong with a stranger, and friends will tell you when to relax."
+  ],
+  "dialogue": {
+   "title": "Two friends",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[昨日|きのう]、[何|なに]した？",
+     "en": "What did you do yesterday?"
+    },
+    {
+     "who": "B",
+     "jp": "[友|とも]だちに[会|あ]った。[映画|えいが]は[見|み]なかった。",
+     "en": "I met a friend. We didn't see a film."
+    },
+    {
+     "who": "A",
+     "jp": "[今日|きょう]は[行|い]く？",
+     "en": "Are you going today?"
+    },
+    {
+     "who": "B",
+     "jp": "うん、[行|い]く。",
+     "en": "Yeah, I am."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Plain form: [飲|の]みます →",
+    "a": "[飲|の]む"
+   },
+   {
+    "q": "Plain negative past: [行|い]きませんでした →",
+    "a": "[行|い]かなかった"
+   }
+  ]
+ },
+ "n5-grammar-6": {
+  "usage": "で answers \"where does it happen?\" and \"with what?\". を answers \"what do you do it to?\". と answers \"with whom?\".",
+  "everyday": [
+   {
+    "textbook": "パンを[食|た]べます。",
+    "everyday": "パン[食|た]べる。",
+    "note": "を is often left out in casual speech."
+   }
+  ],
+  "dialogue": {
+   "title": "Lunch",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[昼|ひる]ご[飯|はん]はどこで[食|た]べますか。",
+     "en": "Where do you eat lunch?"
+    },
+    {
+     "who": "B",
+     "jp": "[会社|かいしゃ]で[食|た]べます。",
+     "en": "I eat at the office."
+    },
+    {
+     "who": "A",
+     "jp": "[一人|ひとり]で？",
+     "en": "Alone?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、[友|とも]だちと[食|た]べます。",
+     "en": "No, I eat with friends."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Fill in: はし＿ご[飯|はん]＿[食|た]べます。",
+    "a": "で、を"
+   },
+   {
+    "q": "Say \"I study Japanese at the library with a friend.\"",
+    "a": "[友|とも]だちと[図書館|としょかん]で[日本語|にほんご]を[勉強|べんきょう]します。"
+   }
+  ],
+  "link": {
+   "href": "/particles",
+   "label": "All the N5 particles on one page"
+  }
+ },
+ "n5-grammar-7": {
+  "usage": "に is a point: a time, a place you arrive at, a person you give to. から and まで are the two ends: from and until.",
+  "everyday": [
+   {
+    "textbook": "[学校|がっこう]へ[行|い]きます。",
+    "everyday": "[学校|がっこう][行|い]く。",
+    "note": "に or へ is often dropped before [行|い]く with friends."
+   }
+  ],
+  "culture": [
+   "Shops write their hours with 〜: 10:00〜20:00. Read it から… まで."
+  ],
+  "dialogue": {
+   "title": "Office hours",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[銀行|ぎんこう]は[何時|なんじ]からですか。",
+     "en": "What time does the bank open?"
+    },
+    {
+     "who": "B",
+     "jp": "[九時|くじ]から[三時|さんじ]までです。",
+     "en": "From nine to three."
+    },
+    {
+     "who": "A",
+     "jp": "じゃあ、[十時|じゅうじ]ごろ[行|い]きます。",
+     "en": "Then I'll go around ten."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I work from Monday to Friday.\"",
+    "a": "[月曜日|げつようび]から[金曜日|きんようび]まで[働|はたら]きます。"
+   },
+   {
+    "q": "Say \"I'll phone my mother at eight.\"",
+    "a": "[八時|はちじ]に[母|はは]に[電話|でんわ]します。"
+   }
+  ],
+  "link": {
+   "href": "/particles",
+   "label": "All the N5 particles on one page"
+  }
+ },
+ "n5-grammar-8": {
+  "usage": "Two ways to say the same thing. New information: [駅|えき]の[前|まえ]に[銀行|ぎんこう]があります. Where something is: [銀行|ぎんこう]は[駅|えき]の[前|まえ]にあります.",
+  "mistakes": [
+   {
+    "wrong": "[明日|あした]、テストがいます。",
+    "right": "[明日|あした]、テストがあります。",
+    "why": "Events also take ある."
+   }
+  ],
+  "dialogue": {
+   "title": "Is there one near here?",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "この[近|ちか]くにコンビニがありますか。",
+     "en": "Is there a convenience store near here?"
+    },
+    {
+     "who": "B",
+     "jp": "ありますよ。[駅|えき]の[前|まえ]にあります。",
+     "en": "Yes. It's in front of the station."
+    },
+    {
+     "who": "A",
+     "jp": "ありがとうございます。[水|みず]を[買|か]いに[行|い]きます。",
+     "en": "Thank you. I'm going to buy some water."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I'm going to the library to study.\"",
+    "a": "[図書館|としょかん]へ[勉強|べんきょう]しに[行|い]きます。"
+   },
+   {
+    "q": "や or と? You bought eggs, milk and other things.",
+    "a": "や"
+   }
+  ],
+  "link": {
+   "href": "/particles",
+   "label": "All the N5 particles on one page"
+  }
+ },
+ "n5-grammar-9": {
+  "usage": "To join two adjectives, change the first one: [安|やす]い becomes [安|やす]くて, [静|しず]か becomes [静|しず]かで.",
+  "mistakes": [
+   {
+    "wrong": "[安|やす]いとおいしいです。",
+    "right": "[安|やす]くておいしいです。",
+    "why": "と joins nouns only."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "とても[寒|さむ]いです。",
+    "everyday": "めっちゃ[寒|さむ]い。",
+    "note": "めっちゃ is very casual. すごく is a safe middle."
+   }
+  ],
+  "dialogue": {
+   "title": "My town",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "どんな[町|まち]ですか。",
+     "en": "What's your town like?"
+    },
+    {
+     "who": "B",
+     "jp": "[小|ちい]さくて、[静|しず]かな[町|まち]です。",
+     "en": "It's a small, quiet town."
+    },
+    {
+     "who": "A",
+     "jp": "いいですね。[食|た]べ[物|もの]はおいしいですか。",
+     "en": "That's nice. Is the food good?"
+    },
+    {
+     "who": "B",
+     "jp": "はい、とても。",
+     "en": "Yes, very."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Join: [広|ひろ]い + きれい ([部屋|へや])",
+    "a": "[広|ひろ]くてきれいな[部屋|へや]"
+   },
+   {
+    "q": "\"Please speak quietly.\" ([静|しず]か)",
+    "a": "[静|しず]かに[話|はな]してください。"
+   }
+  ]
+ },
+ "n5-grammar-10": {
+  "usage": "なる is change that happens. にする is a choice you make. In a restaurant, \"I'll have the curry\" is カレーにします.",
+  "mistakes": [
+   {
+    "wrong": "[寒|さむ]いになりました。",
+    "right": "[寒|さむ]くなりました。",
+    "why": "い becomes く before なる."
+   }
+  ],
+  "dialogue": {
+   "title": "Ordering",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[何|なに]にしますか。",
+     "en": "What will you have?"
+    },
+    {
+     "who": "B",
+     "jp": "[私|わたし]はうどんにします。",
+     "en": "I'll have the udon."
+    },
+    {
+     "who": "A",
+     "jp": "じゃあ、[私|わたし]も。[温|あたた]かいのが[好|す]きです。",
+     "en": "Me too, then. I like the hot one."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Order tea with にする.",
+    "a": "お[茶|ちゃ]にします。"
+   },
+   {
+    "q": "Say \"It has become warm.\"",
+    "a": "[暖|あたた]かくなりました。"
+   }
+  ]
+ },
+ "n5-grammar-11": {
+  "usage": "ね looks for agreement: we both know this. よ gives news: you may not know this. Mixing them up is the most common small mistake of beginners.",
+  "mistakes": [
+   {
+    "wrong": "[私|わたし]の[名前|なまえ]はアンナですね。",
+    "right": "[私|わたし]の[名前|なまえ]はアンナです。",
+    "why": "ね asks the listener to agree, but they do not know your name yet."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "どこへ[行|い]くんですか。",
+    "everyday": "どこ[行|い]くの？",
+    "note": "んですか becomes の with friends."
+   }
+  ],
+  "culture": [
+   "Too many よ can sound pushy, as if you are correcting someone. One is enough."
+  ],
+  "dialogue": {
+   "title": "A hot day",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[今日|きょう]は[暑|あつ]いですね。",
+     "en": "It's hot today, isn't it?"
+    },
+    {
+     "who": "B",
+     "jp": "そうですね。あ、あの[店|みせ]のアイスはおいしいですよ。",
+     "en": "It is. Oh, the ice cream at that shop is good."
+    },
+    {
+     "who": "A",
+     "jp": "[本当|ほんとう]ですか。[食|た]べたいなあ。",
+     "en": "Really? I'd love some."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "ね or よ? You see a friend forget an umbrella: [傘|かさ]、[忘|わす]れています＿。",
+    "a": "よ"
+   },
+   {
+    "q": "ね or よ? You both look at a beautiful view: きれいです＿。",
+    "a": "ね"
+   }
+  ]
+ },
+ "n5-grammar-12": {
+  "usage": "From soft to strong: けど is for talking, が is polite, でも starts a new sentence, しかし is for writing.",
+  "everyday": [
+   {
+    "textbook": "[高|たか]いですが、おいしいです。",
+    "everyday": "[高|たか]いけど、おいしい。",
+    "note": "けど is the everyday choice."
+   }
+  ],
+  "culture": [
+   "People often end with けど… or が… and leave the rest unsaid. すみません、[駅|えき]に[行|い]きたいんですが… is a complete and polite way to ask."
+  ],
+  "dialogue": {
+   "title": "About a restaurant",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "あの[店|みせ]はどうですか。",
+     "en": "How's that restaurant?"
+    },
+    {
+     "who": "B",
+     "jp": "ちょっと[高|たか]いですけど、おいしいですよ。",
+     "en": "It's a bit expensive, but it's good."
+    },
+    {
+     "who": "A",
+     "jp": "そうですか。でも、[今日|きょう]はお[金|かね]がありません。",
+     "en": "I see. But I have no money today."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Join with が: This bag is old. I like it.",
+    "a": "このかばんは[古|ふる]いですが、[好|す]きです。"
+   },
+   {
+    "q": "\"First I eat, and then I study.\"",
+    "a": "[食|た]べます。それから、[勉強|べんきょう]します。"
+   }
+  ]
+ },
+ "n5-grammar-13": {
+  "usage": "The reason comes first in Japanese: [雨|あめ]だから、[行|い]きません. ので is softer than から, so use it when you apologise or ask for something.",
+  "mistakes": [
+   {
+    "wrong": "[雨|あめ]から、[行|い]きません。",
+    "right": "[雨|あめ]だから、[行|い]きません。",
+    "why": "A noun needs だ before から, and な before ので: [雨|あめ]なので."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "どうしてですか。",
+    "everyday": "なんで？",
+    "note": "なんで is casual. To a boss, どうしてですか can sound like a complaint, so use a soft voice."
+   }
+  ],
+  "culture": [
+   "When you are late, give a short reason with ので and then say sorry: [電車|でんしゃ]が[遅|おく]れたので… すみません."
+  ],
+  "dialogue": {
+   "title": "Late for work",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "すみません。[電車|でんしゃ]が[止|と]まったので、[遅|おく]れました。",
+     "en": "I'm sorry. The train stopped, so I'm late."
+    },
+    {
+     "who": "B",
+     "jp": "[大丈夫|だいじょうぶ]ですよ。[雪|ゆき]ですからね。",
+     "en": "That's all right. It's the snow, isn't it?"
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Use ので: I'm tired. I'll go home.",
+    "a": "[疲|つか]れたので、[帰|かえ]ります。"
+   },
+   {
+    "q": "Ask how to get to the station.",
+    "a": "[駅|えき]へはどうやって[行|い]きますか。"
+   }
+  ]
+ },
+ "n5-grammar-14": {
+  "usage": "The て-form is the key to half of N5. The endings follow a pattern: う・つ・る → って, む・ぶ・ぬ → んで, く → いて, ぐ → いで, す → して.",
+  "mistakes": [
+   {
+    "wrong": "[行|い]いて",
+    "right": "[行|い]って",
+    "why": "[行|い]く is the one exception in the く group."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "ちょっと[待|ま]ってください。",
+    "everyday": "ちょっと[待|ま]って。",
+    "note": "Without ください it is a friendly request."
+   }
+  ],
+  "culture": [
+   "てください is polite but it is still an instruction. To ask a favour of someone, てくれませんか or お[願|ねが]いします is softer."
+  ],
+  "dialogue": {
+   "title": "In a taxi",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[京都駅|きょうとえき]までお[願|ねが]いします。",
+     "en": "To Kyoto Station, please."
+    },
+    {
+     "who": "B",
+     "jp": "はい。",
+     "en": "Certainly."
+    },
+    {
+     "who": "A",
+     "jp": "あの[角|かど]を[右|みぎ]に[曲|ま]がってください。",
+     "en": "Please turn right at that corner."
+    },
+    {
+     "who": "A",
+     "jp": "ここで[止|と]めてください。",
+     "en": "Please stop here."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "て-form of [飲|の]む, [書|か]く, [話|はな]す",
+    "a": "[飲|の]んで、[書|か]いて、[話|はな]して"
+   },
+   {
+    "q": "Say \"Please don't take photos.\"",
+    "a": "[写真|しゃしん]を[撮|と]らないでください。"
+   }
+  ]
+ },
+ "n5-grammar-15": {
+  "usage": "ている has two meanings. An action in progress: [食|た]べています, \"is eating\". A state that continues: [結婚|けっこん]しています, \"is married\". Verbs of change, such as [行|い]く, [来|く]る and [知|し]る, give the second one.",
+  "mistakes": [
+   {
+    "wrong": "[東京|とうきょう]に[住|す]みます。 (I live in Tokyo.)",
+    "right": "[東京|とうきょう]に[住|す]んでいます。",
+    "why": "Living somewhere is a state."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "[何|なに]をしていますか。",
+    "everyday": "[何|なに]してるの？",
+    "note": "In speech, い disappears: している becomes してる."
+   }
+  ],
+  "dialogue": {
+   "title": "On the phone",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "もしもし、[今|いま]、[何|なに]をしていますか。",
+     "en": "Hello, what are you doing now?"
+    },
+    {
+     "who": "B",
+     "jp": "[晩|ばん]ご[飯|はん]を[作|つく]っています。",
+     "en": "I'm making dinner."
+    },
+    {
+     "who": "A",
+     "jp": "もう[食|た]べましたか。",
+     "en": "Have you eaten yet?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、まだ[食|た]べていません。",
+     "en": "No, not yet."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I know that person.\"",
+    "a": "あの[人|ひと]を[知|し]っています。"
+   },
+   {
+    "q": "Say \"He has gone to Japan (and is there now).\"",
+    "a": "[彼|かれ]は[日本|にほん]に[行|い]っています。"
+   }
+  ]
+ },
+ "n5-grammar-16": {
+  "usage": "てから says one thing after the other, step by step. とき is \"when\". Watch the tense before とき: [日本|にほん]に[行|い]くとき is before you arrive, [行|い]ったとき is while you are there.",
+  "mistakes": [
+   {
+    "wrong": "[食|た]べた[前|まえ]に",
+    "right": "[食|た]べる[前|まえ]に",
+    "why": "[前|まえ]に always takes the dictionary form, and あとで takes the た-form."
+   }
+  ],
+  "dialogue": {
+   "title": "Before bed",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[寝|ね]る[前|まえ]に[何|なに]をしますか。",
+     "en": "What do you do before you go to bed?"
+    },
+    {
+     "who": "B",
+     "jp": "お[風呂|ふろ]に[入|はい]ってから、[本|ほん]を[読|よ]みます。",
+     "en": "I take a bath and then read a book."
+    },
+    {
+     "who": "A",
+     "jp": "テレビは？",
+     "en": "What about TV?"
+    },
+    {
+     "who": "B",
+     "jp": "[晩|ばん]ご[飯|はん]のあとで[見|み]ます。",
+     "en": "I watch it after dinner."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I wash my hands before I eat.\"",
+    "a": "[食|た]べる[前|まえ]に[手|て]を[洗|あら]います。"
+   },
+   {
+    "q": "Say \"When I was a child, I lived in Osaka.\"",
+    "a": "[子|こ]どものとき、[大阪|おおさか]に[住|す]んでいました。"
+   }
+  ]
+ },
+ "n5-grammar-17": {
+  "usage": "With ながら, one person does both actions, and the main action comes last. たり…たり gives a few examples and leaves the list open.",
+  "everyday": [
+   {
+    "textbook": "[勉強|べんきょう]したり、[本|ほん]を[読|よ]んだりします。",
+    "everyday": "[勉強|べんきょう]したり、[本|ほん][読|よ]んだり。",
+    "note": "In conversation people often stop at the last たり."
+   }
+  ],
+  "culture": [
+   "Walking while you eat, or while you look at your phone, is seen as bad manners in busy places. Signs say [歩|ある]きスマホ."
+  ],
+  "dialogue": {
+   "title": "Have you ever…?",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[富士山|ふじさん]に[登|のぼ]ったことがありますか。",
+     "en": "Have you ever climbed Mount Fuji?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、ありません。でも、[見|み]たことはあります。",
+     "en": "No, I haven't. But I've seen it."
+    },
+    {
+     "who": "A",
+     "jp": "[休|やす]みの[日|ひ]は[何|なに]をしますか。",
+     "en": "What do you do on days off?"
+    },
+    {
+     "who": "B",
+     "jp": "[友|とも]だちに[会|あ]ったり、[映画|えいが]を[見|み]たりします。",
+     "en": "I meet friends, watch films, things like that."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I listen to music while I study.\"",
+    "a": "[音楽|おんがく]を[聞|き]きながら[勉強|べんきょう]します。"
+   },
+   {
+    "q": "Say \"I have eaten sushi before.\"",
+    "a": "すしを[食|た]べたことがあります。"
+   }
+  ]
+ },
+ "n5-grammar-18": {
+  "usage": "ませんか leaves the other person free to say no, so it is the best way to invite. ましょう is for when you both already agree.",
+  "mistakes": [
+   {
+    "wrong": "[映画|えいが]を[見|み]に[行|い]きましょう。 (first invitation to someone new)",
+    "right": "[映画|えいが]を[見|み]に[行|い]きませんか。",
+    "why": "Asking first is kinder."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "いっしょに[行|い]きませんか。",
+    "everyday": "いっしょに[行|い]かない？",
+    "note": "For friends."
+   }
+  ],
+  "culture": [
+   "A clear no is rare. ちょっと… or [考|かんが]えておきます (\"I'll think about it\") usually means no."
+  ],
+  "dialogue": {
+   "title": "Lunch together",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "いっしょに[昼|ひる]ご[飯|はん]を[食|た]べませんか。",
+     "en": "Would you like to have lunch together?"
+    },
+    {
+     "who": "B",
+     "jp": "いいですね。どこで[食|た]べましょうか。",
+     "en": "Sounds good. Where shall we eat?"
+    },
+    {
+     "who": "A",
+     "jp": "[駅前|えきまえ]のラーメン[屋|や]に[行|い]きましょう。",
+     "en": "Let's go to the ramen place by the station."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Offer to carry a bag.",
+    "a": "[持|も]ちましょうか。"
+   },
+   {
+    "q": "Invite someone to drink coffee.",
+    "a": "いっしょにコーヒーを[飲|の]みませんか。"
+   }
+  ]
+ },
+ "n5-grammar-19": {
+  "usage": "たい and ほしい are about yourself. たい goes on a verb, ほしい goes with a noun: [行|い]きたい, [水|みず]がほしい.",
+  "mistakes": [
+   {
+    "wrong": "コーヒーが[飲|の]みたいですか。 (to a guest or your boss)",
+    "right": "コーヒーはいかがですか。",
+    "why": "Asking directly about someone's wishes can sound rude. Offer instead."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "[休|やす]んだほうがいいですよ。",
+    "everyday": "[休|やす]んだほうがいいよ。",
+    "note": "ほうがいい is advice, so say it kindly and add よ."
+   }
+  ],
+  "dialogue": {
+   "title": "Plans for summer",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[夏休|なつやす]みはどこへ[行|い]きたいですか。",
+     "en": "Where do you want to go in the summer holidays?"
+    },
+    {
+     "who": "B",
+     "jp": "[沖縄|おきなわ]へ[行|い]くつもりです。",
+     "en": "I plan to go to Okinawa."
+    },
+    {
+     "who": "A",
+     "jp": "いいですね。[早|はや]く[予約|よやく]したほうがいいですよ。",
+     "en": "Nice. You should book early."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I want to drink water.\"",
+    "a": "[水|みず]が[飲|の]みたいです。"
+   },
+   {
+    "q": "Advise a tired friend to go home early.",
+    "a": "[早|はや]く[帰|かえ]ったほうがいいですよ。"
+   }
+  ]
+ },
+ "n5-grammar-20": {
+  "usage": "てもいいですか is the polite way to ask permission. A plain \"no\" to that question is rare; people say すみません、ちょっと….",
+  "everyday": [
+   {
+    "textbook": "ここに[座|すわ]ってもいいですか。",
+    "everyday": "ここ、[座|すわ]っていい？",
+    "note": "も and ですか drop out with friends."
+   },
+   {
+    "textbook": "[入|はい]ってはいけません。",
+    "everyday": "[入|はい]っちゃだめ。",
+    "note": "ちゃだめ is what parents and friends say."
+   }
+  ],
+  "culture": [
+   "The な of [入|はい]るな is a very strong command. You will see it on signs and hear it in sports, but do not say it to people."
+  ],
+  "dialogue": {
+   "title": "At a museum",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "すみません、[写真|しゃしん]を[撮|と]ってもいいですか。",
+     "en": "Excuse me, may I take photos?"
+    },
+    {
+     "who": "B",
+     "jp": "はい、[大丈夫|だいじょうぶ]です。でも、[絵|え]に[触|さわ]らないでください。",
+     "en": "Yes, that's fine. But please don't touch the paintings."
+    },
+    {
+     "who": "A",
+     "jp": "はい、[分|わ]かりました。",
+     "en": "OK, I understand."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Ask if you may open the window.",
+    "a": "[窓|まど]を[開|あ]けてもいいですか。"
+   },
+   {
+    "q": "Say \"You must not smoke here.\"",
+    "a": "ここでたばこを[吸|す]ってはいけません。"
+   }
+  ]
+ },
+ "n5-grammar-21": {
+  "usage": "The long forms look scary, but they are two negatives: \"if I don't, it won't do\". Nobody says the long form in daily life.",
+  "everyday": [
+   {
+    "textbook": "[行|い]かなければなりません。",
+    "everyday": "[行|い]かないと。 / [行|い]かなきゃ。",
+    "note": "Friends stop after the first half."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "[食|た]べなくちゃいけない。 (meaning \"I don't have to eat\")",
+    "right": "[食|た]べなくてもいい。",
+    "why": "なくちゃいけない means \"must\". \"Do not have to\" is なくてもいい."
+   }
+  ],
+  "dialogue": {
+   "title": "Time to go",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "もう[十時|じゅうじ]だ。[帰|かえ]らなきゃ。",
+     "en": "It's already ten. I have to go home."
+    },
+    {
+     "who": "B",
+     "jp": "[明日|あした]、[早|はや]いの？",
+     "en": "Do you have an early start tomorrow?"
+    },
+    {
+     "who": "A",
+     "jp": "うん、[六時|ろくじ]に[起|お]きないといけない。",
+     "en": "Yeah, I have to get up at six."
+    },
+    {
+     "who": "B",
+     "jp": "じゃあ、[急|いそ]がなくちゃね。",
+     "en": "You'd better hurry, then."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say politely \"I have to study.\"",
+    "a": "[勉強|べんきょう]しなければなりません。"
+   },
+   {
+    "q": "Tell a guest they don't have to take off their shoes.",
+    "a": "[靴|くつ]を[脱|ぬ]がなくてもいいですよ。"
+   }
+  ]
+ },
+ "n5-grammar-22": {
+  "usage": "Japanese adjectives do not change like \"big, bigger, biggest\". You compare with small words: より, のほうが, [一番|いちばん].",
+  "mistakes": [
+   {
+    "wrong": "もっと[大|おお]きいです、[東京|とうきょう]より。",
+    "right": "[東京|とうきょう]より[大|おお]きいです。",
+    "why": "\"Than\" comes after the thing you compare with."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "どちらが[好|す]きですか。",
+    "everyday": "どっちが[好|す]き？",
+    "note": "どっち is the casual どちら."
+   }
+  ],
+  "dialogue": {
+   "title": "Which one?",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[夏|なつ]と[冬|ふゆ]とどちらが[好|す]きですか。",
+     "en": "Which do you like better, summer or winter?"
+    },
+    {
+     "who": "B",
+     "jp": "[冬|ふゆ]のほうが[好|す]きです。",
+     "en": "I like winter better."
+    },
+    {
+     "who": "A",
+     "jp": "じゃあ、[季節|きせつ]の[中|なか]で[冬|ふゆ]が[一番|いちばん][好|す]きですか。",
+     "en": "So is winter your favourite season?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、[一番|いちばん][好|す]きなのは[秋|あき]です。",
+     "en": "No, my favourite is autumn."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"Trains are faster than buses.\"",
+    "a": "[電車|でんしゃ]はバスより[速|はや]いです。"
+   },
+   {
+    "q": "Ask \"What fruit do you like best?\"",
+    "a": "[果物|くだもの]の[中|なか]で[何|なに]が[一番|いちばん][好|す]きですか。"
+   }
+  ]
+ },
+ "n5-grammar-23": {
+  "usage": "だけ is neutral: \"only this\". しか〜ない feels like \"it's not enough\". [千円|せんえん]だけあります is a fact, [千円|せんえん]しかありません is a small problem.",
+  "mistakes": [
+   {
+    "wrong": "[水|みず]しか[飲|の]みます。",
+    "right": "[水|みず]しか[飲|の]みません。",
+    "why": "しか always needs a negative."
+   }
+  ],
+  "culture": [
+   "The counter goes after を, not before the noun: りんごを[三|みっ]つください."
+  ],
+  "dialogue": {
+   "title": "Not enough",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[今|いま]、いくらありますか。",
+     "en": "How much do you have now?"
+    },
+    {
+     "who": "B",
+     "jp": "[五百円|ごひゃくえん]しかありません。",
+     "en": "I only have 500 yen."
+    },
+    {
+     "who": "A",
+     "jp": "[大丈夫|だいじょうぶ]。[一人|ひとり][四百円|よんひゃくえん]ぐらいです。",
+     "en": "It's OK. It's about 400 yen each."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I only slept three hours\" (too little).",
+    "a": "[三時間|さんじかん]しか[寝|ね]ませんでした。"
+   },
+   {
+    "q": "Say \"Please take one each.\"",
+    "a": "[一|ひと]つずつ[取|と]ってください。"
+   }
+  ]
+ },
+ "n5-grammar-24": {
+  "usage": "もう and まだ are a pair. もう[食|た]べましたか has two answers: はい、もう[食|た]べました or いいえ、まだです.",
+  "mistakes": [
+   {
+    "wrong": "まだ[食|た]べませんでした。",
+    "right": "まだ[食|た]べていません。",
+    "why": "\"Not yet\" uses ていません, not the past."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "まだ[食|た]べていません。",
+    "everyday": "まだ。",
+    "note": "One word is a full answer with friends."
+   }
+  ],
+  "dialogue": {
+   "title": "Homework",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "もう[宿題|しゅくだい]をしましたか。",
+     "en": "Have you done your homework yet?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、まだです。",
+     "en": "No, not yet."
+    },
+    {
+     "who": "A",
+     "jp": "いつも[何時|なんじ]ごろしますか。",
+     "en": "What time do you usually do it?"
+    },
+    {
+     "who": "B",
+     "jp": "よく[夜|よる]します。[朝|あさ]はあまりしません。",
+     "en": "I often do it at night. I don't do it much in the morning."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I've already read this book.\"",
+    "a": "この[本|ほん]はもう[読|よ]みました。"
+   },
+   {
+    "q": "Say \"I sometimes cook.\"",
+    "a": "ときどき[料理|りょうり]をします。"
+   }
+  ]
+ },
+ "n5-grammar-25": {
+  "usage": "か after a question word means \"some\": [何|なに]か, something. も with a negative means \"no\": [何|なに]も[食|た]べません, I eat nothing.",
+  "mistakes": [
+   {
+    "wrong": "[何|なに]も[食|た]べます。",
+    "right": "[何|なに]も[食|た]べません。",
+    "why": "[何|なに]も needs a negative."
+   }
+  ],
+  "culture": [
+   "お and ご make a word polite: お[名前|なまえ], ご[家族|かぞく]. Do not use them for your own things: say [私|わたし]の[名前|なまえ], not [私|わたし]のお[名前|なまえ]."
+  ],
+  "dialogue": {
+   "title": "Hungry",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[何|なに]か[食|た]べますか。",
+     "en": "Will you eat something?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、[今|いま]は[何|なに]もいりません。",
+     "en": "No, I don't need anything now."
+    },
+    {
+     "who": "A",
+     "jp": "じゃあ、どこかでお[茶|ちゃ]を[飲|の]みませんか。",
+     "en": "Then how about a cup of tea somewhere?"
+    },
+    {
+     "who": "B",
+     "jp": "いいですね。",
+     "en": "That sounds nice."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"There is nobody in the room.\"",
+    "a": "[部屋|へや]に[誰|だれ]もいません。"
+   },
+   {
+    "q": "Say \"I want to go somewhere.\"",
+    "a": "どこかへ[行|い]きたいです。"
+   }
+  ]
+ },
+ "n5-grammar-26": {
+  "usage": "English puts the description after the noun: \"the book I bought yesterday\". Japanese puts it all before: [昨日|きのう][買|か]った[本|ほん]. The verb inside is plain.",
+  "mistakes": [
+   {
+    "wrong": "[昨日|きのう][買|か]いましたの[本|ほん]",
+    "right": "[昨日|きのう][買|か]った[本|ほん]",
+    "why": "Plain form, and no の."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "[明日|あした]は[雨|あめ]でしょう。",
+    "everyday": "[明日|あした]は[雨|あめ]だろうね。",
+    "note": "でしょう with a rising voice means \"right?\": おいしいでしょう？"
+   }
+  ],
+  "dialogue": {
+   "title": "Which person?",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "あの[赤|あか]い[帽子|ぼうし]をかぶっている[人|ひと]は[誰|だれ]ですか。",
+     "en": "Who is the person in the red hat?"
+    },
+    {
+     "who": "B",
+     "jp": "[山田|やまだ]さんです。[明日|あした][来|く]ると[言|い]っていましたけど…。",
+     "en": "That's Yamada-san. They said they were coming tomorrow, though..."
+    },
+    {
+     "who": "A",
+     "jp": "[今日|きょう]も[来|き]たんですね。",
+     "en": "So they came today too."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"the shop I went to yesterday\".",
+    "a": "[昨日|きのう][行|い]った[店|みせ]"
+   },
+   {
+    "q": "Say \"It will probably be cold tomorrow.\"",
+    "a": "[明日|あした]は[寒|さむ]いでしょう。"
+   }
+  ]
+ },
+ "n5-grammar-27": {
+  "usage": "すぎる is always \"too much\", and it is a complaint, not a compliment. For \"very\", use とても.",
+  "mistakes": [
+   {
+    "wrong": "このケーキはおいしすぎます。 (to a teacher or host)",
+    "right": "このケーキはとてもおいしいです。",
+    "why": "Friends say おいしすぎる！ as a joke-like praise, but it is slang."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "[食|た]べすぎました。",
+    "everyday": "[食|た]べすぎた。",
+    "note": "Often said with a laugh after a big meal."
+   }
+  ],
+  "culture": [
+   "[食|た]べ[方|かた] is \"how to eat\". Asking これはどうやって[食|た]べますか in a restaurant makes a good impression."
+  ],
+  "dialogue": {
+   "title": "After dinner",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "おいしかったですね。でも、[食|た]べすぎました。",
+     "en": "That was good. But I ate too much."
+    },
+    {
+     "who": "B",
+     "jp": "[私|わたし]もです。この[料理|りょうり]の[作|つく]り[方|かた]を[知|し]っていますか。",
+     "en": "Me too. Do you know how to make this dish?"
+    },
+    {
+     "who": "A",
+     "jp": "はい、[今度|こんど][教|おし]えますよ。",
+     "en": "Yes, I'll teach you next time."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"This bag is too expensive.\"",
+    "a": "このかばんは[高|たか]すぎます。"
+   },
+   {
+    "q": "Ask how to read this kanji.",
+    "a": "この[漢字|かんじ]の[読|よ]み[方|かた]を[教|おし]えてください。"
+   }
+  ]
+ },
+ "n4-vocab-greetings": {
+  "intro": "At N4 you can be polite in more than one way. These words help you thank, apologise, refuse and agree without sounding like a phrase book.",
+  "everyday": [
+   {
+    "textbook": "すみませんでした。",
+    "everyday": "ごめんね。",
+    "note": "To friends. At work, the most formal is [申|もう]し[訳|わけ]ありません."
+   }
+  ],
+  "culture": [
+   "When you are praised, a small \"no, not at all\" is usual: いえいえ、まだまだです.",
+   "お[疲|つか]れさまでした closes the day at work. Everyone says it to everyone."
+  ],
+  "dialogue": {
+   "title": "Meeting again",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "お[久|ひさ]しぶりです。お[元気|げんき]でしたか。",
+     "en": "It's been a long time. How have you been?"
+    },
+    {
+     "who": "B",
+     "jp": "はい、おかげさまで。[田中|たなか]さんは？",
+     "en": "I've been well, thank you. And you, Tanaka-san?"
+    },
+    {
+     "who": "A",
+     "jp": "[元気|げんき]です。この[間|あいだ]は[本当|ほんとう]にありがとうございました。",
+     "en": "I'm well. Thank you so much for the other day."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "You have to refuse an invitation because of the date. Say it with [都合|つごう].",
+    "a": "すみません、その[日|ひ]は[都合|つごう]が[悪|わる]いです。"
+   }
+  ]
+ },
+ "n4-vocab-people": {
+  "intro": "Many people words come in pairs: one for your own family, one for someone else's. [夫|おっと] and ご[主人|しゅじん], [妻|つま] and [奥|おく]さん, [息子|むすこ] and [息子|むすこ]さん.",
+  "mistakes": [
+   {
+    "wrong": "[私|わたし]のご[主人|しゅじん]は[医者|いしゃ]です。",
+    "right": "[夫|おっと]は[医者|いしゃ]です。",
+    "why": "ご[主人|しゅじん] is for someone else's husband."
+   }
+  ],
+  "culture": [
+   "At work, people call their managers by title, not by name: [部長|ぶちょう], [課長|かちょう], [社長|しゃちょう]. They are used like names.",
+   "[先輩|せんぱい] is anyone who joined before you, at school or at work. You can call them [田中先輩|たなかせんぱい]. The opposite, [後輩|こうはい], is not used to call someone."
+  ],
+  "dialogue": {
+   "title": "About the family",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "お[子|こ]さんはいらっしゃいますか。",
+     "en": "Do you have children?"
+    },
+    {
+     "who": "B",
+     "jp": "はい、[娘|むすめ]が[一人|ひとり]います。[高校生|こうこうせい]です。",
+     "en": "Yes, one daughter. She's in high school."
+    },
+    {
+     "who": "A",
+     "jp": "お[嬢|じょう]さん、[大|おお]きいですね。",
+     "en": "She's quite grown up, then."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "You ask about a friend's wife. Which word?",
+    "a": "[奥|おく]さん"
+   }
+  ]
+ },
+ "n4-vocab-respect": {
+  "intro": "Honorific words raise the other person. Humble words lower you. Both are polite, but if you mix them up, the sentence turns upside down.",
+  "usage": "Three pairs cover most of daily life. Go, come, be: いらっしゃる and [参|まい]る. Eat, drink: [召|め]し[上|あ]がる and いただく. Say: おっしゃる and [申|もう]す.",
+  "mistakes": [
+   {
+    "wrong": "[先生|せんせい]が[申|もう]しました。",
+    "right": "[先生|せんせい]がおっしゃいました。",
+    "why": "[申|もう]す is only for yourself."
+   }
+  ],
+  "culture": [
+   "Staff speak very politely to you, but you do not have to answer the same way. です and ます are enough for a customer."
+  ],
+  "dialogue": {
+   "title": "A guest",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "よくいらっしゃいました。どうぞお[入|はい]りください。",
+     "en": "Welcome. Please come in."
+    },
+    {
+     "who": "B",
+     "jp": "ありがとうございます。これ、どうぞ。",
+     "en": "Thank you. This is for you."
+    },
+    {
+     "who": "A",
+     "jp": "ありがとうございます。お[茶|ちゃ]を[召|め]し[上|あ]がりますか。",
+     "en": "Thank you. Will you have some tea?"
+    },
+    {
+     "who": "B",
+     "jp": "はい、いただきます。",
+     "en": "Yes, please."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Honorific or humble? いただく",
+    "a": "humble"
+   }
+  ]
+ },
+ "n4-vocab-food": {
+  "intro": "Now you can say how food tastes and what you do to it: [焼|や]く, [沸|わ]かす, [足|た]す, [噛|か]む.",
+  "usage": "To describe a taste, use が: [味|あじ]が[薄|うす]い (weak), [味|あじ]が[濃|こ]い (strong).",
+  "mistakes": [
+   {
+    "wrong": "お[水|みず]を[沸|わ]かします。",
+    "right": "お[湯|ゆ]を[沸|わ]かします。",
+    "why": "Hot water has its own word, お[湯|ゆ]."
+   }
+  ],
+  "culture": [
+   "Before you try something at a friend's home, say いただきます. If you cannot eat something, say it early: [肉|にく]が[食|た]べられないんです."
+  ],
+  "dialogue": {
+   "title": "Cooking together",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[味見|あじみ]してもらえますか。",
+     "en": "Could you taste this for me?"
+    },
+    {
+     "who": "B",
+     "jp": "うん。ちょっと[味|あじ]が[薄|うす]いかな。",
+     "en": "Sure. Maybe the taste is a bit weak."
+    },
+    {
+     "who": "A",
+     "jp": "じゃあ、[塩|しお]を[少|すこ]し[足|た]しますね。",
+     "en": "Then I'll add a little salt."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"The water has boiled.\"",
+    "a": "お[湯|ゆ]が[沸|わ]きました。"
+   }
+  ]
+ },
+ "n4-vocab-body": {
+  "intro": "With these words you can explain a problem at a clinic: what hurts, since when, and how bad it is.",
+  "usage": "[熱|ねつ]があります (I have a fever), のどが[痛|いた]いです (my throat hurts), [三日前|みっかまえ]から (since three days ago).",
+  "mistakes": [
+   {
+    "wrong": "[病気|びょうき]が[直|なお]りました。",
+    "right": "[病気|びょうき]が[治|なお]りました。",
+    "why": "Same sound, but illness uses the kanji [治|なお]る."
+   }
+  ],
+  "culture": [
+   "Clinics ask for your health insurance card. For a small cold, people go to a local clinic, not a big hospital."
+  ],
+  "dialogue": {
+   "title": "At the clinic",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[今日|きょう]はどうしましたか。",
+     "en": "What brings you here today?"
+    },
+    {
+     "who": "B",
+     "jp": "[昨日|きのう]から[熱|ねつ]があって、のどが[痛|いた]いんです。",
+     "en": "I've had a fever since yesterday, and my throat hurts."
+    },
+    {
+     "who": "A",
+     "jp": "[口|くち]を[開|あ]けてください。…[風邪|かぜ]ですね。[薬|くすり]を[出|だ]します。",
+     "en": "Please open your mouth. It's a cold. I'll give you some medicine."
+    },
+    {
+     "who": "B",
+     "jp": "ありがとうございます。",
+     "en": "Thank you."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"I hurt my leg.\"",
+    "a": "[足|あし]をけがしました。"
+   }
+  ]
+ },
+ "n4-vocab-home": {
+  "intro": "Many of these verbs come in pairs: something breaks by itself, or someone breaks it. Learn the two together.",
+  "usage": "が with the first, を with the second: [皿|さら]が[割|わ]れる and [皿|さら]を[割|わ]る, パソコンが[壊|こわ]れる and おもちゃを[壊|こわ]す.",
+  "culture": [
+   "Rubbish is sorted into burnable, plastic, bottles and more, and each has its own day. Your town has a calendar for it.",
+   "Futons go into the [押|お]し[入|い]れ in the morning, so one room can be a bedroom and a living room."
+  ],
+  "dialogue": {
+   "title": "A problem at home",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "エアコンが[故障|こしょう]したみたいです。",
+     "en": "It seems the air conditioner has broken down."
+    },
+    {
+     "who": "B",
+     "jp": "いつからですか。",
+     "en": "Since when?"
+    },
+    {
+     "who": "A",
+     "jp": "[昨日|きのう]の[夜|よる]からです。[直|なお]してもらえますか。",
+     "en": "Since last night. Could you have it fixed?"
+    },
+    {
+     "who": "B",
+     "jp": "[分|わ]かりました。[明日|あした][見|み]に[行|い]きます。",
+     "en": "All right. I'll come and look tomorrow."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"I broke a glass\" (it was me). コップを＿＿しまいました。",
+    "a": "[割|わ]って"
+   }
+  ]
+ },
+ "n4-vocab-clothes": {
+  "intro": "Small list, useful details. Gloves and rings use する, not [着|き]る: [手袋|てぶくろ]をする, [指輪|ゆびわ]をする.",
+  "mistakes": [
+   {
+    "wrong": "[指輪|ゆびわ]を[着|き]ています。",
+    "right": "[指輪|ゆびわ]をしています。",
+    "why": "Accessories take する."
+   }
+  ],
+  "culture": [
+   "People wear a light cotton kimono, the [浴衣|ゆかた], at summer festivals. Put the left side over the right. The other way is for the dead."
+  ],
+  "dialogue": {
+   "title": "Caught in the rain",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[服|ふく]が[濡|ぬ]れてしまいました。",
+     "en": "My clothes got wet."
+    },
+    {
+     "who": "B",
+     "jp": "[乾|かわ]かしましょうか。",
+     "en": "Shall I dry them for you?"
+    },
+    {
+     "who": "A",
+     "jp": "すみません、お[願|ねが]いします。",
+     "en": "Sorry to trouble you. Yes, please."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"The shirt has dried.\" シャツが＿＿。",
+    "a": "[乾|かわ]きました"
+   }
+  ]
+ },
+ "n4-vocab-school": {
+  "intro": "Words for study at a higher level. Many are \"noun + する\": [研究|けんきゅう]する, [説明|せつめい]する, [翻訳|ほんやく]する, [復習|ふくしゅう]する.",
+  "usage": "[予習|よしゅう] is before the lesson, [復習|ふくしゅう] is after it. The second kanji is the same: [習|なら]う, to learn.",
+  "mistakes": [
+   {
+    "wrong": "[大学|だいがく]を[入学|にゅうがく]しました。",
+    "right": "[大学|だいがく]に[入学|にゅうがく]しました。",
+    "why": "You enter に a school and graduate を or から it."
+   }
+  ],
+  "culture": [
+   "High school and university entrance exams are a big event. Families give a KitKat for luck, because the name sounds like きっと[勝|か]つ, \"sure to win\"."
+  ],
+  "dialogue": {
+   "title": "After the exam",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[試験|しけん]はどうでしたか。",
+     "en": "How was the exam?"
+    },
+    {
+     "who": "B",
+     "jp": "[難|むずか]しかったです。[一|ひと]つ[間違|まちが]えました。",
+     "en": "It was hard. I got one wrong."
+    },
+    {
+     "who": "A",
+     "jp": "[一|ひと]つだけ？すごいですね。",
+     "en": "Only one? That's great."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "に or を? [大学|だいがく]＿[卒業|そつぎょう]しました。",
+    "a": "を"
+   }
+  ]
+ },
+ "n4-vocab-work": {
+  "intro": "The longest topic at N4, because these words are in every notice, email and meeting. Learn them in groups: plans, contact, getting ready.",
+  "usage": "Three words for \"get ready\": [準備|じゅんび] is the general one, [用意|ようい] is putting things out, [支度|したく] is getting yourself or a meal ready.",
+  "mistakes": [
+   {
+    "wrong": "レストランを[約束|やくそく]しました。",
+    "right": "レストランを[予約|よやく]しました。",
+    "why": "[約束|やくそく] is with a person, [予約|よやく] is with a restaurant, hotel or dentist."
+   }
+  ],
+  "culture": [
+   "People at work share small news early and often: [報告|ほうこく] (report), [連絡|れんらく] (contact), [相談|そうだん] (ask for advice). Together they are called ほうれんそう, which also means spinach."
+  ],
+  "dialogue": {
+   "title": "A small problem",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[会議|かいぎ]の[時間|じかん]が[変|か]わりました。",
+     "en": "The time of the meeting has changed."
+    },
+    {
+     "who": "B",
+     "jp": "え、[何時|なんじ]からですか。",
+     "en": "Oh, when does it start?"
+    },
+    {
+     "who": "A",
+     "jp": "[三時|さんじ]からです。みんなに[連絡|れんらく]してもらえますか。",
+     "en": "From three. Could you let everyone know?"
+    },
+    {
+     "who": "B",
+     "jp": "はい、[分|わ]かりました。すぐ[伝|つた]えます。",
+     "en": "Yes, of course. I'll tell them right away."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "[約束|やくそく] or [予約|よやく]? You want a table for Saturday.",
+    "a": "[予約|よやく]"
+   }
+  ]
+ },
+ "n4-vocab-places": {
+  "intro": "Words for the town around you, from the ward office to the temple.",
+  "usage": "[近所|きんじょ] is your neighbourhood. [近|ちか]く is anywhere near. [郊外|こうがい] is outside the city, and [田舎|いなか] is the countryside or the place your family comes from.",
+  "culture": [
+   "At a shrine: bow twice, clap twice, bow once. At a temple, put your hands together quietly and do not clap.",
+   "In the New Year many people go \"back to the [田舎|いなか]\", so trains are full."
+  ],
+  "dialogue": {
+   "title": "Being new in town",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "この[近所|きんじょ]に[郵便局|ゆうびんきょく]はありますか。",
+     "en": "Is there a post office in this neighbourhood?"
+    },
+    {
+     "who": "B",
+     "jp": "ええ、あの[坂|さか]を[上|あ]がって、お[寺|てら]の[隣|となり]です。",
+     "en": "Yes, go up that slope. It's next to the temple."
+    },
+    {
+     "who": "A",
+     "jp": "ありがとうございます。[昨日|きのう][引|ひ]っ[越|こ]してきたんです。",
+     "en": "Thank you. I moved here yesterday."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Buddhist or Shinto? [神社|じんじゃ]",
+    "a": "Shinto"
+   }
+  ]
+ },
+ "n4-vocab-transport": {
+  "intro": "Now you can talk about the whole journey: leave, change trains, be in time, be late, pick someone up.",
+  "usage": "Words for moving through a place take を: [道|みち]を[通|とお]る, [橋|はし]を[渡|わた]る. Words for arriving or changing onto something take に: [駅|えき]に[寄|よ]る, [急行|きゅうこう]に[乗|の]り[換|か]える.",
+  "mistakes": [
+   {
+    "wrong": "[空港|くうこう]に[友|とも]だちを[取|と]りに[行|い]きました。",
+    "right": "[空港|くうこう]に[友|とも]だちを[迎|むか]えに[行|い]きました。",
+    "why": "To go and pick someone up is [迎|むか]えに[行|い]く."
+   }
+  ],
+  "culture": [
+   "Local, rapid, express, limited express: [各駅停車|かくえきていしゃ], [快速|かいそく], [急行|きゅうこう], [特急|とっきゅう]. The limited express often needs an extra ticket."
+  ],
+  "dialogue": {
+   "title": "At the ticket gate",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[次|つぎ]の[特急|とっきゅう]に[間|ま]に[合|あ]いますか。",
+     "en": "Will I make the next limited express?"
+    },
+    {
+     "who": "B",
+     "jp": "[急|いそ]げば[間|ま]に[合|あ]いますよ。[三番|さんばん]です。",
+     "en": "You will if you hurry. It's platform three."
+    },
+    {
+     "who": "A",
+     "jp": "[大阪|おおさか]で[乗|の]り[換|か]えますか。",
+     "en": "Do I change at Osaka?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、[乗|の]り[換|か]えなくてもいいです。",
+     "en": "No, you don't need to change."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"I was in time for the train.\"",
+    "a": "[電車|でんしゃ]に[間|ま]に[合|あ]いました。"
+   }
+  ]
+ },
+ "n4-vocab-shopping": {
+  "intro": "Paying, change and gifts.",
+  "usage": "At the till: お[支払|しはら]いは[現金|げんきん]ですか、カードですか means \"cash or card?\".",
+  "mistakes": [
+   {
+    "wrong": "おつりをください。 (asking a friend to pay you back)",
+    "right": "お[金|かね]を[返|かえ]して。",
+    "why": "おつり is only the change you get when you pay."
+   }
+  ],
+  "culture": [
+   "A gift comes with modest words: つまらないものですが, \"it's nothing special, but…\". Younger people often say これ、よかったらどうぞ instead.",
+   "When you receive a gift for a big event, it is usual to send something back later, worth about half."
+  ],
+  "dialogue": {
+   "title": "Paying",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[全部|ぜんぶ]で[二千八百円|にせんはっぴゃくえん]です。",
+     "en": "That's 2,800 yen in total."
+    },
+    {
+     "who": "B",
+     "jp": "[三千円|さんぜんえん]でお[願|ねが]いします。",
+     "en": "Here's 3,000."
+    },
+    {
+     "who": "A",
+     "jp": "[二百円|にひゃくえん]のおつりです。",
+     "en": "And 200 yen change."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"The price of vegetables has gone up.\" [野菜|やさい]の＿＿が[上|あ]がりました。",
+    "a": "[値段|ねだん]"
+   }
+  ]
+ },
+ "n4-vocab-nature": {
+  "intro": "Weather reports, seasons and the things you see on a walk.",
+  "usage": "A news style you will hear often: [明日|あした]は[雨|あめ]が[降|ふ]るでしょう. でしょう is the voice of the weather forecast.",
+  "culture": [
+   "In an earthquake, get under a table and stay away from windows. Phones ring with a loud alarm a few seconds before a strong one.",
+   "People go out to see cherry blossoms in spring and red leaves, [紅葉|こうよう], in autumn. The news shows maps of where they are at their best."
+  ],
+  "dialogue": {
+   "title": "A typhoon is coming",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[天気予報|てんきよほう]を[見|み]ましたか。[明日|あした]、[台風|たいふう]が[来|く]るそうです。",
+     "en": "Did you see the forecast? They say a typhoon is coming tomorrow."
+    },
+    {
+     "who": "B",
+     "jp": "[本当|ほんとう]？[電車|でんしゃ]が[止|と]まるかもしれませんね。",
+     "en": "Really? The trains may stop."
+    },
+    {
+     "who": "A",
+     "jp": "ええ。[今日|きょう]のうちに[買|か]い[物|もの]に[行|い]きます。",
+     "en": "Yes. I'll go shopping while it's still today."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"The rain has stopped.\"",
+    "a": "[雨|あめ]が[止|や]みました。"
+   }
+  ]
+ },
+ "n4-vocab-time": {
+  "intro": "Words that place an event in time: a while ago, these days, soon, from now on.",
+  "usage": "さっき is minutes or hours ago. この[間|あいだ] is days or weeks ago. [昔|むかし] is years ago. [最近|さいきん] and この[頃|ごろ] are \"these days\".",
+  "culture": [
+   "[今度|こんど] can mean \"this time\" or \"next time\", so check the date if it matters.",
+   "[今度|こんど][遊|あそ]びましょう can be a real plan or just a friendly goodbye. A real plan has a date."
+  ],
+  "dialogue": {
+   "title": "Fixing a date",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[今度|こんど]、ご[飯|はん]でも[食|た]べませんか。",
+     "en": "Would you like to have a meal some time?"
+    },
+    {
+     "who": "B",
+     "jp": "いいですね。[再来週|さらいしゅう]はどうですか。",
+     "en": "I'd love to. How about the week after next?"
+    },
+    {
+     "who": "A",
+     "jp": "[再来週|さらいしゅう]の[土曜日|どようび]なら[大丈夫|だいじょうぶ]です。",
+     "en": "Saturday of that week is fine for me."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"I called him a little while ago.\"",
+    "a": "さっき[彼|かれ]に[電話|でんわ]しました。"
+   }
+  ]
+ },
+ "n4-vocab-free-time": {
+  "intro": "Festivals, sports, hobbies and invitations.",
+  "usage": "[試合|しあい]に[勝|か]つ, [試合|しあい]に[負|ま]ける: both take に for the match, and also for the other team.",
+  "mistakes": [
+   {
+    "wrong": "[試合|しあい]を[勝|か]ちました。",
+    "right": "[試合|しあい]に[勝|か]ちました。",
+    "why": "Winning takes に."
+   }
+  ],
+  "culture": [
+   "Summer festivals have food stalls, dancing and fireworks. Anyone can join the dance, even without a kimono.",
+   "If a Japanese friend says [遊|あそ]びに[来|き]てください, bring something small to eat or drink."
+  ],
+  "dialogue": {
+   "title": "An invitation",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[土曜日|どようび]にお[祭|まつ]りがあるんですが、[行|い]きませんか。",
+     "en": "There's a festival on Saturday. Would you like to go?"
+    },
+    {
+     "who": "B",
+     "jp": "[行|い]きたいです。[何|なに]か[持|も]って[行|い]きましょうか。",
+     "en": "I'd love to. Shall I bring anything?"
+    },
+    {
+     "who": "A",
+     "jp": "いいえ。[楽|たの]しみにしていますね。",
+     "en": "No. I'm looking forward to it."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"I lost the match.\"",
+    "a": "[試合|しあい]に[負|ま]けました。"
+   }
+  ]
+ },
+ "n4-vocab-feelings": {
+  "intro": "You can now say more than \"happy\" and \"sad\". Remember that these adjectives describe you. For other people, add そう or がっている.",
+  "mistakes": [
+   {
+    "wrong": "[彼|かれ]はうれしいです。",
+    "right": "[彼|かれ]はうれしそうです。",
+    "why": "You can see it, but you cannot feel it for them."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "とても[驚|おどろ]きました。",
+    "everyday": "びっくりした！",
+    "note": "びっくり is the spoken word."
+   }
+  ],
+  "culture": [
+   "People may smile when they are embarrassed or sorry, not only when they are happy. Look at the situation too."
+  ],
+  "dialogue": {
+   "title": "Good news",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[試験|しけん]に[合格|ごうかく]しました！",
+     "en": "I passed the exam!"
+    },
+    {
+     "who": "B",
+     "jp": "よかったですね。[心配|しんぱい]していましたよ。",
+     "en": "I'm so glad. I was worried."
+    },
+    {
+     "who": "A",
+     "jp": "ありがとうございます。うれしくて、[泣|な]いてしまいました。",
+     "en": "Thank you. I was so happy that I cried."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"I'm interested in Japanese history.\"",
+    "a": "[日本|にほん]の[歴史|れきし]に[興味|きょうみ]があります。"
+   }
+  ]
+ },
+ "n4-vocab-adjectives": {
+  "intro": "Many of these are な-adjectives from Chinese words: [必要|ひつよう]な, [特別|とくべつ]な, [複雑|ふくざつ]な. They sound a little more formal than native words.",
+  "usage": "[大事|だいじ] and [大切|たいせつ] both mean \"important\". [大切|たいせつ] has more warmth: [大切|たいせつ]な[人|ひと], someone dear to you.",
+  "mistakes": [
+   {
+    "wrong": "[危険|きけん]い[川|かわ]",
+    "right": "[危険|きけん]な[川|かわ]",
+    "why": "[危険|きけん] is a な-adjective. The い-adjective is [危|あぶ]ない, which is also what you shout: \"watch out!\""
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "[無理|むり]です。",
+    "everyday": "[無理|むり]！",
+    "note": "Very direct. A softer no is [難|むずか]しいです or ちょっと…."
+   }
+  ],
+  "culture": [
+   "[難|むずか]しいですね in a business talk often means \"no\", not \"it's difficult but we'll try\"."
+  ],
+  "dialogue": {
+   "title": "Is it safe?",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "この[辺|へん]は[夜|よる]も[安全|あんぜん]ですか。",
+     "en": "Is this area safe at night too?"
+    },
+    {
+     "who": "B",
+     "jp": "ええ、[安全|あんぜん]ですよ。でも、[川|かわ]は[深|ふか]いので、[危|あぶ]ないです。",
+     "en": "Yes, it is. But the river is deep, so it's dangerous."
+    },
+    {
+     "who": "A",
+     "jp": "[分|わ]かりました。[気|き]をつけます。",
+     "en": "I see. I'll be careful."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"a special day\"",
+    "a": "[特別|とくべつ]な[日|ひ]"
+   }
+  ]
+ },
+ "n4-vocab-verbs": {
+  "intro": "Most of these verbs have a partner. One is \"it happens\", the other is \"someone does it\". The word note on each card shows the pair.",
+  "usage": "A pattern that often works: 〜まる goes with が and 〜める goes with を. [決|き]まる and [決|き]める, [集|あつ]まる and [集|あつ]める, [始|はじ]まる and [始|はじ]める.",
+  "mistakes": [
+   {
+    "wrong": "[鍵|かぎ]が[見|み]つけました。",
+    "right": "[鍵|かぎ]が[見|み]つかりました。",
+    "why": "が goes with [見|み]つかる, \"to be found\"."
+   }
+  ],
+  "culture": [
+   "\"It broke\" ([壊|こわ]れました) is the usual way to report damage, even if you did it. Then say すみません."
+  ],
+  "dialogue": {
+   "title": "Lost keys",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[何|なに]を[探|さが]しているんですか。",
+     "en": "What are you looking for?"
+    },
+    {
+     "who": "B",
+     "jp": "[鍵|かぎ]です。どこかに[落|お]としてしまいました。",
+     "en": "My keys. I dropped them somewhere."
+    },
+    {
+     "who": "A",
+     "jp": "あ、ここに[落|お]ちていますよ。",
+     "en": "Oh, they're lying here."
+    },
+    {
+     "who": "B",
+     "jp": "よかった！[見|み]つかりました。ありがとうございます。",
+     "en": "Thank goodness! Found them. Thank you."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"The number of tourists has increased.\" [観光客|かんこうきゃく]が＿＿。",
+    "a": "[増|ふ]えました"
+   }
+  ]
+ },
+ "n4-vocab-little-words": {
+  "intro": "Adverbs and linking words make your Japanese flow. Many come with a fixed ending, so learn the pair, not only the word.",
+  "usage": "With a negative: [決|けっ]して, ちっとも, それほど, なかなか. With a wish: ぜひ. With a guess: きっと. With \"for example\": [例|たと]えば.",
+  "mistakes": [
+   {
+    "wrong": "ぜひ[行|い]きません。",
+    "right": "[絶対|ぜったい]に[行|い]きません。",
+    "why": "ぜひ is only for positive wishes and invitations."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "やはり",
+    "everyday": "やっぱり",
+    "note": "The spoken form. Friends even say やっぱ."
+   }
+  ],
+  "culture": [
+   "そろそろ is a polite way to leave: そろそろ[失礼|しつれい]します, \"I should be going\"."
+  ],
+  "dialogue": {
+   "title": "Leaving a party",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "そろそろ[失礼|しつれい]します。",
+     "en": "I should be going."
+    },
+    {
+     "who": "B",
+     "jp": "もう[帰|かえ]るんですか。",
+     "en": "Are you going already?"
+    },
+    {
+     "who": "A",
+     "jp": "ええ、[明日|あした]も[早|はや]いので。[今日|きょう]は[本当|ほんとう]に[楽|たの]しかったです。",
+     "en": "Yes, I have an early start tomorrow. I really enjoyed today."
+    },
+    {
+     "who": "B",
+     "jp": "ぜひまた[来|き]てください。",
+     "en": "Please come again."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "きっと or [必|かなら]ず? \"Be sure to lock the door.\"",
+    "a": "[必|かなら]ず"
+   }
+  ]
+ },
+ "n4-grammar-1": {
+  "usage": "The potential form is what people use in conversation. ことができる says the same thing but sounds written, so you meet it on signs and in rules.",
+  "everyday": [
+   {
+    "textbook": "[食|た]べられます。",
+    "everyday": "[食|た]べれます。",
+    "note": "Many people drop ら in speech. Tests still want [食|た]べられます."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "[日本語|にほんご]が[話|はな]すことができます。",
+    "right": "[日本語|にほんご]を[話|はな]すことができます。",
+    "why": "が goes with [話|はな]せます. With ことができる, keep を."
+   }
+  ],
+  "dialogue": {
+   "title": "On the phone",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "もしもし、[聞|き]こえますか。",
+     "en": "Hello, can you hear me?"
+    },
+    {
+     "who": "B",
+     "jp": "はい、よく[聞|き]こえます。[明日|あした]、[来|こ]られますか。",
+     "en": "Yes, I hear you well. Can you come tomorrow?"
+    },
+    {
+     "who": "A",
+     "jp": "[午前|ごぜん]は[行|い]けませんが、[午後|ごご]なら[行|い]けます。",
+     "en": "I can't in the morning, but I can in the afternoon."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Potential form of [泳|およ]ぐ, [来|く]る, する",
+    "a": "[泳|およ]げる、[来|こ]られる、できる"
+   },
+   {
+    "q": "Say \"I can see the sea from my room.\"",
+    "a": "[部屋|へや]から[海|うみ]が[見|み]えます。"
+   }
+  ]
+ },
+ "n4-grammar-2": {
+  "usage": "ことにする is your own decision. ことになる is decided by others or by the situation. Japanese people often choose ことになりました even for their own news, because it sounds modest.",
+  "mistakes": [
+   {
+    "wrong": "[行|い]くと[思|おも]っています。 (your own plan)",
+    "right": "[行|い]こうと[思|おも]っています。",
+    "why": "For a plan of your own, use the volitional form before と[思|おも]う."
+   }
+  ],
+  "dialogue": {
+   "title": "News",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[来月|らいげつ]、[結婚|けっこん]することになりました。",
+     "en": "I'm getting married next month."
+    },
+    {
+     "who": "B",
+     "jp": "えっ、おめでとうございます！",
+     "en": "Oh, congratulations!"
+    },
+    {
+     "who": "A",
+     "jp": "ありがとうございます。[京都|きょうと]に[住|す]もうと[思|おも]っています。",
+     "en": "Thank you. We're thinking of living in Kyoto."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Volitional of [飲|の]む, [食|た]べる, する",
+    "a": "[飲|の]もう、[食|た]べよう、しよう"
+   },
+   {
+    "q": "Say \"I've decided to walk every day.\"",
+    "a": "[毎日|まいにち][歩|ある]くことにしました。"
+   }
+  ]
+ },
+ "n4-grammar-3": {
+  "usage": "と[思|おも]います makes an opinion softer. Without it, a plain statement can sound too sure of itself.",
+  "everyday": [
+   {
+    "textbook": "[田中|たなか]さんは[来|こ]ないと[言|い]っていました。",
+    "everyday": "[田中|たなか]さん、[来|こ]ないって。",
+    "note": "って at the end carries someone else's words. You will hear it every day."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "[田中|たなか]さんは[来|く]ると[思|おも]います。 (meaning \"Tanaka thinks\")",
+    "right": "[田中|たなか]さんは[来|く]ると[思|おも]っています。",
+    "why": "For another person's opinion, use と[思|おも]っています."
+   }
+  ],
+  "dialogue": {
+   "title": "Passing on a message",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[山田|やまだ]さんはどこですか。",
+     "en": "Where is Yamada-san?"
+    },
+    {
+     "who": "B",
+     "jp": "[今日|きょう]は[休|やす]むと[言|い]っていました。",
+     "en": "They said they're taking today off."
+    },
+    {
+     "who": "A",
+     "jp": "そうですか。[風邪|かぜ]だと[思|おも]いますか。",
+     "en": "I see. Do you think it's a cold?"
+    },
+    {
+     "who": "B",
+     "jp": "ええ、[多分|たぶん]。",
+     "en": "Yes, probably."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"I think this film is interesting.\"",
+    "a": "この[映画|えいが]は[面白|おもしろ]いと[思|おも]います。"
+   },
+   {
+    "q": "Ask what this flower is called.",
+    "a": "この[花|はな]は[何|なん]という[花|はな]ですか。"
+   }
+  ]
+ },
+ "n4-grammar-4": {
+  "usage": "How sure are you? かもしれない is maybe half, でしょう is likely, きっと is confident, はずだ means you have a reason.",
+  "everyday": [
+   {
+    "textbook": "[雨|あめ]が[降|ふ]るかもしれません。",
+    "everyday": "[雨|あめ][降|ふ]るかも。",
+    "note": "Friends stop at かも."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "[私|わたし]は[明日|あした][行|い]くはずです。 (a plan)",
+    "right": "[私|わたし]は[明日|あした][行|い]くつもりです。",
+    "why": "はず is about what you expect, not about your own will."
+   }
+  ],
+  "culture": [
+   "かもしれない is also a polite way to disagree: そうかもしれませんね、でも…."
+  ],
+  "dialogue": {
+   "title": "Where is he?",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[田中|たなか]さん、[遅|おそ]いですね。",
+     "en": "Tanaka-san is late."
+    },
+    {
+     "who": "B",
+     "jp": "[道|みち]が[混|こ]んでいるのかもしれません。",
+     "en": "Maybe the roads are busy."
+    },
+    {
+     "who": "A",
+     "jp": "でも、もう[着|つ]いているはずですよ。[電話|でんわ]してみます。",
+     "en": "But they should have arrived by now. I'll try calling."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Say \"It may rain tomorrow.\"",
+    "a": "[明日|あした]は[雨|あめ]が[降|ふ]るかもしれません。"
+   },
+   {
+    "q": "You know the shop closes at eight. It is nine. \"It should be closed.\"",
+    "a": "[店|みせ]はもう[閉|し]まっているはずです。"
+   }
+  ]
+ },
+ "n4-grammar-5": {
+  "usage": "One small change, two meanings. おいしそう (ます-stem or adjective stem) is what you see. おいしいそう (plain form) is what you heard.",
+  "mistakes": [
+   {
+    "wrong": "(looking at a flower) きれいそうです。",
+    "right": "きれいですね。",
+    "why": "For something you can see at once, such as beauty, そう does not work."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "[雨|あめ]のようです。",
+    "everyday": "[雨|あめ]みたい。",
+    "note": "みたい is the everyday ようだ."
+   }
+  ],
+  "culture": [
+   "Saying \"it seems\" even when you are fairly sure is normal in Japanese. It leaves room for the other person."
+  ],
+  "dialogue": {
+   "title": "At the bakery",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "わあ、おいしそう！",
+     "en": "Wow, that looks delicious!"
+    },
+    {
+     "who": "B",
+     "jp": "この[店|みせ]は[有名|ゆうめい]だそうですよ。",
+     "en": "I hear this shop is famous."
+    },
+    {
+     "who": "A",
+     "jp": "[人|ひと]がたくさん[並|なら]んでいますね。",
+     "en": "There are a lot of people in the queue."
+    },
+    {
+     "who": "B",
+     "jp": "[新|あたら]しいパンが[出|で]たみたいです。",
+     "en": "It seems a new bread has come out."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "You look at dark clouds: \"It looks like rain.\"",
+    "a": "[雨|あめ]が[降|ふ]りそうです。"
+   },
+   {
+    "q": "You heard it on the news: \"I hear it will rain.\"",
+    "a": "[雨|あめ]が[降|ふ]るそうです。"
+   }
+  ]
+ },
+ "n4-grammar-6": {
+  "usage": "たら works almost everywhere, so use it when you are not sure. と is for things that always happen, ば is for conditions, なら answers what someone has just said.",
+  "mistakes": [
+   {
+    "wrong": "[春|はる]になると、[旅行|りょこう]してください。",
+    "right": "[春|はる]になったら、[旅行|りょこう]してください。",
+    "why": "と cannot be followed by a request, a wish or an invitation."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "[行|い]けばいいです。",
+    "everyday": "[行|い]けばいいじゃん。",
+    "note": "じゃん is a very casual \"isn't it?\"."
+   }
+  ],
+  "dialogue": {
+   "title": "Planning a trip",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[京都|きょうと]に[行|い]きたいんですが。",
+     "en": "I'd like to go to Kyoto."
+    },
+    {
+     "who": "B",
+     "jp": "[京都|きょうと]に[行|い]くなら、[秋|あき]がいいですよ。",
+     "en": "If you're going to Kyoto, autumn is good."
+    },
+    {
+     "who": "A",
+     "jp": "[休|やす]みが[取|と]れたら、[行|い]ってみます。",
+     "en": "If I can get time off, I'll go."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"Press this button and the door opens.\"",
+    "a": "このボタンを[押|お]すと、ドアが[開|あ]きます。"
+   },
+   {
+    "q": "\"When you get home, please call me.\"",
+    "a": "[家|いえ]に[着|つ]いたら、[電話|でんわ]してください。"
+   }
+  ]
+ },
+ "n4-grammar-7": {
+  "usage": "ても is \"even if\", and the result does not change. のに is \"although\", and it carries surprise or disappointment.",
+  "mistakes": [
+   {
+    "wrong": "[高|たか]いのに、[買|か]ってください。",
+    "right": "[高|たか]くても、[買|か]ってください。",
+    "why": "のに looks at a fact, so it does not go with a request."
+   }
+  ],
+  "culture": [
+   "Because のに shows disappointment, ending a sentence with it sounds like a complaint: [言|い]ったのに… \"but I told you…\"."
+  ],
+  "dialogue": {
+   "title": "Before the match",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[毎日|まいにち][練習|れんしゅう]したのに、[負|ま]けてしまいました。",
+     "en": "I practised every day, but I still lost."
+    },
+    {
+     "who": "B",
+     "jp": "[残念|ざんねん]でしたね。でも、[負|ま]けても、いい[経験|けいけん]ですよ。",
+     "en": "That's a pity. But even if you lose, it's good experience."
+    },
+    {
+     "who": "A",
+     "jp": "そうですね。また[頑張|がんば]ります。",
+     "en": "You're right. I'll try again."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"Even if it rains, I'll go.\"",
+    "a": "[雨|あめ]が[降|ふ]っても、[行|い]きます。"
+   },
+   {
+    "q": "\"Although it's expensive, it isn't good.\"",
+    "a": "[高|たか]いのに、おいしくないです。"
+   }
+  ]
+ },
+ "n4-grammar-8": {
+  "usage": "ために goes with something you do on purpose. ように goes with something you hope will be possible, so it often follows a potential or a negative verb.",
+  "mistakes": [
+   {
+    "wrong": "[日本語|にほんご]が[話|はな]せるために[勉強|べんきょう]します。",
+    "right": "[日本語|にほんご]が[話|はな]せるように[勉強|べんきょう]します。",
+    "why": "A potential form takes ように."
+   }
+  ],
+  "culture": [
+   "At shrines people write a wish on a wooden plate, [絵馬|えま]: [試験|しけん]に[合格|ごうかく]できますように."
+  ],
+  "dialogue": {
+   "title": "Why are you studying?",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "どうして[日本語|にほんご]を[勉強|べんきょう]していますか。",
+     "en": "Why are you studying Japanese?"
+    },
+    {
+     "who": "B",
+     "jp": "[日本|にほん]で[働|はたら]くために[勉強|べんきょう]しています。",
+     "en": "I'm studying so that I can work in Japan."
+    },
+    {
+     "who": "A",
+     "jp": "すごいですね。",
+     "en": "That's great."
+    },
+    {
+     "who": "B",
+     "jp": "[忘|わす]れないように、[毎日|まいにち][書|か]いています。",
+     "en": "I write every day so that I don't forget."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "ために or ように? [遅|おく]れない＿＿、[早|はや]く[出|で]ます。",
+    "a": "ように"
+   },
+   {
+    "q": "\"I'm saving money to buy a car.\" (お[金|かね]をためる)",
+    "a": "[車|くるま]を[買|か]うために、お[金|かね]をためています。"
+   }
+  ]
+ },
+ "n4-grammar-9": {
+  "usage": "ようになる is a change that happened to you. ようにする is an effort you make. You worked at it with する, and the result is なる.",
+  "everyday": [
+   {
+    "textbook": "[食|た]べるようにしています。",
+    "everyday": "[食|た]べるようにしてる。",
+    "note": "Good for talking about habits."
+   }
+  ],
+  "dialogue": {
+   "title": "Six months in Japan",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[日本|にほん]の[生活|せいかつ]に[慣|な]れましたか。",
+     "en": "Have you got used to life in Japan?"
+    },
+    {
+     "who": "B",
+     "jp": "はい。[納豆|なっとう]が[食|た]べられるようになりました。",
+     "en": "Yes. I can eat natto now."
+    },
+    {
+     "who": "A",
+     "jp": "すごい！[日本語|にほんご]もどんどん[上手|じょうず]になっていますね。",
+     "en": "Amazing! Your Japanese is getting better and better, too."
+    },
+    {
+     "who": "B",
+     "jp": "[毎日|まいにち][話|はな]すようにしています。",
+     "en": "I make sure I speak every day."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"I have become able to read kanji.\"",
+    "a": "[漢字|かんじ]が[読|よ]めるようになりました。"
+   },
+   {
+    "q": "\"I try to go to bed early.\"",
+    "a": "[早|はや]く[寝|ね]るようにしています。"
+   }
+  ]
+ },
+ "n4-grammar-10": {
+  "usage": "You need to understand the command form more than you need to say it. It appears on road signs, in sports and in comics.",
+  "culture": [
+   "なさい is what parents and teachers say to children, and what test papers say: [答|こた]えなさい. Do not use it to an adult.",
+   "The red triangle sign on Japanese roads says [止|と]まれ, \"stop\"."
+  ],
+  "everyday": [
+   {
+    "textbook": "[静|しず]かにしろ。",
+    "everyday": "[静|しず]かにして。",
+    "note": "A friend uses the て-form."
+   }
+  ],
+  "dialogue": {
+   "title": "From the doctor",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "お[医者|いしゃ]さんは[何|なん]と[言|い]いましたか。",
+     "en": "What did the doctor say?"
+    },
+    {
+     "who": "B",
+     "jp": "[早|はや]く[寝|ね]るように[言|い]われました。",
+     "en": "I was told to go to bed early."
+    },
+    {
+     "who": "A",
+     "jp": "じゃあ、[今日|きょう]はもう[帰|かえ]ったほうがいいですよ。",
+     "en": "Then you should go home now."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "What does [入|はい]るな on a sign mean?",
+    "a": "\"Do not enter.\""
+   },
+   {
+    "q": "\"My mother told me to study.\"",
+    "a": "[母|はは]は[私|わたし]に[勉強|べんきょう]するように[言|い]いました。"
+   }
+  ]
+ },
+ "n4-grammar-11": {
+  "usage": "てくれる thanks the other person inside the verb. When someone does something nice for you, a sentence without it can sound cold.",
+  "mistakes": [
+   {
+    "wrong": "[友|とも]だちが[手伝|てつだ]いました。 (they helped me)",
+    "right": "[友|とも]だちが[手伝|てつだ]ってくれました。",
+    "why": "Show that the help came to you."
+   },
+   {
+    "wrong": "[荷物|にもつ]を[持|も]ってあげましょうか。 (to your boss)",
+    "right": "[荷物|にもつ]をお[持|も]ちしましょうか。",
+    "why": "てあげる sounds like \"I'll do you a favour\". Avoid it to people above you."
+   }
+  ],
+  "dialogue": {
+   "title": "Moving day",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[引|ひ]っ[越|こ]し、[大変|たいへん]でしたか。",
+     "en": "Was the move hard work?"
+    },
+    {
+     "who": "B",
+     "jp": "いいえ、[友|とも]だちが[手伝|てつだ]ってくれました。",
+     "en": "No, my friends helped me."
+    },
+    {
+     "who": "A",
+     "jp": "いい[友|とも]だちですね。",
+     "en": "What good friends."
+    },
+    {
+     "who": "B",
+     "jp": "はい。[晩|ばん]ご[飯|はん]を[作|つく]ってあげました。",
+     "en": "Yes. I cooked them dinner."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"My older brother taught me English.\"",
+    "a": "[兄|あに]が[英語|えいご]を[教|おし]えてくれました。"
+   },
+   {
+    "q": "Same meaning, starting from \"I\" with もらう.",
+    "a": "[兄|あに]に[英語|えいご]を[教|おし]えてもらいました。"
+   }
+  ]
+ },
+ "n4-grammar-12": {
+  "usage": "From casual to polite: [見|み]て, [見|み]てくれる？, [見|み]てくれませんか, [見|み]ていただけませんか. The bigger the favour, the longer the sentence.",
+  "culture": [
+   "Start a big favour with すみませんが or お[忙|いそが]しいところすみませんが, \"I'm sorry when you're busy, but…\".",
+   "Japanese often says sorry where English says thank you: [待|ま]ってくれて、すみません."
+  ],
+  "dialogue": {
+   "title": "Asking a colleague",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "すみません、このメールを[見|み]ていただけませんか。",
+     "en": "Excuse me, could you look at this email?"
+    },
+    {
+     "who": "B",
+     "jp": "いいですよ。ここの[漢字|かんじ]が[違|ちが]いますね。",
+     "en": "Sure. This kanji here is wrong."
+    },
+    {
+     "who": "A",
+     "jp": "ありがとうございます。[見|み]てもらってよかったです。",
+     "en": "Thank you. I'm glad I asked you."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Politely ask someone to speak slowly.",
+    "a": "ゆっくり[話|はな]していただけませんか。"
+   },
+   {
+    "q": "\"I'm glad I came to Japan.\"",
+    "a": "[日本|にほん]に[来|き]てよかったです。"
+   }
+  ]
+ },
+ "n4-grammar-13": {
+  "usage": "The Japanese passive often means \"this happened to me and I didn't like it\": [雨|あめ]に[降|ふ]られました, \"I got rained on\". English has no exact match.",
+  "mistakes": [
+   {
+    "wrong": "[私|わたし]の[足|あし]が[踏|ふ]まれました。",
+    "right": "[足|あし]を[踏|ふ]まれました。",
+    "why": "The person is the topic, and the body part keeps を."
+   }
+  ],
+  "culture": [
+   "させてください and させていただきます are how people politely say \"let me…\" at work: [今日|きょう]は[休|やす]ませてください."
+  ],
+  "everyday": [
+   {
+    "textbook": "[待|ま]たせられました。",
+    "everyday": "[待|ま]たされました。",
+    "note": "The short form is the normal one for う-verbs."
+   }
+  ],
+  "dialogue": {
+   "title": "A bad day",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[電車|でんしゃ]で[足|あし]を[踏|ふ]まれました。",
+     "en": "Someone stepped on my foot on the train."
+    },
+    {
+     "who": "B",
+     "jp": "[大変|たいへん]でしたね。",
+     "en": "Oh no."
+    },
+    {
+     "who": "A",
+     "jp": "それに、[駅|えき]で[友|とも]だちに[一時間|いちじかん]も[待|ま]たされました。",
+     "en": "And then a friend kept me waiting at the station for a whole hour."
+    },
+    {
+     "who": "B",
+     "jp": "じゃあ、[甘|あま]い[物|もの]でも[食|た]べましょう。",
+     "en": "Then let's have something sweet."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"My wallet was stolen.\"",
+    "a": "[財布|さいふ]を[盗|ぬす]まれました。"
+   },
+   {
+    "q": "\"Please let me go home early today.\"",
+    "a": "[今日|きょう]は[早|はや]く[帰|かえ]らせてください。"
+   }
+  ]
+ },
+ "n4-grammar-14": {
+  "usage": "Japanese likes to say what happened, not who did it. ガラスが[割|わ]れました is natural even when you broke the glass, and then you say すみません.",
+  "mistakes": [
+   {
+    "wrong": "ドアが[開|あ]けています。",
+    "right": "ドアが[開|あ]いています。",
+    "why": "\"The door is open\" uses the が verb."
+   }
+  ],
+  "culture": [
+   "ておく is very Japanese: doing something now so that it is easier later. Before a guest comes, you clean, you cool the drinks, you put out slippers."
+  ],
+  "everyday": [
+   {
+    "textbook": "[買|か]っておきます。",
+    "everyday": "[買|か]っとく。",
+    "note": "ておく becomes とく in speech."
+   }
+  ],
+  "dialogue": {
+   "title": "Before the party",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[飲|の]み[物|もの]は[買|か]っておきましたか。",
+     "en": "Did you buy the drinks in advance?"
+    },
+    {
+     "who": "B",
+     "jp": "はい、[冷蔵庫|れいぞうこ]に[入|い]れてあります。",
+     "en": "Yes, they're in the fridge."
+    },
+    {
+     "who": "A",
+     "jp": "ありがとう。[窓|まど]は[開|あ]けたままでいいですか。",
+     "en": "Thanks. Is it OK to leave the window open?"
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"I'll try this cake.\"",
+    "a": "このケーキを[食|た]べてみます。"
+   },
+   {
+    "q": "Which one? [電気|でんき]が (ついて / つけて) います。",
+    "a": "ついて"
+   }
+  ]
+ },
+ "n4-grammar-15": {
+  "everyday": [
+   {
+    "textbook": "[忘|わす]れてしまいました。",
+    "everyday": "[忘|わす]れちゃった。",
+    "note": "ちゃう is what you hear every day."
+   }
+  ],
+  "usage": "てしまう has two feelings: \"all done!\" and \"oh no\". たばかり is \"only just\", in the speaker's mind, so it can be a month ago. たところ is truly a moment ago.",
+  "dialogue": {
+   "title": "Late again",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "もしもし、[今|いま]どこですか。",
+     "en": "Hello, where are you now?"
+    },
+    {
+     "who": "B",
+     "jp": "すみません、[今|いま][家|いえ]を[出|で]たところです。",
+     "en": "Sorry, I've just left home."
+    },
+    {
+     "who": "A",
+     "jp": "えっ、[映画|えいが]が[始|はじ]まってしまいますよ。",
+     "en": "What? The film is going to start."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"I accidentally left my umbrella on the train.\"",
+    "a": "[電車|でんしゃ]に[傘|かさ]を[忘|わす]れてしまいました。"
+   },
+   {
+    "q": "\"I'm just about to eat.\"",
+    "a": "[今|いま]から[食|た]べるところです。"
+   }
+  ]
+ },
+ "n4-grammar-16": {
+  "usage": "These words attach to the ます-stem: [食|た]べ + [始|はじ]める, [食|た]べ + やすい. づらい is close to にくい, but it often means it is hard for you, in your body or your heart: [言|い]いづらい, \"hard to say\".",
+  "mistakes": [
+   {
+    "wrong": "[雨|あめ]が[降|ふ]りはじまりました。",
+    "right": "[雨|あめ]が[降|ふ]りはじめました。",
+    "why": "Use はじめる here, even though [雨|あめ] is not a person."
+   }
+  ],
+  "dialogue": {
+   "title": "A new pen",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "そのペン、[書|か]きやすいですか。",
+     "en": "Is that pen easy to write with?"
+    },
+    {
+     "who": "B",
+     "jp": "はい、とても。[前|まえ]のは[書|か]きにくかったです。",
+     "en": "Yes, very. My old one was hard to write with."
+    },
+    {
+     "who": "A",
+     "jp": "[急|きゅう]に[雨|あめ]が[降|ふ]り[出|だ]しましたね。",
+     "en": "Oh, it's suddenly started raining."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"This kanji is hard to remember.\"",
+    "a": "この[漢字|かんじ]は[覚|おぼ]えにくいです。"
+   },
+   {
+    "q": "\"I have finished reading the book.\"",
+    "a": "[本|ほん]を[読|よ]み[終|お]わりました。"
+   }
+  ]
+ },
+ "n4-grammar-17": {
+  "usage": "まで is until, and the action goes on. までに is by, and the action happens once before that time. Mixing them up can make you miss a deadline.",
+  "mistakes": [
+   {
+    "wrong": "[五時|ごじ]まで[出|だ]してください。",
+    "right": "[五時|ごじ]までに[出|だ]してください。",
+    "why": "Handing something in happens once, so use までに."
+   }
+  ],
+  "culture": [
+   "People treat a deadline as \"before\", not \"at\". Arriving five minutes early is normal."
+  ],
+  "dialogue": {
+   "title": "A deadline",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "この[書類|しょるい]はいつまでに[出|だ]せばいいですか。",
+     "en": "By when should I hand in this document?"
+    },
+    {
+     "who": "B",
+     "jp": "[金曜日|きんようび]までにお[願|ねが]いします。",
+     "en": "By Friday, please."
+    },
+    {
+     "who": "A",
+     "jp": "[分|わ]かりました。[休|やす]みの[間|あいだ]に[書|か]きます。",
+     "en": "All right. I'll write it during the break."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "まで or までに? [十時|じゅうじ]＿[待|ま]ちます。",
+    "a": "まで"
+   },
+   {
+    "q": "\"There's a bus every ten minutes.\"",
+    "a": "[十分|じゅっぷん]おきにバスが[来|き]ます。"
+   }
+  ]
+ },
+ "n4-grammar-18": {
+  "usage": "A question inside a sentence uses the plain form: どこにあるか[知|し]っていますか is softer than どこですか.",
+  "everyday": [
+   {
+    "textbook": "どうしようかな。",
+    "everyday": "どうしよっかな。",
+    "note": "かな is talking to yourself, but others can hear it. It is a soft way to hint."
+   }
+  ],
+  "culture": [
+   "かしら sounds feminine and a little old-fashioned. かい and だい sound like an older man. You will meet them mostly in books and anime."
+  ],
+  "dialogue": {
+   "title": "A question for the staff",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "すみません、この[電車|でんしゃ]が[空港|くうこう]に[行|い]くかどうか[分|わ]かりますか。",
+     "en": "Excuse me, do you know whether this train goes to the airport?"
+    },
+    {
+     "who": "B",
+     "jp": "はい、[行|い]きますよ。",
+     "en": "Yes, it does."
+    },
+    {
+     "who": "A",
+     "jp": "[何時|なんじ]に[着|つ]くか[教|おし]えてください。",
+     "en": "Please tell me what time it arrives."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"I don't know if he will come.\"",
+    "a": "[彼|かれ]が[来|く]るかどうか[分|わ]かりません。"
+   },
+   {
+    "q": "\"Do you know where the toilet is?\"",
+    "a": "トイレがどこにあるか[知|し]っていますか。"
+   }
+  ]
+ },
+ "n4-grammar-19": {
+  "usage": "You cannot look inside another person, so Japanese marks it. I am sad: [悲|かな]しいです. She is sad: [悲|かな]しそうです or [悲|かな]しがっています.",
+  "mistakes": [
+   {
+    "wrong": "[妹|いもうと]は[行|い]きたいです。",
+    "right": "[妹|いもうと]は[行|い]きたがっています。",
+    "why": "Use たがる for another person's wishes."
+   }
+  ],
+  "culture": [
+   "Do not use たがる about someone above you. Say [行|い]きたいとおっしゃっています, \"they say they would like to go\"."
+  ],
+  "dialogue": {
+   "title": "A smell in the kitchen",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "いいにおいがしますね。",
+     "en": "Something smells good."
+    },
+    {
+     "who": "B",
+     "jp": "カレーです。[子|こ]どもたちが[食|た]べたがっていたので。",
+     "en": "It's curry. The children wanted some."
+    },
+    {
+     "who": "A",
+     "jp": "あ、[雨|あめ]の[音|おと]がしますよ。",
+     "en": "Oh, I hear rain."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"My younger brother wants a dog.\" (ほしがる)",
+    "a": "[弟|おとうと]は[犬|いぬ]をほしがっています。"
+   },
+   {
+    "q": "\"This soup tastes strange.\" (use がする)",
+    "a": "このスープは[変|へん]な[味|あじ]がします。"
+   }
+  ]
+ },
+ "n4-grammar-20": {
+  "usage": "A て-form can give the reason, but only for things you cannot control: [風邪|かぜ]で[休|やす]みました. For a request, use ので.",
+  "mistakes": [
+   {
+    "wrong": "[寒|さむ]くて、[窓|まど]を[閉|し]めてください。",
+    "right": "[寒|さむ]いので、[窓|まど]を[閉|し]めてください。",
+    "why": "て for a reason does not go before a request."
+   }
+  ],
+  "everyday": [
+   {
+    "textbook": "[安|やす]いですし、おいしいです。",
+    "everyday": "[安|やす]いし、おいしいし。",
+    "note": "し lists reasons and lets the listener finish the thought."
+   }
+  ],
+  "dialogue": {
+   "title": "Why this flat?",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "どうしてこのアパートにしましたか。",
+     "en": "Why did you choose this flat?"
+    },
+    {
+     "who": "B",
+     "jp": "[駅|えき]から[近|ちか]いし、[家賃|やちん]も[安|やす]いし。",
+     "en": "It's near the station, and the rent is cheap."
+    },
+    {
+     "who": "A",
+     "jp": "いいですね。[静|しず]かですか。",
+     "en": "That's nice. Is it quiet?"
+    },
+    {
+     "who": "B",
+     "jp": "それが、[車|くるま]の[音|おと]がうるさくて、[寝|ね]られないんです。",
+     "en": "Actually, the cars are so noisy that I can't sleep."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"I was glad to meet you.\" (use て)",
+    "a": "[会|あ]えてうれしかったです。"
+   },
+   {
+    "q": "\"I like things like tea and coffee.\" (use とか)",
+    "a": "お[茶|ちゃ]とかコーヒーとかが[好|す]きです。"
+   }
+  ]
+ },
+ "n4-grammar-21": {
+  "usage": "も after a number says \"that many!\": [三時間|さんじかん]も[待|ま]ちました. Without も it is just a fact.",
+  "mistakes": [
+   {
+    "wrong": "[弟|おとうと]はばかりゲームをします。",
+    "right": "[弟|おとうと]はゲームばかりしています。",
+    "why": "ばかり comes after the thing, often with ている."
+   }
+  ],
+  "culture": [
+   "お[茶|ちゃ]でも[飲|の]みませんか does not have to mean tea. でも makes the invitation light: \"tea or something\"."
+  ],
+  "dialogue": {
+   "title": "After work",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[疲|つか]れましたね。コーヒーでも[飲|の]みませんか。",
+     "en": "I'm tired. How about a coffee or something?"
+    },
+    {
+     "who": "B",
+     "jp": "いいですね。[今日|きょう]は[五時間|ごじかん]も[会議|かいぎ]をしました。",
+     "en": "Good idea. We had five hours of meetings today."
+    },
+    {
+     "who": "A",
+     "jp": "[最近|さいきん]、[会議|かいぎ]ばかりですね。",
+     "en": "It's nothing but meetings these days."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"I read ten books this month!\" (surprised)",
+    "a": "[今月|こんげつ]は[本|ほん]を[十冊|じゅっさつ]も[読|よ]みました。"
+   },
+   {
+    "q": "\"Just hearing his voice makes me happy.\"",
+    "a": "[声|こえ]を[聞|き]くだけで、うれしくなります。"
+   }
+  ]
+ },
+ "n4-grammar-22": {
+  "usage": "こと turns a verb into a thing you can talk about: [走|はし]ること, \"running\". さ turns an adjective into a measure: [高|たか]さ, \"height\".",
+  "mistakes": [
+   {
+    "wrong": "[私|わたし]の[趣味|しゅみ]は[本|ほん]を[読|よ]みます。",
+    "right": "[私|わたし]の[趣味|しゅみ]は[本|ほん]を[読|よ]むことです。",
+    "why": "A hobby is a noun, so the verb needs こと."
+   },
+   {
+    "wrong": "[日本|にほん]へ[行|い]くことがあります。 (meaning \"I have been\")",
+    "right": "[日本|にほん]へ[行|い]ったことがあります。",
+    "why": "[行|い]くことがある is \"I sometimes go\". [行|い]ったことがある is \"I have been\"."
+   }
+  ],
+  "dialogue": {
+   "title": "Hobbies",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[趣味|しゅみ]は[何|なん]ですか。",
+     "en": "What are your hobbies?"
+    },
+    {
+     "who": "B",
+     "jp": "[料理|りょうり]をすることです。[時々|ときどき]、[友|とも]だちに[作|つく]ることもあります。",
+     "en": "Cooking. Sometimes I cook for friends."
+    },
+    {
+     "who": "A",
+     "jp": "いいですね。[今度|こんど][教|おし]えてください。",
+     "en": "Nice. Please teach me some time."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"My hobby is taking photos.\"",
+    "a": "[趣味|しゅみ]は[写真|しゃしん]を[撮|と]ることです。"
+   },
+   {
+    "q": "\"You need to book.\" ([必要|ひつよう])",
+    "a": "[予約|よやく]する[必要|ひつよう]があります。"
+   }
+  ]
+ },
+ "n4-grammar-23": {
+  "usage": "ほど〜ない says \"not as much as\": [今日|きょう]は[昨日|きのう]ほど[寒|さむ]くないです. Both days are cold, but yesterday was colder.",
+  "mistakes": [
+   {
+    "wrong": "この[机|つくえ]は[木|き]から[作|つく]られています。",
+    "right": "この[机|つくえ]は[木|き]で[作|つく]られています。",
+    "why": "Use で when you can still see the material, and から when it has changed, like rice into sake."
+   }
+  ],
+  "dialogue": {
+   "title": "Two cities",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[東京|とうきょう]と[大阪|おおさか]とどちらが[大|おお]きいですか。",
+     "en": "Which is bigger, Tokyo or Osaka?"
+    },
+    {
+     "who": "B",
+     "jp": "[東京|とうきょう]です。[大阪|おおさか]は[東京|とうきょう]ほど[大|おお]きくないです。",
+     "en": "Tokyo. Osaka isn't as big as Tokyo."
+    },
+    {
+     "who": "A",
+     "jp": "[食|た]べ[物|もの]は？",
+     "en": "What about the food?"
+    },
+    {
+     "who": "B",
+     "jp": "[食|た]べ[物|もの]は[大阪|おおさか]のほうが[好|す]きです。",
+     "en": "For food, I prefer Osaka."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"I'm not as tall as my brother.\" ([兄|あに])",
+    "a": "[私|わたし]は[兄|あに]ほど[背|せ]が[高|たか]くないです。"
+   },
+   {
+    "q": "で or から? お[酒|さけ]は[米|こめ]＿[作|つく]られます。",
+    "a": "から"
+   }
+  ]
+ },
+ "n4-grammar-24": {
+  "usage": "たらどうですか is direct advice. To someone above you it can sound like a complaint, so say たらいかがですか.",
+  "everyday": [
+   {
+    "textbook": "[休|やす]んだらどうですか。",
+    "everyday": "[休|やす]んだら？",
+    "note": "Friends stop after たら, with a rising voice."
+   }
+  ],
+  "culture": [
+   "または and それとも both mean \"or\". または is for choices in a notice, それとも joins two questions."
+  ],
+  "dialogue": {
+   "title": "No energy",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[最近|さいきん]、[眠|ねむ]れないんです。それで、[朝|あさ]がつらくて。",
+     "en": "I can't sleep lately. So mornings are hard."
+    },
+    {
+     "who": "B",
+     "jp": "[寝|ね]る[前|まえ]にスマホを[見|み]ないようにしたらどうですか。",
+     "en": "How about not looking at your phone before bed?"
+    },
+    {
+     "who": "A",
+     "jp": "そうですね。やってみます。",
+     "en": "You're right. I'll try it."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Tell a friend with a fever to see a doctor (たらどう).",
+    "a": "[病院|びょういん]に[行|い]ったらどう？"
+   },
+   {
+    "q": "それで or それに? This shop is cheap. ＿＿、it's near.",
+    "a": "それに"
+   }
+  ]
+ },
+ "n4-grammar-25": {
+  "usage": "These adverbs come with a fixed ending. なかなか and ぜんぜん look for a negative, and やっと looks for something you waited for.",
+  "mistakes": [
+   {
+    "wrong": "やっと[失敗|しっぱい]しました。",
+    "right": "とうとう[失敗|しっぱい]しました。",
+    "why": "やっと is only for good results you were waiting for."
+   }
+  ],
+  "culture": [
+   "さすが praises someone for living up to their name: さすがですね. To someone far above you, it can sound like you are judging them."
+  ],
+  "dialogue": {
+   "title": "At last",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "バスがなかなか[来|き]ませんね。",
+     "en": "The bus just isn't coming, is it?"
+    },
+    {
+     "who": "B",
+     "jp": "あ、やっと[来|き]ました。",
+     "en": "Ah, here it is at last."
+    },
+    {
+     "who": "A",
+     "jp": "[急|きゅう]に[寒|さむ]くなりましたね。",
+     "en": "It's got cold all of a sudden."
+    },
+    {
+     "who": "B",
+     "jp": "さっき、[雪|ゆき]が[少|すこ]し[降|ふ]っていましたよ。",
+     "en": "It was snowing a little just now."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "\"I can't remember this word easily.\" (なかなか)",
+    "a": "この[言葉|ことば]がなかなか[覚|おぼ]えられません。"
+   },
+   {
+    "q": "\"I finally finished my homework.\"",
+    "a": "やっと[宿題|しゅくだい]が[終|お]わりました。"
+   }
+  ]
+ },
+ "n4-grammar-26": {
+  "usage": "You will hear honorific language long before you need to speak it: in shops, on trains, on the phone. Learn to recognise it first.",
+  "mistakes": [
+   {
+    "wrong": "[私|わたし]がおっしゃいました。",
+    "right": "[私|わたし]が[申|もう]しました。",
+    "why": "Never use an honorific verb for yourself."
+   }
+  ],
+  "culture": [
+   "In a company, people do not honour their own boss when they talk to a customer. The boss becomes [部長|ぶちょう]の[田中|たなか]は…, without さん."
+  ],
+  "everyday": [
+   {
+    "textbook": "どうぞ[食|た]べてください。",
+    "everyday": "どうぞ[召|め]し[上|あ]がってください。",
+    "note": "This one is worth using: it is what a good host says."
+   }
+  ],
+  "dialogue": {
+   "title": "In a restaurant",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "お[飲|の]み[物|もの]は[何|なに]になさいますか。",
+     "en": "What would you like to drink?"
+    },
+    {
+     "who": "B",
+     "jp": "お[茶|ちゃ]をお[願|ねが]いします。",
+     "en": "Tea, please."
+    },
+    {
+     "who": "A",
+     "jp": "かしこまりました。[少々|しょうしょう]お[待|ま]ちください。",
+     "en": "Certainly. Please wait a moment."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Honorific of [食|た]べる and [言|い]う",
+    "a": "[召|め]し[上|あ]がる、おっしゃる"
+   },
+   {
+    "q": "What are you asked? 「[何時|なんじ]にいらっしゃいますか。」",
+    "a": "\"What time will you come?\""
+   }
+  ]
+ },
+ "n4-grammar-27": {
+  "usage": "Humble language lowers your own action, so the other person stands higher. It is for what you do, never for what they do.",
+  "mistakes": [
+   {
+    "wrong": "お[客様|きゃくさま]、[少々|しょうしょう]お[待|ま]ちしてください。",
+    "right": "お[客様|きゃくさま]、[少々|しょうしょう]お[待|ま]ちください。",
+    "why": "お[待|ま]ちします is humble: \"I will wait\". The customer waits with お[待|ま]ちください."
+   }
+  ],
+  "culture": [
+   "A phone call at work starts with [会社|かいしゃ]の[名前|なまえ]でございます and the set phrase お[世話|せわ]になっております."
+  ],
+  "dialogue": {
+   "title": "A visit to an office",
+   "lines": [
+    {
+     "who": "A",
+     "jp": "[田中|たなか]と[申|もう]します。[山田|やまだ]さんはいらっしゃいますか。",
+     "en": "My name is Tanaka. Is Yamada-san in?"
+    },
+    {
+     "who": "B",
+     "jp": "はい、すぐお[呼|よ]びします。こちらでお[待|ま]ちください。",
+     "en": "Yes, I'll call them right away. Please wait here."
+    },
+    {
+     "who": "A",
+     "jp": "ありがとうございます。",
+     "en": "Thank you."
+    }
+   ]
+  },
+  "practice": [
+   {
+    "q": "Humble way to say your name",
+    "a": "(name)と[申|もう]します。"
+   },
+   {
+    "q": "Humble: \"I will carry it.\"",
+    "a": "お[持|も]ちします。"
+   }
+  ]
+ }
+}

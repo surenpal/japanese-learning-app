@@ -19,6 +19,7 @@
 
 import * as fs from "fs";
 import * as path from "path";
+import { applyCorrections } from "./apply-corrections";
 // kuroshiro ships without types
 // eslint-disable-next-line @typescript-eslint/no-require-imports
 const Kuroshiro = require("kuroshiro").default ?? require("kuroshiro");
@@ -441,6 +442,7 @@ async function main() {
         `quiz ${grammar.reduce((n, g) => n + g.quiz.length, 0)}`
     );
   }
+  applyCorrections(["n3", "n2"]);
 }
 
 main().catch((e) => {

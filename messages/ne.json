@@ -1256,7 +1256,7 @@
     },
     "四つ": {
       "meaning": "चार (कुराहरू)",
-      "exampleTrans": "कृपया चार सम्म गणना गर्नुहोस् ।"
+      "exampleTrans": "चारवटा कुर्सी छन्।"
     },
     "呼ぶ": {
       "meaning": "बोलाउनु; आमन्त्रित गर्नु",
@@ -1359,8 +1359,8 @@
       "exampleTrans": "म कोरिडोरमा हिंड्छु ।"
     },
     "六": {
-      "meaning": "छक्का",
-      "exampleTrans": "कृपया छ जनासम्म गणना गर्नुहोस् ।"
+      "meaning": "छ",
+      "exampleTrans": "म छ बजे उठ्छु।"
     },
     "ワイシャツ": {
       "meaning": "व्यापार शर्ट",
@@ -1532,7 +1532,7 @@
     },
     "赤": {
       "meaning": "रातो रङ",
-      "exampleTrans": "म रातो रङ देख्न सक्छु।"
+      "exampleTrans": "मलाई रातो रङ मन पर्छ।"
     },
     "赤い": {
       "meaning": "रातो",
@@ -1552,7 +1552,7 @@
     },
     "朝": {
       "meaning": "बिहान",
-      "exampleTrans": "म बिहान उठ्छु।"
+      "exampleTrans": "म बिहान कफी पिउँछु।"
     },
     "朝御飯": {
       "meaning": "बिहानको खाना",
@@ -1707,7 +1707,7 @@
       "exampleTrans": "म कुर्सीमा बस्छु।"
     },
     "忙しい": {
-      "meaning": "व्यस्त; चिडचिडा",
+      "meaning": "व्यस्त",
       "exampleTrans": "म आज व्यस्त छु ।"
     },
     "痛い": {
@@ -1715,8 +1715,8 @@
       "exampleTrans": "मेरो पेट दुख्छ ।"
     },
     "一": {
-      "meaning": "हो",
-      "exampleTrans": "कृपया मलाई एउटा स्याउ दिनुहोस् ।"
+      "meaning": "एक",
+      "exampleTrans": "म एकदेखि दससम्म गन्छु।"
     },
     "一日": {
       "meaning": "महिनाको पहिलो",
@@ -1804,7 +1804,7 @@
     },
     "売る": {
       "meaning": "बेच्नु",
-      "exampleTrans": "पसलमा तरकारी बेचिन्छ।"
+      "exampleTrans": "त्यो पसलले तरकारी बेच्छ।"
     },
     "煩い": {
       "meaning": "हल्ला; कष्टकर",
@@ -1920,7 +1920,7 @@
     },
     "男": {
       "meaning": "man",
-      "exampleTrans": "That man is a teacher."
+      "exampleTrans": "स्टेशनको अगाडि एक जना पुरुष छन्।"
     },
     "男の子": {
       "meaning": "boy",
@@ -2172,7 +2172,7 @@
     },
     "五": {
       "meaning": "five",
-      "exampleTrans": "I bought five apples."
+      "exampleTrans": "म पाँच बजे घर फर्कन्छु।"
     },
     "公園": {
       "meaning": "park",
@@ -2316,7 +2316,7 @@
     },
     "三": {
       "meaning": "three",
-      "exampleTrans": "I bought three apples."
+      "exampleTrans": "तीन बजे भेटौं।"
     },
     "散歩する": {
       "meaning": "to stroll",
@@ -2560,7 +2560,7 @@
     },
     "そちら": {
       "meaning": "over there",
-      "exampleTrans": "This way, please."
+      "exampleTrans": "कृपया त्यतातिर जानुहोस्।"
     },
     "そっち": {
       "meaning": "over there",
@@ -2648,7 +2648,7 @@
     },
     "頼む": {
       "meaning": "to ask",
-      "exampleTrans": "I asked the teacher for help."
+      "exampleTrans": "मैले साथीलाई एउटा काम गरिदिन भनें।"
     },
     "たばこ": {
       "meaning": "tobacco; cigarettes",
@@ -2880,7 +2880,7 @@
     },
     "所": {
       "meaning": "place",
-      "exampleTrans": "This place is quiet."
+      "exampleTrans": "म शान्त ठाउँमा पढ्छु।"
     },
     "年": {
       "meaning": "year",
@@ -2940,7 +2940,7 @@
     },
     "取る": {
       "meaning": "to take",
-      "exampleTrans": "Please take the notebook."
+      "exampleTrans": "कृपया मलाई नुन दिनुहोस्।"
     },
     "どれ": {
       "meaning": "which (of three or more)",
@@ -2972,7 +2972,7 @@
     },
     "七つ": {
       "meaning": "seven (things)",
-      "exampleTrans": "Please count to seven."
+      "exampleTrans": "सातवटा स्याउ छन्।"
     },
     "七日": {
       "meaning": "seven days; the seventh day",
@@ -3004,7 +3004,7 @@
     },
     "二": {
       "meaning": "two",
-      "exampleTrans": "Two apples, please."
+      "exampleTrans": "म जापानमा दुई वर्षदेखि छु।"
     },
     "賑やか": {
       "meaning": "lively; busy",
@@ -3112,7 +3112,7 @@
     },
     "八": {
       "meaning": "eight",
-      "exampleTrans": "Please count to eight."
+      "exampleTrans": "म आठ बजे उठ्छु।"
     },
     "二十日": {
       "meaning": "twenty days; twentieth",
@@ -3520,7 +3520,7 @@
     },
     "六つ": {
       "meaning": "six (things)",
-      "exampleTrans": "Please count to six."
+      "exampleTrans": "म छवटा अण्डा प्रयोग गर्छु।"
     },
     "村": {
       "meaning": "village",

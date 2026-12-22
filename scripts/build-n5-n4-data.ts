@@ -312,6 +312,43 @@ const TOPIC_OVERRIDES: Record<string, string> = {
   "角|かど": "position",
   "お土産|おみやげ": "shopping",
   "カメラ|カメラ": "home",
+  "あの…|あの…": "little-words",
+  "ちょうど|ちょうど": "little-words",
+  "どっち|どっち": "little-words",
+  "なぜ|なぜ": "little-words",
+  "ほか|ほか": "little-words",
+  "ほんとう|ほんとう": "little-words",
+  "より／ほう|より／ほう": "little-words",
+  "どうして|どうして": "little-words",
+  "こんな|こんな": "little-words",
+  "グラム|グラム": "numbers",
+  "メートル|メートル": "numbers",
+  "声|こえ": "body",
+  "背|せ": "body",
+  "手|て": "body",
+  "自動車|じどうしゃ": "transport",
+  "スリッパ|スリッパ": "clothes",
+  "ハンカチ|ハンカチ": "clothes",
+  "たて|たて": "position",
+  "そこ|そこ": "position",
+  "辺|へん": "position",
+  "たばこ|たばこ": "free-time",
+  "レコード|レコード": "free-time",
+  "灰皿|はいざら": "home",
+  "物|もの": "home",
+  "マッチ|マッチ": "home",
+  "バター|バター": "food",
+  "まずい|まずい": "food",
+  "ポスト|ポスト": "places",
+  "八百屋|やおや": "places",
+  "外国|がいこく": "places",
+  "国|くに": "places",
+  "丸い／円い|まるい": "adjectives",
+  "りっぱ|りっぱ": "adjectives",
+  "貸す|かす": "verbs",
+  "鳴く|なく": "verbs",
+  "無くす|なくす": "verbs",
+  "呼ぶ|よぶ": "verbs",
 };
 
 /** Topics that only fit nouns and pronouns (so "to get up" is not a position word). */
@@ -322,6 +359,7 @@ const POS_GROUPS = [
   { key: "verbs", title: "Useful action words (verbs)" },
   { key: "adjectives", title: "Describing words (adjectives)" },
   { key: "little-words", title: "Little words: adverbs and connectors" },
+  { key: "respect", title: "Honorific and humble words" },
   { key: "more-words", title: "More useful words" },
 ];
 
@@ -372,6 +410,9 @@ function convertVocabTopics() {
       if (!posN4.has(w)) posN4.set(w, r["Type"]);
     }
   }
+  // Every N4 word has a topic chosen by hand; a word that is not in the file is classified like an N5 word.
+  const n4Topics = readJson<{ topics: Record<string, string[]> }>("vocabulary/n4/topics.json").topics;
+  const n4TopicOf = new Map(Object.entries(n4Topics).flatMap(([topic, list]) => list.map((w) => [w, topic] as const)));
   const out: Record<string, { topics: { key: string; title: string }[]; words: Record<string, string> }> = {};
   for (const [level, file, posMap] of [
     ["N5", "n5vocabulary.json", posN5],
@@ -384,7 +425,7 @@ function convertVocabTopics() {
       const key = `${v.word}|${v.reading}`;
       if (words[key]) continue;
       const pos = posMap.get(key) ?? posMap.get(v.word);
-      words[key] = classify(v.word, v.reading, v.meaning, pos);
+      words[key] = (level === "N4" ? n4TopicOf.get(v.word) : undefined) ?? classify(v.word, v.reading, v.meaning, pos);
       counts[words[key]] = (counts[words[key]] ?? 0) + 1;
     }
     out[level] = { topics: [...TOPICS.map(({ key, title }) => ({ key, title })), ...POS_GROUPS], words };

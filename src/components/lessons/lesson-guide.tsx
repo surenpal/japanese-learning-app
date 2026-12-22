@@ -1,0 +1,140 @@
+import type { ReactNode } from "react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { Card, CardContent } from "@/components/ui/card";
+import { JpText } from "@/components/ui/jp-text";
+
+/**
+ * What the word and grammar cards cannot show: how the lesson sounds in real life.
+ * The text is in prisma/data/lesson-guides.json and is saved in Lesson.guide. Japanese in it uses
+ * the [漢字|かんじ] markup. Every part is optional.
+ */
+export type LessonGuideData = {
+  intro?: string;
+  usage?: string;
+  everyday?: { textbook: string; everyday: string; note: string }[];
+  mistakes?: { wrong: string; right: string; why: string }[];
+  dialogue?: { title: string; lines: { who: string; jp: string; en: string }[] };
+  culture?: string[];
+  practice?: { q: string; a: string }[];
+  link?: { href: string; label: string };
+};
+
+function Section({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <section className="space-y-2">
+      <h3 className="text-sm font-semibold text-ink">{title}</h3>
+      {children}
+    </section>
+  );
+}
+
+const body = "text-sm leading-relaxed text-ink-soft";
+
+export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
+  if (!guide) return null;
+  const { intro, usage, everyday, mistakes, dialogue, culture, practice, link } = guide;
+  return (
+    <Card>
+      <CardContent className="pt-5 sm:pt-6 space-y-6">
+        <h2 className="font-display text-xl font-black">In real life</h2>
+
+        {(intro || usage) && (
+          <div className={`${body} space-y-2`}>
+            {intro && <p><JpText text={intro} /></p>}
+            {usage && <p><JpText text={usage} /></p>}
+          </div>
+        )}
+
+        {dialogue && (
+          <Section title={dialogue.title}>
+            <ol className="space-y-3">
+              {dialogue.lines.map((line, i) => (
+                <li key={i} className="flex gap-3">
+                  <span className="mt-1 w-5 shrink-0 text-sm font-semibold text-ink-mute">{line.who}</span>
+                  <div>
+                    <p lang="ja" className="text-base leading-loose text-ink"><JpText text={line.jp} /></p>
+                    <p className="text-sm text-ink-mute">{line.en}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </Section>
+        )}
+
+        {everyday && (
+          <Section title="Textbook and everyday Japanese">
+            <ul className="space-y-3">
+              {everyday.map((e, i) => (
+                <li key={i} className="space-y-1">
+                  <div className="grid gap-x-6 gap-y-1 sm:grid-cols-2">
+                    <p className="text-ink">
+                      <span className="block text-xs text-ink-mute">Textbook</span>
+                      <JpText text={e.textbook} />
+                    </p>
+                    <p className="text-ink">
+                      <span className="block text-xs text-ink-mute">Everyday</span>
+                      <JpText text={e.everyday} />
+                    </p>
+                  </div>
+                  <p className={body}><JpText text={e.note} /></p>
+                </li>
+              ))}
+            </ul>
+          </Section>
+        )}
+
+        {mistakes && (
+          <Section title="Common mistakes">
+            <ul className="space-y-3">
+              {mistakes.map((m, i) => (
+                <li key={i} className="space-y-1">
+                  <p className="text-ink-mute">
+                    <span className="mr-2 text-sm font-semibold text-bad">Not</span>
+                    <JpText text={m.wrong} />
+                  </p>
+                  <p className="text-ink">
+                    <span className="mr-2 text-sm font-semibold text-ok">Say</span>
+                    <JpText text={m.right} />
+                  </p>
+                  <p className={body}><JpText text={m.why} /></p>
+                </li>
+              ))}
+            </ul>
+          </Section>
+        )}
+
+        {culture && (
+          <Section title="Good to know">
+            <ul className={`${body} list-disc space-y-1.5 pl-5`}>
+              {culture.map((c, i) => <li key={i}><JpText text={c} /></li>)}
+            </ul>
+          </Section>
+        )}
+
+        {practice && (
+          <Section title="Try it">
+            <ul className="space-y-2">
+              {practice.map((p, i) => (
+                <li key={i}>
+                  <details className="rounded-lg border border-line px-3 py-2">
+                    <summary className="cursor-pointer text-sm text-ink">
+                      <JpText text={p.q} /> <span className="text-xs text-ink-mute underline">Show answer</span>
+                    </summary>
+                    <p className="pt-2 text-ink"><JpText text={p.a} /></p>
+                  </details>
+                </li>
+              ))}
+            </ul>
+          </Section>
+        )}
+
+        {link && (
+          <Link href={link.href} className="inline-flex items-center gap-1 text-sm font-medium text-ink underline">
+            {link.label} <ArrowRight className="h-4 w-4" aria-hidden />
+          </Link>
+        )}
+      </CardContent>
+    </Card>
+  );
+}

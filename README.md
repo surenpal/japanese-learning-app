@@ -55,6 +55,9 @@ Then open [http://localhost:3000](http://localhost:3000) and register an account
 | `npm run db:studio` | Open Prisma Studio to browse the data |
 | `npm run i18n:build-en` | Rebuild `messages/en.json` from the database |
 | `npm run i18n:translate` | Translate the English messages into the other languages |
+| `npm run check:content` | Check the lesson data for wrong or missing readings and furigana |
+| `npm run data:corrections` | Apply the hand-made N3 to N1 corrections from `data/jlpt-import/corrections-n3-n1.json` |
+| `npm run data:kana` | Rebuild `prisma/data/kana.json` |
 | `npm run data:n1` | Rebuild the N1 lessons in `prisma/data/n1-*.json` from `data/jlpt-import` |
 | `npm run data:kanji-strokes -- <kanjivg folder>` | Rebuild the kanji stroke order files in `public/kanji` from a KanjiVG checkout |
 
