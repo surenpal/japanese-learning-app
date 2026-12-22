@@ -1,0 +1,1906 @@
+[
+ {
+  "id": "T1-vocab-M1-01",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 1,
+  "stem": "時間が ないので、【急いで】 ください。",
+  "options": [
+   "さわいで",
+   "いそいで",
+   "いそいて",
+   "およいで"
+  ],
+  "answer": 2,
+  "explanation": "急ぐ (いそぐ) = to hurry."
+ },
+ {
+  "id": "T1-vocab-M1-02",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 2,
+  "stem": "兄は 大学で 魚の 【研究】を して います。",
+  "options": [
+   "けんきゅ",
+   "けんぎゅう",
+   "けんきゅう",
+   "げんきゅう"
+  ],
+  "answer": 3,
+  "explanation": "研究 (けんきゅう) = research. The last sound is long."
+ },
+ {
+  "id": "T1-vocab-M1-03",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 3,
+  "stem": "ことしの 夏は とても 【暑い】です。",
+  "options": [
+   "あづい",
+   "あつい",
+   "あたたかい",
+   "さむい"
+  ],
+  "answer": 2,
+  "explanation": "暑い (あつい) = hot, said of the weather. 寒い is さむい."
+ },
+ {
+  "id": "T1-vocab-M1-04",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 4,
+  "stem": "この 店は めずらしい 【品物】が 多いです。",
+  "options": [
+   "しなもの",
+   "ひんもの",
+   "しなぶつ",
+   "ひんぶつ"
+  ],
+  "answer": 1,
+  "explanation": "品物 (しなもの) = goods. Both kanji take their Japanese reading here."
+ },
+ {
+  "id": "T1-vocab-M1-05",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 5,
+  "stem": "図書館で 本を 三さつ 【借りました】。",
+  "options": [
+   "おくりました",
+   "かえりました",
+   "とりました",
+   "かりました"
+  ],
+  "answer": 4,
+  "explanation": "借りる (かりる) = to borrow. 貸す (かす) is to lend."
+ },
+ {
+  "id": "T1-vocab-M1-06",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 6,
+  "stem": "しょうらい 【世界】の いろいろな 国へ 行きたいです。",
+  "options": [
+   "せかい",
+   "せがい",
+   "せっかい",
+   "せいかい"
+  ],
+  "answer": 1,
+  "explanation": "世界 (せかい) = the world."
+ },
+ {
+  "id": "T1-vocab-M1-07",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 7,
+  "stem": "土曜日は 【都合】が わるいです。",
+  "options": [
+   "つうごう",
+   "とあい",
+   "つごう",
+   "とごう"
+  ],
+  "answer": 3,
+  "explanation": "都合 (つごう) = whether a time suits you. 都 is つ in this word, not と."
+ },
+ {
+  "id": "T1-vocab-M2-01",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 1,
+  "stem": "しょくじの 前に 手を 【あらって】 ください。",
+  "options": [
+   "池って",
+   "注って",
+   "先って",
+   "洗って"
+  ],
+  "answer": 4,
+  "explanation": "洗う (あらう) = to wash. It has the water part 氵and 先."
+ },
+ {
+  "id": "T1-vocab-M2-02",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 2,
+  "stem": "わたしの 家は 駅から 【ちかい】です。",
+  "options": [
+   "近い",
+   "送い",
+   "道い",
+   "遠い"
+  ],
+  "answer": 1,
+  "explanation": "近い (ちかい) = near. 遠い (とおい) is far."
+ },
+ {
+  "id": "T1-vocab-M2-03",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 3,
+  "stem": "カラオケで 【うたって】 います。",
+  "options": [
+   "楽って",
+   "歌って",
+   "飲って",
+   "歓って"
+  ],
+  "answer": 2,
+  "explanation": "歌う (うたう) = to sing."
+ },
+ {
+  "id": "T1-vocab-M2-04",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 4,
+  "stem": "おなかが いたいので、【びょういん】へ 行きます。",
+  "options": [
+   "病完",
+   "病員",
+   "痛院",
+   "病院"
+  ],
+  "answer": 4,
+  "explanation": "病院 (びょういん) = hospital. 員 is also read いん, but it means a member of staff."
+ },
+ {
+  "id": "T1-vocab-M2-05",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 5,
+  "stem": "じゅぎょうは 三時に 【おわります】。",
+  "options": [
+   "約わります",
+   "級わります",
+   "紙わります",
+   "終わります"
+  ],
+  "answer": 4,
+  "explanation": "終わる (おわる) = to end. It is made of 糸 and 冬."
+ },
+ {
+  "id": "T1-vocab-M3-01",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 1,
+  "stem": "となりの 人が うるさくて、（　） ねむれませんでした。",
+  "options": [
+   "きっと",
+   "ぜひ",
+   "ぜんぜん",
+   "もうすぐ"
+  ],
+  "answer": 3,
+  "explanation": "ぜんぜん + negative = not at all."
+ },
+ {
+  "id": "T1-vocab-M3-02",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 2,
+  "stem": "電車が おくれて、やくそくの 時間に （　）。",
+  "options": [
+   "のこりませんでした",
+   "つづきませんでした",
+   "間に合いませんでした",
+   "見つかりませんでした"
+  ],
+  "answer": 3,
+  "explanation": "時間に間に合う = to be in time."
+ },
+ {
+  "id": "T1-vocab-M3-03",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 3,
+  "stem": "かぜを ひいて、（　）が あります。",
+  "options": [
+   "ちから",
+   "ねつ",
+   "ぐあい",
+   "きぶん"
+  ],
+  "answer": 2,
+  "explanation": "熱がある = to have a fever."
+ },
+ {
+  "id": "T1-vocab-M3-04",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 4,
+  "stem": "この へやは 夏でも （　）が あるので、すずしいです。",
+  "options": [
+   "れいぼう",
+   "だんぼう",
+   "ガス",
+   "すいどう"
+  ],
+  "answer": 1,
+  "explanation": "冷房 (れいぼう) cools a room. 暖房 (だんぼう) heats it."
+ },
+ {
+  "id": "T1-vocab-M3-05",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 5,
+  "stem": "しらない ことばが あったら、じしょで （　） ください。",
+  "options": [
+   "しらべて",
+   "かぞえて",
+   "つたえて",
+   "くらべて"
+  ],
+  "answer": 1,
+  "explanation": "調べる (しらべる) = to look something up."
+ },
+ {
+  "id": "T1-vocab-M3-06",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 6,
+  "stem": "兄は 先月 けっこんして、新しい 家に （　）。",
+  "options": [
+   "とりかえました",
+   "ひっこしました",
+   "のりかえました",
+   "ふみました"
+  ],
+  "answer": 2,
+  "explanation": "引っ越す (ひっこす) = to move house."
+ },
+ {
+  "id": "T1-vocab-M3-07",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 7,
+  "stem": "くつの （　）が 合わなくて、足が いたいです。",
+  "options": [
+   "チェック",
+   "サイズ",
+   "レジ",
+   "ボタン"
+  ],
+  "answer": 2,
+  "explanation": "サイズが合わない = the size does not fit."
+ },
+ {
+  "id": "T1-vocab-M3-08",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 8,
+  "stem": "母が 出かけたので、母の （　）に わたしが りょうりを 作りました。",
+  "options": [
+   "しかた",
+   "おわり",
+   "かわり",
+   "つごう"
+  ],
+  "answer": 3,
+  "explanation": "～の代わりに (かわりに) = in place of someone."
+ },
+ {
+  "id": "T1-vocab-M4-01",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 1,
+  "stem": "田中さんは 今、るすです。",
+  "options": [
+   "田中さんは 今、家に いません。",
+   "田中さんは 今、家で ねて います。",
+   "田中さんは 今、とても いそがしいです。",
+   "田中さんは 今、びょうきです。"
+  ],
+  "answer": 1,
+  "explanation": "留守 (るす) = not at home."
+ },
+ {
+  "id": "T1-vocab-M4-02",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 2,
+  "stem": "車が こしょうしました。",
+  "options": [
+   "車が きたなく なりました。",
+   "車が 高く なりました。",
+   "車が うごかなく なりました。",
+   "車が あたらしく なりました。"
+  ],
+  "answer": 3,
+  "explanation": "故障する (こしょうする) = to break down, said of machines."
+ },
+ {
+  "id": "T1-vocab-M4-03",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 3,
+  "stem": "山田さんは 先生に しかられました。",
+  "options": [
+   "山田さんは 先生に ほめられました。",
+   "山田さんは 先生に よばれました。",
+   "山田さんは 先生に てつだって もらいました。",
+   "山田さんは 先生に おこられました。"
+  ],
+  "answer": 4,
+  "explanation": "しかられる and おこられる both mean to be told off."
+ },
+ {
+  "id": "T1-vocab-M4-04",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 4,
+  "stem": "電車が とても こんで いました。",
+  "options": [
+   "電車が おくれて 来ました。",
+   "電車が とまって いました。",
+   "電車に 人が すこししか いませんでした。",
+   "電車に 人が おおぜい いました。"
+  ],
+  "answer": 4,
+  "explanation": "混む (こむ) = to be crowded. The opposite is 空く (すく)."
+ },
+ {
+  "id": "T1-vocab-M5-01",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 1,
+  "stem": "【けしき】",
+  "options": [
+   "この まどから 見える けしきは すばらしいです。",
+   "テレビの けしきが 小さくて、よく 見えません。",
+   "先生は 黒い けしきの かばんを 持って います。",
+   "あの 女の人は けしきが とても やさしいです。"
+  ],
+  "answer": 1,
+  "explanation": "景色 (けしき) = a view or scenery. The other sentences need 画面 (screen), 性格 (character) and 色 (colour)."
+ },
+ {
+  "id": "T1-vocab-M5-02",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 2,
+  "stem": "【しっかり】",
+  "options": [
+   "しっかり 十時に なったら、出かけましょう。",
+   "あした しけんが あるから、しっかり べんきょうしなさい。",
+   "駅から 家まで しっかり 近いです。",
+   "その えいがは しっかり 見た ことが ありません。"
+  ],
+  "answer": 2,
+  "explanation": "しっかり = properly, with real effort. The others need とても, ちょうど and 一度も."
+ },
+ {
+  "id": "T1-vocab-M5-03",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 3,
+  "stem": "【そだてる】",
+  "options": [
+   "母は にわで 花を そだてて います。",
+   "くらいので、電気を そだてて ください。",
+   "駅の 前に 新しい ビルを そだてて います。",
+   "毎朝、パンを そだてて 食べます。"
+  ],
+  "answer": 1,
+  "explanation": "育てる (そだてる) = to raise a living thing. A building is 建てる, bread is 焼く, a light is つける."
+ },
+ {
+  "id": "T1-vocab-M5-04",
+  "test": 1,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 4,
+  "stem": "【えんりょ】",
+  "options": [
+   "大学に 入る ために、毎ばん えんりょして べんきょうして います。",
+   "電車が えんりょして、十分 おくれました。",
+   "えんりょしないで、たくさん 食べて ください。",
+   "あぶないので、道を わたる ときは 車に えんりょして ください。"
+  ],
+  "answer": 3,
+  "explanation": "遠慮する (えんりょする) = to hold back out of politeness. With cars you 注意する."
+ },
+ {
+  "id": "T2-vocab-M1-01",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 1,
+  "stem": "父は 毎日 【運転】して 会社へ 行きます。",
+  "options": [
+   "うてん",
+   "うんでん",
+   "うんてん",
+   "うんどう"
+  ],
+  "answer": 3,
+  "explanation": "運転 (うんてん) = driving. 運動 (うんどう) is exercise."
+ },
+ {
+  "id": "T2-vocab-M1-02",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 2,
+  "stem": "この いすは すこし 【低い】です。",
+  "options": [
+   "ひろい",
+   "ふるい",
+   "かるい",
+   "ひくい"
+  ],
+  "answer": 4,
+  "explanation": "低い (ひくい) = low."
+ },
+ {
+  "id": "T2-vocab-M1-03",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 3,
+  "stem": "夏休みの 【計画】を 立てましょう。",
+  "options": [
+   "けいがく",
+   "けかく",
+   "けいが",
+   "けいかく"
+  ],
+  "answer": 4,
+  "explanation": "計画 (けいかく) = a plan. 画 is かく here, and が in 映画."
+ },
+ {
+  "id": "T2-vocab-M1-04",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 4,
+  "stem": "駅の 前に 人が おおぜい 【集まって】 います。",
+  "options": [
+   "しまって",
+   "あつまって",
+   "とまって",
+   "きまって"
+  ],
+  "answer": 2,
+  "explanation": "集まる (あつまる) = to gather."
+ },
+ {
+  "id": "T2-vocab-M1-05",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 5,
+  "stem": "わたしは 三人 【兄弟】です。",
+  "options": [
+   "きょうだい",
+   "きょだい",
+   "きゅうだい",
+   "きょうたい"
+  ],
+  "answer": 1,
+  "explanation": "兄弟 (きょうだい) = brothers and sisters."
+ },
+ {
+  "id": "T2-vocab-M1-06",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 6,
+  "stem": "この 町は バスが 少なくて 【不便】です。",
+  "options": [
+   "ふうべん",
+   "ふべん",
+   "ぶべん",
+   "ふへん"
+  ],
+  "answer": 2,
+  "explanation": "不便 (ふべん) = inconvenient, the opposite of 便利 (べんり)."
+ },
+ {
+  "id": "T2-vocab-M1-07",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 7,
+  "stem": "【夕方】から 雨が ふるそうです。",
+  "options": [
+   "ゆかた",
+   "ゆうほう",
+   "ゆうかた",
+   "ゆうがた"
+  ],
+  "answer": 4,
+  "explanation": "夕方 (ゆうがた) = early evening. 方 becomes がた. ゆかた is a summer kimono."
+ },
+ {
+  "id": "T2-vocab-M2-01",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 1,
+  "stem": "きのう 友だちと 【えいが】を 見ました。",
+  "options": [
+   "映面",
+   "英画",
+   "映画",
+   "央画"
+  ],
+  "answer": 3,
+  "explanation": "映画 (えいが) = film. 英 is the えい of 英語."
+ },
+ {
+  "id": "T2-vocab-M2-02",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 2,
+  "stem": "この にもつは とても 【おもい】です。",
+  "options": [
+   "軽い",
+   "思い",
+   "動い",
+   "重い"
+  ],
+  "answer": 4,
+  "explanation": "重い (おもい) = heavy. 軽い (かるい) is light."
+ },
+ {
+  "id": "T2-vocab-M2-03",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 3,
+  "stem": "ここで すこし 【まって】 ください。",
+  "options": [
+   "持って",
+   "待って",
+   "侍って",
+   "特って"
+  ],
+  "answer": 2,
+  "explanation": "待つ (まつ) = to wait. 持つ (もつ) is to hold."
+ },
+ {
+  "id": "T2-vocab-M2-04",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 4,
+  "stem": "来月、家族で 【りょこう】に 行きます。",
+  "options": [
+   "放行",
+   "旅校",
+   "旅行",
+   "族行"
+  ],
+  "answer": 3,
+  "explanation": "旅行 (りょこう) = a trip. 旅 and 族 share the left side."
+ },
+ {
+  "id": "T2-vocab-M2-05",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 5,
+  "stem": "【あね】は 銀行で はたらいて います。",
+  "options": [
+   "姉",
+   "好",
+   "妹",
+   "始"
+  ],
+  "answer": 1,
+  "explanation": "姉 (あね) = older sister. 妹 (いもうと) is a younger sister."
+ },
+ {
+  "id": "T2-vocab-M3-01",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 1,
+  "stem": "この 川は （　）から、およがないで ください。",
+  "options": [
+   "あさい",
+   "うまい",
+   "ふかい",
+   "うすい"
+  ],
+  "answer": 3,
+  "explanation": "深い (ふかい) = deep."
+ },
+ {
+  "id": "T2-vocab-M3-02",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 2,
+  "stem": "さいふを おとしましたが、すぐに （　）。",
+  "options": [
+   "はじまりました",
+   "きまりました",
+   "なおりました",
+   "見つかりました"
+  ],
+  "answer": 4,
+  "explanation": "見つかる (みつかる) = to be found."
+ },
+ {
+  "id": "T2-vocab-M3-03",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 3,
+  "stem": "こまった ときは、一人で 考えないで、先生に （　）して ください。",
+  "options": [
+   "けんぶつ",
+   "そうだん",
+   "しょうたい",
+   "しょうかい"
+  ],
+  "answer": 2,
+  "explanation": "相談する (そうだんする) = to ask someone for advice."
+ },
+ {
+  "id": "T2-vocab-M3-04",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 4,
+  "stem": "雨が （　）から、もう かさは いりません。",
+  "options": [
+   "けしました",
+   "やめました",
+   "しまりました",
+   "やみました"
+  ],
+  "answer": 4,
+  "explanation": "雨がやむ = the rain stops. やめる is to stop doing something yourself."
+ },
+ {
+  "id": "T2-vocab-M3-05",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 5,
+  "stem": "パソコンが （　）して、使えません。",
+  "options": [
+   "はんたい",
+   "けが",
+   "こしょう",
+   "しっぱい"
+  ],
+  "answer": 3,
+  "explanation": "故障する (こしょうする) = to break down, said of machines."
+ },
+ {
+  "id": "T2-vocab-M3-06",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 6,
+  "stem": "日本語の （　）を よく する ために、大きい 声で 本を 読んで います。",
+  "options": [
+   "はつおん",
+   "しゅみ",
+   "れきし",
+   "てんき"
+  ],
+  "answer": 1,
+  "explanation": "発音 (はつおん) = pronunciation."
+ },
+ {
+  "id": "T2-vocab-M3-07",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 7,
+  "stem": "ゆうべ おそくまで おきて いたので、けさは （　）しました。",
+  "options": [
+   "ねぼう",
+   "やくそく",
+   "よやく",
+   "せわ"
+  ],
+  "answer": 1,
+  "explanation": "寝坊する (ねぼうする) = to oversleep."
+ },
+ {
+  "id": "T2-vocab-M3-08",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 8,
+  "stem": "コンサートの （　）は、インターネットで 買えます。",
+  "options": [
+   "スクリーン",
+   "チケット",
+   "ガラス",
+   "ベル"
+  ],
+  "answer": 2,
+  "explanation": "チケット = ticket."
+ },
+ {
+  "id": "T2-vocab-M4-01",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 1,
+  "stem": "けさ、ねぼうしました。",
+  "options": [
+   "けさ、さんぽを しました。",
+   "けさ、ごはんを 食べませんでした。",
+   "けさ、おきるのが おそく なりました。",
+   "けさ、早く おきました。"
+  ],
+  "answer": 3,
+  "explanation": "寝坊する (ねぼうする) = to wake up too late."
+ },
+ {
+  "id": "T2-vocab-M4-02",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 2,
+  "stem": "この くつしたは、まだ かわいて いません。",
+  "options": [
+   "この くつしたは、まだ 小さいです。",
+   "この くつしたは、まだ よごれて います。",
+   "この くつしたは、まだ 新しいです。",
+   "この くつしたは、まだ ぬれて います。"
+  ],
+  "answer": 4,
+  "explanation": "乾く (かわく) = to dry. Not dry = still wet (ぬれている)."
+ },
+ {
+  "id": "T2-vocab-M4-03",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 3,
+  "stem": "わたしは 中川さんに おれいを 言いました。",
+  "options": [
+   "わたしは 中川さんに 「おやすみなさい。」と 言いました。",
+   "わたしは 中川さんに 「ありがとうございます。」と 言いました。",
+   "わたしは 中川さんに 「おめでとうございます。」と 言いました。",
+   "わたしは 中川さんに 「おだいじに。」と 言いました。"
+  ],
+  "answer": 2,
+  "explanation": "お礼を言う (おれいをいう) = to thank someone."
+ },
+ {
+  "id": "T2-vocab-M4-04",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 4,
+  "stem": "この 町は 人口が ふえました。",
+  "options": [
+   "この 町の 店が 多く なりました。",
+   "この 町に 住む 人が 多く なりました。",
+   "この 町を 走る 車が 多く なりました。",
+   "この 町に 住む 人が 少なく なりました。"
+  ],
+  "answer": 2,
+  "explanation": "人口 (じんこう) = population. 増える (ふえる) = to increase."
+ },
+ {
+  "id": "T2-vocab-M5-01",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 1,
+  "stem": "【こまかい】",
+  "options": [
+   "弟は 五さいで、まだ こまかいです。",
+   "この 道は こまかいので、車が 通れません。",
+   "この 本は 字が こまかくて、読みにくいです。",
+   "きょうは 人が こまかくて、しずかです。"
+  ],
+  "answer": 3,
+  "explanation": "細かい (こまかい) = fine, in very small pieces or details. A child is 小さい, people are 少ない, a road is 細い (ほそい)."
+ },
+ {
+  "id": "T2-vocab-M5-02",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 2,
+  "stem": "【つたえる】",
+  "options": [
+   "この 手紙に きってを つたえて ください。",
+   "駅まで 友だちを 車で つたえました。",
+   "じしょで ことばの いみを つたえました。",
+   "山田さんに 「あした 休みます」と つたえて ください。"
+  ],
+  "answer": 4,
+  "explanation": "伝える (つたえる) = to pass on a message. The others need 調べる, はる and 送る."
+ },
+ {
+  "id": "T2-vocab-M5-03",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 3,
+  "stem": "【きびしい】",
+  "options": [
+   "この 学校は きそくが きびしいです。",
+   "さとうを 入れたので、この コーヒーは きびしいです。",
+   "つくえの 上が きびしいので、かたづけました。",
+   "この にもつは きびしくて、一人では 持てません。"
+  ],
+  "answer": 1,
+  "explanation": "厳しい (きびしい) = strict. The others need あまい, 重い and きたない."
+ },
+ {
+  "id": "T2-vocab-M5-04",
+  "test": 2,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 4,
+  "stem": "【るす】",
+  "options": [
+   "友だちの 家に 行きましたが、るすでした。",
+   "かばんの 中は るすで、何も ありません。",
+   "この せきは るすですか。すわっても いいですか。",
+   "きのうは 学校が るすだったので、家に いました。"
+  ],
+  "answer": 1,
+  "explanation": "留守 (るす) = nobody at home. A school is 休み, a seat is あいている, a bag is 空 (から)."
+ },
+ {
+  "id": "T3-vocab-M1-01",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 1,
+  "stem": "あの 【工場】では 車を 作って います。",
+  "options": [
+   "こじょう",
+   "こうしょう",
+   "こうじょう",
+   "こうじょ"
+  ],
+  "answer": 3,
+  "explanation": "工場 (こうじょう) = factory. Both sounds are long."
+ },
+ {
+  "id": "T3-vocab-M1-02",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 2,
+  "stem": "駅まで 【走って】 行きました。",
+  "options": [
+   "かよって",
+   "のぼって",
+   "はしって",
+   "わたって"
+  ],
+  "answer": 3,
+  "explanation": "走る (はしる) = to run."
+ },
+ {
+  "id": "T3-vocab-M1-03",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 3,
+  "stem": "きょうは 母の 【特別】な 日です。",
+  "options": [
+   "とくべち",
+   "とくべつ",
+   "とくへつ",
+   "どくべつ"
+  ],
+  "answer": 2,
+  "explanation": "特別 (とくべつ) = special."
+ },
+ {
+  "id": "T3-vocab-M1-04",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 4,
+  "stem": "駅の 前に 高い 【建物】が あります。",
+  "options": [
+   "たてもの",
+   "だてもの",
+   "けんぶつ",
+   "たてぶつ"
+  ],
+  "answer": 1,
+  "explanation": "建物 (たてもの) = building. 見物 (けんぶつ) is sightseeing."
+ },
+ {
+  "id": "T3-vocab-M1-05",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 5,
+  "stem": "【教室】の まどを しめて ください。",
+  "options": [
+   "きょうしつ",
+   "ぎょうしつ",
+   "きょしつ",
+   "きょうしち"
+  ],
+  "answer": 1,
+  "explanation": "教室 (きょうしつ) = classroom."
+ },
+ {
+  "id": "T3-vocab-M1-06",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 6,
+  "stem": "この かばんは 【軽い】ので、べんりです。",
+  "options": [
+   "まるい",
+   "かるい",
+   "おもい",
+   "ふるい"
+  ],
+  "answer": 2,
+  "explanation": "軽い (かるい) = light. 重い (おもい) is heavy."
+ },
+ {
+  "id": "T3-vocab-M1-07",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 7,
+  "stem": "きょうは 【用事】が あるので、先に 帰ります。",
+  "options": [
+   "よじ",
+   "ようごと",
+   "もちごと",
+   "ようじ"
+  ],
+  "answer": 4,
+  "explanation": "用事 (ようじ) = something you have to do. 事 is じ here, and ごと in 仕事."
+ },
+ {
+  "id": "T3-vocab-M2-01",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 1,
+  "stem": "この へやは とても 【くらい】です。",
+  "options": [
+   "明い",
+   "暑い",
+   "音い",
+   "暗い"
+  ],
+  "answer": 4,
+  "explanation": "暗い (くらい) = dark. 明るい (あかるい) is bright."
+ },
+ {
+  "id": "T3-vocab-M2-02",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 2,
+  "stem": "本の 十ページを 【ひらいて】 ください。",
+  "options": [
+   "開いて",
+   "閉いて",
+   "間いて",
+   "関いて"
+  ],
+  "answer": 1,
+  "explanation": "開く (ひらく) = to open. 閉 is the kanji for closing."
+ },
+ {
+  "id": "T3-vocab-M2-03",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 3,
+  "stem": "わからない ときは 【しつもん】して ください。",
+  "options": [
+   "質門",
+   "貸問",
+   "質問",
+   "室問"
+  ],
+  "answer": 3,
+  "explanation": "質問 (しつもん) = question. 問 has a mouth 口 inside the gate, because you ask with it."
+ },
+ {
+  "id": "T3-vocab-M2-04",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 4,
+  "stem": "おじは 【いしゃ】です。",
+  "options": [
+   "意者",
+   "医着",
+   "医者",
+   "区者"
+  ],
+  "answer": 3,
+  "explanation": "医者 (いしゃ) = doctor."
+ },
+ {
+  "id": "T3-vocab-M2-05",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 5,
+  "stem": "毎朝、バスに 【のって】 学校へ 行きます。",
+  "options": [
+   "集って",
+   "乗って",
+   "業って",
+   "来って"
+  ],
+  "answer": 2,
+  "explanation": "乗る (のる) = to get on."
+ },
+ {
+  "id": "T3-vocab-M3-01",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 1,
+  "stem": "ごみは この はこに （　） ください。",
+  "options": [
+   "すてて",
+   "わすれて",
+   "こわれて",
+   "まけて"
+  ],
+  "answer": 1,
+  "explanation": "捨てる (すてる) = to throw away."
+ },
+ {
+  "id": "T3-vocab-M3-02",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 2,
+  "stem": "この もんだいは （　）で、よく わかりません。",
+  "options": [
+   "ねっしん",
+   "かんたん",
+   "しんせつ",
+   "ふくざつ"
+  ],
+  "answer": 4,
+  "explanation": "複雑 (ふくざつ) = complicated."
+ },
+ {
+  "id": "T3-vocab-M3-03",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 3,
+  "stem": "駅までの 道が わからなかったので、こうばんで （　）。",
+  "options": [
+   "うえました",
+   "つかまえました",
+   "さがりました",
+   "たずねました"
+  ],
+  "answer": 4,
+  "explanation": "尋ねる (たずねる) = to ask."
+ },
+ {
+  "id": "T3-vocab-M3-04",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 4,
+  "stem": "しあいに （　）、とても ざんねんです。",
+  "options": [
+   "にて",
+   "まけて",
+   "なれて",
+   "かって"
+  ],
+  "answer": 2,
+  "explanation": "負ける (まける) = to lose. ざんねん tells you the result was bad."
+ },
+ {
+  "id": "T3-vocab-M3-05",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 5,
+  "stem": "電車の 中で 足を （　）、いたかったです。",
+  "options": [
+   "ふまれて",
+   "なげられて",
+   "よばれて",
+   "ほめられて"
+  ],
+  "answer": 1,
+  "explanation": "足を踏まれる (ふまれる) = to have your foot stepped on."
+ },
+ {
+  "id": "T3-vocab-M3-06",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 6,
+  "stem": "来週の パーティーに 田中さんを （　）しました。",
+  "options": [
+   "せつめい",
+   "けいけん",
+   "ほんやく",
+   "しょうたい"
+  ],
+  "answer": 4,
+  "explanation": "招待する (しょうたいする) = to invite."
+ },
+ {
+  "id": "T3-vocab-M3-07",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 7,
+  "stem": "わたしの しょうらいの （　）は、いしゃに なる ことです。",
+  "options": [
+   "るす",
+   "ゆめ",
+   "うそ",
+   "ばしょ"
+  ],
+  "answer": 2,
+  "explanation": "将来の夢 (しょうらいのゆめ) = a dream for the future."
+ },
+ {
+  "id": "T3-vocab-M3-08",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 8,
+  "stem": "外から 見えない ように、（　）を しめました。",
+  "options": [
+   "スイッチ",
+   "カーテン",
+   "エアコン",
+   "テーブル"
+  ],
+  "answer": 2,
+  "explanation": "カーテンをしめる = to close the curtains. A switch and an air conditioner are 消す."
+ },
+ {
+  "id": "T3-vocab-M4-01",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 1,
+  "stem": "この きかいは あんぜんです。",
+  "options": [
+   "この きかいは あぶなくないです。",
+   "この きかいは 新しいです。",
+   "この きかいは 重くないです。",
+   "この きかいは べんりです。"
+  ],
+  "answer": 1,
+  "explanation": "安全 (あんぜん) = safe, so not dangerous (あぶなくない)."
+ },
+ {
+  "id": "T3-vocab-M4-02",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 2,
+  "stem": "妹は すいえいを 習って います。",
+  "options": [
+   "妹は おどる ことを 習って います。",
+   "妹は 歌う ことを 習って います。",
+   "妹は 走る ことを 習って います。",
+   "妹は およぐ ことを 習って います。"
+  ],
+  "answer": 4,
+  "explanation": "水泳 (すいえい) = swimming."
+ },
+ {
+  "id": "T3-vocab-M4-03",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 3,
+  "stem": "この 店の 品物は、ねだんが 上がりました。",
+  "options": [
+   "この 店の 品物は、前より 少なく なりました。",
+   "この 店の 品物は、前より 多く なりました。",
+   "この 店の 品物は、前より 高く なりました。",
+   "この 店の 品物は、前より 安く なりました。"
+  ],
+  "answer": 3,
+  "explanation": "値段が上がる (ねだんがあがる) = the price goes up."
+ },
+ {
+  "id": "T3-vocab-M4-04",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 4,
+  "stem": "林さんは さいきん ふとりました。",
+  "options": [
+   "林さんは さいきん 体が 弱く なりました。",
+   "林さんは さいきん 体が 軽く なりました。",
+   "林さんは さいきん 体が 重く なりました。",
+   "林さんは さいきん 体が 強く なりました。"
+  ],
+  "answer": 3,
+  "explanation": "太る (ふとる) = to put on weight. The opposite is 痩せる (やせる)."
+ },
+ {
+  "id": "T3-vocab-M5-01",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 1,
+  "stem": "【なおる】",
+  "options": [
+   "雨が なおったので、さんぽに 行きました。",
+   "新しい しごとに もう なおりました。",
+   "三年前より せが 高く なおりました。",
+   "くすりを 飲んだら、かぜが なおりました。"
+  ],
+  "answer": 4,
+  "explanation": "治る (なおる) = to get better. Rain やむ, you なれる to a job, and you become tall with なる."
+ },
+ {
+  "id": "T3-vocab-M5-02",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 2,
+  "stem": "【やくそく】",
+  "options": [
+   "電話で レストランの せきを 二つ やくそくしました。",
+   "友だちと 七時に 会う やくそくを しました。",
+   "この くすりには、ねむく なる やくそくが あります。",
+   "天気の やくそくでは、あしたは 雨です。"
+  ],
+  "answer": 2,
+  "explanation": "約束 (やくそく) = a promise between people. The weather has a 予報 (よほう), and a table is 予約する (よやくする)."
+ },
+ {
+  "id": "T3-vocab-M5-03",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 3,
+  "stem": "【ひろう】",
+  "options": [
+   "友だちに ペンを 一本 ひろいました。",
+   "毎朝、七時に ひろいます。",
+   "スーパーで 千円 はらって、肉を ひろいました。",
+   "道で さいふを ひろいました。"
+  ],
+  "answer": 4,
+  "explanation": "拾う (ひろう) = to pick up something lying there. The others need 買う, 借りる and おきる."
+ },
+ {
+  "id": "T3-vocab-M5-04",
+  "test": 3,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 4,
+  "stem": "【にがい】",
+  "options": [
+   "さとうを たくさん 入れて、コーヒーを にがく しました。",
+   "けさは とても にがかったので、コートを 着ました。",
+   "この くすりは にがくて、飲みたくないです。",
+   "この くつは にがくて、足が いたいです。"
+  ],
+  "answer": 3,
+  "explanation": "苦い (にがい) = bitter. Sugar makes coffee あまい."
+ },
+ {
+  "id": "T4-vocab-M1-01",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 1,
+  "stem": "毎日 【野菜】を 食べる ように して います。",
+  "options": [
+   "やさい",
+   "やざい",
+   "のさい",
+   "やせい"
+  ],
+  "answer": 1,
+  "explanation": "野菜 (やさい) = vegetables."
+ },
+ {
+  "id": "T4-vocab-M1-02",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 2,
+  "stem": "友だちに プレゼントを 【送りました】。",
+  "options": [
+   "もどりました",
+   "かざりました",
+   "おくりました",
+   "つくりました"
+  ],
+  "answer": 3,
+  "explanation": "送る (おくる) = to send."
+ },
+ {
+  "id": "T4-vocab-M1-03",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 3,
+  "stem": "パーティーの 【場所】は どこですか。",
+  "options": [
+   "ばところ",
+   "ばしょ",
+   "じょうしょ",
+   "ばしょう"
+  ],
+  "answer": 2,
+  "explanation": "場所 (ばしょ) = place. The last sound is short."
+ },
+ {
+  "id": "T4-vocab-M1-04",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 4,
+  "stem": "風が 【強く】 なって きました。",
+  "options": [
+   "つよく",
+   "よわく",
+   "はやく",
+   "さむく"
+  ],
+  "answer": 1,
+  "explanation": "強い (つよい) = strong. 弱い (よわい) is weak."
+ },
+ {
+  "id": "T4-vocab-M1-05",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 5,
+  "stem": "車に 【注意】して ください。",
+  "options": [
+   "しゅうい",
+   "ちゅい",
+   "ちゅうい",
+   "ちゅうもん"
+  ],
+  "answer": 3,
+  "explanation": "注意する (ちゅういする) = to be careful. 注文 (ちゅうもん) is an order in a shop."
+ },
+ {
+  "id": "T4-vocab-M1-06",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 6,
+  "stem": "この 国の 大きな 【産業】は 何ですか。",
+  "options": [
+   "さんぎょ",
+   "さんきょう",
+   "ざんぎょう",
+   "さんぎょう"
+  ],
+  "answer": 4,
+  "explanation": "産業 (さんぎょう) = industry. ざんぎょう is overtime work."
+ },
+ {
+  "id": "T4-vocab-M1-07",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 1,
+  "type": "Kanji reading 漢字読み",
+  "no": 7,
+  "stem": "【妹】は 今、高校生です。",
+  "options": [
+   "あね",
+   "いもと",
+   "いもうと",
+   "おとうと"
+  ],
+  "answer": 3,
+  "explanation": "妹 (いもうと) = younger sister."
+ },
+ {
+  "id": "T4-vocab-M2-01",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 1,
+  "stem": "すみませんが、ペンを 【かして】 ください。",
+  "options": [
+   "買して",
+   "貸して",
+   "質して",
+   "借して"
+  ],
+  "answer": 2,
+  "explanation": "貸す (かす) = to lend. 借りる (かりる) is to borrow."
+ },
+ {
+  "id": "T4-vocab-M2-02",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 2,
+  "stem": "となりの へやから へんな 【おと】が します。",
+  "options": [
+   "声",
+   "意",
+   "暗",
+   "音"
+  ],
+  "answer": 4,
+  "explanation": "音 (おと) = a sound. 声 (こえ) is a voice."
+ },
+ {
+  "id": "T4-vocab-M2-03",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 3,
+  "stem": "この 店は カレーで 【ゆうめい】です。",
+  "options": [
+   "有名",
+   "友名",
+   "夕名",
+   "有明"
+  ],
+  "answer": 1,
+  "explanation": "有名 (ゆうめい) = famous."
+ },
+ {
+  "id": "T4-vocab-M2-04",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 4,
+  "stem": "えいがは 六時に 【はじまります】。",
+  "options": [
+   "始まります",
+   "治まります",
+   "好まります",
+   "姉まります"
+  ],
+  "answer": 1,
+  "explanation": "始まる (はじまる) = to begin."
+ },
+ {
+  "id": "T4-vocab-M2-05",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 2,
+  "type": "Orthography 表記",
+  "no": 5,
+  "stem": "木の 上に 【とり】が います。",
+  "options": [
+   "島",
+   "鳥",
+   "馬",
+   "鳴"
+  ],
+  "answer": 2,
+  "explanation": "鳥 (とり) = bird. 島 (しま) is an island."
+ },
+ {
+  "id": "T4-vocab-M3-01",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 1,
+  "stem": "手が （　）いたので、タオルで ふきました。",
+  "options": [
+   "こわれて",
+   "われて",
+   "ぬれて",
+   "かわいて"
+  ],
+  "answer": 3,
+  "explanation": "濡れる (ぬれる) = to get wet."
+ },
+ {
+  "id": "T4-vocab-M3-02",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 2,
+  "stem": "たいせつな しごとを わすれて、社長に （　）。",
+  "options": [
+   "ほめられました",
+   "しかられました",
+   "そだてられました",
+   "えらばれました"
+  ],
+  "answer": 2,
+  "explanation": "叱られる (しかられる) = to be told off."
+ },
+ {
+  "id": "T4-vocab-M3-03",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 3,
+  "stem": "国へ 帰る 友だちを、駅まで （　）。",
+  "options": [
+   "つづけました",
+   "かたづけました",
+   "おくりました",
+   "あつめました"
+  ],
+  "answer": 3,
+  "explanation": "人を駅まで送る (おくる) = to see someone off, or take them there."
+ },
+ {
+  "id": "T4-vocab-M3-04",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 4,
+  "stem": "日本の せいかつに もう （　）。",
+  "options": [
+   "はれました",
+   "なれました",
+   "たりました",
+   "うえました"
+  ],
+  "answer": 2,
+  "explanation": "～に慣れる (なれる) = to get used to."
+ },
+ {
+  "id": "T4-vocab-M3-05",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 5,
+  "stem": "店の 前に じてんしゃを 止めると、（　）に なります。",
+  "options": [
+   "じゃま",
+   "ひま",
+   "るす",
+   "ねっしん"
+  ],
+  "answer": 1,
+  "explanation": "邪魔になる (じゃまになる) = to be in the way."
+ },
+ {
+  "id": "T4-vocab-M3-06",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 6,
+  "stem": "（　）に よると、あしたは ゆきだそうです。",
+  "options": [
+   "天気よほう",
+   "やくそく",
+   "せつめい書",
+   "えいがかん"
+  ],
+  "answer": 1,
+  "explanation": "天気予報 (てんきよほう) = weather forecast. ～によると tells you where the news comes from."
+ },
+ {
+  "id": "T4-vocab-M3-07",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 7,
+  "stem": "友だちと 会う 時間を （　）。",
+  "options": [
+   "しめました",
+   "とめました",
+   "はじめました",
+   "きめました"
+  ],
+  "answer": 4,
+  "explanation": "決める (きめる) = to decide."
+ },
+ {
+  "id": "T4-vocab-M3-08",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 3,
+  "type": "Contextually-defined expressions 文脈規定",
+  "no": 8,
+  "stem": "おなかが （　）なので、もう 何も 食べられません。",
+  "options": [
+   "すっかり",
+   "しっかり",
+   "いっしょうけんめい",
+   "いっぱい"
+  ],
+  "answer": 4,
+  "explanation": "おなかがいっぱい = full."
+ },
+ {
+  "id": "T4-vocab-M4-01",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 1,
+  "stem": "わたしの しゅみは えを かく ことです。",
+  "options": [
+   "わたしの しごとは えを かく ことです。",
+   "わたしは えを かいた ことが ありません。",
+   "わたしは えを かくのが すきです。",
+   "わたしは えを かくのが きらいです。"
+  ],
+  "answer": 3,
+  "explanation": "趣味 (しゅみ) = hobby, something you like doing."
+ },
+ {
+  "id": "T4-vocab-M4-02",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 2,
+  "stem": "スミスさんは りょうしんと くらして います。",
+  "options": [
+   "スミスさんは お父さんと お母さんと いっしょに 住んで います。",
+   "スミスさんは お兄さんと お姉さんと いっしょに 住んで います。",
+   "スミスさんは おじいさんと おばあさんと いっしょに 住んで います。",
+   "スミスさんは むすこさんと むすめさんと いっしょに 住んで います。"
+  ],
+  "answer": 1,
+  "explanation": "両親 (りょうしん) = parents. 暮らす (くらす) = to live."
+ },
+ {
+  "id": "T4-vocab-M4-03",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 3,
+  "stem": "しごとは もうすぐ 終わります。",
+  "options": [
+   "しごとは さっき 終わりました。",
+   "しごとは あと 少しで 終わります。",
+   "しごとは なかなか 終わりません。",
+   "しごとは あした 終わります。"
+  ],
+  "answer": 2,
+  "explanation": "もうすぐ = very soon."
+ },
+ {
+  "id": "T4-vocab-M4-04",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 4,
+  "type": "Paraphrases 言い換え類義",
+  "no": 4,
+  "stem": "この 店は いつも すいて います。",
+  "options": [
+   "この 店は いつも 人が 多いです。",
+   "この 店は いつも ねだんが 高いです。",
+   "この 店は いつも 人が 少ないです。",
+   "この 店は いつも 休みです。"
+  ],
+  "answer": 3,
+  "explanation": "空く (すく) = to be uncrowded. The opposite is 混む (こむ)."
+ },
+ {
+  "id": "T4-vocab-M5-01",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 1,
+  "stem": "【おみまい】",
+  "options": [
+   "けっこんする 友だちに おみまいを あげました。",
+   "りょこうの おみまいに おかしを 買いました。",
+   "先生に 会って、「おはようございます」と おみまいを しました。",
+   "びょういんに いる 友だちの おみまいに 行きました。"
+  ],
+  "answer": 4,
+  "explanation": "お見舞い (おみまい) = a visit to someone who is ill. A wedding needs お祝い (おいわい), a trip おみやげ, and a greeting あいさつ."
+ },
+ {
+  "id": "T4-vocab-M5-02",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 2,
+  "stem": "【かたづける】",
+  "options": [
+   "手が よごれたので、せっけんで かたづけました。",
+   "かみを みじかく かたづけて もらいました。",
+   "電話で 友だちを パーティーに かたづけました。",
+   "友だちが 来る 前に、へやを かたづけました。"
+  ],
+  "answer": 4,
+  "explanation": "片付ける (かたづける) = to tidy up. Hands are 洗う, hair is 切る, a friend is よぶ."
+ },
+ {
+  "id": "T4-vocab-M5-03",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 3,
+  "stem": "【さいきん】",
+  "options": [
+   "さいきん、いそがしくて、あまり ねて いません。",
+   "さいきん しけんが 終わったら、りょこうに 行きたいです。",
+   "電車は さいきん 来ますから、ここで 待ちましょう。",
+   "この 中で、さいきん すきな くだものは りんごです。"
+  ],
+  "answer": 1,
+  "explanation": "最近 (さいきん) = recently, these days. It is not used for the future (もうすぐ) or for \"most\" (いちばん)."
+ },
+ {
+  "id": "T4-vocab-M5-04",
+  "test": 4,
+  "section": "vocab",
+  "mondai": 5,
+  "type": "Usage 用法",
+  "no": 4,
+  "stem": "【ひえる】",
+  "options": [
+   "新しい しごとに ひえて、毎日 楽しいです。",
+   "れいぞうこに ビールが ひえて います。",
+   "電気が ひえて、へやが くらく なりました。",
+   "風で ドアが ひえました。"
+  ],
+  "answer": 2,
+  "explanation": "冷える (ひえる) = to get cold. A light goes out with 消える, a door shuts with しまる, and you なれる to a job."
+ }
+]

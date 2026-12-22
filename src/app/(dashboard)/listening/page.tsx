@@ -58,7 +58,7 @@ export default async function ListeningPage({ searchParams }: { searchParams: Pr
               const no = t.quizSet!.match(/\d+$/)![0];
               return (
                 <li key={t.quizSet}>
-                  <Link href={`/listening/test/${no}`} className="flex flex-col items-start gap-1 rounded-2xl border border-line bg-surface p-4 hover:border-ink-mute">
+                  <Link href={`/listening/test/${no}?level=${level}`} className="flex flex-col items-start gap-1 rounded-2xl border border-line bg-surface p-4 hover:border-ink-mute">
                     <Badge variant={level}>{level}</Badge>
                     <span className="font-bold text-ink">Test {no}</span>
                     <span className="text-xs text-ink-mute">{t._count} questions</span>

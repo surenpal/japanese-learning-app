@@ -5,7 +5,7 @@ A web app for learning Japanese and preparing for the JLPT. Learners can:
 - Study hiragana and katakana.
 - Work through JLPT lessons by level, covering vocabulary, kanji (with stroke order) and grammar.
 - Review words with flashcards that return just before they are forgotten, and win rematches against old mistakes.
-- Take timed N5 mock tests or a level check, see why each point was lost, and practise exactly that with the exam coach.
+- Take timed N5 and N4 mock tests or a level check, see why each point was lost, and practise exactly that with the exam coach.
 - Play four short games, a daily word puzzle and six story conversations.
 - See the next lesson, three daily missions, a streak and due reviews on the Today page, and stamps, skills and weekly progress on the Progress page.
 - Search words, kanji and grammar in English, romaji, kana or kanji.
@@ -72,7 +72,7 @@ The recordings in `public/audio` are ordinary MP3 files made ahead of time with 
 | --- | --- |
 | `npm run audio:check -- --levels N5,N4,N3,N2,N1` | List lines that have no recording, and recordings no longer used |
 | `npm run audio:build -- --levels N5,N4,N3,N2,N1 --prune` | Record what is missing and delete what is no longer used |
-| `npm run audio:mock` | Record the N5 mock test listening questions |
+| `npm run audio:mock -- n4` | Record the listening questions of the N4 mock tests (`n5` for N5). Add question ids to record only those |
 
 Recording needs the VOICEVOX Nemo engine and `ffmpeg`. `scripts/audio/voice.ts` says how to start the engine. A recording is named after its text and reading, so a changed sentence is never read out with the old recording: until it is recorded again, the app uses the Japanese voice of the learner's device.
 

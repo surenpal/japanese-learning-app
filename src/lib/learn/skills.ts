@@ -6,6 +6,7 @@ export const SKILLS = {
   orthography: { name: "Choosing the right kanji", short: "Spelling", test: "表記" },
   context: { name: "Words that fit the sentence", short: "Context", test: "文脈規定" },
   paraphrase: { name: "Same meaning, other words", short: "Paraphrase", test: "言い換え類義" },
+  usage: { name: "Using a word correctly", short: "Usage", test: "用法" },
   particles: { name: "Particles", short: "Particles", test: "文法形式" },
   "grammar-form": { name: "Grammar forms", short: "Grammar", test: "文法形式" },
   "sentence-order": { name: "Building sentences", short: "Word order", test: "文の組み立て" },
@@ -29,7 +30,7 @@ type StoredQuestion = {
 };
 
 const MOCK_SKILL: Record<string, Skill> = {
-  "vocab-M1": "kanji-reading", "vocab-M2": "orthography", "vocab-M3": "context", "vocab-M4": "paraphrase",
+  "vocab-M1": "kanji-reading", "vocab-M2": "orthography", "vocab-M3": "context", "vocab-M4": "paraphrase", "vocab-M5": "usage",
   "grammar-M1": "grammar-form", "grammar-M2": "sentence-order", "grammar-M3": "text-grammar",
 };
 
