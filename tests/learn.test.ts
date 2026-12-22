@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { existsSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { checkOrder } from "@/lib/learn/chunks";
 import { dayIn, nextJlptDays, weekStart } from "@/lib/learn/days";
@@ -130,5 +131,26 @@ test("stories: every choice leads to an ending, and all three endings can be rea
     assert.equal(by(1)?.ending.key, "great", s.id);
     assert.equal(by(-1)?.ending.key, "awkward", s.id);
     assert.equal(playThrough(s, []), null);
+  }
+});
+
+test("mock tests: whole papers, one right answer each, and a recording for every listening question", () => {
+  type Q = { id: string; question: string; options: string[]; answer: number; explanation: string; audioUrl?: string; test?: number };
+  const read = <T>(file: string) => JSON.parse(readFileSync(`prisma/data/${file}.json`, "utf-8")) as T;
+  // Questions per test: vocabulary, grammar, reading, listening.
+  for (const [level, counts] of Object.entries({ n5: [21, 17, 5, 24], n4: [28, 21, 8, 28] })) {
+    const { tests } = read<{ tests: { no: number; questions: (Q & { section: string })[] }[] }>(`${level}-mock-test`);
+    const listening = read<Q[]>(`${level}-mock-listening`);
+    assert.equal(tests.length, 4);
+    for (const t of tests) {
+      const heard = listening.filter((q) => q.test === t.no);
+      assert.deepEqual([...["vocab", "grammar", "reading"].map((s) => t.questions.filter((q) => q.section === s).length), heard.length], counts);
+      for (const q of [...t.questions, ...heard]) {
+        assert.equal(new Set(q.options).size, q.options.length, `${level} ${q.id}: two options are the same`);
+        assert.ok(q.options[q.answer - 1] && q.question, `${level} ${q.id}`);
+        assert.ok(q.explanation || level === "n5", `${level} ${q.id}: no explanation`);
+      }
+      for (const q of heard) assert.ok(existsSync(`public${q.audioUrl}`), `${level} ${q.id}: no recording`);
+    }
   }
 });

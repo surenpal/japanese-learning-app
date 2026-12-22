@@ -1,22 +1,29 @@
 /**
- * Records the listening part of the N5 mock tests into public/audio/mock, in the order of the real
- * test, and writes the questions with their transcripts to prisma/data/n5-mock-listening.json.
+ * Records the listening part of the mock tests, in the order of the real test, and writes the
+ * questions with their transcripts to prisma/data/<level>-mock-listening.json.
  *
- *   npm run audio:mock                 (needs the voice engine, see scripts/audio/voice.ts)
- *   npm run audio:mock -- T1-listening-M1-01   only these questions
+ *   npm run audio:mock -- n4                      (needs the voice engine, see scripts/audio/voice.ts)
+ *   npm run audio:mock -- n4 T1-listening-M1-01   only these questions
  */
 import * as fs from "fs";
 import * as path from "path";
+import { markupReading } from "../src/lib/audio/key";
 import { join, prepareEngine, RATE, saveMp3, silence, speak, type Voice } from "./audio/voice";
 
 const ROOT = path.join(__dirname, "..");
-const SOURCE = path.join(ROOT, "data/jlpt-import/practice/n5-mock-test/questions");
-const OUT = path.join(ROOT, "prisma/data/n5-mock-listening.json");
-const DIR = path.join(ROOT, "public/audio/mock");
+const [level = "", ...only] = process.argv.slice(2);
+if (level !== "n5" && level !== "n4") throw new Error("Say which level to record: n5 or n4.");
+const SOURCE = path.join(ROOT, `data/jlpt-import/practice/${level}-mock-test/questions`);
+const OUT = path.join(ROOT, `prisma/data/${level}-mock-listening.json`);
+/** The N5 recordings came first and have no folder of their own. */
+const FOLDER = level === "n5" ? "/audio/mock" : `/audio/mock/${level}`;
+const DIR = path.join(ROOT, "public", FOLDER);
+/** The real N4 is spoken a little faster than the N5. */
+const SPEED = level === "n5" ? 0.88 : 0.95;
 
 type Source = {
   id: string; test: number; mondai: number; no: number; type: string;
-  situation?: string; question?: string; script?: string[]; line?: string; options: string[]; answer: number;
+  situation?: string; question?: string; script?: string[]; line?: string; options: string[]; answer: number; explanation?: string;
 };
 /** N = narrator, F = woman, M = man. `option` is set on the spoken answers of parts 3 and 4. */
 type TranscriptLine = { speaker: "N" | "F" | "M"; text: string; start: number; end: number; option?: number };
@@ -27,7 +34,10 @@ type Question = {
 
 const VOICE: Record<TranscriptLine["speaker"], Voice> = { N: "female2", F: "female1", M: "male1" };
 
-/** N5 scripts are written mostly in kana, which leaves the engine guessing. These say what is meant. */
+/**
+ * N5 scripts are written mostly in kana, which leaves the engine guessing. These say what is meant.
+ * N4 scripts have furigana instead ([会議|かいぎ]), and the engine is made to follow it.
+ */
 const SAY: [RegExp, string][] = [
   [/何と言/g, "なんと言"], [/何ですか/g, "なんですか"], [/何まい/g, "何枚"], [/([五六])まい/g, "$1枚"],
   [/何かい/g, "何階"], [/([三五])[かが]い/g, "$1階"], [/週まつ/g, "週末"], [/会ぎ/g, "会議"], [/バスてい/g, "バス停"],
@@ -45,15 +55,16 @@ async function record(q: Source, explanation: string): Promise<Question> {
     at += samples.length;
   };
   const say = async (speaker: TranscriptLine["speaker"], text: string, pause: number, option?: number) => {
-    const spoken = SAY.reduce((t, [from, to]) => t.replace(from, to), text.replace(/\s+/g, ""));
-    const said = await speak({ text: spoken, voice: VOICE[speaker], speed: 0.88 });
+    const spoken = level === "n5" ? SAY.reduce((t, [from, to]) => t.replace(from, to), text.replace(/\s+/g, "")) : text;
+    const said = await speak({ text: spoken, reading: markupReading(text) ?? undefined, voice: VOICE[speaker], speed: SPEED });
+    if (!said) throw new Error(`${q.id}: the engine cannot read ${text}`);
     const start = at / RATE;
-    add(said!.samples);
+    add(said.samples);
     transcript.push({ speaker, text, start: +start.toFixed(2), end: +(at / RATE).toFixed(2), ...(option ? { option } : {}) });
     add(silence(pause));
   };
   const number = async (n: string) => {
-    add((await speak({ text: n, voice: VOICE.N, speed: 0.88 }))!.samples);
+    add((await speak({ text: n, voice: VOICE.N, speed: SPEED }))!.samples);
     add(silence(0.45));
   };
 
@@ -65,12 +76,14 @@ async function record(q: Source, explanation: string): Promise<Question> {
     await say("N", q.question!, 0.3);
   } else {
     // Parts 3 and 4: the three answers are heard, not printed.
-    const woman = q.no % 2 === 1;
+    // N4 lines name their speaker ("F: …"). Otherwise the two voices take turns.
+    const named = q.line?.match(/^([FM]): (.*)$/);
+    const woman = named ? named[1] === "F" : q.no % 2 === 1;
     if (q.mondai === 3) {
       await say("N", q.situation!, 0.35);
       await say("N", q.question!, 1);
     } else {
-      await say(woman ? "F" : "M", q.line!, 1);
+      await say(woman ? "F" : "M", named?.[2] ?? q.line!, 1);
     }
     const answerer = (q.mondai === 3) === woman ? "F" : "M";
     for (const [i, option] of q.options.entries()) {
@@ -91,15 +104,17 @@ async function record(q: Source, explanation: string): Promise<Question> {
     options: q.options,
     answer: q.answer,
     explanation,
-    audioUrl: `/audio/mock/${name}`,
+    audioUrl: `${FOLDER}/${name}`,
     transcript,
   };
 }
 
 async function main() {
-  const only = process.argv.slice(2);
   const source = JSON.parse(fs.readFileSync(path.join(SOURCE, "listening.json"), "utf-8")) as Source[];
-  const explanations = JSON.parse(fs.readFileSync(path.join(SOURCE, "listening-explanations.json"), "utf-8")) as Record<string, string>;
+  const file = path.join(SOURCE, "listening-explanations.json");
+  const explanations: Record<string, string> = fs.existsSync(file)
+    ? JSON.parse(fs.readFileSync(file, "utf-8"))
+    : Object.fromEntries(source.map((q) => [q.id, q.explanation]));
   const old: Question[] = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf-8")) : [];
   fs.mkdirSync(DIR, { recursive: true });
   await prepareEngine();

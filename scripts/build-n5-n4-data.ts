@@ -146,19 +146,20 @@ function convertBook(level: "N5" | "N4") {
   console.log(`  ${level}: ${lessons.length} lessons, ${points.length} points, ${quickChecks.length} quick checks, ${reviewTests.length} review tests`);
 }
 
-// ─── N5 mock test (vocabulary, grammar and reading; listening needs audio) ───
+// ─── Mock tests (vocabulary, grammar and reading; listening is made by build-mock-audio.ts) ───
 type MockQ = {
   id: string; test: number; section: string; mondai: number; type: string; no: number;
   stem?: string; question?: string; options: string[]; answer: number; explanation?: string;
-  passage?: string; passage_title?: string; context?: string; intro?: string; document?: string;
+  passage?: string; passage_title?: string; context?: string; intro?: string; document?: string; blank?: number;
 };
 
-function convertMockTest() {
-  const all = readJson<MockQ[]>("practice/n5-mock-test/questions/all-questions.json");
+function convertMockTest(level: "N5" | "N4") {
+  const lv = level.toLowerCase();
+  const all = ["vocab", "grammar", "reading"].flatMap((s) => readJson<MockQ[]>(`practice/${lv}-mock-test/questions/${s}.json`));
   const tests = [...new Set(all.map((q) => q.test))].sort().map((no) => ({
     no,
     questions: all
-      .filter((q) => q.test === no && q.section !== "listening")
+      .filter((q) => q.test === no)
       .map((q) => {
         let passage: string | null = null;
         if (q.section === "grammar" && q.passage) passage = (q.passage_title ? `【${q.passage_title}】\n` : "") + blanks(q.passage);
@@ -169,7 +170,8 @@ function convertMockTest() {
         }
         let question = q.question ?? q.stem ?? "";
         if (q.section === "grammar" && q.mondai === 2) question += "\n(Put the pieces in order. Which one goes in ★?)";
-        if (q.section === "grammar" && q.mondai === 3) question = `Which goes in blank （${(q as MockQ & { blank: number }).blank}）?`;
+        if (q.section === "grammar" && q.mondai === 3) question = `Which goes in blank （${q.blank}）?`;
+        if (q.section === "vocab" && q.mondai === 5) question += "\n(Which sentence uses this word correctly?)";
         return {
           id: q.id,
           section: q.section,
@@ -182,8 +184,8 @@ function convertMockTest() {
         };
       }),
   }));
-  writeJson("n5-mock-test.json", { tests });
-  console.log(`  N5 mock test: ${tests.length} tests, ${tests.reduce((n, t) => n + t.questions.length, 0)} questions (listening left out)`);
+  writeJson(`${lv}-mock-test.json`, { tests });
+  console.log(`  ${level} mock test: ${tests.length} tests, ${tests.reduce((n, t) => n + t.questions.length, 0)} questions (listening left out)`);
 }
 
 // ─── Kanji themes (N5 + N4) ───────────────────────────────────────────────────
@@ -215,7 +217,8 @@ function convertKanji() {
 console.log("Building N5/N4 data from data/jlpt-import …");
 convertBook("N5");
 convertBook("N4");
-convertMockTest();
+convertMockTest("N5");
+convertMockTest("N4");
 convertKanji();
 
 // ─── Vocabulary topics (N5 + N4) ──────────────────────────────────────────────

@@ -21,6 +21,8 @@ export const metadata: Metadata = { title: "Test report" };
 
 /** Lowest score a section may have in the real test, however good the rest is. */
 const LANGUAGE_MINIMUM = 38;
+/** Points of 180 needed to pass. */
+const PASS_MARK: Record<string, number> = { N5: 80, N4: 90 };
 
 export default async function ReportPage({ params }: { params: Promise<{ id: string }> }) {
   const userId = await requireUserId();
@@ -62,7 +64,7 @@ export default async function ReportPage({ params }: { params: Promise<{ id: str
               <p className="mt-3 max-w-md text-sm text-ink-soft">
                 In a real {level} this would be roughly <strong className="text-ink">{r.language} of 120</strong> for language and reading
                 {r.listening !== null && <> and <strong className="text-ink">{r.listening} of 60</strong> for listening</>}.
-                You need at least {LANGUAGE_MINIMUM} there{r.listening !== null ? ", 19 in listening" : ""} and 80 of 180 in total. This is our estimate: the real test weighs questions in its own way.
+                You need at least {LANGUAGE_MINIMUM} there{r.listening !== null ? ", 19 in listening" : ""} and {PASS_MARK[level]} of 180 in total. This is our estimate: the real test weighs questions in its own way.
               </p>
             )}
           </div>
