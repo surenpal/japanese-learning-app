@@ -43,7 +43,7 @@ export function KotobaPuzzle({ first }: { first: PuzzleView }) {
   }, []);
 
   const guess = useCallback(() => {
-    const full = kana + (pending === "n" ? "ん" : "");
+    const full = kana + (/^nn?$/.test(pending) ? "ん" : "");
     setPending("");
     if (full.length !== LENGTH) return setMessage(`The word has ${LENGTH} kana. Small ones count.`);
     if (puzzle.guesses.some((g) => g.text === full)) return setMessage("You tried that one already.");

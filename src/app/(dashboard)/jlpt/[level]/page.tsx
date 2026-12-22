@@ -134,7 +134,7 @@ export default async function LevelPage({ params }: Props) {
             <TestRow title="Mock tests" text="Vocabulary, grammar and reading in the order of the real exam">
               {mockSets.map((s) => (
                 <Button key={s} variant="ink" size="sm" asChild>
-                  <Link href={`/quizzes?quizSet=${s}`}>Mock test {setNo(s)}</Link>
+                  <Link href={`/coach/test/${s}`}>Mock test {setNo(s)}</Link>
                 </Button>
               ))}
             </TestRow>

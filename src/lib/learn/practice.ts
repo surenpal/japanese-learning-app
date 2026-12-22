@@ -112,7 +112,7 @@ export async function levelCheck(level: JLPTLevel): Promise<QuizQ[]> {
 const kanjiSample = (pool: Kanji[]) => fill(shuffle(pool), (k) => kanjiQuestion(k, pool, Math.random() < 0.5), 2);
 
 /** Builds questions again from mistakes: the same item, asked the same way. */
-export async function rematchQuestions(mistakes: { itemKey: string; skill: string }[]): Promise<QuizQ[]> {
+export async function rematchQuestions(mistakes: { itemKey: string; skill: string }[]): Promise<{ questions: QuizQ[]; lost: string[] }> {
   const ids = (kind: string) => mistakes.filter((m) => m.itemKey.startsWith(kind)).map((m) => m.itemKey.slice(2));
   const [words, kanji, stored] = await Promise.all([
     prisma.vocabularyItem.findMany({ where: { id: { in: ids("v:") } } }),
@@ -122,7 +122,7 @@ export async function rematchQuestions(mistakes: { itemKey: string; skill: strin
   const wordPools = new Map(await Promise.all([...new Set(words.map((w) => w.level))].filter(isLevel).map(async (l) => [l, await wordPool(l)] as const)));
   const kanjiPools = new Map(await Promise.all([...new Set(kanji.map((k) => k.level))].filter(isLevel).map(async (l) => [l, await kanjiPool(l)] as const)));
 
-  return mistakes
+  const questions = mistakes
     .map((m) => {
       const id = m.itemKey.slice(2);
       if (m.itemKey.startsWith("q:")) return stored.find((q) => q.id === id) ?? null;
@@ -142,5 +142,7 @@ export async function rematchQuestions(mistakes: { itemKey: string; skill: strin
     // Count the answer for the mistake it came from, even if it had to be asked another way.
     .map((q, i): QuizQ | null => (q ? { ...q, skill: mistakes[i].skill } : null))
     .filter((q): q is QuizQ => q !== null);
+  const alive = new Set([...words.map((w) => `v:${w.id}`), ...kanji.map((k) => `k:${k.id}`), ...stored.map((q) => `q:${q.id}`)]);
+  return { questions, lost: mistakes.map((m) => m.itemKey).filter((key) => !alive.has(key)) };
 }
 

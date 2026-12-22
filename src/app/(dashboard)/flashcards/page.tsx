@@ -70,7 +70,7 @@ export default async function FlashcardsPage({ searchParams }: { searchParams: P
 
       {load.total > 0 && (
         <Card>
-          <CardHeader><CardTitle>The next seven days</CardTitle></CardHeader>
+          <CardHeader><CardTitle as="h2">The next seven days</CardTitle></CardHeader>
           <CardContent>
             <ol className="grid grid-cols-7 items-end gap-2">
               {week.map((d) => (
@@ -88,7 +88,7 @@ export default async function FlashcardsPage({ searchParams }: { searchParams: P
 
       {sticky.length > 0 && (
         <Card>
-          <CardHeader><CardTitle>Words that keep slipping away</CardTitle></CardHeader>
+          <CardHeader><CardTitle as="h2">Words that keep slipping away</CardTitle></CardHeader>
           <CardContent>
             <ul className="divide-y divide-line">
               {sticky.map((c) => (

@@ -10,6 +10,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
+import { redirect } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import { JLPT_LEVELS } from "@/lib/utils";
 import { kanjiQuestions, sample, wordQuestions, type QuizQ } from "@/lib/quiz";
@@ -34,7 +35,7 @@ const EXAM_TYPES = ["JLPT", "JFT", "SKILL_TEST"];
 
 const questionFields = {
   id: true, question: true, passage: true, optionA: true, optionB: true, optionC: true, optionD: true,
-  correctAnswer: true, explanation: true, contentType: true,
+  correctAnswer: true, explanation: true, contentType: true, level: true, lessonId: true,
 } as const;
 
 /** A readable name for a named question set such as "n5-mock-2" or "n4-review-3". */
@@ -48,7 +49,6 @@ function quizSetTitle(set: string) {
 
 type Quiz = {
   title: string;
-  subtitle?: string;
   questions: QuizQ[];
   examType: string;
   level?: string;
@@ -104,13 +104,11 @@ async function loadQuiz(sp: SearchParams): Promise<Quiz | null> {
     const rows = await prisma.quizQuestion.findMany({
       where: { quizSet: sp.quizSet },
       orderBy: { sortOrder: "asc" },
-      select: { ...questionFields, examType: true, level: true },
+      select: { ...questionFields, examType: true },
     });
     if (rows.length === 0) return null;
-    const isMock = /-mock-/.test(sp.quizSet);
     return {
       title: quizSetTitle(sp.quizSet),
-      subtitle: isMock ? "Vocabulary, grammar and reading. The listening part needs audio and is not here yet." : undefined,
       questions: rows,
       examType: rows[0].examType,
       level: rows[0].level ?? undefined,
@@ -127,7 +125,7 @@ async function loadQuiz(sp: SearchParams): Promise<Quiz | null> {
   if (!examType && !level && !contentType) return null;
 
   const base = {
-    title: `${examType ?? ""} ${level ?? ""} ${contentType ? contentType.charAt(0) + contentType.slice(1).toLowerCase() : "Practice exam"}${sp.setNumber ? ` — Set ${sp.setNumber}` : ""}`.trim(),
+    title: `${examType ?? ""} ${level ?? ""} ${contentType ? contentType.charAt(0) + contentType.slice(1).toLowerCase() : "Practice exam"}${sp.setNumber ? `, set ${sp.setNumber}` : ""}`.trim(),
     examType: examType ?? "JLPT",
     level,
     contentType: contentType ?? "VOCABULARY",
@@ -173,6 +171,8 @@ async function loadQuiz(sp: SearchParams): Promise<Quiz | null> {
 
 export default async function QuizzesPage({ searchParams }: { searchParams: Promise<SearchParams> }) {
   const sp = await searchParams;
+  // Mock tests are timed and end in a report, on their own page.
+  if (typeof sp.quizSet === "string" && /^n\d-mock-\d+$/.test(sp.quizSet)) redirect(`/coach/test/${sp.quizSet}`);
   const session = await auth();
   const userId = session!.user!.id as string;
 
@@ -184,7 +184,7 @@ export default async function QuizzesPage({ searchParams }: { searchParams: Prom
         <Link href={quiz?.backHref ?? "/quizzes"} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-ink-soft hover:text-ink">
           <ArrowLeft aria-hidden className="h-4 w-4" /> {quiz?.backLabel ?? "Back to quizzes"}
         </Link>
-        <PageHeader title={quiz?.title ?? "Quiz"}>{quiz?.subtitle}</PageHeader>
+        <PageHeader title={quiz?.title ?? "Quiz"} />
 
         {!quiz || quiz.questions.length === 0 ? (
           <EmptyState title="No questions here yet" text="Try another quiz while we write them.">
@@ -262,11 +262,11 @@ export default async function QuizzesPage({ searchParams }: { searchParams: Prom
         <Card id="mock-tests" className="scroll-mt-20">
           <CardHeader>
             <CardTitle as="h2">Mock tests</CardTitle>
-            <CardDescription>Vocabulary, grammar and reading in the order of the real JLPT. The listening part is not included yet.</CardDescription>
+            <CardDescription>Timed like the real JLPT. Afterwards the exam coach shows why each point was lost.</CardDescription>
           </CardHeader>
           <CardContent className="grid grid-cols-2 gap-3 sm:grid-cols-4">
             {mockSets.map((s) => (
-              <Link key={s.quizSet} data-line={s.level?.toLowerCase()} href={`/quizzes?quizSet=${s.quizSet}`} className="rounded-xl border border-line border-t-8 border-t-(--line-color) p-3 hover:border-ink-mute hover:border-t-(--line-color)">
+              <Link key={s.quizSet} data-line={s.level?.toLowerCase()} href={`/coach/test/${s.quizSet}`} className="rounded-xl border border-line border-t-8 border-t-(--line-color) p-3 hover:border-ink-mute hover:border-t-(--line-color)">
                 <span className="block font-bold">{quizSetTitle(s.quizSet!)}</span>
                 <span className="text-sm text-ink-mute">{s._count} questions</span>
               </Link>

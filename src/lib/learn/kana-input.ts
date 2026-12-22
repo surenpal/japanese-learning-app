@@ -6,7 +6,7 @@ const ROWS: Record<string, string> = {
 const VOWELS = "aiueo";
 const TABLE = new Map<string, string>();
 for (const [c, row] of Object.entries(ROWS)) [...VOWELS].forEach((v, i) => TABLE.set(c + v, row[i]));
-for (const [r, k] of Object.entries({ ya: "や", yu: "ゆ", yo: "よ", wa: "わ", wo: "を", shi: "し", chi: "ち", tsu: "つ", fu: "ふ", ji: "じ", nn: "ん", "n'": "ん", "-": "ー" })) TABLE.set(r, k);
+for (const [r, k] of Object.entries({ ya: "や", yu: "ゆ", yo: "よ", wa: "わ", wo: "を", shi: "し", chi: "ち", tsu: "つ", fu: "ふ", ji: "じ", "n'": "ん", "-": "ー" })) TABLE.set(r, k);
 const SMALL = { a: "ゃ", u: "ゅ", o: "ょ" };
 for (const [c, row] of Object.entries(ROWS)) if (c) for (const [v, s] of Object.entries(SMALL)) TABLE.set(`${c}y${v}`, row[1] + s);
 for (const [c, k] of Object.entries({ sh: "し", ch: "ち", j: "じ" })) for (const [v, s] of Object.entries(SMALL)) TABLE.set(c + v, k + s);
@@ -20,6 +20,11 @@ export function romajiToKana(input: string, final = false): string {
     if (hit) {
       out += TABLE.get(hit);
       i += hit.length;
+    } else if (s[i] === "n" && s[i + 1] === "n") {
+      // Some type onna for おんな, some onnna, and some kann for かん. The letter after nn tells which.
+      if (i + 2 === s.length && !final) return out + "nn";
+      out += "ん";
+      i += /[aiueoy]/.test(s[i + 2] ?? "") ? 1 : 2;
     } else if (/[bcdfghjkmprstwz]/.test(s[i]) && (s[i] === s[i + 1] || (s[i] === "t" && s[i + 1] === "c"))) {
       out += "っ";
       i++;

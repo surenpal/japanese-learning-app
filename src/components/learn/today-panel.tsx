@@ -7,14 +7,11 @@ import { prisma } from "@/lib/db";
 import { reviewLoad } from "@/lib/flashcards";
 import { dayIn, daysBetween, nextJlptDays } from "@/lib/learn/days";
 import { FORTUNES } from "@/lib/learn/fortunes";
-import { missionHref, missionTitle, parseMissions } from "@/lib/learn/missions";
+import { missionHref, missionTitle, parseMissions, XP_A_MINUTE } from "@/lib/learn/missions";
 import { rankFor } from "@/lib/learn/ranks";
 import { ensureProfile, ensureToday } from "@/lib/learn/record";
 import { visibleStreak } from "@/lib/learn/streak";
 import { cn } from "@/lib/utils";
-
-/** XP that a minute of steady study earns, to turn the learner's minutes into a goal. */
-const XP_A_MINUTE = 6;
 
 /** Today at a glance: goal ring, streak, three missions, and what is due. */
 export async function TodayPanel({ userId }: { userId: string }) {
@@ -52,7 +49,7 @@ export async function TodayPanel({ userId }: { userId: string }) {
               {studiedToday ? (reached ? "Goal reached. Anything more is extra." : "In a row. Today counts already.") : days > 0 ? "Anything you finish today keeps it going." : "A streak starts with one exercise."}
             </p>
             <p className="mt-1.5 text-sm text-ink-mute" title="An omamori covers one missed day. You earn one every seven days.">
-              <span aria-hidden>🧧</span> {profile.charms} omamori, for missed days
+              {profile.charms} omamori, for missed days
             </p>
           </div>
         </div>

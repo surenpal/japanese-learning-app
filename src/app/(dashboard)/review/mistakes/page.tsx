@@ -15,13 +15,15 @@ const ROUND = 10;
 export default async function MistakesPage() {
   const userId = await requireUserId();
   const now = new Date();
-  const [due, open, fixed] = await Promise.all([
-    prisma.mistake.findMany({ where: { userId, fixedAt: null, dueAt: { lte: now } }, orderBy: [{ wrongCount: "desc" }, { dueAt: "asc" }], take: 40 }),
+  const due = await prisma.mistake.findMany({ where: { userId, fixedAt: null, dueAt: { lte: now } }, orderBy: [{ wrongCount: "desc" }, { dueAt: "asc" }], take: 40 });
+  // Take extra, because an item may have left the lessons since it was missed. Those can't be asked again.
+  const rematch = await rematchQuestions(due);
+  if (rematch.lost.length > 0) await prisma.mistake.deleteMany({ where: { userId, itemKey: { in: rematch.lost } } });
+  const questions = rematch.questions.slice(0, ROUND);
+  const [open, fixed] = await Promise.all([
     prisma.mistake.count({ where: { userId, fixedAt: null } }),
     prisma.mistake.count({ where: { userId, fixedAt: { not: null } } }),
   ]);
-  // Take extra, because an item may have left the lessons since it was missed.
-  const questions = (await rematchQuestions(due)).slice(0, ROUND);
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">

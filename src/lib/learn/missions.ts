@@ -4,6 +4,8 @@ import { hash } from "./days";
 export type Counter = "answers" | "correct" | "reviews" | "lessons" | "games" | "stories" | "puzzles" | "tests" | "fixed" | "listening";
 export type Mission = { key: Counter; target: number; done: boolean };
 
+/** XP that a minute of steady study earns, to turn the learner's minutes into a goal. */
+export const XP_A_MINUTE = 6;
 export const MISSION_XP = 10;
 export const ALL_MISSIONS_XP = 20;
 

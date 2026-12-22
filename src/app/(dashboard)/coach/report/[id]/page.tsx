@@ -68,7 +68,7 @@ export default async function ReportPage({ params }: { params: Promise<{ id: str
       ) : (
         <Card>
           <CardHeader>
-            <CardTitle>Where your points went</CardTitle>
+            <CardTitle as="h2">Where your points went</CardTitle>
             <p className="text-ink-soft">
               {mock
                 ? `Fix the first ${top.length === 1 ? "one" : top.length} and you gain about ${gain} points.`
@@ -100,7 +100,7 @@ export default async function ReportPage({ params }: { params: Promise<{ id: str
 
       <div className="grid gap-6 sm:grid-cols-2">
         <Card>
-          <CardHeader><CardTitle>By question type</CardTitle></CardHeader>
+          <CardHeader><CardTitle as="h2">By question type</CardTitle></CardHeader>
           <CardContent>
             <ul className="space-y-3.5">
               {r.skills.map((s) => (
@@ -113,7 +113,7 @@ export default async function ReportPage({ params }: { params: Promise<{ id: str
           </CardContent>
         </Card>
         <Card>
-          <CardHeader><CardTitle>Your time</CardTitle></CardHeader>
+          <CardHeader><CardTitle as="h2">Your time</CardTitle></CardHeader>
           <CardContent className="space-y-3 text-ink-soft">
             {r.secondsEach !== null && <p className="flex items-center gap-2"><Clock className="h-4 w-4" aria-hidden /> About {r.secondsEach} seconds for each question</p>}
             {r.empty > 0 && <p>{r.empty} left empty. Wrong answers cost nothing in the JLPT, so always choose one.</p>}

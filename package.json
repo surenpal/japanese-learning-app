@@ -8,6 +8,7 @@
     "vercel-build": "prisma generate && prisma migrate deploy && tsx prisma/seed.ts && next build",
     "start": "next start",
     "lint": "eslint",
+    "test": "tsx --test tests/*.test.ts",
     "db:push": "prisma db push",
     "db:migrate": "prisma migrate dev",
     "db:extract": "tsx prisma/extract.ts",

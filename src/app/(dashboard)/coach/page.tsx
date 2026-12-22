@@ -49,7 +49,7 @@ export default async function CoachPage({ searchParams }: { searchParams: Promis
       {/* Weak points */}
       <Card>
         <CardHeader>
-          <CardTitle>Your {level} right now</CardTitle>
+          <CardTitle as="h2">Your {level} right now</CardTitle>
           {weak.known.length > 0 && <p className="text-sm text-ink-mute">From your latest answers. Old mistakes count less and less.</p>}
         </CardHeader>
         <CardContent className="space-y-6">
@@ -105,7 +105,7 @@ export default async function CoachPage({ searchParams }: { searchParams: Promis
 
       {/* Tests */}
       <Card>
-        <CardHeader><CardTitle>Tests</CardTitle></CardHeader>
+        <CardHeader><CardTitle as="h2">Tests</CardTitle></CardHeader>
         <CardContent className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line p-4">
             <div>
@@ -137,7 +137,7 @@ export default async function CoachPage({ searchParams }: { searchParams: Promis
 
       {reports.length > 0 && (
         <Card>
-          <CardHeader><CardTitle>Your reports</CardTitle></CardHeader>
+          <CardHeader><CardTitle as="h2">Your reports</CardTitle></CardHeader>
           <CardContent>
             <ul className="divide-y divide-line">
               {reports.slice(0, 8).map((r) => (
