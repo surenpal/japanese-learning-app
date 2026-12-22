@@ -52,42 +52,46 @@ export function LanguagePicker({ currentLocale }: Props) {
         variant="ghost"
         size="icon"
         title="Change language"
+        aria-label="Change language"
+        aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
         disabled={isPending}
       >
-        <Globe className="w-4 h-4 text-gray-500 dark:text-gray-400" />
+        <Globe className="w-5 h-5" />
       </Button>
 
       {open && (
-        <div className="absolute right-0 top-11 z-50 w-64 bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-xl shadow-lg overflow-hidden">
-          <div className="p-2 border-b border-gray-100 dark:border-gray-800">
+        <div className="absolute bottom-12 left-0 z-50 w-64 overflow-hidden rounded-2xl border border-line bg-surface shadow-xl">
+          <div className="border-b border-line p-2">
             <input
               autoFocus
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search language..."
-              className="w-full px-3 py-1.5 text-sm bg-gray-50 dark:bg-gray-800 rounded-lg border border-gray-200 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-red-500 text-gray-900 dark:text-gray-100 placeholder-gray-400"
+              aria-label="Search language"
+              onKeyDown={(e) => { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); setOpen(false); } }}
+              placeholder="Search language"
+              className="h-10 w-full rounded-lg border border-line bg-paper px-3 text-sm text-ink placeholder:text-ink-mute"
             />
           </div>
-          <div className="max-h-64 overflow-y-auto">
+          <div className="max-h-56 overflow-y-auto">
             {filtered.length === 0 && (
-              <p className="px-4 py-3 text-sm text-gray-400">No language found.</p>
+              <p className="px-4 py-3 text-sm text-ink-mute">No language found.</p>
             )}
             {filtered.map((locale) => (
               <button
                 key={locale.code}
                 onClick={() => selectLocale(locale.code)}
                 className={cn(
-                  "w-full flex items-center gap-3 px-4 py-2.5 text-sm hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors text-left",
+                  "w-full flex items-center gap-3 px-4 py-2.5 text-sm transition-colors hover:bg-ink/6 text-left",
                   locale.code === currentLocale
-                    ? "bg-red-50 dark:bg-red-950 text-red-700 dark:text-red-400 font-medium"
-                    : "text-gray-700 dark:text-gray-300"
+                    ? "bg-brand/20 font-bold text-ink"
+                    : "text-ink-soft"
                 )}
               >
                 <span className="text-base">{locale.flag}</span>
                 <span>{locale.label}</span>
                 {locale.code === currentLocale && (
-                  <span className="ml-auto text-xs text-red-500">✓</span>
+                  <span className="ml-auto text-ink" aria-label="Current">✓</span>
                 )}
               </button>
             ))}

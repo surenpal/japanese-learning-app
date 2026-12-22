@@ -18,7 +18,7 @@ export function ParticlePractice() {
     return (
       <Card>
         <CardContent className="space-y-4 py-8 text-center">
-          <p className="text-2xl font-bold text-gray-900 dark:text-gray-100">{score} of {total} right</p>
+          <p className="text-2xl font-bold text-ink">{score} of {total} right</p>
           <Button onClick={() => { setIndex(0); setPicked(null); setScore(0); }}>Practise again</Button>
         </CardContent>
       </Card>
@@ -28,16 +28,16 @@ export function ParticlePractice() {
   const right = picked === q.answer;
   return (
     <Card>
-      <CardContent className="space-y-4 pt-5">
-        <p className="text-xs text-gray-500 dark:text-gray-400">Question {index + 1} of {total}</p>
-        <p lang="ja" className="text-xl leading-loose text-gray-900 dark:text-gray-100">
+      <CardContent className="space-y-4 pt-5 sm:pt-6">
+        <p className="text-xs text-ink-mute">Question {index + 1} of {total}</p>
+        <p lang="ja" className="text-xl leading-loose text-ink">
           <JpText text={q.before} />
-          <span className="mx-1 inline-block min-w-10 border-b-2 border-gray-400 text-center font-bold text-indigo-700 dark:text-indigo-300">
+          <span className="mx-1 inline-block min-w-10 border-b-2 border-ink-mute text-center font-bold text-ink">
             {picked ? q.answer : "\u3000"}
           </span>
           <JpText text={q.after} />
         </p>
-        <p className="text-sm text-gray-500 dark:text-gray-400">{q.en}</p>
+        <p className="text-sm text-ink-mute">{q.en}</p>
         <div className="flex flex-wrap gap-2">
           {q.options.map((o) => (
             <Button
@@ -46,7 +46,7 @@ export function ParticlePractice() {
               variant={picked && o === q.answer ? "default" : "outline"}
               disabled={!!picked}
               onClick={() => { setPicked(o); if (o === q.answer) setScore((s) => s + 1); }}
-              className="min-w-14 text-lg"
+              className={picked && o === q.answer ? "min-w-14 text-lg disabled:opacity-100" : "min-w-14 text-lg"}
             >
               {o}
             </Button>
@@ -55,8 +55,8 @@ export function ParticlePractice() {
         <div aria-live="polite">
           {picked && (
             <div className="space-y-3">
-              <p className="text-sm leading-relaxed text-gray-700 dark:text-gray-300">
-                <strong className={right ? "text-green-700 dark:text-green-400" : "text-red-700 dark:text-red-400"}>
+              <p className="text-sm leading-relaxed text-ink-soft">
+                <strong className={right ? "text-ok" : "text-bad"}>
                   {right ? "Right. " : <>You picked {picked}. The answer is {q.answer}. </>}
                 </strong>
                 <JpText text={q.why} />

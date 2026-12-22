@@ -4,7 +4,7 @@ import { JpText } from "@/components/ui/jp-text";
 export function WordNote({ note }: { note: string | null }) {
   if (!note) return null;
   return (
-    <p className="rounded-lg bg-amber-50 px-3 py-2 text-sm leading-relaxed text-amber-950 dark:bg-amber-950/40 dark:text-amber-100">
+    <p className="rounded-lg bg-sunk px-3 py-2 text-sm leading-relaxed text-ink-soft">
       <JpText text={note} />
     </p>
   );

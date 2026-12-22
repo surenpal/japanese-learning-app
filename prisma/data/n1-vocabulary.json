@@ -738,7 +738,7 @@
     "reading": "なさけ",
     "meaning": "pity; sympathy; compassion",
     "example": "旅は道連れ世は情け。",
-    "hiragana": "たびはみちづれせいはなさけ。",
+    "hiragana": "たびはみちづれよはなさけ。",
     "exampleTrans": "No road is long with good company."
    },
    {
@@ -2236,7 +2236,7 @@
     "reading": "たっしゃ",
     "meaning": "in good health; healthy; well",
     "example": "祖父は九十歳だが、まだ達者だ。",
-    "hiragana": "そふはきゅうじゅうさいだが、まだたっしゃだ。",
+    "hiragana": "そふはきゅうじゅっさいだが、まだたっしゃだ。",
     "exampleTrans": "My grandfather is ninety, but still in good health."
    },
    {
@@ -2811,7 +2811,7 @@
     "reading": "がいらい",
     "meaning": "outpatient; foreign; imported",
     "example": "外来の受付は一階にあります。",
-    "hiragana": "がいらいのうけつけはいちかいにあります。",
+    "hiragana": "がいらいのうけつけはいっかいにあります。",
     "exampleTrans": "The outpatient reception is on the first floor."
    },
    {
@@ -16210,7 +16210,7 @@
     "reading": "めいちゅう",
     "meaning": "(direct) hit; hitting the mark",
     "example": "戦艦ビスマルク号を海のもくずとするには、何発もの魚雷を命中させなければならなかった。",
-    "hiragana": "せんかんビスマルクごうをうみのもくずとするには、なんはつものぎょらいをめいちゅうさせなければならなかった。",
+    "hiragana": "せんかんビスマルクごうをうみのもくずとするには、なんぱつものぎょらいをめいちゅうさせなければならなかった。",
     "exampleTrans": "It took many torpedo hits to send the battleship Bismarck to Davy Jones's locker."
    },
    {
@@ -24397,7 +24397,7 @@
     "reading": "マイ～",
     "meaning": "my ~; one's own ~",
     "example": "三十歳でマイホームを買った。",
-    "hiragana": "さんじゅうさいでマイホームをかった。",
+    "hiragana": "さんじゅっさいでマイホームをかった。",
     "exampleTrans": "I bought my own home at thirty."
    },
    {

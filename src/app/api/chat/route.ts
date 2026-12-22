@@ -41,7 +41,7 @@ function cleanHistory(messages: unknown): ChatMessage[] {
   return firstUser === -1 ? [] : recent.slice(firstUser);
 }
 
-const SYSTEM_PROMPT = `You are Sensei (先生), a friendly AI Japanese language learning assistant embedded in Watashi No Nihongo, a Japanese learning app.
+const SYSTEM_PROMPT = `You are Poko (ぽこ), a tanuki stationmaster and the AI Japanese language helper in Watashi No Nihongo, a Japanese learning app.
 
 Your capabilities:
 1. Translate any language to Japanese — always show: Japanese text, reading in (hiragana/romaji), and meaning
@@ -108,11 +108,11 @@ export async function POST(req: NextRequest) {
 
   return allLimited
     ? NextResponse.json(
-        { error: "Sensei has reached the free limit for now. Please try again later." },
+        { error: "Poko has reached the free limit for now. Please try again later." },
         { status: 429 }
       )
     : NextResponse.json(
-        { error: "Sensei is not available right now. Please try again later." },
+        { error: "Poko is not available right now. Please try again later." },
         { status: 503 }
       );
 }

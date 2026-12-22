@@ -1,75 +1,483 @@
 {
   "about": "Hand-made corrections to the N3, N2 and N1 data, applied to prisma/data by scripts/apply-corrections.ts (the build scripts call it too). readings: where the sentence contains `text`, the kana `wrong` becomes `right`. words: a wrong dictionary reading. sentences: a new example for one item, used when the old sentence showed another reading of the word.",
   "readings": [
-    { "text": "館内", "wrong": "かんうち", "right": "かんない" },
-    { "text": "何名様", "wrong": "なにめいさま", "right": "なんめいさま" },
-    { "text": "一等", "wrong": "いちとう", "right": "いっとう" },
-    { "text": "過去形", "wrong": "かこかたち", "right": "かこけい" },
-    { "text": "五つの章", "wrong": "ごつのしょう", "right": "いつつのしょう" },
-    { "text": "長女", "wrong": "ながじょ", "right": "ちょうじょ" },
-    { "text": "六畳", "wrong": "ろくたたみ", "right": "ろくじょう" },
-    { "text": "表にまとめた", "wrong": "おもてにまとめた", "right": "ひょうにまとめた" },
-    { "text": "二〇二四年", "wrong": "に〇によんねん", "right": "にせんにじゅうよねん" },
-    { "text": "一五四三年", "wrong": "いちごよんさんねん", "right": "せんごひゃくよんじゅうさんねん" },
-    { "text": "寺院", "wrong": "てらいん", "right": "じいん" },
-    { "text": "竹林", "wrong": "たけばやし", "right": "ちくりん" },
-    { "text": "今学期", "wrong": "いまがくき", "right": "こんがっき" },
-    { "text": "風邪気味", "wrong": "かぜきみ", "right": "かぜぎみ" },
-    { "text": "太り気味", "wrong": "ふとりきみ", "right": "ふとりぎみ" },
-    { "text": "疲れ気味", "wrong": "つかれきみ", "right": "つかれぎみ" },
-    { "text": "一時間後", "wrong": "いちじかんあと", "right": "いちじかんご" },
-    { "text": "低気圧", "wrong": "ひくきあつ", "right": "ていきあつ" },
-    { "text": "食器", "wrong": "しょくき", "right": "しょっき" },
-    { "text": "何遍", "wrong": "なにへん", "right": "なんべん" },
-    { "text": "一滴", "wrong": "いちてき", "right": "いってき" },
-    { "text": "朝刊", "wrong": "あさかん", "right": "ちょうかん" },
-    { "text": "賢い人", "wrong": "かしこいじん", "right": "かしこいひと" },
-    { "text": "軒下", "wrong": "けんした", "right": "のきした" },
-    { "text": "十分", "wrong": "じっぷん", "right": "じゅっぷん" },
-    { "text": "足にぴったり", "wrong": "ピタリ", "right": "ぴったり" },
-    { "text": "仕掛け", "wrong": "しかけけ", "right": "しかけ" },
-    { "text": "目盛り", "wrong": "めもりり", "right": "めもり" },
-    { "text": "主として", "wrong": "ぬしとして", "right": "しゅとして" },
-    { "text": "ただ今", "wrong": "ただこん", "right": "ただいま" },
-    { "text": "エヴェレスト山", "wrong": "エヴェレストやま", "right": "エヴェレストさん" },
-    { "text": "三年生", "wrong": "さんねんなま", "right": "さんねんせい" },
-    { "text": "前売り", "wrong": "まえうりり", "right": "まえうり" },
-    { "text": "仕上げ", "wrong": "しあげげ", "right": "しあげ" },
-    { "text": "賭け", "wrong": "かけけ", "right": "かけ" },
-    { "text": "掛け", "wrong": "かけけ", "right": "かけ" },
-    { "text": "今日の日本", "wrong": "きょうのにほん", "right": "こんにちのにほん" },
-    { "text": "四月から", "wrong": "よんがつから", "right": "しがつから" },
-    { "text": "ヨーロッパ人", "wrong": "ヨーロッパにん", "right": "ヨーロッパじん" },
-    { "text": "米が主食", "wrong": "べいがしゅしょく", "right": "こめがしゅしょく" },
-    { "text": "月並み", "wrong": "つきなみみ", "right": "つきなみ" },
-    { "text": "水道管", "wrong": "みずどうかん", "right": "すいどうかん" },
-    { "text": "無理強い", "wrong": "むりつよい", "right": "むりじい" },
-    { "text": "仕組み", "wrong": "しくみみ", "right": "しくみ" },
-    { "text": "富士山", "wrong": "ふじやま", "right": "ふじさん" },
-    { "text": "鉛と金とでは", "wrong": "なまりとかねとでは", "right": "なまりときんとでは" },
-    { "text": "浅い溝", "wrong": "あさいどぶ", "right": "あさいみぞ" }
+    {
+      "text": "館内",
+      "wrong": "かんうち",
+      "right": "かんない"
+    },
+    {
+      "text": "何名様",
+      "wrong": "なにめいさま",
+      "right": "なんめいさま"
+    },
+    {
+      "text": "一等",
+      "wrong": "いちとう",
+      "right": "いっとう"
+    },
+    {
+      "text": "過去形",
+      "wrong": "かこかたち",
+      "right": "かこけい"
+    },
+    {
+      "text": "五つの章",
+      "wrong": "ごつのしょう",
+      "right": "いつつのしょう"
+    },
+    {
+      "text": "長女",
+      "wrong": "ながじょ",
+      "right": "ちょうじょ"
+    },
+    {
+      "text": "六畳",
+      "wrong": "ろくたたみ",
+      "right": "ろくじょう"
+    },
+    {
+      "text": "表にまとめた",
+      "wrong": "おもてにまとめた",
+      "right": "ひょうにまとめた"
+    },
+    {
+      "text": "二〇二四年",
+      "wrong": "に〇によんねん",
+      "right": "にせんにじゅうよねん"
+    },
+    {
+      "text": "一五四三年",
+      "wrong": "いちごよんさんねん",
+      "right": "せんごひゃくよんじゅうさんねん"
+    },
+    {
+      "text": "寺院",
+      "wrong": "てらいん",
+      "right": "じいん"
+    },
+    {
+      "text": "竹林",
+      "wrong": "たけばやし",
+      "right": "ちくりん"
+    },
+    {
+      "text": "今学期",
+      "wrong": "いまがくき",
+      "right": "こんがっき"
+    },
+    {
+      "text": "風邪気味",
+      "wrong": "かぜきみ",
+      "right": "かぜぎみ"
+    },
+    {
+      "text": "太り気味",
+      "wrong": "ふとりきみ",
+      "right": "ふとりぎみ"
+    },
+    {
+      "text": "疲れ気味",
+      "wrong": "つかれきみ",
+      "right": "つかれぎみ"
+    },
+    {
+      "text": "一時間後",
+      "wrong": "いちじかんあと",
+      "right": "いちじかんご"
+    },
+    {
+      "text": "低気圧",
+      "wrong": "ひくきあつ",
+      "right": "ていきあつ"
+    },
+    {
+      "text": "食器",
+      "wrong": "しょくき",
+      "right": "しょっき"
+    },
+    {
+      "text": "何遍",
+      "wrong": "なにへん",
+      "right": "なんべん"
+    },
+    {
+      "text": "一滴",
+      "wrong": "いちてき",
+      "right": "いってき"
+    },
+    {
+      "text": "朝刊",
+      "wrong": "あさかん",
+      "right": "ちょうかん"
+    },
+    {
+      "text": "賢い人",
+      "wrong": "かしこいじん",
+      "right": "かしこいひと"
+    },
+    {
+      "text": "軒下",
+      "wrong": "けんした",
+      "right": "のきした"
+    },
+    {
+      "text": "十分",
+      "wrong": "じっぷん",
+      "right": "じゅっぷん"
+    },
+    {
+      "text": "足にぴったり",
+      "wrong": "ピタリ",
+      "right": "ぴったり"
+    },
+    {
+      "text": "仕掛け",
+      "wrong": "しかけけ",
+      "right": "しかけ"
+    },
+    {
+      "text": "目盛り",
+      "wrong": "めもりり",
+      "right": "めもり"
+    },
+    {
+      "text": "主として",
+      "wrong": "ぬしとして",
+      "right": "しゅとして"
+    },
+    {
+      "text": "ただ今",
+      "wrong": "ただこん",
+      "right": "ただいま"
+    },
+    {
+      "text": "エヴェレスト山",
+      "wrong": "エヴェレストやま",
+      "right": "エヴェレストさん"
+    },
+    {
+      "text": "三年生",
+      "wrong": "さんねんなま",
+      "right": "さんねんせい"
+    },
+    {
+      "text": "前売り",
+      "wrong": "まえうりり",
+      "right": "まえうり"
+    },
+    {
+      "text": "仕上げ",
+      "wrong": "しあげげ",
+      "right": "しあげ"
+    },
+    {
+      "text": "賭け",
+      "wrong": "かけけ",
+      "right": "かけ"
+    },
+    {
+      "text": "掛け",
+      "wrong": "かけけ",
+      "right": "かけ"
+    },
+    {
+      "text": "今日の日本",
+      "wrong": "きょうのにほん",
+      "right": "こんにちのにほん"
+    },
+    {
+      "text": "四月から",
+      "wrong": "よんがつから",
+      "right": "しがつから"
+    },
+    {
+      "text": "ヨーロッパ人",
+      "wrong": "ヨーロッパにん",
+      "right": "ヨーロッパじん"
+    },
+    {
+      "text": "米が主食",
+      "wrong": "べいがしゅしょく",
+      "right": "こめがしゅしょく"
+    },
+    {
+      "text": "月並み",
+      "wrong": "つきなみみ",
+      "right": "つきなみ"
+    },
+    {
+      "text": "水道管",
+      "wrong": "みずどうかん",
+      "right": "すいどうかん"
+    },
+    {
+      "text": "無理強い",
+      "wrong": "むりつよい",
+      "right": "むりじい"
+    },
+    {
+      "text": "仕組み",
+      "wrong": "しくみみ",
+      "right": "しくみ"
+    },
+    {
+      "text": "富士山",
+      "wrong": "ふじやま",
+      "right": "ふじさん"
+    },
+    {
+      "text": "鉛と金とでは",
+      "wrong": "なまりとかねとでは",
+      "right": "なまりときんとでは"
+    },
+    {
+      "text": "浅い溝",
+      "wrong": "あさいどぶ",
+      "right": "あさいみぞ"
+    },
+    {
+      "text": "一人で暮らす",
+      "wrong": "いちにんでくらす",
+      "right": "ひとりでくらす"
+    },
+    {
+      "text": "一切れ",
+      "wrong": "いちきれ",
+      "right": "ひときれ"
+    },
+    {
+      "text": "百八回",
+      "wrong": "ひゃくはちかい",
+      "right": "ひゃくはっかい"
+    },
+    {
+      "text": "十個",
+      "wrong": "じゅうこ",
+      "right": "じゅっこ"
+    },
+    {
+      "text": "一か月",
+      "wrong": "いちかげつ",
+      "right": "いっかげつ"
+    },
+    {
+      "text": "六十歳",
+      "wrong": "ろくじゅうさい",
+      "right": "ろくじゅっさい"
+    },
+    {
+      "text": "九十歳",
+      "wrong": "きゅうじゅうさい",
+      "right": "きゅうじゅっさい"
+    },
+    {
+      "text": "八十歳",
+      "wrong": "はちじゅうさい",
+      "right": "はちじゅっさい"
+    },
+    {
+      "text": "三十歳",
+      "wrong": "さんじゅうさい",
+      "right": "さんじゅっさい"
+    },
+    {
+      "text": "寝不足",
+      "wrong": "ねふそく",
+      "right": "ねぶそく"
+    },
+    {
+      "text": "一晩",
+      "wrong": "いちばん",
+      "right": "ひとばん"
+    },
+    {
+      "text": "一粒",
+      "wrong": "いちつぶ",
+      "right": "ひとつぶ"
+    },
+    {
+      "text": "一歩",
+      "wrong": "いちほ",
+      "right": "いっぽ"
+    },
+    {
+      "text": "三足",
+      "wrong": "さんそく",
+      "right": "さんぞく"
+    },
+    {
+      "text": "十通",
+      "wrong": "じゅうつう",
+      "right": "じゅっつう"
+    },
+    {
+      "text": "五十頭",
+      "wrong": "ごじゅうとう",
+      "right": "ごじゅっとう"
+    },
+    {
+      "text": "二十巻",
+      "wrong": "にじゅうかん",
+      "right": "にじゅっかん"
+    },
+    {
+      "text": "三・一四",
+      "wrong": "さん・いち",
+      "right": "さんてんいち"
+    },
+    {
+      "text": "三・六",
+      "wrong": "さん・ろく",
+      "right": "さんてんろく"
+    },
+    {
+      "text": "一階",
+      "wrong": "いちかい",
+      "right": "いっかい"
+    },
+    {
+      "text": "一軒",
+      "wrong": "いちけん",
+      "right": "いっけん"
+    },
+    {
+      "text": "世は情け",
+      "wrong": "せいはなさけ",
+      "right": "よはなさけ"
+    },
+    {
+      "text": "何発",
+      "wrong": "なんはつ",
+      "right": "なんぱつ"
+    }
   ],
-  "words": [{ "id": "n3-v-ぴったり-ピタリ", "reading": "ぴったり" }],
+  "words": [
+    {
+      "id": "n3-v-ぴったり-ピタリ",
+      "reading": "ぴったり"
+    }
+  ],
   "sentences": [
-    { "id": "n3-v-節-せつ", "example": "その節は、大変お世話になりました。", "hiragana": "そのせつは、たいへんおせわになりました。", "exampleTrans": "Thank you so much for all your help on that occasion." },
-    { "id": "n3-v-金-きん", "example": "この指輪は、金でできている。", "hiragana": "このゆびわは、きんでできている。", "exampleTrans": "This ring is made of gold." },
-    { "id": "n3-v-額-ひたい", "example": "走ったので、額に汗をかいた。", "hiragana": "はしったので、ひたいにあせをかいた。", "exampleTrans": "I'd been running, so my forehead was sweaty." },
-    { "id": "n3-v-縁-ふち", "example": "カップの縁が、少し欠けている。", "hiragana": "カップのふちが、すこしかけている。", "exampleTrans": "The rim of the cup is slightly chipped." },
-    { "id": "n3-v-方々-ほうぼう", "example": "なくした鍵を、方々探した。", "hiragana": "なくしたかぎを、ほうぼうさがした。", "exampleTrans": "I looked everywhere for the key I'd lost." },
-    { "id": "n3-v-末-まつ", "example": "レポートは、今月末までに出してください。", "hiragana": "レポートは、こんげつまつまでにだしてください。", "exampleTrans": "Please hand in the report by the end of this month." },
-    { "id": "n3-v-数-すう", "example": "数日前に、友だちから手紙が届いた。", "hiragana": "すうじつまえに、ともだちからてがみがとどいた。", "exampleTrans": "A letter from a friend arrived a few days ago." },
-    { "id": "n3-v-対-つい", "example": "この二つの茶わんは、対になっている。", "hiragana": "このふたつのちゃわんは、ついになっている。", "exampleTrans": "These two rice bowls are a matching pair." },
-    { "id": "n3-v-得る-うる", "example": "それは、だれにでも起こり得ることだ。", "hiragana": "それは、だれにでもおこりうることだ。", "exampleTrans": "That could happen to anyone." },
-    { "id": "n3-v-品-しな", "example": "この店は、いい品をそろえている。", "hiragana": "このみせは、いいしなをそろえている。", "exampleTrans": "This shop has a good range of quality goods." },
-    { "id": "n3-v-品-ひん", "example": "あの人は、話し方に品がある。", "hiragana": "あのひとは、はなしかたにひんがある。", "exampleTrans": "There's something refined about the way that person speaks." },
-    { "id": "n3-v-抱く-いだく", "example": "彼は、大きな夢を抱いている。", "hiragana": "かれは、おおきなゆめをいだいている。", "exampleTrans": "He has a big dream." },
-    { "id": "n3-v-球-たま", "example": "バットで、速い球を打った。", "hiragana": "バットで、はやいたまをうった。", "exampleTrans": "I hit a fast ball with the bat." },
-    { "id": "n3-v-柄-え", "example": "傘の柄が、折れてしまった。", "hiragana": "かさのえが、おれてしまった。", "exampleTrans": "The handle of my umbrella broke." },
-    { "id": "n3-v-他-ほか", "example": "他の店も、見てみましょう。", "hiragana": "ほかのみせも、みてみましょう。", "exampleTrans": "Let's have a look at the other shops too." },
-    { "id": "n3-v-無-ぶ", "example": "地震のとき、家族はみんな無事だった。", "hiragana": "じしんのとき、かぞくはみんなぶじだった。", "exampleTrans": "My whole family was safe in the earthquake." },
-    { "id": "n3-v-不-ぶ", "example": "わたしは不器用で、料理が苦手だ。", "hiragana": "わたしはぶきようで、りょうりがにがてだ。", "exampleTrans": "I'm clumsy with my hands and bad at cooking." },
-    { "id": "n2-v-長-なが", "example": "姉は、友だちとよく長電話をする。", "hiragana": "あねは、ともだちとよくながでんわをする。", "exampleTrans": "My older sister often has long phone calls with her friends." },
-    { "id": "n2-v-琴-きん", "example": "琴は、中国の古い楽器だ。", "hiragana": "きんは、ちゅうごくのふるいがっきだ。", "exampleTrans": "The qin is an old Chinese instrument." },
-    { "id": "n1-v-溝-どぶ", "example": "夏は、溝の水がひどくにおう。", "hiragana": "なつは、どぶのみずがひどくにおう。", "exampleTrans": "In summer the water in the gutter smells awful." }
+    {
+      "id": "n3-v-節-せつ",
+      "example": "その節は、大変お世話になりました。",
+      "hiragana": "そのせつは、たいへんおせわになりました。",
+      "exampleTrans": "Thank you so much for all your help on that occasion."
+    },
+    {
+      "id": "n3-v-金-きん",
+      "example": "この指輪は、金でできている。",
+      "hiragana": "このゆびわは、きんでできている。",
+      "exampleTrans": "This ring is made of gold."
+    },
+    {
+      "id": "n3-v-額-ひたい",
+      "example": "走ったので、額に汗をかいた。",
+      "hiragana": "はしったので、ひたいにあせをかいた。",
+      "exampleTrans": "I'd been running, so my forehead was sweaty."
+    },
+    {
+      "id": "n3-v-縁-ふち",
+      "example": "カップの縁が、少し欠けている。",
+      "hiragana": "カップのふちが、すこしかけている。",
+      "exampleTrans": "The rim of the cup is slightly chipped."
+    },
+    {
+      "id": "n3-v-方々-ほうぼう",
+      "example": "なくした鍵を、方々探した。",
+      "hiragana": "なくしたかぎを、ほうぼうさがした。",
+      "exampleTrans": "I looked everywhere for the key I'd lost."
+    },
+    {
+      "id": "n3-v-末-まつ",
+      "example": "レポートは、今月末までに出してください。",
+      "hiragana": "レポートは、こんげつまつまでにだしてください。",
+      "exampleTrans": "Please hand in the report by the end of this month."
+    },
+    {
+      "id": "n3-v-数-すう",
+      "example": "数日前に、友だちから手紙が届いた。",
+      "hiragana": "すうじつまえに、ともだちからてがみがとどいた。",
+      "exampleTrans": "A letter from a friend arrived a few days ago."
+    },
+    {
+      "id": "n3-v-対-つい",
+      "example": "この二つの茶わんは、対になっている。",
+      "hiragana": "このふたつのちゃわんは、ついになっている。",
+      "exampleTrans": "These two rice bowls are a matching pair."
+    },
+    {
+      "id": "n3-v-得る-うる",
+      "example": "それは、だれにでも起こり得ることだ。",
+      "hiragana": "それは、だれにでもおこりうることだ。",
+      "exampleTrans": "That could happen to anyone."
+    },
+    {
+      "id": "n3-v-品-しな",
+      "example": "この店は、いい品をそろえている。",
+      "hiragana": "このみせは、いいしなをそろえている。",
+      "exampleTrans": "This shop has a good range of quality goods."
+    },
+    {
+      "id": "n3-v-品-ひん",
+      "example": "あの人は、話し方に品がある。",
+      "hiragana": "あのひとは、はなしかたにひんがある。",
+      "exampleTrans": "There's something refined about the way that person speaks."
+    },
+    {
+      "id": "n3-v-抱く-いだく",
+      "example": "彼は、大きな夢を抱いている。",
+      "hiragana": "かれは、おおきなゆめをいだいている。",
+      "exampleTrans": "He has a big dream."
+    },
+    {
+      "id": "n3-v-球-たま",
+      "example": "バットで、速い球を打った。",
+      "hiragana": "バットで、はやいたまをうった。",
+      "exampleTrans": "I hit a fast ball with the bat."
+    },
+    {
+      "id": "n3-v-柄-え",
+      "example": "傘の柄が、折れてしまった。",
+      "hiragana": "かさのえが、おれてしまった。",
+      "exampleTrans": "The handle of my umbrella broke."
+    },
+    {
+      "id": "n3-v-他-ほか",
+      "example": "他の店も、見てみましょう。",
+      "hiragana": "ほかのみせも、みてみましょう。",
+      "exampleTrans": "Let's have a look at the other shops too."
+    },
+    {
+      "id": "n3-v-無-ぶ",
+      "example": "地震のとき、家族はみんな無事だった。",
+      "hiragana": "じしんのとき、かぞくはみんなぶじだった。",
+      "exampleTrans": "My whole family was safe in the earthquake."
+    },
+    {
+      "id": "n3-v-不-ぶ",
+      "example": "わたしは不器用で、料理が苦手だ。",
+      "hiragana": "わたしはぶきようで、りょうりがにがてだ。",
+      "exampleTrans": "I'm clumsy with my hands and bad at cooking."
+    },
+    {
+      "id": "n2-v-長-なが",
+      "example": "姉は、友だちとよく長電話をする。",
+      "hiragana": "あねは、ともだちとよくながでんわをする。",
+      "exampleTrans": "My older sister often has long phone calls with her friends."
+    },
+    {
+      "id": "n2-v-琴-きん",
+      "example": "琴は、中国の古い楽器だ。",
+      "hiragana": "きんは、ちゅうごくのふるいがっきだ。",
+      "exampleTrans": "The qin is an old Chinese instrument."
+    },
+    {
+      "id": "n1-v-溝-どぶ",
+      "example": "夏は、溝の水がひどくにおう。",
+      "hiragana": "なつは、どぶのみずがひどくにおう。",
+      "exampleTrans": "In summer the water in the gutter smells awful."
+    }
   ]
 }

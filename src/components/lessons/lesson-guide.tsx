@@ -23,21 +23,21 @@ export type LessonGuideData = {
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className="space-y-2">
-      <h3 className="text-sm font-semibold text-gray-900 dark:text-gray-100">{title}</h3>
+      <h3 className="text-sm font-semibold text-ink">{title}</h3>
       {children}
     </section>
   );
 }
 
-const body = "text-sm leading-relaxed text-gray-600 dark:text-gray-300";
+const body = "text-sm leading-relaxed text-ink-soft";
 
 export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
   if (!guide) return null;
   const { intro, usage, everyday, mistakes, dialogue, culture, practice, link } = guide;
   return (
     <Card>
-      <CardContent className="pt-5 space-y-6">
-        <h2 className="text-lg font-bold text-gray-900 dark:text-gray-100">In real life</h2>
+      <CardContent className="pt-5 sm:pt-6 space-y-6">
+        <h2 className="font-display text-xl font-black">In real life</h2>
 
         {(intro || usage) && (
           <div className={`${body} space-y-2`}>
@@ -51,10 +51,10 @@ export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
             <ol className="space-y-3">
               {dialogue.lines.map((line, i) => (
                 <li key={i} className="flex gap-3">
-                  <span className="mt-1 w-5 shrink-0 text-sm font-semibold text-gray-400 dark:text-gray-500">{line.who}</span>
+                  <span className="mt-1 w-5 shrink-0 text-sm font-semibold text-ink-mute">{line.who}</span>
                   <div>
-                    <p lang="ja" className="text-base leading-loose text-gray-900 dark:text-gray-100"><JpText text={line.jp} /></p>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">{line.en}</p>
+                    <p lang="ja" className="text-base leading-loose text-ink"><JpText text={line.jp} /></p>
+                    <p className="text-sm text-ink-mute">{line.en}</p>
                   </div>
                 </li>
               ))}
@@ -68,12 +68,12 @@ export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
               {everyday.map((e, i) => (
                 <li key={i} className="space-y-1">
                   <div className="grid gap-x-6 gap-y-1 sm:grid-cols-2">
-                    <p className="text-gray-900 dark:text-gray-100">
-                      <span className="block text-xs text-gray-500 dark:text-gray-400">Textbook</span>
+                    <p className="text-ink">
+                      <span className="block text-xs text-ink-mute">Textbook</span>
                       <JpText text={e.textbook} />
                     </p>
-                    <p className="text-gray-900 dark:text-gray-100">
-                      <span className="block text-xs text-gray-500 dark:text-gray-400">Everyday</span>
+                    <p className="text-ink">
+                      <span className="block text-xs text-ink-mute">Everyday</span>
                       <JpText text={e.everyday} />
                     </p>
                   </div>
@@ -89,12 +89,12 @@ export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
             <ul className="space-y-3">
               {mistakes.map((m, i) => (
                 <li key={i} className="space-y-1">
-                  <p className="text-gray-500 dark:text-gray-400">
-                    <span className="mr-2 text-sm font-semibold text-red-700 dark:text-red-400">Not</span>
+                  <p className="text-ink-mute">
+                    <span className="mr-2 text-sm font-semibold text-bad">Not</span>
                     <JpText text={m.wrong} />
                   </p>
-                  <p className="text-gray-900 dark:text-gray-100">
-                    <span className="mr-2 text-sm font-semibold text-green-700 dark:text-green-400">Say</span>
+                  <p className="text-ink">
+                    <span className="mr-2 text-sm font-semibold text-ok">Say</span>
                     <JpText text={m.right} />
                   </p>
                   <p className={body}><JpText text={m.why} /></p>
@@ -117,11 +117,11 @@ export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
             <ul className="space-y-2">
               {practice.map((p, i) => (
                 <li key={i}>
-                  <details className="rounded-lg border border-gray-200 px-3 py-2 dark:border-gray-700">
-                    <summary className="cursor-pointer text-sm text-gray-800 dark:text-gray-200">
-                      <JpText text={p.q} /> <span className="text-xs text-gray-500 underline dark:text-gray-400">Show answer</span>
+                  <details className="rounded-lg border border-line px-3 py-2">
+                    <summary className="cursor-pointer text-sm text-ink">
+                      <JpText text={p.q} /> <span className="text-xs text-ink-mute underline">Show answer</span>
                     </summary>
-                    <p className="pt-2 text-gray-900 dark:text-gray-100"><JpText text={p.a} /></p>
+                    <p className="pt-2 text-ink"><JpText text={p.a} /></p>
                   </details>
                 </li>
               ))}
@@ -130,7 +130,7 @@ export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
         )}
 
         {link && (
-          <Link href={link.href} className="inline-flex items-center gap-1 text-sm font-medium text-indigo-700 underline dark:text-indigo-300">
+          <Link href={link.href} className="inline-flex items-center gap-1 text-sm font-medium text-ink underline">
             {link.label} <ArrowRight className="h-4 w-4" aria-hidden />
           </Link>
         )}
