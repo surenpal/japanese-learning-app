@@ -4,6 +4,7 @@ import { redirect } from "next/navigation";
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { Stamp } from "@/components/brand/stamp";
 import { StationSign } from "@/components/brand/station";
+import { JourneyCard } from "@/components/journey/journey-card";
 import { PokoSays } from "@/components/brand/poko";
 import { LevelTabs } from "@/components/learn/level-tabs";
 import { TodayPanel } from "@/components/learn/today-panel";
@@ -120,6 +121,8 @@ export default async function DashboardPage() {
           </section>
         </div>
       </div>
+
+      <JourneyCard userId={userId} />
 
       {isNew && <TodayPanel userId={userId} />}
 

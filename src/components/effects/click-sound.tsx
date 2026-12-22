@@ -9,7 +9,7 @@ const PRESSABLE = "button, a[href], summary, [role=button]";
 /**
  * Plays a water drop for every button and link in the app. It never covers Japanese: nothing plays
  * when the click starts a recording or one is already running. Put `data-quiet` on a button that
- * opens the microphone.
+ * opens the microphone or has a sound of its own.
  */
 export function ClickSound() {
   useEffect(() => {

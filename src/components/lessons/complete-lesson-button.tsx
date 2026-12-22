@@ -1,13 +1,18 @@
 "use client";
 import { useState } from "react";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, TrainFront } from "lucide-react";
 import { Stamp } from "@/components/brand/stamp";
 import { Button } from "@/components/ui/button";
+import { arrivalAt, journeyAt } from "@/lib/journey/journey";
 import { postLearn } from "@/lib/learn/client";
 import type { Reward } from "@/lib/learn/record";
 import type { LineId } from "@/lib/levels";
+
+// The city pictures are only loaded when a train arrives.
+const Arrival = dynamic(() => import("@/components/journey/arrival").then((m) => m.Arrival), { ssr: false });
 
 /** The end of a lesson: finish it, get the stamp, and see the next station. */
 export function CompleteLessonButton({
@@ -31,14 +36,18 @@ export function CompleteLessonButton({
   const [justNow, setJustNow] = useState(false);
   const [cardsAdded, setCardsAdded] = useState(0);
   const [failed, setFailed] = useState(false);
+  /** Lessons finished in total, right after finishing this one. */
+  const [lessons, setLessons] = useState<number | null>(null);
+  const [welcomed, setWelcomed] = useState(false);
   const router = useRouter();
 
   async function handleComplete() {
     setSaving(true);
     setFailed(false);
-    const data = await postLearn<{ cardsAdded?: number; reward?: Reward }>("/api/progress", { lessonId, completed: true });
+    const data = await postLearn<{ cardsAdded?: number; reward?: Reward; lessons?: number }>("/api/progress", { lessonId, completed: true });
     if (data) {
       setCardsAdded(data.cardsAdded ?? 0);
+      setLessons(data.lessons ?? null);
       setCompleted(true);
       setJustNow(true);
       router.refresh();
@@ -64,6 +73,9 @@ export function CompleteLessonButton({
     );
   }
 
+  const train = lessons === null ? null : journeyAt(lessons);
+  const city = lessons === null ? null : arrivalAt(lessons);
+
   return (
     <section data-line={line} className="flex flex-col items-center gap-5 rounded-2xl border border-line bg-surface p-6 text-center sm:flex-row sm:text-left">
       <Stamp ja="済" label="Lesson done" animate={justNow} />
@@ -74,12 +86,22 @@ export function CompleteLessonButton({
             {cardsAdded} new {cardsAdded === 1 ? "card" : "cards"} added. <Link href="/flashcards" className="font-bold text-ink underline">Review them</Link>
           </p>
         )}
+        {train && (city || train.next) && (
+          <p className="mt-1 text-sm text-ink-mute">
+            <TrainFront aria-hidden className="mr-1 inline h-4 w-4 align-[-0.2em]" />
+            {city ? "Your train arrived in " : "Your train moved on. "}
+            {city
+              ? <Link href={`/journey/${city.key}`} className="font-bold text-ink underline">{city.name}</Link>
+              : <Link href="/journey" className="font-bold text-ink underline">{train.toNext} {train.toNext === 1 ? "lesson" : "lessons"} to {train.next!.name}</Link>}
+          </p>
+        )}
         {next && <p className="mt-1 text-sm text-ink-mute">Next: <span className="font-bold text-ink">{next.title}</span>, {next.detail}</p>}
       </div>
       <div className="flex flex-wrap justify-center gap-2">
         {quizHref && <Button variant="outline" asChild><Link href={quizHref}>Take the quiz</Link></Button>}
         {next && <Button asChild><Link href={next.href}>Next lesson <ArrowRight aria-hidden className="h-4 w-4" /></Link></Button>}
       </div>
+      {city && !welcomed && <Arrival city={city} last={!train?.next} onClose={() => setWelcomed(true)} />}
     </section>
   );
 }

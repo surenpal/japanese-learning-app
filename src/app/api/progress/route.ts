@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { addLessonFlashcards } from "@/lib/flashcards";
+import { finishedLessons } from "@/lib/journey/server";
 import { recordLearning } from "@/lib/learn/record";
 
 export async function POST(req: NextRequest) {
@@ -29,6 +30,8 @@ export async function POST(req: NextRequest) {
   const cardsAdded = done ? await addLessonFlashcards(userId, lessonId) : 0;
   // A lesson earns XP once; pressing the button again does not.
   const reward = firstTime ? await recordLearning(userId, { counts: { lessons: 1 }, bonusXp: 20 }) : undefined;
+  // How far the train has come, for the arrival in a new city.
+  const lessons = firstTime ? await finishedLessons(userId) : undefined;
 
-  return NextResponse.json({ ...progress, cardsAdded, reward });
+  return NextResponse.json({ ...progress, cardsAdded, reward, lessons });
 }
