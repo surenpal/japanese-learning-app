@@ -56,7 +56,7 @@ export default async function ReportPage({ params }: { params: Promise<{ id: str
           <div>
             <p className="font-display text-5xl font-black text-ink">{r.right}<span className="text-2xl text-ink-mute"> of {r.total}</span></p>
             {change !== null && (
-              <p className="mt-1 text-ink-soft">{change === 0 ? "The same as last time" : `${Math.abs(change)} points in a hundred ${change > 0 ? "better" : "lower"} than last time`}</p>
+              <p className="mt-1 text-ink-soft">{change === 0 ? "The same as last time" : `${Math.abs(change)}% ${change > 0 ? "better" : "lower"} than last time`}</p>
             )}
             {mock && r.language !== null && (
               <p className="mt-3 max-w-md text-sm text-ink-soft">
