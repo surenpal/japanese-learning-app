@@ -153,7 +153,7 @@ export function QuizClient({
       {/* Reading passage, when the question has one */}
       {q.passage && (
         <Card>
-          <CardContent className="pt-5">
+          <CardContent className="pt-5 sm:pt-6">
             <JpText text={q.passage} className="block whitespace-pre-line leading-loose text-gray-800 dark:text-gray-200" />
           </CardContent>
         </Card>
@@ -161,7 +161,7 @@ export function QuizClient({
 
       {/* Question */}
       <Card>
-        <CardContent className="pt-6">
+        <CardContent className="pt-5 sm:pt-6">
           <JpText
             text={q.question}
             className="block whitespace-pre-line leading-loose text-lg font-semibold text-gray-900 dark:text-gray-100 mb-6"

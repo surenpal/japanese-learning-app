@@ -31,7 +31,7 @@ const accents = JSON.parse(fs.readFileSync(path.join(__dirname, "audio/accents.j
 
 async function record(clip: Clip): Promise<boolean> {
   const speed = SPEED[clip.level] ?? 1;
-  const lines: { text: string; reading?: string; voice: Voice }[] = [];
+  const lines: { text: string; reading?: string; voice: Voice; fallback?: string }[] = [];
   if (clip.kind === "sentence") {
     const pick = [...clip.id].reduce((n, c) => n + c.charCodeAt(0), 0) % SENTENCE_VOICES.length;
     // 「…」「…」 is a short exchange: one voice each.
@@ -44,12 +44,14 @@ async function record(clip: Clip): Promise<boolean> {
     const readings = (clip.reading ?? clip.text).replace(/[～〜…]/g, "").split(/[／/]/);
     const words = clip.text.replace(/[～〜…]/g, "").split("／");
     readings.forEach((reading, i) =>
-      lines.push({ text: readings.length > 1 || clip.text.includes("～") ? reading : words[i], reading, voice: "female1" }),
+      lines.push({ text: readings.length > 1 || clip.text.includes("～") ? reading : words[i], reading, voice: "female1", fallback: words[i] }),
     );
   }
   const parts: Float32Array[] = [];
   for (const line of lines) {
-    const said = await speak({ ...line, speed, accents: clip.kind === "word" ? accents[`${clip.text}|${line.reading}`] : undefined });
+    const accent = clip.kind === "word" ? accents[`${clip.text}|${line.reading}`] : undefined;
+    // A counter such as "～冊" is tried from its kana first, then from the kanji.
+    const said = (await speak({ ...line, speed, accents: accent })) ?? (line.text !== line.fallback && line.fallback ? await speak({ ...line, text: line.fallback, speed, accents: accent }) : null);
     if (!said) return false;
     if (parts.length) parts.push(silence(0.35));
     parts.push(said.samples);
