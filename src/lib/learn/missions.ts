@@ -38,7 +38,7 @@ export function pickMissions(userId: string, day: string, state: { dueCards: num
       : state.dueCards >= 5
         ? mission("reviews", Math.min(20, Math.floor(state.dueCards / 5) * 5))
         : mission("answers", 15);
-  const progress = (h >>> 3) % 2 === 0 ? mission("lessons", 1) : mission("correct", 20);
+  const progress = [mission("lessons", 1), mission("correct", 20), mission("listening", 5)][(h >>> 3) % 3];
   const fun = [mission("puzzles", 1), mission("stories", 1), mission("games", 2)][(h >>> 6) % 3];
   return [memory, progress, fun];
 }

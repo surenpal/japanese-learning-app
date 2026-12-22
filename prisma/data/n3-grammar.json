@@ -1788,7 +1788,7 @@
      },
      {
       "jp": "彼は六十歳の割に若く見える。",
-      "hiragana": "かれはろくじゅうさいのわりにわかくみえる。",
+      "hiragana": "かれはろくじゅっさいのわりにわかくみえる。",
       "en": "He looks young for sixty."
      }
     ],
@@ -3146,7 +3146,7 @@
     "examples": [
      {
       "jp": "一晩でレポートを書き上げました。",
-      "hiragana": "いちばんでレポートをかきあげました。",
+      "hiragana": "ひとばんでレポートをかきあげました。",
       "en": "I finished writing the report in one night."
      },
      {
@@ -3205,7 +3205,7 @@
      },
      {
       "jp": "一晩でその本を読み通した。",
-      "hiragana": "いちばんでそのほんをよみとおした。",
+      "hiragana": "ひとばんでそのほんをよみとおした。",
       "en": "I read the whole book in one night."
      },
      {
@@ -3486,17 +3486,17 @@
     "examples": [
      {
       "jp": "今日は少し風邪気味です。",
-      "hiragana": "きょうはすこしかぜきみです。",
+      "hiragana": "きょうはすこしかぜぎみです。",
       "en": "I've got a touch of a cold today."
      },
      {
       "jp": "最近、疲れ気味だ。",
-      "hiragana": "さいきん、つかれきみだ。",
+      "hiragana": "さいきん、つかれぎみだ。",
       "en": "I'm a bit tired lately."
      },
      {
       "jp": "最近、少し太り気味だ。",
-      "hiragana": "さいきん、すこしふとりきみだ。",
+      "hiragana": "さいきん、すこしふとりぎみだ。",
       "en": "Lately I've been putting on a bit of weight."
      }
     ],
@@ -4784,7 +4784,7 @@
     "examples": [
      {
       "jp": "父の父、つまり私の祖父は九十歳です。",
-      "hiragana": "ちちのちち、つまりわたしのそふはきゅうじゅうさいです。",
+      "hiragana": "ちちのちち、つまりわたしのそふはきゅうじゅっさいです。",
       "en": "My father's father, that is, my grandfather, is ninety."
      },
      {

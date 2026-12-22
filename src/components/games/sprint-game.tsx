@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { SpeakButton } from "@/components/audio/speak-button";
 import { useRouter } from "next/navigation";
 import { TramFront } from "lucide-react";
 import { TrapNote } from "@/components/learn/trap-note";
@@ -139,7 +140,7 @@ export function SprintGame({ game, level, questions: fromServer }: { game: Rules
       {phase === "miss" && (
         <div role="status" className="animate-rise space-y-3 rounded-2xl border border-line bg-surface p-5">
           {!selected && <p className="font-bold text-ink">The train arrived first.</p>}
-          {q.explanation && <p className="text-ink"><JpText text={q.explanation} /></p>}
+          {q.explanation && <p className="flex items-center gap-3 text-ink">{q.say && <SpeakButton {...q.say} />}<JpText text={q.explanation} /></p>}
           {trap !== "unanswered" && <TrapNote trap={trap} className="text-sm" />}
           <Button className="w-full" autoFocus onClick={() => next(answers, lives)}>{lives > 0 ? "Next train" : "See your score"}</Button>
         </div>

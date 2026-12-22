@@ -1,5 +1,6 @@
 "use client";
 import { Check, X } from "lucide-react";
+import { AudioQuestion, type TranscriptLine } from "@/components/audio/audio-question";
 import { JpText } from "@/components/ui/jp-text";
 import { LETTERS, optionText, type QuizQ } from "@/lib/quiz";
 import { cn } from "@/lib/utils";
@@ -19,7 +20,10 @@ function QuestionText({ text }: { text: string }) {
   return <JpText text={text.replace(/【([^】]+)】/g, "**$1**")} className="block whitespace-pre-line font-study text-xl leading-loose text-ink sm:text-2xl sm:leading-loose" />;
 }
 
-export function QuestionBody({ q, showHint = true }: { q: QuizQ; showHint?: boolean }) {
+const transcriptOf = (q: QuizQ) => (Array.isArray(q.transcript) ? (q.transcript as TranscriptLine[]) : []);
+
+/** Pass `reveal` once the question is answered, to show what was said in a recording. */
+export function QuestionBody({ q, showHint = true, reveal = false }: { q: QuizQ; showHint?: boolean; reveal?: boolean }) {
   return (
     <div className="space-y-4">
       {q.passage && (
@@ -27,15 +31,15 @@ export function QuestionBody({ q, showHint = true }: { q: QuizQ; showHint?: bool
           <JpText text={q.passage} className="block whitespace-pre-line leading-loose text-ink" />
         </div>
       )}
-      {q.audioUrl && <audio key={q.audioUrl} controls preload="auto" src={q.audioUrl} className="w-full" aria-label="Listening question" />}
       <QuestionText text={q.question} />
+      {q.audioUrl && <AudioQuestion key={q.id} url={q.audioUrl} transcript={transcriptOf(q)} showTranscript={reveal} />}
       {showHint && q.hint && <p className="text-ink-mute">{q.hint}</p>}
     </div>
   );
 }
 
 /** Listening parts 3 and 4 say their options aloud, so only the numbers are printed. */
-const optionsAreHeard = (q: QuizQ) => !!q.audioUrl && /-listening-M[34]-/.test(q.id);
+const optionsAreHeard = (q: QuizQ) => transcriptOf(q).some((line) => line.option);
 
 /** The four options. Pass `reveal` to show which one was right. */
 export function OptionList({ q, selected, reveal, onSelect }: { q: QuizQ; selected: string | null; reveal: boolean; onSelect: (letter: string) => void }) {

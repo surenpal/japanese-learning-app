@@ -73,139 +73,16 @@ async function main() {
     console.log(`  📦 Loaded from JSON — vocab: ${jsonVocab.length}, kanji: ${jsonKanji.length}, grammar: ${jsonGrammar.length}, quiz: ${jsonQuiz.length}`);
   }
 
-  // ─── Hiragana ────────────────────────────────────────────────────────────────
-  const hiragana = [
-    // a-row
-    { character: "あ", romaji: "a", group: "a-row", order: 1 },
-    { character: "い", romaji: "i", group: "a-row", order: 2 },
-    { character: "う", romaji: "u", group: "a-row", order: 3 },
-    { character: "え", romaji: "e", group: "a-row", order: 4 },
-    { character: "お", romaji: "o", group: "a-row", order: 5 },
-    // ka-row
-    { character: "か", romaji: "ka", group: "ka-row", order: 6 },
-    { character: "き", romaji: "ki", group: "ka-row", order: 7 },
-    { character: "く", romaji: "ku", group: "ka-row", order: 8 },
-    { character: "け", romaji: "ke", group: "ka-row", order: 9 },
-    { character: "こ", romaji: "ko", group: "ka-row", order: 10 },
-    // sa-row
-    { character: "さ", romaji: "sa", group: "sa-row", order: 11 },
-    { character: "し", romaji: "shi", group: "sa-row", order: 12 },
-    { character: "す", romaji: "su", group: "sa-row", order: 13 },
-    { character: "せ", romaji: "se", group: "sa-row", order: 14 },
-    { character: "そ", romaji: "so", group: "sa-row", order: 15 },
-    // ta-row
-    { character: "た", romaji: "ta", group: "ta-row", order: 16 },
-    { character: "ち", romaji: "chi", group: "ta-row", order: 17 },
-    { character: "つ", romaji: "tsu", group: "ta-row", order: 18 },
-    { character: "て", romaji: "te", group: "ta-row", order: 19 },
-    { character: "と", romaji: "to", group: "ta-row", order: 20 },
-    // na-row
-    { character: "な", romaji: "na", group: "na-row", order: 21 },
-    { character: "に", romaji: "ni", group: "na-row", order: 22 },
-    { character: "ぬ", romaji: "nu", group: "na-row", order: 23 },
-    { character: "ね", romaji: "ne", group: "na-row", order: 24 },
-    { character: "の", romaji: "no", group: "na-row", order: 25 },
-    // ha-row
-    { character: "は", romaji: "ha", group: "ha-row", order: 26 },
-    { character: "ひ", romaji: "hi", group: "ha-row", order: 27 },
-    { character: "ふ", romaji: "fu", group: "ha-row", order: 28 },
-    { character: "へ", romaji: "he", group: "ha-row", order: 29 },
-    { character: "ほ", romaji: "ho", group: "ha-row", order: 30 },
-    // ma-row
-    { character: "ま", romaji: "ma", group: "ma-row", order: 31 },
-    { character: "み", romaji: "mi", group: "ma-row", order: 32 },
-    { character: "む", romaji: "mu", group: "ma-row", order: 33 },
-    { character: "め", romaji: "me", group: "ma-row", order: 34 },
-    { character: "も", romaji: "mo", group: "ma-row", order: 35 },
-    // ya-row
-    { character: "や", romaji: "ya", group: "ya-row", order: 36 },
-    { character: "ゆ", romaji: "yu", group: "ya-row", order: 37 },
-    { character: "よ", romaji: "yo", group: "ya-row", order: 38 },
-    // ra-row
-    { character: "ら", romaji: "ra", group: "ra-row", order: 39 },
-    { character: "り", romaji: "ri", group: "ra-row", order: 40 },
-    { character: "る", romaji: "ru", group: "ra-row", order: 41 },
-    { character: "れ", romaji: "re", group: "ra-row", order: 42 },
-    { character: "ろ", romaji: "ro", group: "ra-row", order: 43 },
-    // wa-row
-    { character: "わ", romaji: "wa", group: "wa-row", order: 44 },
-    { character: "を", romaji: "wo", group: "wa-row", order: 45 },
-    { character: "ん", romaji: "n", group: "n", order: 46 },
-  ];
-
-  for (const h of hiragana) {
-    try {
-      await prisma.kanaItem.upsert({
-        where: { id: `h-${h.order}` },
-        update: {},
-        create: { id: `h-${h.order}`, ...h, type: "HIRAGANA" },
-      });
-    } catch (err) {
-      console.error(`Failed to upsert hiragana item h-${h.order} (${h.character}):`, err);
-    }
+  // ─── Hiragana and katakana (prisma/data/kana.json, made by scripts/build-kana-data.ts) ──
+  const kana = loadJson<{ id: string; character: string; romaji: string; type: "HIRAGANA" | "KATAKANA"; group: string; order: number; details: object }>("kana.json");
+  for (let i = 0; i < kana.length; i += 20) {
+    await Promise.all(
+      kana.slice(i, i + 20).map(({ id, ...data }) =>
+        prisma.kanaItem.upsert({ where: { id }, update: data, create: { id, ...data } }),
+      ),
+    );
   }
-
-  // ─── Katakana ─────────────────────────────────────────────────────────────────
-  const katakana = [
-    { character: "ア", romaji: "a", group: "a-row", order: 1 },
-    { character: "イ", romaji: "i", group: "a-row", order: 2 },
-    { character: "ウ", romaji: "u", group: "a-row", order: 3 },
-    { character: "エ", romaji: "e", group: "a-row", order: 4 },
-    { character: "オ", romaji: "o", group: "a-row", order: 5 },
-    { character: "カ", romaji: "ka", group: "ka-row", order: 6 },
-    { character: "キ", romaji: "ki", group: "ka-row", order: 7 },
-    { character: "ク", romaji: "ku", group: "ka-row", order: 8 },
-    { character: "ケ", romaji: "ke", group: "ka-row", order: 9 },
-    { character: "コ", romaji: "ko", group: "ka-row", order: 10 },
-    { character: "サ", romaji: "sa", group: "sa-row", order: 11 },
-    { character: "シ", romaji: "shi", group: "sa-row", order: 12 },
-    { character: "ス", romaji: "su", group: "sa-row", order: 13 },
-    { character: "セ", romaji: "se", group: "sa-row", order: 14 },
-    { character: "ソ", romaji: "so", group: "sa-row", order: 15 },
-    { character: "タ", romaji: "ta", group: "ta-row", order: 16 },
-    { character: "チ", romaji: "chi", group: "ta-row", order: 17 },
-    { character: "ツ", romaji: "tsu", group: "ta-row", order: 18 },
-    { character: "テ", romaji: "te", group: "ta-row", order: 19 },
-    { character: "ト", romaji: "to", group: "ta-row", order: 20 },
-    { character: "ナ", romaji: "na", group: "na-row", order: 21 },
-    { character: "ニ", romaji: "ni", group: "na-row", order: 22 },
-    { character: "ヌ", romaji: "nu", group: "na-row", order: 23 },
-    { character: "ネ", romaji: "ne", group: "na-row", order: 24 },
-    { character: "ノ", romaji: "no", group: "na-row", order: 25 },
-    { character: "ハ", romaji: "ha", group: "ha-row", order: 26 },
-    { character: "ヒ", romaji: "hi", group: "ha-row", order: 27 },
-    { character: "フ", romaji: "fu", group: "ha-row", order: 28 },
-    { character: "ヘ", romaji: "he", group: "ha-row", order: 29 },
-    { character: "ホ", romaji: "ho", group: "ha-row", order: 30 },
-    { character: "マ", romaji: "ma", group: "ma-row", order: 31 },
-    { character: "ミ", romaji: "mi", group: "ma-row", order: 32 },
-    { character: "ム", romaji: "mu", group: "ma-row", order: 33 },
-    { character: "メ", romaji: "me", group: "ma-row", order: 34 },
-    { character: "モ", romaji: "mo", group: "ma-row", order: 35 },
-    { character: "ヤ", romaji: "ya", group: "ya-row", order: 36 },
-    { character: "ユ", romaji: "yu", group: "ya-row", order: 37 },
-    { character: "ヨ", romaji: "yo", group: "ya-row", order: 38 },
-    { character: "ラ", romaji: "ra", group: "ra-row", order: 39 },
-    { character: "リ", romaji: "ri", group: "ra-row", order: 40 },
-    { character: "ル", romaji: "ru", group: "ra-row", order: 41 },
-    { character: "レ", romaji: "re", group: "ra-row", order: 42 },
-    { character: "ロ", romaji: "ro", group: "ra-row", order: 43 },
-    { character: "ワ", romaji: "wa", group: "wa-row", order: 44 },
-    { character: "ヲ", romaji: "wo", group: "wa-row", order: 45 },
-    { character: "ン", romaji: "n", group: "n", order: 46 },
-  ];
-
-  for (const k of katakana) {
-    try {
-      await prisma.kanaItem.upsert({
-        where: { id: `k-${k.order}` },
-        update: {},
-        create: { id: `k-${k.order}`, ...k, type: "KATAKANA" },
-      });
-    } catch (err) {
-      console.error(`Failed to upsert katakana item k-${k.order} (${k.character}):`, err);
-    }
-  }
+  console.log(`  ✓ ${kana.length} kana`);
 
   // ─── JLPT N5 / N4 vocabulary, kanji, grammar and quizzes (prisma/seed-n5-n4.ts) ──
   await seedN5N4(prisma);
@@ -363,13 +240,13 @@ async function main() {
     },
     {
       id: "st-q-2",
-      question: "「この機械を使って（　　）ください。」",
-      optionA: "いて",
-      optionB: "います",
-      optionC: "つかって",
-      optionD: "つかいます",
+      question: "「この機械を（　　）ください。」",
+      optionA: "使って",
+      optionB: "使います",
+      optionC: "使う",
+      optionD: "使った",
       correctAnswer: "A",
-      explanation: "〜てください is the request form. 使って (つかって) + ください = Please use.",
+      explanation: "〜てください is the request form: 使う (つかう) → 使って + ください = Please use this machine.",
       examType: "SKILL_TEST" as const,
       level: null,
       contentType: "GRAMMAR" as const,
@@ -380,7 +257,7 @@ async function main() {
 
   for (const q of skillTestQuestions) {
     try {
-      await prisma.quizQuestion.upsert({ where: { id: q.id }, update: {}, create: q });
+      await prisma.quizQuestion.upsert({ where: { id: q.id }, update: q, create: q });
     } catch (err) {
       console.error(`Failed to upsert skill-test question ${q.id}:`, err);
     }

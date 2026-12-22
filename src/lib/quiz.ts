@@ -20,6 +20,10 @@ export type QuizQ = {
   level?: string | null;
   lessonId?: string | null;
   audioUrl?: string | null;
+  /** What is said in the recording: TranscriptLine[]. */
+  transcript?: unknown;
+  /** The word the question was about, to be heard after the answer. */
+  say?: { text: string; reading: string };
   /** Set when the answer must count for a skill other than the one the question shows. */
   skill?: string;
 };
@@ -57,7 +61,7 @@ export function optionText(q: Pick<QuizQ, "optionA" | "optionB" | "optionC" | "o
 }
 
 /** Builds a four-choice question from the right answer and wrong options, the best wrong ones first. */
-function choice(id: string, question: string, right: string, wrongInOrder: string[], explanation: string, hint?: string | null): QuizQ | null {
+function choice(id: string, question: string, right: string, wrongInOrder: string[], explanation: string, hint?: string | null, say?: QuizQ["say"]): QuizQ | null {
   const wrong = [...new Set(wrongInOrder.filter((p) => p && p !== right))].slice(0, 3);
   if (wrong.length < 3) return null;
   const options = shuffle([right, ...wrong]);
@@ -71,6 +75,7 @@ function choice(id: string, question: string, right: string, wrongInOrder: strin
     correctAnswer: LETTERS[options.indexOf(right)],
     explanation,
     hint,
+    say,
   };
 }
 
@@ -82,6 +87,7 @@ const isQuestion = (q: QuizQ | null): q is QuizQ => q !== null;
 export type Word = { id: string; word: string; reading: string; meaning: string; example?: string | null; exampleTrans?: string | null };
 export type Kanji = { id: string; character: string; meaning: string; onyomi: string | null; kunyomi: string | null };
 
+const sayWord = (w: Word) => ({ text: w.word, reading: w.reading });
 const explainWord = (w: Word) => `${w.word} (${w.reading}) = ${w.meaning}`;
 
 /** A few random words from the pool that could stand in for this one: verbs for a verb, and so on. */
@@ -99,7 +105,7 @@ function similarWords(w: Word, pool: Word[], n: number): Word[] {
 }
 
 export function meaningQuestion(w: Word, pool: Word[]): QuizQ | null {
-  return choice(`${GENERATED_PREFIX}vm-${w.id}`, `What does 「${w.word}」 mean?`, firstSense(w.meaning), similarWords(w, pool, 5).map((p) => firstSense(p.meaning)), explainWord(w));
+  return choice(`${GENERATED_PREFIX}vm-${w.id}`, `What does 「${w.word}」 mean?`, firstSense(w.meaning), similarWords(w, pool, 5).map((p) => firstSense(p.meaning)), explainWord(w), null, sayWord(w));
 }
 
 /** "How do you read this word?", with wrong readings built the way the JLPT builds them. */
@@ -113,7 +119,7 @@ export function readingQuestion(w: Word, pool: Word[], trap?: string): QuizQ | n
   const oneEach = almost.filter((a, i) => almost.findIndex((b) => b.trap === a.trap) === i);
   const others = similarWords(w, pool.filter((p) => hasKanji(p.word)), 3).map((p) => p.reading).filter((r) => !real.has(r));
   const mixed = [...oneEach.slice(0, 2).map((a) => a.text), ...others.slice(0, 1), ...almost.map((a) => a.text), ...others];
-  return choice(`${GENERATED_PREFIX}vr-${w.id}`, `How do you read 「${w.word}」?`, w.reading, [...wanted.slice(0, 2).map((a) => a.text), ...mixed], explainWord(w));
+  return choice(`${GENERATED_PREFIX}vr-${w.id}`, `How do you read 「${w.word}」?`, w.reading, [...wanted.slice(0, 2).map((a) => a.text), ...mixed], explainWord(w), null, sayWord(w));
 }
 
 /** Where a word stands alone in its example sentence, or -1. 本 inside 日本 does not count. */
@@ -135,7 +141,7 @@ export function contextQuestion(w: Word, pool: Word[]): QuizQ | null {
   const at = standsAlone(w.example, w.word);
   if (at < 0) return null;
   const sentence = `${w.example.slice(0, at)}（　　）${w.example.slice(at + w.word.length)}`;
-  return choice(`${GENERATED_PREFIX}cx-${w.id}`, sentence, w.word, similarWords(w, pool, 5).map((p) => p.word), explainWord(w), w.exampleTrans);
+  return choice(`${GENERATED_PREFIX}cx-${w.id}`, sentence, w.word, similarWords(w, pool, 5).map((p) => p.word), explainWord(w), w.exampleTrans, sayWord(w));
 }
 
 /** "How is this word written?", with look-alike kanji. */
@@ -144,7 +150,7 @@ export function spellingQuestion(w: Word, pool: Word[]): QuizQ | null {
   const wrong = almostSpellings(w.word, pool.map((p) => p.word));
   const at = w.example ? standsAlone(w.example, w.word) : -1;
   const sentence = at >= 0 ? `${w.example!.slice(0, at)}【${w.reading}】${w.example!.slice(at + w.word.length)}` : `【${w.reading}】: ${firstSense(w.meaning)}`;
-  return choice(`${GENERATED_PREFIX}or-${w.id}`, sentence, w.word, wrong, explainWord(w), at >= 0 ? w.exampleTrans : null);
+  return choice(`${GENERATED_PREFIX}or-${w.id}`, sentence, w.word, wrong, explainWord(w), at >= 0 ? w.exampleTrans : null, sayWord(w));
 }
 
 /** Meaning and reading questions about words. `pool` gives the wrong answers (usually the whole level). */

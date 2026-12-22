@@ -4,10 +4,14 @@ import { PokoSays, type PokoMood } from "@/components/brand/poko";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
+import { SpeakButton } from "@/components/audio/speak-button";
+import { playJapanese } from "@/lib/audio/player";
 import { shuffle } from "@/lib/quiz";
 import { cn } from "@/lib/utils";
+import { KanaDetailsCard } from "@/components/kana/kana-details";
+import { KANA_SETS, type KanaDetails, type KanaSet } from "@/components/kana/kana-types";
 
-type KanaItem = { id: string; character: string; romaji: string; group: string; type: string };
+type KanaItem = { id: string; character: string; romaji: string; group: string; type: string; details: KanaDetails | null };
 type Script = "hiragana" | "katakana";
 
 /** Other common ways to type the same sound. */
@@ -27,7 +31,14 @@ export function KanaTrainer({ hiragana, katakana }: { hiragana: KanaItem[]; kata
   const [script, setScript] = useState<Script>("hiragana");
   const [quiz, setQuiz] = useState<KanaItem[] | null>(null);
 
-  const items = script === "hiragana" ? hiragana : katakana;
+  const [chosenSet, setChosenSet] = useState<KanaSet>("basic");
+  const [openId, setOpenId] = useState<string | null>(null);
+
+  const all = script === "hiragana" ? hiragana : katakana;
+  const setOf = (k: KanaItem) => k.details?.set ?? "basic";
+  const sets = KANA_SETS.filter((s) => all.some((k) => setOf(k) === s.set));
+  const set = sets.some((s) => s.set === chosenSet) ? chosenSet : "basic"; // Hiragana has no loanword sounds
+  const items = all.filter((k) => setOf(k) === set);
   const groups = [...new Set(items.map((k) => k.group))].map((group) => ({ group, chars: items.filter((k) => k.group === group) }));
 
   if (quiz) return <KanaQuiz key={quiz.map((k) => k.id).join()} items={quiz} onRestart={setQuiz} onClose={() => setQuiz(null)} />;
@@ -51,8 +62,25 @@ export function KanaTrainer({ hiragana, katakana }: { hiragana: KanaItem[]; kata
         <Button onClick={() => setQuiz(shuffle(items))}>Quiz on all {items.length}</Button>
       </div>
 
+      <div role="group" aria-label="Kind of kana" className="flex flex-wrap gap-2">
+        {sets.map((s) => (
+          <button
+            key={s.set}
+            type="button"
+            aria-pressed={s.set === set}
+            onClick={() => setChosenSet(s.set)}
+            className={cn("min-h-11 rounded-xl border px-4 font-semibold", s.set === set ? "border-ink bg-surface text-ink" : "border-line text-ink-soft hover:text-ink")}
+          >
+            {s.label}
+          </button>
+        ))}
+      </div>
+      <p className="text-ink-soft">Tap a character to hear it and see how to remember, write and use it.</p>
+
       <div className="grid gap-4 md:grid-cols-2">
-        {groups.map(({ group, chars }) => (
+        {groups.map(({ group, chars }) => {
+          const open = chars.find((k) => k.id === openId);
+          return (
           <section key={group} className="rounded-2xl border border-line bg-surface p-4">
             <div className="mb-2 flex items-center justify-between">
               <h2 className="font-display font-black">{groupName(group)}</h2>
@@ -62,14 +90,26 @@ export function KanaTrainer({ hiragana, katakana }: { hiragana: KanaItem[]; kata
             </div>
             <ul className="grid grid-cols-5 gap-1.5">
               {chars.map((k) => (
-                <li key={k.id} className="flex flex-col items-center rounded-xl bg-paper py-2.5">
-                  <span lang="ja" className="font-study text-3xl leading-tight sm:text-4xl">{k.character}</span>
-                  <span className="mt-0.5 text-sm text-ink-mute">{k.romaji}</span>
+                <li key={k.id}>
+                  <button
+                    type="button"
+                    aria-expanded={k.id === openId}
+                    onClick={() => {
+                      setOpenId(k.id === openId ? null : k.id);
+                      if (k.id !== openId) void playJapanese(k.character);
+                    }}
+                    className="flex w-full flex-col items-center rounded-xl border border-transparent bg-paper py-2.5 hover:border-line aria-expanded:border-ink"
+                  >
+                    <span lang="ja" className={cn("whitespace-nowrap font-study leading-tight", k.character.length > 1 ? "text-2xl sm:text-3xl" : "text-3xl sm:text-4xl")}>{k.character}</span>
+                    <span className="mt-0.5 text-sm text-ink-mute">{k.romaji}</span>
+                  </button>
                 </li>
               ))}
             </ul>
+            {open?.details && <KanaDetailsCard character={open.character} details={open.details} />}
           </section>
-        ))}
+          );
+        })}
       </div>
     </div>
   );
@@ -149,10 +189,13 @@ function KanaQuiz({ items, onRestart, onClose }: { items: KanaItem[]; onRestart:
         />
         <Button type="submit" className="h-12 min-w-24" disabled={!result && !typed.trim()}>{result ? "Next" : "Check"}</Button>
       </div>
-      <p aria-live="polite" className="min-h-6 text-center font-semibold">
-        {result === "right" && <span className="text-ok">Right, {item.romaji}.</span>}
-        {result === "wrong" && <span className="text-bad">This one is {item.romaji}.</span>}
-      </p>
+      <div className="flex min-h-8 items-center justify-center gap-3">
+        <p aria-live="polite" className="font-semibold">
+          {result === "right" && <span className="text-ok">Right, {item.romaji}.</span>}
+          {result === "wrong" && <span className="text-bad">This one is {item.romaji}.</span>}
+        </p>
+        {result && <SpeakButton text={item.character} />}
+      </div>
     </form>
   );
 }

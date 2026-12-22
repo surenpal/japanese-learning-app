@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { SpeakButton } from "@/components/audio/speak-button";
 import { useRouter } from "next/navigation";
 import { Progress } from "@/components/ui/progress";
 import type { GivenAnswer } from "@/lib/quiz";
@@ -106,9 +107,10 @@ export function MatchGame({ level, words: fromServer }: { level: string; words: 
         {missed.length > 0 && (
           <ul className="w-full max-w-md divide-y divide-line text-left">
             {missed.map((w) => (
-              <li key={w.id} className="flex justify-between gap-4 py-2 text-sm">
+              <li key={w.id} className="flex items-center gap-3 py-2 text-sm">
+                <SpeakButton text={w.word} reading={w.reading} />
                 <span lang="ja" className="font-bold text-ink">{w.word} <span className="font-normal text-ink-mute">{w.reading}</span></span>
-                <span className="text-right text-ink-soft">{w.meaning}</span>
+                <span className="ml-auto text-right text-ink-soft">{w.meaning}</span>
               </li>
             ))}
           </ul>

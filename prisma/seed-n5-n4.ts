@@ -62,6 +62,22 @@ async function removeOldLessons(prisma: PrismaClient, level: Level, contentType:
   console.log(`  removed ${ids.length} old ${level} ${contentType.toLowerCase()} lessons`);
 }
 
+/**
+ * Words and kanji of this level that are no longer in the data. One that someone has as a flashcard
+ * stays, so nobody loses a card, but it is taken out of its lesson. The others are deleted.
+ */
+async function removeOldItems(prisma: PrismaClient, level: Level, type: "vocabulary" | "kanji", keep: string[]) {
+  const old = { examType: "JLPT" as const, level, id: { notIn: keep } };
+  const unused = { ...old, flashcards: { none: {} } };
+  const { count } =
+    type === "vocabulary"
+      ? await prisma.vocabularyItem.deleteMany({ where: unused })
+      : await prisma.kanjiItem.deleteMany({ where: unused });
+  if (type === "vocabulary") await prisma.vocabularyItem.updateMany({ where: old, data: { lessonId: null } });
+  else await prisma.kanjiItem.updateMany({ where: old, data: { lessonId: null } });
+  if (count) console.log(`  removed ${count} old ${level} ${type} items`);
+}
+
 // ─── Flashcards for lessons finished before cards were added automatically ────
 async function backfillFlashcards(prisma: PrismaClient) {
   const vocab = await prisma.$executeRawUnsafe(`
@@ -80,7 +96,7 @@ async function backfillFlashcards(prisma: PrismaClient) {
 }
 
 // ─── Vocabulary ───────────────────────────────────────────────────────────────
-type VocabRow = { id?: string; word: string; reading: string; meaning: string; example?: string; Hiragana?: string; exampleTrans?: string };
+type VocabRow = { id?: string; word: string; reading: string; meaning: string; example?: string; Hiragana?: string; exampleTrans?: string; note?: string };
 type TopicFile = Record<Level, { topics: { key: string; title: string }[]; words: Record<string, string> }>;
 
 async function seedVocabulary(prisma: PrismaClient, level: Level, file: string, topics: TopicFile) {
@@ -117,7 +133,7 @@ async function seedVocabulary(prisma: PrismaClient, level: Level, file: string, 
   await inBatches(placed, ({ item: v, lessonId, sortOrder }) => {
     const data = {
       word: v.word, reading: v.reading, meaning: v.meaning, example: v.example ?? null,
-      hiragana: v.Hiragana ?? null, exampleTrans: v.exampleTrans ?? null, lessonId, sortOrder,
+      hiragana: v.Hiragana ?? null, exampleTrans: v.exampleTrans ?? null, note: v.note ?? null, lessonId, sortOrder,
     };
     return prisma.vocabularyItem.upsert({
       where: { id: v.id },
@@ -131,6 +147,7 @@ async function seedVocabulary(prisma: PrismaClient, level: Level, file: string, 
     await prisma.vocabularyItem.deleteMany({ where: { id: { in: duplicateIds }, flashcards: { none: {} } } });
     await prisma.vocabularyItem.updateMany({ where: { id: { in: duplicateIds } }, data: { lessonId: null } });
   }
+  await removeOldItems(prisma, level, "vocabulary", placed.map((p) => p.item.id));
   await removeOldLessons(prisma, level, "VOCABULARY", lessons.map((l) => l.id));
   console.log(`  ✓ ${level} vocabulary — ${placed.length} words in ${lessons.length} topic lessons`);
 }
@@ -201,6 +218,7 @@ async function seedKanji(prisma: PrismaClient, level: Level, file: string, theme
     const id = `${lv}-k-${k.character}`;
     return prisma.kanjiItem.upsert({ where: { id }, update: data, create: { id, ...data, examType: "JLPT", level } });
   });
+  await removeOldItems(prisma, level, "kanji", placed.map((p) => `${lv}-k-${p.k.character}`));
   await removeOldLessons(prisma, level, "KANJI", lessons.map((l) => l.id));
   console.log(`  ✓ ${level} kanji — ${placed.length} kanji in ${lessons.length} theme lessons`);
 }
@@ -306,6 +324,11 @@ type MockTest = {
   tests: { no: number; questions: { id: string; section: string; type: string; question: string; passage: string | null; options: string[]; answer: number; explanation: string | null }[] }[];
 };
 
+type ListeningQuestion = {
+  id: string; test: number; type: string; question: string; options: string[]; answer: number; explanation: string;
+  audioUrl: string; transcript: Prisma.InputJsonValue;
+};
+
 async function seedMockTest(prisma: PrismaClient) {
   const { tests } = readData<MockTest>("n5-mock-test.json");
   const rows: QuizRow[] = tests.flatMap((t) =>
@@ -321,8 +344,30 @@ async function seedMockTest(prisma: PrismaClient) {
       isPracticeExam: true, setNumber: t.no, quizSet: `n5-mock-${t.no}`, sortOrder: i,
     })),
   );
-  await upsertQuestions(prisma, rows);
-  console.log(`  ✓ N5 mock tests — ${tests.length} tests, ${rows.length} questions`);
+  // Listening comes last in each test, as on the exam day. Made by `npm run audio:mock`.
+  // Parts 3 and 4 have three answers, so optionD is empty there.
+  const listening = readData<ListeningQuestion[]>("n5-mock-listening.json").map((q, i): QuizRow => ({
+    id: `n5-mock-${q.id}`,
+    question: q.question,
+    optionA: q.options[0], optionB: q.options[1], optionC: q.options[2], optionD: q.options[3] ?? "",
+    correctAnswer: LETTERS[q.answer - 1],
+    explanation: `${q.type} · ${q.explanation}`,
+    audioUrl: q.audioUrl,
+    transcript: q.transcript,
+    examType: "JLPT", level: "N5", contentType: "GRAMMAR",
+    isPracticeExam: true, setNumber: q.test, quizSet: `n5-mock-${q.test}`, sortOrder: 1000 + i,
+  }));
+  await upsertQuestions(prisma, [...rows, ...listening]);
+  console.log(`  ✓ N5 mock tests — ${tests.length} tests, ${rows.length} questions and ${listening.length} listening questions`);
+}
+
+/** The guide of each lesson. A topic split into parts shows its guide in the first part. */
+async function seedGuides(prisma: PrismaClient) {
+  const guides = readData<Record<string, Prisma.InputJsonObject>>("lesson-guides.json");
+  await inBatches(Object.entries(guides), ([key, guide]) =>
+    prisma.lesson.updateMany({ where: { id: key.includes("-vocab-") ? `${key}-1` : key }, data: { guide } }),
+  );
+  console.log(`  ✓ ${Object.keys(guides).length} lesson guides`);
 }
 
 export async function seedN5N4(prisma: PrismaClient) {
@@ -336,5 +381,6 @@ export async function seedN5N4(prisma: PrismaClient) {
   await seedKanji(prisma, "N4", "n4kanji.json", themes);
   await seedGrammar(prisma, "N5");
   await seedGrammar(prisma, "N4");
+  await seedGuides(prisma);
   await seedMockTest(prisma);
 }

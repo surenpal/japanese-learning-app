@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { SpeakButton, SpeakButtons } from "@/components/audio/speak-button";
 import { Poko } from "@/components/brand/poko";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -17,8 +18,8 @@ export type ReviewCard = {
   interval: number;
   lapses: number;
   isNew: boolean;
-  vocabulary?: { word: string; reading: string; meaning: string; example?: string | null; exampleTrans?: string | null } | null;
-  kanji?: { character: string; onyomi?: string | null; kunyomi?: string | null; meaning: string; example?: string | null; exampleTrans?: string | null } | null;
+  vocabulary?: { word: string; reading: string; meaning: string; example?: string | null; hiragana?: string | null; exampleTrans?: string | null } | null;
+  kanji?: { character: string; onyomi?: string | null; kunyomi?: string | null; meaning: string; example?: string | null; hiragana?: string | null; exampleTrans?: string | null } | null;
 };
 
 const TONE: Record<Rating, string> = {
@@ -29,7 +30,7 @@ const TONE: Record<Rating, string> = {
 };
 
 /** Shows the word inside its sentence in bold. */
-function Example({ sentence, word, english }: { sentence: string; word: string; english?: string | null }) {
+function Example({ sentence, reading, word, english }: { sentence: string; reading?: string | null; word: string; english?: string | null }) {
   const at = sentence.indexOf(word);
   return (
     <div className="rounded-2xl bg-paper px-4 py-3">
@@ -37,6 +38,7 @@ function Example({ sentence, word, english }: { sentence: string; word: string; 
         {at < 0 ? sentence : <>{sentence.slice(0, at)}<strong className="underline decoration-brand decoration-4 underline-offset-4">{word}</strong>{sentence.slice(at + word.length)}</>}
       </p>
       {english && <p className="mt-0.5 text-sm text-ink-mute">{english}</p>}
+      <SpeakButtons text={sentence} reading={reading} className="mt-2" />
     </div>
   );
 }
@@ -146,6 +148,7 @@ export function FlashcardReviewer({ cards }: { cards: ReviewCard[] }) {
               <div>
                 {v.reading !== v.word && <p lang="ja" className="text-xl text-ink-soft">{v.reading}</p>}
                 <p className="text-xl font-bold text-ink">{v.meaning}</p>
+                <SpeakButton text={v.word} reading={v.reading} size="md" className="mt-2" />
               </div>
             )}
             {k && (
@@ -155,8 +158,8 @@ export function FlashcardReviewer({ cards }: { cards: ReviewCard[] }) {
                 {k.kunyomi && <p className="text-ink-soft"><span lang="ja">訓 {k.kunyomi}</span></p>}
               </div>
             )}
-            {v?.example && <Example sentence={v.example} word={v.word} english={v.exampleTrans} />}
-            {k?.example && <Example sentence={k.example} word={k.character} english={k.exampleTrans} />}
+            {v?.example && <Example sentence={v.example} reading={v.hiragana} word={v.word} english={v.exampleTrans} />}
+            {k?.example && <Example sentence={k.example} reading={k.hiragana} word={k.character} english={k.exampleTrans} />}
             {sticky && <p className="text-sm text-ink-soft">You have forgotten this one {card.lapses} times. Repeating it more will not help much. Put it in a silly sentence about someone you know, and say that instead.</p>}
           </div>
         ) : (

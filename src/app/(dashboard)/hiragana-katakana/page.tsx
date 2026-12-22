@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import { KanaRules } from "@/components/kana/kana-details";
 import { KanaTrainer } from "@/components/kana/kana-trainer";
+import type { KanaDetails } from "@/components/kana/kana-types";
 import { PageHeader } from "@/components/ui/page-header";
 import { prisma } from "@/lib/db";
 
@@ -16,7 +18,11 @@ export default async function HiraganaKatakanaPage() {
       <PageHeader title="Kana">
         Learn one row, take its quiz, then go on to the next. Hiragana first: it is used in every sentence. Katakana is for words from other languages.
       </PageHeader>
-      <KanaTrainer hiragana={hiragana} katakana={katakana} />
+      <KanaTrainer
+        hiragana={hiragana.map((k) => ({ ...k, details: k.details as KanaDetails | null }))}
+        katakana={katakana.map((k) => ({ ...k, details: k.details as KanaDetails | null }))}
+      />
+      <KanaRules />
     </div>
   );
 }

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Check, Clock, X } from "lucide-react";
 import { Prisma } from "@prisma/client";
+import { AudioQuestion, type TranscriptLine } from "@/components/audio/audio-question";
 import { PokoSays } from "@/components/brand/poko";
 import { Stamp } from "@/components/brand/stamp";
 import { TrapNote } from "@/components/learn/trap-note";
@@ -31,6 +32,12 @@ export default async function ReportPage({ params }: { params: Promise<{ id: str
     orderBy: { createdAt: "desc" },
     omit: { detail: true },
   });
+
+  const heard = await prisma.quizQuestion.findMany({
+    where: { id: { in: detail.rows.filter((x) => x.audioUrl).map((x) => x.id) } },
+    select: { id: true, transcript: true },
+  });
+  const transcripts = new Map(heard.map((q) => [q.id, Array.isArray(q.transcript) ? (q.transcript as unknown as TranscriptLine[]) : []]));
 
   const level = attempt.level ?? "N5";
   const r = analyse(detail.rows);
@@ -125,13 +132,13 @@ export default async function ReportPage({ params }: { params: Promise<{ id: str
 
       <section className="space-y-3">
         <h2 className="font-display text-xl font-black text-ink">Every question</h2>
-        {detail.rows.map((row, i) => <Row key={row.id} row={row} no={i + 1} />)}
+        {detail.rows.map((row, i) => <Row key={row.id} row={row} no={i + 1} transcript={transcripts.get(row.id) ?? []} />)}
       </section>
     </div>
   );
 }
 
-function Row({ row, no }: { row: ExamRow; no: number }) {
+function Row({ row, no, transcript }: { row: ExamRow; no: number; transcript: TranscriptLine[] }) {
   return (
     <details className="group rounded-2xl border border-line bg-surface">
       <summary className="flex items-center gap-3 p-4">
@@ -142,6 +149,7 @@ function Row({ row, no }: { row: ExamRow; no: number }) {
       <div className="space-y-4 border-t border-line p-4">
         {row.passage && <JpText text={row.passage} className="block whitespace-pre-line rounded-xl bg-paper p-4 leading-loose text-ink" />}
         <JpText text={row.question.replace(/【([^】]+)】/g, "**$1**")} className="block whitespace-pre-line font-study text-lg leading-loose text-ink" />
+        {row.audioUrl && <AudioQuestion url={row.audioUrl} transcript={transcript} showTranscript />}
         {row.hint && <p className="text-sm text-ink-mute">{row.hint}</p>}
         <ul className="grid gap-1.5 sm:grid-cols-2">
           {row.options.filter(Boolean).map((o, i) => (

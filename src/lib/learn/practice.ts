@@ -9,7 +9,7 @@ export const isLevel = (s: unknown): s is JLPTLevel => typeof s === "string" && 
 
 export const QUESTION_FIELDS = {
   id: true, question: true, passage: true, optionA: true, optionB: true, optionC: true, optionD: true,
-  correctAnswer: true, explanation: true, contentType: true, level: true, lessonId: true,
+  correctAnswer: true, explanation: true, contentType: true, level: true, lessonId: true, audioUrl: true, transcript: true,
 } as const;
 
 const wordPool = (level: JLPTLevel): Promise<Word[]> =>

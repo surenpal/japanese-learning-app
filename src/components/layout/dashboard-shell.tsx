@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Sidebar } from "@/components/layout/sidebar";
 import { Navbar } from "@/components/layout/navbar";
+import { VoiceCredit } from "@/components/audio/voice-credit";
 import { TabBar } from "@/components/layout/tab-bar";
 
 interface DashboardShellProps {
@@ -24,6 +25,7 @@ export function DashboardShell({ user, locale = "en", children }: DashboardShell
         {/* pb leaves room for the bottom bar and the chat button on phones */}
         <footer className="flex flex-wrap gap-x-5 gap-y-1 px-4 pb-40 text-xs text-ink-mute sm:px-6 lg:px-10 lg:pb-8">
           <Link href="/credits" className="underline underline-offset-2">Sources and credits</Link>
+          <VoiceCredit />
         </footer>
       </div>
       <TabBar user={user} locale={locale} />

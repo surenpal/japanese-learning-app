@@ -9,19 +9,19 @@ datasource db {
 // ─── Auth ────────────────────────────────────────────────────────────────────
 
 model User {
-  id            String    @id @default(cuid())
+  id            String     @id @default(cuid())
   name          String?
-  email         String    @unique
+  email         String     @unique
   emailVerified DateTime?
   image         String?
   password      String?
   // Answers from the welcome questions. onboardedAt is empty until they are answered or skipped.
   goal          String?
   startLevel    JLPTLevel?
-  dailyMinutes  Int       @default(10)
+  dailyMinutes  Int        @default(10)
   onboardedAt   DateTime?
-  createdAt     DateTime  @default(now())
-  updatedAt     DateTime  @updatedAt
+  createdAt     DateTime   @default(now())
+  updatedAt     DateTime   @updatedAt
 
   accounts     Account[]
   sessions     Session[]
@@ -110,6 +110,7 @@ model Lesson {
   level       JLPTLevel?
   contentType ContentType
   order       Int
+  guide       Json? // dialogue, everyday Japanese, mistakes, culture, practice (see src/components/lessons/lesson-guide.tsx)
   createdAt   DateTime    @default(now())
   updatedAt   DateTime    @updatedAt
 
@@ -130,6 +131,7 @@ model VocabularyItem {
   example      String?    @db.Text
   hiragana     String?    @db.Text
   exampleTrans String?    @db.Text
+  note         String?    @db.Text // when and how to use the word, with [漢字|かんじ] furigana
   examType     ExamType
   level        JLPTLevel?
   lessonId     String?
@@ -190,6 +192,7 @@ model KanaItem {
   type      ContentType
   group     String
   order     Int
+  details   Json? // set, mnemonic, look-alikes, notes, example words
 }
 
 // ─── Quizzes ──────────────────────────────────────────────────────────────────
@@ -210,6 +213,9 @@ model QuizQuestion {
   setNumber      Int?
   // Reading passage or document shown above the question (mock tests, review tests)
   passage        String?     @db.Text
+  // Listening questions: the recording's path, and what is said in it (speaker, text, start, end)
+  audioUrl       String?
+  transcript     Json?
   // Named set the question belongs to, e.g. "n5-review-3" or "n5-mock-1"
   quizSet        String?
   // Lesson the question checks (grammar quick checks)

@@ -82,6 +82,7 @@ export function analyse(rows: ExamRow[]) {
 
 /** Where to practise a cause. Speed and empty answers are not a topic, so they lead to the skill. */
 export function practiceHref(level: string, c: { skill: Skill; trap: string | null }) {
+  if (c.skill === "listening") return `/listening?level=${level}`;
   const q = new URLSearchParams({ level, skill: c.skill });
   if (c.trap && !["rushed", "unanswered"].includes(c.trap)) q.set("trap", c.trap);
   return `/coach/practice?${q}`;

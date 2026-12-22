@@ -19,6 +19,7 @@
  */
 import * as fs from "fs";
 import * as path from "path";
+import { applyCorrections } from "./apply-corrections";
 import type { OutGrammar, OutKanji, OutLesson, OutQuiz, OutVocab } from "./build-n3-n2-data";
 
 const ROOT = path.join(__dirname, "..");
@@ -260,6 +261,7 @@ function main() {
   write("n1-kanji.json", kanjiLessons);
   write("n1-grammar.json", grammar.lessons);
   write("n1-grammar-quiz.json", grammar.questions);
+  applyCorrections(["n1"]);
   fs.writeFileSync(CREDITS, buildCredits([...words, ...kanji]));
 
   const count = (ls: { items: unknown[] }[]) => ls.reduce((n, l) => n + l.items.length, 0);

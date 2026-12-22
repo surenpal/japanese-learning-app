@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { SpeakButtons } from "@/components/audio/speak-button";
 import { useRouter } from "next/navigation";
 import { PokoSays } from "@/components/brand/poko";
 import { Button } from "@/components/ui/button";
@@ -124,7 +125,12 @@ export function BuilderGame({ level, sentences: fromServer }: { level: string; s
           </PokoSays>
         )}
         {verdict === "shown" && <PokoSays mood="think">Here is the order. Read it aloud once: <span lang="ja" className="font-bold">{s.chunks.join("")}</span></PokoSays>}
-        {solved && s.reading && <p lang="ja" className="text-ink-mute">{s.reading}</p>}
+        {solved && (
+          <div className="flex items-center gap-3">
+            <SpeakButtons text={s.chunks.join("")} reading={s.reading} />
+            {s.reading && <p lang="ja" className="text-ink-mute">{s.reading}</p>}
+          </div>
+        )}
       </div>
 
       {solved ? (

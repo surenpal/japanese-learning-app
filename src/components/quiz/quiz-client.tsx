@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { SpeakButton } from "@/components/audio/speak-button";
 import { Poko, PokoSays } from "@/components/brand/poko";
 import { TrapNote } from "@/components/learn/trap-note";
 import { Button } from "@/components/ui/button";
@@ -206,7 +207,7 @@ export function QuizClient({
 
       <Card key={`${index}-${q.id}`} className="animate-rise">
         <CardContent className="space-y-6 pt-5 sm:pt-6">
-          <QuestionBody q={q} />
+          <QuestionBody q={q} reveal={revealed} />
           <OptionList q={q} selected={selected} reveal={revealed} onSelect={select} />
         </CardContent>
       </Card>
@@ -216,7 +217,7 @@ export function QuizClient({
           <div className="animate-rise space-y-4">
             <PokoSays mood={correct ? (row >= 5 ? "cheer" : "happy") : "oops"}>
               <p>{correct ? RIGHT_ROW[row] ?? pick(RIGHT, index) : pick(WRONG, index)}</p>
-              {q.explanation && <p className="mt-2 font-bold"><JpText text={q.explanation} /></p>}
+              {q.explanation && <p className="mt-2 flex items-center gap-2.5 font-bold">{q.say && <SpeakButton {...q.say} />}<JpText text={q.explanation} /></p>}
               {!correct && <TrapNote trap={trap} className="mt-3 border-t border-line pt-3" />}
               {!correct && q.lessonId && q.level && q.lessonId !== lessonId && (
                 <Link href={`/jlpt/${q.level.toLowerCase()}/grammar/${q.lessonId}`} target="_blank" className="mt-3 inline-block font-bold underline decoration-brand decoration-2 underline-offset-4">

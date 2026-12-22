@@ -131,7 +131,7 @@ export default async function LevelPage({ params }: Props) {
             </TestRow>
           )}
           {mockSets.length > 0 && (
-            <TestRow title="Mock tests" text="Vocabulary, grammar and reading in the order of the real exam">
+            <TestRow title="Mock tests" text="Timed like the real exam, with a report on every lost point">
               {mockSets.map((s) => (
                 <Button key={s} variant="ink" size="sm" asChild>
                   <Link href={`/coach/test/${s}`}>Mock test {setNo(s)}</Link>

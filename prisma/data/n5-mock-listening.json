@@ -1,0 +1,4728 @@
+[
+ {
+  "id": "T1-listening-M1-01",
+  "test": 1,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "たまご と パン",
+   "たまご だけ",
+   "ぎゅうにゅう と パン",
+   "たまご と ぎゅうにゅう"
+  ],
+  "answer": 4,
+  "explanation": "She asks for eggs, then adds milk (ぎゅうにゅうも). Bread is the trap: まだありますから means there is still some at home.",
+  "audioUrl": "/audio/mock/T1-listening-M1-01.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 何を 買いますか。",
+    "start": 3.32,
+    "end": 5.52
+   },
+   {
+    "speaker": "F",
+    "text": "すみません、スーパーで たまごを 買って きて ください。",
+    "start": 7.12,
+    "end": 10.79
+   },
+   {
+    "speaker": "M",
+    "text": "たまごだけですか。",
+    "start": 11.24,
+    "end": 12.4
+   },
+   {
+    "speaker": "F",
+    "text": "あ、ぎゅうにゅうも おねがいします。パンは まだ ありますから、いいです。",
+    "start": 12.85,
+    "end": 17.82
+   },
+   {
+    "speaker": "M",
+    "text": "わかりました。",
+    "start": 18.27,
+    "end": 19.14
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 何を 買いますか。",
+    "start": 20.49,
+    "end": 22.68
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M1-02",
+  "test": 1,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "9:30",
+   "8:30",
+   "9:00",
+   "8:00"
+  ],
+  "answer": 2,
+  "explanation": "The test starts at 9:00, but the teacher asks them to come by 8:30 (八時半までに).",
+  "audioUrl": "/audio/mock/T1-listening-M1-02.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "先生と 学生が 話して います。",
+    "start": 0,
+    "end": 2.56
+   },
+   {
+    "speaker": "N",
+    "text": "学生は あした 何時までに 学校へ 来ますか。",
+    "start": 2.96,
+    "end": 6.19
+   },
+   {
+    "speaker": "F",
+    "text": "あしたは テストですから、いつもより はやく 来て ください。テストは 九時からですが、八時半までに 来て ください。",
+    "start": 7.79,
+    "end": 15.65
+   },
+   {
+    "speaker": "M",
+    "text": "はい、八時半ですね。",
+    "start": 16.1,
+    "end": 17.77
+   },
+   {
+    "speaker": "N",
+    "text": "学生は あした 何時までに 学校へ 来ますか。",
+    "start": 19.12,
+    "end": 22.35
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M1-03",
+  "test": 1,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "飲みもの",
+   "おべんとう",
+   "飲みもの と おかし",
+   "おかし"
+  ],
+  "answer": 1,
+  "explanation": "He asks her to bring drinks. She offers snacks too, but Yamashita is bringing those.",
+  "audioUrl": "/audio/mock/T1-listening-M1-03.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の 学生と 女の 学生が 話して います。",
+    "start": 0,
+    "end": 3.42
+   },
+   {
+    "speaker": "N",
+    "text": "女の 学生は あした 何を もって 行きますか。",
+    "start": 3.82,
+    "end": 6.92
+   },
+   {
+    "speaker": "M",
+    "text": "あしたの ピクニック、ぼくは おべんとうを もって 行きます。マリアさんは 飲みものを おねがいします。",
+    "start": 8.52,
+    "end": 13.71
+   },
+   {
+    "speaker": "F",
+    "text": "いいですよ。おかしも もって 行きましょうか。",
+    "start": 14.16,
+    "end": 17.15
+   },
+   {
+    "speaker": "M",
+    "text": "おかしは 山下さんが もって 来ますから、だいじょうぶです。",
+    "start": 17.6,
+    "end": 20.93
+   },
+   {
+    "speaker": "F",
+    "text": "わかりました。",
+    "start": 21.38,
+    "end": 22.39
+   },
+   {
+    "speaker": "N",
+    "text": "女の 学生は あした 何を もって 行きますか。",
+    "start": 23.74,
+    "end": 26.83
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M1-04",
+  "test": 1,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "大きい 白い シャツ",
+   "小さい 白い シャツ",
+   "大きい あおい シャツ",
+   "小さい あおい シャツ"
+  ],
+  "answer": 3,
+  "explanation": "The white shirt is too small. The shop has a bigger one only in blue, and she takes it (それをください).",
+  "audioUrl": "/audio/mock/T1-listening-M1-04.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "店で 女の人と 店の 人が 話して います。",
+    "start": 0,
+    "end": 3.29
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は どの シャツを 買いますか。",
+    "start": 3.69,
+    "end": 6.18
+   },
+   {
+    "speaker": "F",
+    "text": "その 白い シャツを 見せて ください。",
+    "start": 7.78,
+    "end": 10.04
+   },
+   {
+    "speaker": "M",
+    "text": "はい、どうぞ。",
+    "start": 10.49,
+    "end": 11.74
+   },
+   {
+    "speaker": "F",
+    "text": "うーん、ちょっと 小さいですね。もう 少し 大きいのは ありますか。",
+    "start": 12.19,
+    "end": 16.94
+   },
+   {
+    "speaker": "M",
+    "text": "白は ありませんが、あおなら あります。",
+    "start": 17.39,
+    "end": 19.67
+   },
+   {
+    "speaker": "F",
+    "text": "じゃ、それを ください。",
+    "start": 20.12,
+    "end": 21.99
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は どの シャツを 買いますか。",
+    "start": 23.34,
+    "end": 25.83
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M1-05",
+  "test": 1,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "会ぎに 出ます。",
+   "会ぎの へやを そうじします。",
+   "てがみを 出します。",
+   "てがみを 書きます。"
+  ],
+  "answer": 2,
+  "explanation": "She mentions the letter first, but then agrees that he should clean before the one o'clock meeting (そうじを先に).",
+  "audioUrl": "/audio/mock/T1-listening-M1-05.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "会社で 女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 3.51
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は はじめに 何を しますか。",
+    "start": 3.91,
+    "end": 6.54
+   },
+   {
+    "speaker": "F",
+    "text": "山下さん、この てがみを 出して きて ください。それから、会ぎの へやの そうじを おねがいします。",
+    "start": 8.14,
+    "end": 15.25
+   },
+   {
+    "speaker": "M",
+    "text": "はい。あ、でも 会ぎは 一時からですね。先に そうじを しましょうか。",
+    "start": 15.7,
+    "end": 20.12
+   },
+   {
+    "speaker": "F",
+    "text": "そうですね。じゃ、そうじを 先に おねがいします。",
+    "start": 20.57,
+    "end": 24.73
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は はじめに 何を しますか。",
+    "start": 26.08,
+    "end": 28.72
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M1-06",
+  "test": 1,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "駅の 南口",
+   "えいがかんの 中",
+   "えいがかんの まえ",
+   "駅の 北口"
+  ],
+  "answer": 4,
+  "explanation": "In front of the cinema is crowded, so they choose the north exit of the station (駅の北口).",
+  "audioUrl": "/audio/mock/T1-listening-M1-06.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 2.91
+   },
+   {
+    "speaker": "N",
+    "text": "二人は どこで 会いますか。",
+    "start": 3.31,
+    "end": 5.15
+   },
+   {
+    "speaker": "M",
+    "text": "あしたの えいが、どこで 会いましょうか。",
+    "start": 6.75,
+    "end": 8.91
+   },
+   {
+    "speaker": "F",
+    "text": "えいがかんの まえは 人が 多いですから、駅の 北口は どうですか。",
+    "start": 9.36,
+    "end": 14.08
+   },
+   {
+    "speaker": "M",
+    "text": "北口ですね。わかりました。",
+    "start": 14.53,
+    "end": 16.6
+   },
+   {
+    "speaker": "N",
+    "text": "二人は どこで 会いますか。",
+    "start": 17.95,
+    "end": 19.78
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M1-07",
+  "test": 1,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "21ページ",
+   "22ページ",
+   "20ページ",
+   "20ページ と 21ページ"
+  ],
+  "answer": 3,
+  "explanation": "Page 21 is for next week. Today it is only page 20 (二十ページだけ).",
+  "audioUrl": "/audio/mock/T1-listening-M1-07.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "先生が 話して います。",
+    "start": 0,
+    "end": 1.9
+   },
+   {
+    "speaker": "N",
+    "text": "学生は きょう、何ページの しゅくだいを しますか。",
+    "start": 2.3,
+    "end": 5.83
+   },
+   {
+    "speaker": "F",
+    "text": "きょうの しゅくだいは 二十ページです。二十一ページは 来週 します。二十ページだけ して ください。",
+    "start": 7.43,
+    "end": 14.33
+   },
+   {
+    "speaker": "N",
+    "text": "学生は きょう、何ページの しゅくだいを しますか。",
+    "start": 15.68,
+    "end": 19.21
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M1-01",
+  "test": 2,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "電車",
+   "バス",
+   "タクシー",
+   "じてんしゃ"
+  ],
+  "answer": 1,
+  "explanation": "The bus takes too long, so he comes by train (電車で行きます). He walks only from the station.",
+  "audioUrl": "/audio/mock/T2-listening-M1-01.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 何で 行きますか。",
+    "start": 3.32,
+    "end": 5.46
+   },
+   {
+    "speaker": "F",
+    "text": "あしたは 何で 来ますか。バスですか。",
+    "start": 7.06,
+    "end": 9.71
+   },
+   {
+    "speaker": "M",
+    "text": "バスは 時間が かかりますから、電車で 行きます。",
+    "start": 10.16,
+    "end": 13.04
+   },
+   {
+    "speaker": "F",
+    "text": "駅から ここまでは あるいて 十分ですよ。",
+    "start": 13.49,
+    "end": 16.24
+   },
+   {
+    "speaker": "M",
+    "text": "わかりました。",
+    "start": 16.69,
+    "end": 17.56
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 何で 行きますか。",
+    "start": 18.91,
+    "end": 21.04
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M1-02",
+  "test": 2,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "テニス",
+   "べんきょう",
+   "アルバイト",
+   "かいもの"
+  ],
+  "answer": 3,
+  "explanation": "He invites her to play tennis, but today she has her part-time job. Tennis is tomorrow.",
+  "audioUrl": "/audio/mock/T2-listening-M1-02.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の 学生と 女の 学生が 話して います。",
+    "start": 0,
+    "end": 3.42
+   },
+   {
+    "speaker": "N",
+    "text": "女の 学生は きょう 何を しますか。",
+    "start": 3.82,
+    "end": 6.45
+   },
+   {
+    "speaker": "M",
+    "text": "きょう、いっしょに テニスを しませんか。",
+    "start": 8.05,
+    "end": 10.36
+   },
+   {
+    "speaker": "F",
+    "text": "すみません、きょうは アルバイトが あります。あしたは どうですか。",
+    "start": 10.81,
+    "end": 15.25
+   },
+   {
+    "speaker": "M",
+    "text": "いいですよ。じゃ、あした。",
+    "start": 15.7,
+    "end": 17.59
+   },
+   {
+    "speaker": "N",
+    "text": "女の 学生は きょう 何を しますか。",
+    "start": 18.94,
+    "end": 21.56
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M1-03",
+  "test": 2,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "300円",
+   "360円",
+   "120円",
+   "380円"
+  ],
+  "answer": 2,
+  "explanation": "One apple is 120 yen and he buys three, so he pays 360 yen.",
+  "audioUrl": "/audio/mock/T2-listening-M1-03.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "店で 男の人と 店の 人が 話して います。",
+    "start": 0,
+    "end": 3.35
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は いくら はらいますか。",
+    "start": 3.75,
+    "end": 6.02
+   },
+   {
+    "speaker": "M",
+    "text": "この りんごは 一つ いくらですか。",
+    "start": 7.62,
+    "end": 9.73
+   },
+   {
+    "speaker": "F",
+    "text": "一つ 百二十円です。",
+    "start": 10.18,
+    "end": 12.46
+   },
+   {
+    "speaker": "M",
+    "text": "じゃ、三つ ください。",
+    "start": 12.91,
+    "end": 14.41
+   },
+   {
+    "speaker": "F",
+    "text": "はい、三百六十円です。",
+    "start": 14.86,
+    "end": 17.26
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は いくら はらいますか。",
+    "start": 18.61,
+    "end": 20.88
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M1-04",
+  "test": 2,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "あかい 本 と ノート",
+   "あおい 本 と ノート",
+   "あかい 本 と ノート と じしょ",
+   "あかい 本 と じしょ"
+  ],
+  "answer": 1,
+  "explanation": "She asks for the red book and the notebook. The blue book and the dictionary are not needed (いりません).",
+  "audioUrl": "/audio/mock/T2-listening-M1-04.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "先生と 学生が 話して います。",
+    "start": 0,
+    "end": 2.56
+   },
+   {
+    "speaker": "N",
+    "text": "学生は あした 何を もって 来ますか。",
+    "start": 2.96,
+    "end": 5.52
+   },
+   {
+    "speaker": "F",
+    "text": "あしたは あおい 本は いりません。あかい 本と ノートを もって 来て ください。",
+    "start": 7.12,
+    "end": 11.99
+   },
+   {
+    "speaker": "M",
+    "text": "じしょも いりますか。",
+    "start": 12.44,
+    "end": 13.58
+   },
+   {
+    "speaker": "F",
+    "text": "じしょは いりません。",
+    "start": 14.03,
+    "end": 15.39
+   },
+   {
+    "speaker": "N",
+    "text": "学生は あした 何を もって 来ますか。",
+    "start": 16.74,
+    "end": 19.3
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M1-05",
+  "test": 2,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "4:00",
+   "2:00",
+   "3:00",
+   "3:30"
+  ],
+  "answer": 4,
+  "explanation": "Kawaguchi's meeting ends at 3:00, but he says he will call again around 3:30 (三時半ごろ).",
+  "audioUrl": "/audio/mock/T2-listening-M1-05.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "会社に 電話が かかりました。",
+    "start": 0,
+    "end": 2.15
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 何時ごろ また 電話を しますか。",
+    "start": 2.55,
+    "end": 5.69
+   },
+   {
+    "speaker": "M",
+    "text": "もしもし、山下ですが、川口さんは いますか。",
+    "start": 7.29,
+    "end": 10.77
+   },
+   {
+    "speaker": "F",
+    "text": "すみません、川口は いま 会ぎ中です。三時に おわります。",
+    "start": 11.22,
+    "end": 16.28
+   },
+   {
+    "speaker": "M",
+    "text": "そうですか。じゃ、三時半ごろ また 電話します。",
+    "start": 16.73,
+    "end": 19.9
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 何時ごろ また 電話を しますか。",
+    "start": 21.25,
+    "end": 24.39
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M1-06",
+  "test": 2,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "いすの 下",
+   "つくえの 下",
+   "つくえの 上",
+   "いすの 上"
+  ],
+  "answer": 2,
+  "explanation": "Not on the chair. She tells him to put it under the desk (つくえの下).",
+  "audioUrl": "/audio/mock/T2-listening-M1-06.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は どこに かばんを おきますか。",
+    "start": 3.32,
+    "end": 6.04
+   },
+   {
+    "speaker": "F",
+    "text": "かばんは いすの 上に おかないで ください。つくえの 下に おいて ください。",
+    "start": 7.64,
+    "end": 12.38
+   },
+   {
+    "speaker": "M",
+    "text": "はい、わかりました。",
+    "start": 12.83,
+    "end": 14.29
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は どこに かばんを おきますか。",
+    "start": 15.64,
+    "end": 18.36
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M1-07",
+  "test": 2,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "ラーメン",
+   "パン",
+   "すし",
+   "カレー"
+  ],
+  "answer": 3,
+  "explanation": "He ate ramen yesterday, so きょうはちょっと… politely says no. They agree on sushi.",
+  "audioUrl": "/audio/mock/T2-listening-M1-07.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 2.91
+   },
+   {
+    "speaker": "N",
+    "text": "二人は 何を 食べますか。",
+    "start": 3.31,
+    "end": 5.2
+   },
+   {
+    "speaker": "M",
+    "text": "おなかが すきましたね。何を 食べましょうか。",
+    "start": 6.8,
+    "end": 9.45
+   },
+   {
+    "speaker": "F",
+    "text": "ラーメンは どうですか。",
+    "start": 9.9,
+    "end": 11.39
+   },
+   {
+    "speaker": "M",
+    "text": "きのう 食べましたから、きょうは ちょっと…。すしは どうですか。",
+    "start": 11.84,
+    "end": 15.33
+   },
+   {
+    "speaker": "F",
+    "text": "いいですね。そう しましょう。",
+    "start": 15.78,
+    "end": 17.87
+   },
+   {
+    "speaker": "N",
+    "text": "二人は 何を 食べますか。",
+    "start": 19.22,
+    "end": 21.11
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M1-01",
+  "test": 3,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "手を あらいます。",
+   "おふろに 入ります。",
+   "ごはんを 食べます。",
+   "ねます。"
+  ],
+  "answer": 1,
+  "explanation": "先に means first: wash your hands, and after that (それから) eat.",
+  "audioUrl": "/audio/mock/T3-listening-M1-01.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "お母さんと 男の子が 話して います。",
+    "start": 0,
+    "end": 2.71
+   },
+   {
+    "speaker": "N",
+    "text": "男の子は はじめに 何を しますか。",
+    "start": 3.11,
+    "end": 5.66
+   },
+   {
+    "speaker": "F",
+    "text": "先に 手を あらって ください。それから、ごはんを 食べましょう。",
+    "start": 7.26,
+    "end": 11.69
+   },
+   {
+    "speaker": "M",
+    "text": "はい。",
+    "start": 12.14,
+    "end": 12.65
+   },
+   {
+    "speaker": "N",
+    "text": "男の子は はじめに 何を しますか。",
+    "start": 14,
+    "end": 16.55
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M1-02",
+  "test": 3,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "2ばん",
+   "1ばん",
+   "4ばん",
+   "3ばん"
+  ],
+  "answer": 4,
+  "explanation": "The station worker says train number 3 (三ばん). 二つ目 means the second stop, not the second train.",
+  "audioUrl": "/audio/mock/T3-listening-M1-02.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "駅で 女の人と 駅の 人が 話して います。",
+    "start": 0,
+    "end": 3.29
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は 何ばんの 電車に のりますか。",
+    "start": 3.69,
+    "end": 6.61
+   },
+   {
+    "speaker": "F",
+    "text": "すみません、みどり駅へ 行きたいんですが…。",
+    "start": 8.21,
+    "end": 11.38
+   },
+   {
+    "speaker": "M",
+    "text": "三ばんの 電車に のって ください。二つ目の 駅です。",
+    "start": 11.83,
+    "end": 15.05
+   },
+   {
+    "speaker": "F",
+    "text": "三ばんですね。ありがとうございます。",
+    "start": 15.5,
+    "end": 18.46
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は 何ばんの 電車に のりますか。",
+    "start": 19.81,
+    "end": 22.74
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M1-03",
+  "test": 3,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "8まい",
+   "5まい",
+   "4まい",
+   "6まい"
+  ],
+  "answer": 4,
+  "explanation": "He first says five, then corrects himself to six (六まい).",
+  "audioUrl": "/audio/mock/T3-listening-M1-03.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "ゆうびんきょくで 男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 3.84
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は きってを 何まい 買いますか。",
+    "start": 4.24,
+    "end": 7.03
+   },
+   {
+    "speaker": "M",
+    "text": "すみません、この きってを 五まい ください。あ、すみません、六まい おねがいします。",
+    "start": 8.63,
+    "end": 13.67
+   },
+   {
+    "speaker": "F",
+    "text": "はい、六まいですね。",
+    "start": 14.12,
+    "end": 15.96
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は きってを 何まい 買いますか。",
+    "start": 17.31,
+    "end": 20.11
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M1-04",
+  "test": 3,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "セーター と コート",
+   "セーター",
+   "シャツ",
+   "コート"
+  ],
+  "answer": 1,
+  "explanation": "He tells her to wear a coat. She decides on a sweater and a coat (セーターとコート).",
+  "audioUrl": "/audio/mock/T3-listening-M1-04.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は あした 何を きますか。",
+    "start": 3.32,
+    "end": 5.7
+   },
+   {
+    "speaker": "F",
+    "text": "あしたは さむいですか。",
+    "start": 7.3,
+    "end": 8.81
+   },
+   {
+    "speaker": "M",
+    "text": "ええ、とても さむいですよ。コートを きて ください。",
+    "start": 9.26,
+    "end": 12.62
+   },
+   {
+    "speaker": "F",
+    "text": "そうですね。じゃ、セーターと コートを きます。",
+    "start": 13.07,
+    "end": 16.85
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は あした 何を きますか。",
+    "start": 18.2,
+    "end": 20.58
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M1-05",
+  "test": 3,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "ノート",
+   "こくばん",
+   "かみ",
+   "本"
+  ],
+  "answer": 3,
+  "explanation": "Not in the notebook (ノートに書かないで). They should write on this paper (このかみに).",
+  "audioUrl": "/audio/mock/T3-listening-M1-05.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "先生と 学生が 話して います。",
+    "start": 0,
+    "end": 2.56
+   },
+   {
+    "speaker": "N",
+    "text": "学生は どこに さくぶんを 書きますか。",
+    "start": 2.96,
+    "end": 5.63
+   },
+   {
+    "speaker": "F",
+    "text": "さくぶんは あしたまでに 出して ください。ノートに 書かないで、この かみに 書いて ください。",
+    "start": 7.23,
+    "end": 13.34
+   },
+   {
+    "speaker": "M",
+    "text": "はい、わかりました。",
+    "start": 13.79,
+    "end": 15.25
+   },
+   {
+    "speaker": "N",
+    "text": "学生は どこに さくぶんを 書きますか。",
+    "start": 16.6,
+    "end": 19.27
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M1-06",
+  "test": 3,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "10:50",
+   "10:40",
+   "10:05",
+   "10:15"
+  ],
+  "answer": 2,
+  "explanation": "10:15 is the usual time, but today is Sunday, so the bus is at 10:40.",
+  "audioUrl": "/audio/mock/T3-listening-M1-06.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "バスていで 男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 3.58
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 何時の バスに のりますか。",
+    "start": 3.98,
+    "end": 6.74
+   },
+   {
+    "speaker": "M",
+    "text": "すみません、つぎの バスは 何時ですか。",
+    "start": 8.34,
+    "end": 10.79
+   },
+   {
+    "speaker": "F",
+    "text": "十時十五分です。でも、日よう日は 十時四十分ですよ。",
+    "start": 11.24,
+    "end": 16.22
+   },
+   {
+    "speaker": "M",
+    "text": "あ、きょうは 日よう日ですね。じゃ、十時四十分ですね。",
+    "start": 16.67,
+    "end": 20.65
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 何時の バスに のりますか。",
+    "start": 22,
+    "end": 24.75
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M1-07",
+  "test": 3,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "ゆうびんきょく",
+   "駅",
+   "ぎんこう",
+   "デパート"
+  ],
+  "answer": 3,
+  "explanation": "先に marks what comes first: the bank. The post office is after that, and the department store is tomorrow.",
+  "audioUrl": "/audio/mock/T3-listening-M1-07.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は きょう はじめに どこへ 行きますか。",
+    "start": 3.32,
+    "end": 6.35
+   },
+   {
+    "speaker": "F",
+    "text": "先に ぎんこうへ 行って、それから ゆうびんきょくへ 行きます。",
+    "start": 7.95,
+    "end": 11.99
+   },
+   {
+    "speaker": "M",
+    "text": "デパートは？",
+    "start": 12.44,
+    "end": 13.4
+   },
+   {
+    "speaker": "F",
+    "text": "デパートは あしたに します。",
+    "start": 13.85,
+    "end": 15.67
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は きょう はじめに どこへ 行きますか。",
+    "start": 17.02,
+    "end": 20.05
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M1-01",
+  "test": 4,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "くだもの",
+   "おかし",
+   "ケーキ",
+   "飲みもの"
+  ],
+  "answer": 1,
+  "explanation": "There are enough drinks and her mother is making the cake, so she asks him for fruit (くだもの).",
+  "audioUrl": "/audio/mock/T4-listening-M1-01.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が パーティーの ことを 話して います。",
+    "start": 0,
+    "end": 3.95
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 何を もって 行きますか。",
+    "start": 4.35,
+    "end": 6.86
+   },
+   {
+    "speaker": "F",
+    "text": "あしたの パーティー、飲みものは たくさん ありますから、もって 来ないで ください。",
+    "start": 8.46,
+    "end": 13.68
+   },
+   {
+    "speaker": "M",
+    "text": "じゃ、ケーキを もって 行きましょうか。",
+    "start": 14.13,
+    "end": 16.27
+   },
+   {
+    "speaker": "F",
+    "text": "ケーキは 母が つくります。くだものを おねがいします。",
+    "start": 16.72,
+    "end": 20.6
+   },
+   {
+    "speaker": "M",
+    "text": "わかりました。",
+    "start": 21.05,
+    "end": 21.91
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 何を もって 行きますか。",
+    "start": 23.26,
+    "end": 25.78
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M1-02",
+  "test": 4,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "金よう日",
+   "木よう日",
+   "水よう日",
+   "火よう日"
+  ],
+  "answer": 2,
+  "explanation": "The hospital is closed on Wednesday, so she will come on Thursday (木よう日).",
+  "audioUrl": "/audio/mock/T4-listening-M1-02.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "びょういんで 男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 3.51
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は 何よう日に びょういんへ 来ますか。",
+    "start": 3.91,
+    "end": 6.94
+   },
+   {
+    "speaker": "M",
+    "text": "この びょういんは 水よう日が 休みです。",
+    "start": 8.54,
+    "end": 10.7
+   },
+   {
+    "speaker": "F",
+    "text": "そうですか。じゃ、木よう日に 来ます。",
+    "start": 11.15,
+    "end": 14.46
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は 何よう日に びょういんへ 来ますか。",
+    "start": 15.81,
+    "end": 18.84
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M1-03",
+  "test": 4,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "一つ",
+   "三つ",
+   "四つ",
+   "二つ"
+  ],
+  "answer": 4,
+  "explanation": "He orders one cake, then changes it to two (ケーキも二つ).",
+  "audioUrl": "/audio/mock/T4-listening-M1-03.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "きっさてんで 男の人と 店の 人が 話して います。",
+    "start": 0,
+    "end": 3.64
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は ケーキを いくつ たのみますか。",
+    "start": 4.04,
+    "end": 6.85
+   },
+   {
+    "speaker": "M",
+    "text": "すみません、コーヒーを 二つと ケーキを 一つ ください。",
+    "start": 8.45,
+    "end": 11.56
+   },
+   {
+    "speaker": "F",
+    "text": "はい。",
+    "start": 12.01,
+    "end": 12.52
+   },
+   {
+    "speaker": "M",
+    "text": "あ、ケーキも 二つ おねがいします。",
+    "start": 12.97,
+    "end": 15.36
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は ケーキを いくつ たのみますか。",
+    "start": 16.71,
+    "end": 19.52
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M1-04",
+  "test": 4,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "本を かえします。",
+   "本を かります。",
+   "しゅくだいを します。",
+   "しんぶんを 読みます。"
+  ],
+  "answer": 1,
+  "explanation": "She will return books first, and after that (それから) do homework. Borrowing books is what he will do.",
+  "audioUrl": "/audio/mock/T4-listening-M1-04.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の 学生と 男の 学生が 話して います。",
+    "start": 0,
+    "end": 3.43
+   },
+   {
+    "speaker": "N",
+    "text": "女の 学生は としょかんで はじめに 何を しますか。",
+    "start": 3.83,
+    "end": 7.38
+   },
+   {
+    "speaker": "F",
+    "text": "としょかんで 本を かえして、それから しゅくだいを します。",
+    "start": 8.98,
+    "end": 12.73
+   },
+   {
+    "speaker": "M",
+    "text": "ぼくも 本を かりに 行きます。いっしょに 行きましょう。",
+    "start": 13.18,
+    "end": 16.04
+   },
+   {
+    "speaker": "N",
+    "text": "女の 学生は としょかんで はじめに 何を しますか。",
+    "start": 17.39,
+    "end": 20.93
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M1-05",
+  "test": 4,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "入口の 中",
+   "へやの 中",
+   "二かい",
+   "外"
+  ],
+  "answer": 4,
+  "explanation": "Photos are not allowed in the room. She tells him to take them outside (外でとってください).",
+  "audioUrl": "/audio/mock/T4-listening-M1-05.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "びじゅつかんで 女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 3.71
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は どこで しゃしんを とりますか。",
+    "start": 4.11,
+    "end": 6.87
+   },
+   {
+    "speaker": "F",
+    "text": "すみません、この へやの 中で しゃしんを とらないで ください。外で とって ください。",
+    "start": 8.47,
+    "end": 14.32
+   },
+   {
+    "speaker": "M",
+    "text": "あ、すみません。",
+    "start": 14.77,
+    "end": 15.91
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は どこで しゃしんを とりますか。",
+    "start": 17.26,
+    "end": 20.02
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M1-06",
+  "test": 4,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "みじかい 白い かさ",
+   "長い 白い かさ",
+   "長い くろい かさ",
+   "みじかい くろい かさ"
+  ],
+  "answer": 3,
+  "explanation": "Hers is the long black one. The umbrella he picks up first is a short one.",
+  "audioUrl": "/audio/mock/T4-listening-M1-06.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 2.91
+   },
+   {
+    "speaker": "N",
+    "text": "女の人の かさは どれですか。",
+    "start": 3.31,
+    "end": 5.53
+   },
+   {
+    "speaker": "M",
+    "text": "マリアさんの かさは どれですか。",
+    "start": 7.13,
+    "end": 8.88
+   },
+   {
+    "speaker": "F",
+    "text": "あの 長い くろい かさです。",
+    "start": 9.33,
+    "end": 11.56
+   },
+   {
+    "speaker": "M",
+    "text": "これですか。",
+    "start": 12.01,
+    "end": 12.8
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、それは みじかいでしょう。その となりのです。",
+    "start": 13.25,
+    "end": 17.13
+   },
+   {
+    "speaker": "N",
+    "text": "女の人の かさは どれですか。",
+    "start": 18.48,
+    "end": 20.7
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M1-07",
+  "test": 4,
+  "mondai": 1,
+  "type": "Task-based comprehension 課題理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "こうえん",
+   "学校の 前",
+   "バスの 中",
+   "駅"
+  ],
+  "answer": 2,
+  "explanation": "They go to the park by bus, but by 9:00 they must be in front of the school.",
+  "audioUrl": "/audio/mock/T4-listening-M1-07.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "先生が 学生に 話して います。",
+    "start": 0,
+    "end": 2.54
+   },
+   {
+    "speaker": "N",
+    "text": "学生は あした 九時までに どこへ 行きますか。",
+    "start": 2.94,
+    "end": 5.89
+   },
+   {
+    "speaker": "F",
+    "text": "あしたは 学校の 前に あつまって、バスで こうえんへ 行きます。九時までに 学校の 前に 来て ください。",
+    "start": 7.49,
+    "end": 14.63
+   },
+   {
+    "speaker": "N",
+    "text": "学生は あした 九時までに どこへ 行きますか。",
+    "start": 15.98,
+    "end": 18.93
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M2-01",
+  "test": 1,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "本を 読みました。",
+   "かいものを しました。",
+   "えいがを 見ました。",
+   "友だちに 会いました。"
+  ],
+  "answer": 1,
+  "explanation": "He planned to see a film (つもりでしたが), but it rained, so he read a book at home.",
+  "audioUrl": "/audio/mock/T1-listening-M2-01.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は きのう 何を しましたか。",
+    "start": 3.32,
+    "end": 5.9
+   },
+   {
+    "speaker": "F",
+    "text": "きのうは 何を しましたか。",
+    "start": 7.5,
+    "end": 9.35
+   },
+   {
+    "speaker": "M",
+    "text": "友だちと えいがを 見に 行く つもりでしたが、雨でしたから、うちで 本を 読みました。",
+    "start": 9.8,
+    "end": 14.75
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は きのう 何を しましたか。",
+    "start": 16.1,
+    "end": 18.68
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M2-02",
+  "test": 1,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "8月8日",
+   "8月4日",
+   "4月4日",
+   "4月8日"
+  ],
+  "answer": 4,
+  "explanation": "Her birthday is April 8 (四月八日, しがつようか). August 4 is his.",
+  "audioUrl": "/audio/mock/T1-listening-M2-02.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 2.91
+   },
+   {
+    "speaker": "N",
+    "text": "女の人の たんじょうびは いつですか。",
+    "start": 3.31,
+    "end": 5.85
+   },
+   {
+    "speaker": "M",
+    "text": "マリアさんの たんじょうびは いつですか。",
+    "start": 7.45,
+    "end": 9.46
+   },
+   {
+    "speaker": "F",
+    "text": "四月八日です。",
+    "start": 9.91,
+    "end": 11.34
+   },
+   {
+    "speaker": "M",
+    "text": "そうですか。ぼくは 八月四日です。",
+    "start": 11.79,
+    "end": 14.24
+   },
+   {
+    "speaker": "N",
+    "text": "女の人の たんじょうびは いつですか。",
+    "start": 15.59,
+    "end": 18.13
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M2-03",
+  "test": 1,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "5人",
+   "4人",
+   "6人",
+   "3人"
+  ],
+  "answer": 2,
+  "explanation": "Father, mother, older sister and himself: four people. The dog is not counted.",
+  "audioUrl": "/audio/mock/T1-listening-M2-03.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "男の人の かぞくは 何人ですか。",
+    "start": 3.32,
+    "end": 5.91
+   },
+   {
+    "speaker": "F",
+    "text": "ごかぞくは 何人ですか。",
+    "start": 7.51,
+    "end": 9.33
+   },
+   {
+    "speaker": "M",
+    "text": "父と 母と あねと ぼくの 四人です。あ、いぬも います。",
+    "start": 9.78,
+    "end": 13.34
+   },
+   {
+    "speaker": "N",
+    "text": "男の人の かぞくは 何人ですか。",
+    "start": 14.69,
+    "end": 17.28
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M2-04",
+  "test": 1,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "アルバイトが あったからです。",
+   "かぜを ひいたからです。",
+   "お母さんが びょうきだったからです。",
+   "雨だったからです。"
+  ],
+  "answer": 3,
+  "explanation": "It was not a cold. Her mother was ill, and she went to the hospital with her.",
+  "audioUrl": "/audio/mock/T1-listening-M2-04.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 2.91
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は どうして きのう 学校を 休みましたか。",
+    "start": 3.31,
+    "end": 6.82
+   },
+   {
+    "speaker": "M",
+    "text": "きのうは どうして 休みましたか。かぜですか。",
+    "start": 8.42,
+    "end": 11.14
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、かぜでは ありません。母が びょうきでしたから、いっしょに びょういんへ 行きました。",
+    "start": 11.59,
+    "end": 17.97
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は どうして きのう 学校を 休みましたか。",
+    "start": 19.32,
+    "end": 22.83
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M2-05",
+  "test": 1,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "ジュース",
+   "おちゃ",
+   "ぎゅうにゅう",
+   "コーヒー"
+  ],
+  "answer": 2,
+  "explanation": "いつもおちゃです: it is always tea. Juice is only sometimes, on Sundays.",
+  "audioUrl": "/audio/mock/T1-listening-M2-05.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 毎あさ 何を 飲みますか。",
+    "start": 3.32,
+    "end": 6.05
+   },
+   {
+    "speaker": "F",
+    "text": "毎あさ コーヒーを 飲みますか。",
+    "start": 7.65,
+    "end": 9.72
+   },
+   {
+    "speaker": "M",
+    "text": "いいえ、コーヒーは 飲みません。いつも おちゃです。日よう日は ときどき ジュースも 飲みますが。",
+    "start": 10.17,
+    "end": 15.62
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 毎あさ 何を 飲みますか。",
+    "start": 16.97,
+    "end": 19.7
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M2-06",
+  "test": 1,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "5かい",
+   "2かい",
+   "4かい",
+   "3がい"
+  ],
+  "answer": 1,
+  "explanation": "Her room is on the fifth floor. The third floor is her sister's.",
+  "audioUrl": "/audio/mock/T1-listening-M2-06.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 2.91
+   },
+   {
+    "speaker": "N",
+    "text": "女の人の へやは 何かいですか。",
+    "start": 3.31,
+    "end": 5.77
+   },
+   {
+    "speaker": "M",
+    "text": "マリアさんの へやは 三がいですか。",
+    "start": 7.37,
+    "end": 9.26
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、五かいです。三がいは あねの へやです。",
+    "start": 9.71,
+    "end": 13.62
+   },
+   {
+    "speaker": "N",
+    "text": "女の人の へやは 何かいですか。",
+    "start": 14.97,
+    "end": 17.42
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M2-01",
+  "test": 2,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "7:00",
+   "6:30",
+   "7:30",
+   "6:00"
+  ],
+  "answer": 3,
+  "explanation": "He usually gets up at 6:00, but this morning it was 7:30 (けさは七時半).",
+  "audioUrl": "/audio/mock/T2-listening-M2-01.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は けさ 何時に おきましたか。",
+    "start": 3.32,
+    "end": 6.06
+   },
+   {
+    "speaker": "F",
+    "text": "けさは 何時に おきましたか。",
+    "start": 7.66,
+    "end": 9.67
+   },
+   {
+    "speaker": "M",
+    "text": "いつもは 六時ですが、けさは 七時半に おきました。",
+    "start": 10.12,
+    "end": 13.38
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は けさ 何時に おきましたか。",
+    "start": 14.73,
+    "end": 17.47
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M2-02",
+  "test": 2,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "かばん",
+   "ぼうし",
+   "シャツ",
+   "くつ"
+  ],
+  "answer": 4,
+  "explanation": "The bag was a present from her sister. What she bought yesterday is the shoes (くつ).",
+  "audioUrl": "/audio/mock/T2-listening-M2-02.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 2.91
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は きのう 何を 買いましたか。",
+    "start": 3.31,
+    "end": 5.99
+   },
+   {
+    "speaker": "M",
+    "text": "いい かばんですね。",
+    "start": 7.59,
+    "end": 8.59
+   },
+   {
+    "speaker": "F",
+    "text": "ありがとう。かばんは あねに もらいました。きのう この くつを 買いました。",
+    "start": 9.04,
+    "end": 13.79
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は きのう 何を 買いましたか。",
+    "start": 15.14,
+    "end": 17.82
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M2-03",
+  "test": 2,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "2年",
+   "3年",
+   "4年",
+   "1年"
+  ],
+  "answer": 1,
+  "explanation": "He says two years (二年です). Next year is when he goes home.",
+  "audioUrl": "/audio/mock/T2-listening-M2-03.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 日本に 何年 いますか。",
+    "start": 3.32,
+    "end": 6.03
+   },
+   {
+    "speaker": "F",
+    "text": "日本は 長いですか。",
+    "start": 7.63,
+    "end": 9.25
+   },
+   {
+    "speaker": "M",
+    "text": "二年です。来年 国へ かえります。",
+    "start": 9.7,
+    "end": 12.37
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 日本に 何年 いますか。",
+    "start": 13.72,
+    "end": 16.43
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M2-04",
+  "test": 2,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "川",
+   "デパート",
+   "うみ",
+   "山"
+  ],
+  "answer": 3,
+  "explanation": "The mountains are next week. At the weekend she went to the sea (うみ).",
+  "audioUrl": "/audio/mock/T2-listening-M2-04.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 2.91
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は 週まつ どこへ 行きましたか。",
+    "start": 3.31,
+    "end": 6.17
+   },
+   {
+    "speaker": "M",
+    "text": "週まつは 山へ 行きましたか。",
+    "start": 7.77,
+    "end": 9.56
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、山は 来週 行きます。週まつは うみへ 行きました。",
+    "start": 10.01,
+    "end": 14.6
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は 週まつ どこへ 行きましたか。",
+    "start": 15.95,
+    "end": 18.81
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M2-05",
+  "test": 2,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "道が わからなかったからです。",
+   "あさ おそく おきたからです。",
+   "バスに のったからです。",
+   "電車が おくれたからです。"
+  ],
+  "answer": 4,
+  "explanation": "The train was twenty minutes late (電車が二十分おくれました).",
+  "audioUrl": "/audio/mock/T2-listening-M2-05.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は どうして おくれましたか。",
+    "start": 3.32,
+    "end": 5.85
+   },
+   {
+    "speaker": "F",
+    "text": "きょうは どうして おくれましたか。",
+    "start": 7.45,
+    "end": 9.48
+   },
+   {
+    "speaker": "M",
+    "text": "すみません。電車が 二十分 おくれました。",
+    "start": 9.93,
+    "end": 12.54
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は どうして おくれましたか。",
+    "start": 13.89,
+    "end": 16.42
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M2-06",
+  "test": 2,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "四つ",
+   "五つ",
+   "一つ",
+   "六つ"
+  ],
+  "answer": 2,
+  "explanation": "She bought five (五つ買いました). Four is how many are left after she ate one.",
+  "audioUrl": "/audio/mock/T2-listening-M2-06.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 2.91
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は りんごを いくつ 買いましたか。",
+    "start": 3.31,
+    "end": 6.05
+   },
+   {
+    "speaker": "M",
+    "text": "りんごを いくつ 買いましたか。",
+    "start": 7.65,
+    "end": 9.19
+   },
+   {
+    "speaker": "F",
+    "text": "五つ 買いました。でも 一つ 食べましたから、いまは 四つです。",
+    "start": 9.64,
+    "end": 14.11
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は りんごを いくつ 買いましたか。",
+    "start": 15.46,
+    "end": 18.2
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M2-01",
+  "test": 3,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "バス",
+   "車",
+   "電車",
+   "じてんしゃ"
+  ],
+  "answer": 4,
+  "explanation": "He always goes by bicycle. The bus is only for rainy days.",
+  "audioUrl": "/audio/mock/T3-listening-M2-01.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は いつも 何で 会社へ 行きますか。",
+    "start": 3.32,
+    "end": 6.44
+   },
+   {
+    "speaker": "F",
+    "text": "毎日 バスで 会社へ 行きますか。",
+    "start": 8.04,
+    "end": 10.79
+   },
+   {
+    "speaker": "M",
+    "text": "いいえ、いつもは じてんしゃです。雨の 日は バスです。",
+    "start": 11.24,
+    "end": 14.63
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は いつも 何で 会社へ 行きますか。",
+    "start": 15.98,
+    "end": 19.1
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M2-02",
+  "test": 3,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "大学の ちかく",
+   "会社の ちかく",
+   "びょういんの ちかく",
+   "駅の ちかく"
+  ],
+  "answer": 1,
+  "explanation": "She lives near the university. It is fifteen minutes by bus from the station.",
+  "audioUrl": "/audio/mock/T3-listening-M2-02.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 2.91
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は どこに すんで いますか。",
+    "start": 3.31,
+    "end": 5.77
+   },
+   {
+    "speaker": "M",
+    "text": "駅の ちかくに すんで いますか。",
+    "start": 7.37,
+    "end": 9.07
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、大学の ちかくです。駅から バスで 十五分です。",
+    "start": 9.52,
+    "end": 14.14
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は どこに すんで いますか。",
+    "start": 15.49,
+    "end": 17.94
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M2-03",
+  "test": 3,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "水よう日",
+   "月よう日",
+   "火よう日",
+   "木よう日"
+  ],
+  "answer": 3,
+  "explanation": "Monday is a holiday, so the test was moved to Tuesday (火よう日になりました).",
+  "audioUrl": "/audio/mock/T3-listening-M2-03.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "先生と 学生が 話して います。",
+    "start": 0,
+    "end": 2.56
+   },
+   {
+    "speaker": "N",
+    "text": "テストは 何よう日ですか。",
+    "start": 2.96,
+    "end": 4.82
+   },
+   {
+    "speaker": "M",
+    "text": "先生、テストは 月よう日ですか。",
+    "start": 6.42,
+    "end": 8.71
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、月よう日は 休みですから、火よう日に なりました。",
+    "start": 9.16,
+    "end": 13.63
+   },
+   {
+    "speaker": "N",
+    "text": "テストは 何よう日ですか。",
+    "start": 14.98,
+    "end": 16.83
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M2-04",
+  "test": 3,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "すいえい",
+   "テニス",
+   "サッカー",
+   "やきゅう"
+  ],
+  "answer": 2,
+  "explanation": "He likes watching soccer, but the sport he often plays is tennis.",
+  "audioUrl": "/audio/mock/T3-listening-M2-04.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "男の人が よく する スポーツは 何ですか。",
+    "start": 3.32,
+    "end": 6.3
+   },
+   {
+    "speaker": "F",
+    "text": "スポーツは 何が すきですか。",
+    "start": 7.9,
+    "end": 9.88
+   },
+   {
+    "speaker": "M",
+    "text": "サッカーを 見るのが すきです。でも、よく するのは テニスです。",
+    "start": 10.33,
+    "end": 14.32
+   },
+   {
+    "speaker": "N",
+    "text": "男の人が よく する スポーツは 何ですか。",
+    "start": 15.67,
+    "end": 18.65
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M2-05",
+  "test": 3,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "2時",
+   "11時",
+   "12時",
+   "10時"
+  ],
+  "answer": 1,
+  "explanation": "She planned to sleep at 12:00, but her homework was not finished, so it was 2:00.",
+  "audioUrl": "/audio/mock/T3-listening-M2-05.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 2.91
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は きのう 何時に ねましたか。",
+    "start": 3.31,
+    "end": 6.03
+   },
+   {
+    "speaker": "M",
+    "text": "きのうは 何時に ねましたか。",
+    "start": 7.63,
+    "end": 9.3
+   },
+   {
+    "speaker": "F",
+    "text": "十二時に ねる つもりでしたが、しゅくだいが おわりませんでした。二時に ねました。",
+    "start": 9.75,
+    "end": 15.11
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は きのう 何時に ねましたか。",
+    "start": 16.46,
+    "end": 19.18
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M2-06",
+  "test": 3,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "めがねを かけて いなくて、せが たかい 人",
+   "めがねを かけて いなくて、せが ひくい 人",
+   "めがねを かけて いて、せが たかい 人",
+   "めがねを かけて いて、せが ひくい 人"
+  ],
+  "answer": 4,
+  "explanation": "Mr Yamakawa wears glasses (めがねをかけている) and is short (せがひくい).",
+  "audioUrl": "/audio/mock/T3-listening-M2-06.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "男の人の 先生は どの 人ですか。",
+    "start": 3.32,
+    "end": 6.06
+   },
+   {
+    "speaker": "F",
+    "text": "山川先生は どの 人ですか。",
+    "start": 7.66,
+    "end": 10.03
+   },
+   {
+    "speaker": "M",
+    "text": "あの めがねを かけて いる 人です。",
+    "start": 10.48,
+    "end": 12.3
+   },
+   {
+    "speaker": "F",
+    "text": "せが たかい 人ですか。",
+    "start": 12.75,
+    "end": 14.37
+   },
+   {
+    "speaker": "M",
+    "text": "いいえ、せが ひくい 人です。",
+    "start": 14.82,
+    "end": 16.65
+   },
+   {
+    "speaker": "N",
+    "text": "男の人の 先生は どの 人ですか。",
+    "start": 18,
+    "end": 20.74
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M2-01",
+  "test": 4,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "1時間",
+   "3時間",
+   "2時間",
+   "4時間"
+  ],
+  "answer": 3,
+  "explanation": "She planned three hours, but did only two (二時間だけ).",
+  "audioUrl": "/audio/mock/T4-listening-M2-01.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 2.91
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は きのう 何時間 べんきょうしましたか。",
+    "start": 3.31,
+    "end": 6.63
+   },
+   {
+    "speaker": "M",
+    "text": "きのう 何時間 べんきょうしましたか。",
+    "start": 8.23,
+    "end": 10.21
+   },
+   {
+    "speaker": "F",
+    "text": "三時間 する つもりでしたが、二時間だけ しました。",
+    "start": 10.66,
+    "end": 14.39
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は きのう 何時間 べんきょうしましたか。",
+    "start": 15.74,
+    "end": 19.05
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M2-02",
+  "test": 4,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "会社",
+   "レストラン",
+   "うち",
+   "友だちの うち"
+  ],
+  "answer": 2,
+  "explanation": "Not at home. Today he eats at a restaurant with people from work.",
+  "audioUrl": "/audio/mock/T4-listening-M2-02.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は きょう どこで ばんごはんを 食べますか。",
+    "start": 3.32,
+    "end": 6.61
+   },
+   {
+    "speaker": "F",
+    "text": "きょうは うちで ばんごはんを 食べますか。",
+    "start": 8.21,
+    "end": 10.63
+   },
+   {
+    "speaker": "M",
+    "text": "いいえ、きょうは 会社の 人と レストランで 食べます。",
+    "start": 11.08,
+    "end": 14.08
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は きょう どこで ばんごはんを 食べますか。",
+    "start": 15.43,
+    "end": 18.71
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M2-03",
+  "test": 4,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "12さい",
+   "15さい",
+   "9さい",
+   "10さい"
+  ],
+  "answer": 1,
+  "explanation": "Her younger brother (おとうと) is 12. Nine is her younger sister (いもうと).",
+  "audioUrl": "/audio/mock/T4-listening-M2-03.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 2.91
+   },
+   {
+    "speaker": "N",
+    "text": "女の人の おとうとは 何さいですか。",
+    "start": 3.31,
+    "end": 5.95
+   },
+   {
+    "speaker": "M",
+    "text": "おとうとさんは いくつですか。",
+    "start": 7.55,
+    "end": 9.09
+   },
+   {
+    "speaker": "F",
+    "text": "十二さいです。いもうとは 九さいです。",
+    "start": 9.54,
+    "end": 12.63
+   },
+   {
+    "speaker": "N",
+    "text": "女の人の おとうとは 何さいですか。",
+    "start": 13.98,
+    "end": 16.61
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M2-04",
+  "test": 4,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "かぎ",
+   "かさ",
+   "さいふ",
+   "けいたい"
+  ],
+  "answer": 3,
+  "explanation": "He brought his umbrella, but left his wallet (さいふ) at home.",
+  "audioUrl": "/audio/mock/T4-listening-M2-04.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "女の人と 男の人が 話して います。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 何を わすれましたか。",
+    "start": 3.32,
+    "end": 5.81
+   },
+   {
+    "speaker": "F",
+    "text": "どう しましたか。",
+    "start": 7.41,
+    "end": 8.55
+   },
+   {
+    "speaker": "M",
+    "text": "かさは もって 来ましたが、さいふを うちに わすれました。",
+    "start": 9,
+    "end": 12.14
+   },
+   {
+    "speaker": "N",
+    "text": "男の人は 何を わすれましたか。",
+    "start": 13.49,
+    "end": 15.97
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M2-05",
+  "test": 4,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "7時",
+   "8時",
+   "9時",
+   "6時"
+  ],
+  "answer": 4,
+  "explanation": "Weekdays until 8:00, weekends until 6:00. Today is Saturday, so 6:00.",
+  "audioUrl": "/audio/mock/T4-listening-M2-05.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 店の 人が 話して います。",
+    "start": 0,
+    "end": 2.86
+   },
+   {
+    "speaker": "N",
+    "text": "きょう、店は 何時までですか。",
+    "start": 3.26,
+    "end": 5.74
+   },
+   {
+    "speaker": "M",
+    "text": "すみません、この 店は 何時までですか。",
+    "start": 7.34,
+    "end": 9.9
+   },
+   {
+    "speaker": "F",
+    "text": "月よう日から 金よう日までは 八時までです。土よう日と 日よう日は 六時までです。",
+    "start": 10.35,
+    "end": 16.41
+   },
+   {
+    "speaker": "M",
+    "text": "きょうは 土よう日ですね。わかりました。",
+    "start": 16.86,
+    "end": 19.29
+   },
+   {
+    "speaker": "N",
+    "text": "きょう、店は 何時までですか。",
+    "start": 20.64,
+    "end": 23.13
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M2-06",
+  "test": 4,
+  "mondai": 2,
+  "type": "Point comprehension ポイント理解",
+  "question": "Listen, then choose the right answer.",
+  "options": [
+   "電車",
+   "バス",
+   "車",
+   "タクシー"
+  ],
+  "answer": 2,
+  "explanation": "Her father is using the car, so she came by bus.",
+  "audioUrl": "/audio/mock/T4-listening-M2-06.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "男の人と 女の人が 話して います。",
+    "start": 0,
+    "end": 2.91
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は きょう 何で 来ましたか。",
+    "start": 3.31,
+    "end": 5.72
+   },
+   {
+    "speaker": "M",
+    "text": "きょうは 車で 来ましたか。",
+    "start": 7.32,
+    "end": 8.91
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、車は 父が つかって いますから、バスで 来ました。",
+    "start": 9.36,
+    "end": 13.87
+   },
+   {
+    "speaker": "N",
+    "text": "女の人は きょう 何で 来ましたか。",
+    "start": 15.22,
+    "end": 17.63
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M3-01",
+  "test": 1,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "おはよう ございます。",
+   "おやすみなさい。",
+   "こんばんは。"
+  ],
+  "answer": 1,
+  "explanation": "おはようございます is the polite morning greeting for a teacher. こんばんは is for the evening.",
+  "audioUrl": "/audio/mock/T1-listening-M3-01.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "あさ、学校で 先生に 会いました。",
+    "start": 0,
+    "end": 3.17
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 3.52,
+    "end": 4.79
+   },
+   {
+    "speaker": "F",
+    "text": "おはよう ございます。",
+    "start": 6.78,
+    "end": 8.18,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "おやすみなさい。",
+    "start": 9.82,
+    "end": 11,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "こんばんは。",
+    "start": 12.78,
+    "end": 13.63,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M3-02",
+  "test": 1,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "いってきます。",
+   "おじゃまします。",
+   "ただいま。"
+  ],
+  "answer": 2,
+  "explanation": "おじゃまします is what you say when you enter someone else's home. ただいま is for your own home.",
+  "audioUrl": "/audio/mock/T1-listening-M3-02.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "友だちの うちに 入ります。",
+    "start": 0,
+    "end": 2.05
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 2.4,
+    "end": 3.67
+   },
+   {
+    "speaker": "M",
+    "text": "いってきます。",
+    "start": 5.66,
+    "end": 6.53,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "おじゃまします。",
+    "start": 8.17,
+    "end": 9.08,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "ただいま。",
+    "start": 10.86,
+    "end": 11.51,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M3-03",
+  "test": 1,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "いってらっしゃい。",
+   "ごちそうさまでした。",
+   "いただきます。"
+  ],
+  "answer": 3,
+  "explanation": "いただきます comes before eating, ごちそうさまでした after.",
+  "audioUrl": "/audio/mock/T1-listening-M3-03.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "ごはんを 食べる まえです。",
+    "start": 0,
+    "end": 1.74
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 2.09,
+    "end": 3.36
+   },
+   {
+    "speaker": "F",
+    "text": "いってらっしゃい。",
+    "start": 5.35,
+    "end": 6.48,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "ごちそうさまでした。",
+    "start": 8.13,
+    "end": 9.57,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "いただきます。",
+    "start": 11.35,
+    "end": 12.42,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M3-04",
+  "test": 1,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "その ペンを 見て ください。",
+   "その ペンを 見ましょう。",
+   "その ペンを 見せて ください。"
+  ],
+  "answer": 3,
+  "explanation": "見せてください means please show me. 見てください would ask the other person to look.",
+  "audioUrl": "/audio/mock/T1-listening-M3-04.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "店で ペンを 見たいです。",
+    "start": 0,
+    "end": 1.85
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 2.2,
+    "end": 3.46
+   },
+   {
+    "speaker": "M",
+    "text": "その ペンを 見て ください。",
+    "start": 5.46,
+    "end": 6.89,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "その ペンを 見ましょう。",
+    "start": 8.53,
+    "end": 9.79,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "その ペンを 見せて ください。",
+    "start": 11.57,
+    "end": 13.1,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M3-05",
+  "test": 1,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "かさを かして ください。",
+   "かさを かりて ください。",
+   "かさを かえして ください。"
+  ],
+  "answer": 1,
+  "explanation": "かしてください means please lend me. かりる is to borrow, so かりてください asks them to borrow it.",
+  "audioUrl": "/audio/mock/T1-listening-M3-05.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "友だちの かさを かりたいです。",
+    "start": 0,
+    "end": 2.2
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 2.55,
+    "end": 3.82
+   },
+   {
+    "speaker": "F",
+    "text": "かさを かして ください。",
+    "start": 5.81,
+    "end": 7.42,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "かさを かりて ください。",
+    "start": 9.07,
+    "end": 10.71,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "かさを かえして ください。",
+    "start": 12.49,
+    "end": 14.22,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M3-01",
+  "test": 2,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "いってらっしゃい。",
+   "いってきます。",
+   "おかえりなさい。"
+  ],
+  "answer": 2,
+  "explanation": "The person leaving says いってきます. The one who stays answers いってらっしゃい.",
+  "audioUrl": "/audio/mock/T2-listening-M3-01.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "あさ、うちを 出ます。",
+    "start": 0,
+    "end": 2.11
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 2.46,
+    "end": 3.73
+   },
+   {
+    "speaker": "F",
+    "text": "いってらっしゃい。",
+    "start": 5.73,
+    "end": 6.86,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "いってきます。",
+    "start": 8.5,
+    "end": 9.57,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "おかえりなさい。",
+    "start": 11.35,
+    "end": 12.52,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M3-02",
+  "test": 2,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "ありがとう。",
+   "すみません。",
+   "どういたしまして。"
+  ],
+  "answer": 2,
+  "explanation": "You stepped on someone's foot, so you apologise: すみません.",
+  "audioUrl": "/audio/mock/T2-listening-M3-02.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "電車の 中で 人の 足を ふみました。",
+    "start": 0,
+    "end": 2.61
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 2.96,
+    "end": 4.23
+   },
+   {
+    "speaker": "M",
+    "text": "ありがとう。",
+    "start": 6.23,
+    "end": 6.98,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "すみません。",
+    "start": 8.63,
+    "end": 9.45,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "どういたしまして。",
+    "start": 11.23,
+    "end": 12.31,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M3-03",
+  "test": 2,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "先生、しつもんして ください。",
+   "先生、しつもんしませんか。",
+   "先生、ちょっと しつもんしても いいですか。"
+  ],
+  "answer": 3,
+  "explanation": "〜てもいいですか asks for permission: may I ask a question? しつもんしてください would tell the teacher to ask.",
+  "audioUrl": "/audio/mock/T2-listening-M3-03.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "先生に しつもんが あります。",
+    "start": 0,
+    "end": 2.14
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 2.49,
+    "end": 3.76
+   },
+   {
+    "speaker": "F",
+    "text": "先生、しつもんして ください。",
+    "start": 5.76,
+    "end": 8.27,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "先生、しつもんしませんか。",
+    "start": 9.92,
+    "end": 12.38,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "先生、ちょっと しつもんしても いいですか。",
+    "start": 14.17,
+    "end": 17.39,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M3-04",
+  "test": 2,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "じゃ、また あした。",
+   "いらっしゃい。",
+   "おかえりなさい。"
+  ],
+  "answer": 1,
+  "explanation": "じゃ、またあした means see you tomorrow. おかえりなさい is for someone who comes home.",
+  "audioUrl": "/audio/mock/T2-listening-M3-04.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "友だちが かえります。",
+    "start": 0,
+    "end": 1.65
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 2,
+    "end": 3.27
+   },
+   {
+    "speaker": "M",
+    "text": "じゃ、また あした。",
+    "start": 5.27,
+    "end": 6.57,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "いらっしゃい。",
+    "start": 8.21,
+    "end": 8.91,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "おかえりなさい。",
+    "start": 10.69,
+    "end": 11.66,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M3-05",
+  "test": 2,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "これ、いただきます。",
+   "これ、ください。",
+   "これ、どうぞ。"
+  ],
+  "answer": 3,
+  "explanation": "どうぞ is used when you hand something over. ください asks for something.",
+  "audioUrl": "/audio/mock/T2-listening-M3-05.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "友だちに 本を あげます。",
+    "start": 0,
+    "end": 1.87
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 2.22,
+    "end": 3.49
+   },
+   {
+    "speaker": "F",
+    "text": "これ、いただきます。",
+    "start": 5.48,
+    "end": 7.35,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "これ、ください。",
+    "start": 8.99,
+    "end": 10.58,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "これ、どうぞ。",
+    "start": 12.36,
+    "end": 13.79,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M3-01",
+  "test": 3,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "おやすみなさい。",
+   "おはよう。",
+   "こんにちは。"
+  ],
+  "answer": 1,
+  "explanation": "おやすみなさい is good night, said before going to bed.",
+  "audioUrl": "/audio/mock/T3-listening-M3-01.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "よる、ねる まえに かぞくに 言います。",
+    "start": 0,
+    "end": 2.68
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 3.03,
+    "end": 4.3
+   },
+   {
+    "speaker": "F",
+    "text": "おやすみなさい。",
+    "start": 6.29,
+    "end": 7.46,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "おはよう。",
+    "start": 9.11,
+    "end": 9.79,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "こんにちは。",
+    "start": 11.57,
+    "end": 12.51,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M3-02",
+  "test": 3,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "いってきます。",
+   "いらっしゃいませ。",
+   "おじゃまします。"
+  ],
+  "answer": 2,
+  "explanation": "Shop staff greet customers with いらっしゃいませ.",
+  "audioUrl": "/audio/mock/T3-listening-M3-02.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "店に おきゃくさんが 入って 来ました。",
+    "start": 0,
+    "end": 2.54
+   },
+   {
+    "speaker": "N",
+    "text": "店の 人は 何と 言いますか。",
+    "start": 2.89,
+    "end": 5
+   },
+   {
+    "speaker": "M",
+    "text": "いってきます。",
+    "start": 6.99,
+    "end": 7.86,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "いらっしゃいませ。",
+    "start": 9.5,
+    "end": 10.44,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "おじゃまします。",
+    "start": 12.23,
+    "end": 13.13,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M3-03",
+  "test": 3,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "いってらっしゃい。",
+   "しつれいします。",
+   "ごちそうさまでした。"
+  ],
+  "answer": 2,
+  "explanation": "しつれいします is the polite thing to say when you enter a teacher's room or an office.",
+  "audioUrl": "/audio/mock/T3-listening-M3-03.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "先生の へやに 入ります。",
+    "start": 0,
+    "end": 2.07
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 2.42,
+    "end": 3.69
+   },
+   {
+    "speaker": "F",
+    "text": "いってらっしゃい。",
+    "start": 5.68,
+    "end": 6.81,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "しつれいします。",
+    "start": 8.46,
+    "end": 9.68,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "ごちそうさまでした。",
+    "start": 11.47,
+    "end": 12.91,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M3-04",
+  "test": 3,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "すみません、駅に いますか。",
+   "すみません、駅へ 行って ください。",
+   "すみません、駅は どこですか。"
+  ],
+  "answer": 3,
+  "explanation": "You want to know the way, so you ask where the station is: 駅はどこですか.",
+  "audioUrl": "/audio/mock/T3-listening-M3-04.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "駅への 道が わかりません。",
+    "start": 0,
+    "end": 2.1
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 2.45,
+    "end": 3.72
+   },
+   {
+    "speaker": "M",
+    "text": "すみません、駅に いますか。",
+    "start": 5.71,
+    "end": 7.55,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "すみません、駅へ 行って ください。",
+    "start": 9.19,
+    "end": 11.27,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "すみません、駅は どこですか。",
+    "start": 13.06,
+    "end": 15.08,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M3-05",
+  "test": 3,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "もう いっかい 言って ください。",
+   "もう いっかい 言いましょう。",
+   "もう いっかい 言いました。"
+  ],
+  "answer": 1,
+  "explanation": "もういっかい言ってください means please say it once more.",
+  "audioUrl": "/audio/mock/T3-listening-M3-05.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "先生の 話が よく 聞こえませんでした。",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 3.27,
+    "end": 4.54
+   },
+   {
+    "speaker": "F",
+    "text": "もう いっかい 言って ください。",
+    "start": 6.54,
+    "end": 8.39,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "もう いっかい 言いましょう。",
+    "start": 10.04,
+    "end": 11.62,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "もう いっかい 言いました。",
+    "start": 13.4,
+    "end": 14.93,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M3-01",
+  "test": 4,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "はじめまして。",
+   "いただきます。",
+   "ごちそうさまでした。"
+  ],
+  "answer": 3,
+  "explanation": "ごちそうさまでした comes after a meal. いただきます comes before it.",
+  "audioUrl": "/audio/mock/T4-listening-M3-01.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "ごはんを 食べました。",
+    "start": 0,
+    "end": 1.44
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 1.79,
+    "end": 3.06
+   },
+   {
+    "speaker": "F",
+    "text": "はじめまして。",
+    "start": 5.05,
+    "end": 6.19,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "いただきます。",
+    "start": 7.84,
+    "end": 8.91,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "ごちそうさまでした。",
+    "start": 10.69,
+    "end": 12.13,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M3-02",
+  "test": 4,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "はじめまして。",
+   "おやすみなさい。",
+   "おかえりなさい。"
+  ],
+  "answer": 1,
+  "explanation": "はじめまして is only for meeting someone for the first time.",
+  "audioUrl": "/audio/mock/T4-listening-M3-02.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "はじめて 会った 人に あいさつします。",
+    "start": 0,
+    "end": 2.51
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 2.86,
+    "end": 4.13
+   },
+   {
+    "speaker": "M",
+    "text": "はじめまして。",
+    "start": 6.12,
+    "end": 7.05,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "おやすみなさい。",
+    "start": 8.69,
+    "end": 9.67,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "おかえりなさい。",
+    "start": 11.46,
+    "end": 12.43,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M3-03",
+  "test": 4,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "おかえりなさい。",
+   "ただいま。",
+   "いってきます。"
+  ],
+  "answer": 2,
+  "explanation": "ただいま is what you say when you come home. The people at home answer おかえりなさい.",
+  "audioUrl": "/audio/mock/T4-listening-M3-03.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "うちに かえりました。",
+    "start": 0,
+    "end": 1.43
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 1.78,
+    "end": 3.05
+   },
+   {
+    "speaker": "F",
+    "text": "おかえりなさい。",
+    "start": 5.04,
+    "end": 6.22,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "ただいま。",
+    "start": 7.86,
+    "end": 8.64,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "いってきます。",
+    "start": 10.42,
+    "end": 11.49,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M3-04",
+  "test": 4,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "すわりましょうか。",
+   "すわって いますよ。",
+   "どうぞ、すわって ください。"
+  ],
+  "answer": 3,
+  "explanation": "どうぞ、すわってください offers a seat. すわりましょうか means shall we sit down?",
+  "audioUrl": "/audio/mock/T4-listening-M3-04.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "友だちが へやに 来ました。いすに すわって ほしいです。",
+    "start": 0,
+    "end": 4.01
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 4.36,
+    "end": 5.63
+   },
+   {
+    "speaker": "M",
+    "text": "すわりましょうか。",
+    "start": 7.62,
+    "end": 8.71,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "すわって いますよ。",
+    "start": 10.36,
+    "end": 11.51,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "どうぞ、すわって ください。",
+    "start": 13.29,
+    "end": 15.05,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M3-05",
+  "test": 4,
+  "mondai": 3,
+  "type": "Utterance expressions 発話表現",
+  "question": "Listen. Which one do you say?",
+  "options": [
+   "まどを あけましたか。",
+   "まどを あけても いいですか。",
+   "まどを あけて いますか。"
+  ],
+  "answer": 2,
+  "explanation": "あけてもいいですか asks for permission to open the window.",
+  "audioUrl": "/audio/mock/T4-listening-M3-05.mp3",
+  "transcript": [
+   {
+    "speaker": "N",
+    "text": "へやが あついです。まどを あけたいです。",
+    "start": 0,
+    "end": 3.15
+   },
+   {
+    "speaker": "N",
+    "text": "何と 言いますか。",
+    "start": 3.5,
+    "end": 4.77
+   },
+   {
+    "speaker": "F",
+    "text": "まどを あけましたか。",
+    "start": 6.76,
+    "end": 8.19,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "まどを あけても いいですか。",
+    "start": 9.83,
+    "end": 11.64,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "まどを あけて いますか。",
+    "start": 13.42,
+    "end": 14.97,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M4-01",
+  "test": 1,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "いいえ、どういたしまして。",
+   "はい、げんきです。",
+   "はい、おげんきです。"
+  ],
+  "answer": 2,
+  "explanation": "はい、げんきです. You don't use お for yourself, so おげんきです is wrong.",
+  "audioUrl": "/audio/mock/T1-listening-M4-01.mp3",
+  "transcript": [
+   {
+    "speaker": "F",
+    "text": "おげんきですか。",
+    "start": 0,
+    "end": 1.14
+   },
+   {
+    "speaker": "M",
+    "text": "いいえ、どういたしまして。",
+    "start": 3.14,
+    "end": 4.92,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "はい、げんきです。",
+    "start": 6.56,
+    "end": 7.98,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "はい、おげんきです。",
+    "start": 9.76,
+    "end": 11.31,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M4-02",
+  "test": 1,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "わたしのです。",
+   "わたしが かばんです。",
+   "かばんは あそこです。"
+  ],
+  "answer": 1,
+  "explanation": "だれの asks whose, and わたしのです means it is mine.",
+  "audioUrl": "/audio/mock/T1-listening-M4-02.mp3",
+  "transcript": [
+   {
+    "speaker": "M",
+    "text": "これは だれの かばんですか。",
+    "start": 0,
+    "end": 1.49
+   },
+   {
+    "speaker": "F",
+    "text": "わたしのです。",
+    "start": 3.49,
+    "end": 4.54,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "わたしが かばんです。",
+    "start": 6.19,
+    "end": 7.64,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "かばんは あそこです。",
+    "start": 9.42,
+    "end": 10.9,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M4-03",
+  "test": 1,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "ええ、かえりませんでした。",
+   "いいえ、かえりましょう。",
+   "ええ、かえりましょう。"
+  ],
+  "answer": 3,
+  "explanation": "〜ませんか is an invitation. ええ、かえりましょう accepts it.",
+  "audioUrl": "/audio/mock/T1-listening-M4-03.mp3",
+  "transcript": [
+   {
+    "speaker": "F",
+    "text": "いっしょに かえりませんか。",
+    "start": 0,
+    "end": 1.71
+   },
+   {
+    "speaker": "M",
+    "text": "ええ、かえりませんでした。",
+    "start": 3.7,
+    "end": 5.49,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "いいえ、かえりましょう。",
+    "start": 7.14,
+    "end": 8.78,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "ええ、かえりましょう。",
+    "start": 10.56,
+    "end": 12.08,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M4-04",
+  "test": 1,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "ええ、とても さむかったですね。",
+   "ええ、あした さむいです。",
+   "いいえ、さむいです。"
+  ],
+  "answer": 1,
+  "explanation": "〜ですね looks for agreement. The answer stays in the past: さむかったですね.",
+  "audioUrl": "/audio/mock/T1-listening-M4-04.mp3",
+  "transcript": [
+   {
+    "speaker": "M",
+    "text": "きのうは さむかったですね。",
+    "start": 0,
+    "end": 1.53
+   },
+   {
+    "speaker": "F",
+    "text": "ええ、とても さむかったですね。",
+    "start": 3.52,
+    "end": 6.15,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "ええ、あした さむいです。",
+    "start": 7.8,
+    "end": 9.97,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、さむいです。",
+    "start": 11.76,
+    "end": 13.6,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M4-05",
+  "test": 1,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "三日です。",
+   "三時半です。",
+   "三時間です。"
+  ],
+  "answer": 2,
+  "explanation": "何時 asks the time, so 三時半. 三時間 is a length of time, and 三日 is a date.",
+  "audioUrl": "/audio/mock/T1-listening-M4-05.mp3",
+  "transcript": [
+   {
+    "speaker": "F",
+    "text": "すみません、いま 何時ですか。",
+    "start": 0,
+    "end": 2.43
+   },
+   {
+    "speaker": "M",
+    "text": "三日です。",
+    "start": 4.43,
+    "end": 5.2,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "三時半です。",
+    "start": 6.85,
+    "end": 7.92,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "三時間です。",
+    "start": 9.7,
+    "end": 10.73,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T1-listening-M4-06",
+  "test": 1,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "いいえ、すみません。",
+   "はい、ありがとう。",
+   "いいえ、どういたしまして。"
+  ],
+  "answer": 3,
+  "explanation": "いいえ、どういたしまして is the answer to thank you.",
+  "audioUrl": "/audio/mock/T1-listening-M4-06.mp3",
+  "transcript": [
+   {
+    "speaker": "M",
+    "text": "ありがとう ございました。",
+    "start": 0,
+    "end": 1.32
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、すみません。",
+    "start": 3.32,
+    "end": 5.14,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "はい、ありがとう。",
+    "start": 6.79,
+    "end": 8.3,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、どういたしまして。",
+    "start": 10.08,
+    "end": 12.23,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M4-01",
+  "test": 2,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "キムです。",
+   "かんこくです。",
+   "二十さいです。"
+  ],
+  "answer": 1,
+  "explanation": "おなまえは？ asks for your name. The others give a country and an age.",
+  "audioUrl": "/audio/mock/T2-listening-M4-01.mp3",
+  "transcript": [
+   {
+    "speaker": "F",
+    "text": "おなまえは？",
+    "start": 0,
+    "end": 1.08
+   },
+   {
+    "speaker": "M",
+    "text": "キムです。",
+    "start": 3.07,
+    "end": 3.78,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "かんこくです。",
+    "start": 5.42,
+    "end": 6.33,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "二十さいです。",
+    "start": 8.11,
+    "end": 9.11,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M4-02",
+  "test": 2,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "きのう 来ました。",
+   "タイから 来ました。",
+   "バスで 来ました。"
+  ],
+  "answer": 2,
+  "explanation": "どこから asks where from. The others say when and how.",
+  "audioUrl": "/audio/mock/T2-listening-M4-02.mp3",
+  "transcript": [
+   {
+    "speaker": "M",
+    "text": "どこから 来ましたか。",
+    "start": 0,
+    "end": 1.26
+   },
+   {
+    "speaker": "F",
+    "text": "きのう 来ました。",
+    "start": 3.25,
+    "end": 4.42,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "タイから 来ました。",
+    "start": 6.06,
+    "end": 7.32,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "バスで 来ました。",
+    "start": 9.1,
+    "end": 10.29,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M4-03",
+  "test": 2,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "いいえ、どうぞ。",
+   "はい、いかがです。",
+   "いいえ、けっこうです。"
+  ],
+  "answer": 3,
+  "explanation": "けっこうです politely turns down an offer. どうぞ is for the person who offers.",
+  "audioUrl": "/audio/mock/T2-listening-M4-03.mp3",
+  "transcript": [
+   {
+    "speaker": "F",
+    "text": "コーヒー、もう 一ぱい いかがですか。",
+    "start": 0,
+    "end": 2.58
+   },
+   {
+    "speaker": "M",
+    "text": "いいえ、どうぞ。",
+    "start": 4.58,
+    "end": 5.95,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "はい、いかがです。",
+    "start": 7.6,
+    "end": 9,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "いいえ、けっこうです。",
+    "start": 10.79,
+    "end": 12.34,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M4-04",
+  "test": 2,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "いいえ、まだです。",
+   "いいえ、もうです。",
+   "はい、まだです。"
+  ],
+  "answer": 1,
+  "explanation": "まだです means not yet, so it goes with いいえ.",
+  "audioUrl": "/audio/mock/T2-listening-M4-04.mp3",
+  "transcript": [
+   {
+    "speaker": "M",
+    "text": "しゅくだいは もう おわりましたか。",
+    "start": 0,
+    "end": 1.69
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、まだです。",
+    "start": 3.68,
+    "end": 5.39,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、もうです。",
+    "start": 7.03,
+    "end": 8.71,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "はい、まだです。",
+    "start": 10.49,
+    "end": 12.02,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M4-05",
+  "test": 2,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "十時に 来ました。",
+   "十時間 来ます。",
+   "十時ごろ 来ます。"
+  ],
+  "answer": 3,
+  "explanation": "The question is about tomorrow, so 来ます, not 来ました. 十時間 means for ten hours.",
+  "audioUrl": "/audio/mock/T2-listening-M4-05.mp3",
+  "transcript": [
+   {
+    "speaker": "F",
+    "text": "あしたは 何時に 来ますか。",
+    "start": 0,
+    "end": 1.79
+   },
+   {
+    "speaker": "M",
+    "text": "十時に 来ました。",
+    "start": 3.79,
+    "end": 4.9,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "十時間 来ます。",
+    "start": 6.54,
+    "end": 7.64,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "十時ごろ 来ます。",
+    "start": 9.42,
+    "end": 10.56,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T2-listening-M4-06",
+  "test": 2,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "いいえ、どうぞ。",
+   "ええ、どうぞ。",
+   "ええ、かりて ください。"
+  ],
+  "answer": 2,
+  "explanation": "ええ、どうぞ gives permission. いいえ does not go with どうぞ here.",
+  "audioUrl": "/audio/mock/T2-listening-M4-06.mp3",
+  "transcript": [
+   {
+    "speaker": "M",
+    "text": "この ペン、かりても いいですか。",
+    "start": 0,
+    "end": 1.87
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、どうぞ。",
+    "start": 3.86,
+    "end": 5.43,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "ええ、どうぞ。",
+    "start": 7.07,
+    "end": 8.64,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "ええ、かりて ください。",
+    "start": 10.42,
+    "end": 12.49,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M4-01",
+  "test": 3,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "あそこです。",
+   "トイレです。",
+   "はい、そうです。"
+  ],
+  "answer": 1,
+  "explanation": "どこ asks where, and あそこです means over there.",
+  "audioUrl": "/audio/mock/T3-listening-M4-01.mp3",
+  "transcript": [
+   {
+    "speaker": "F",
+    "text": "すみません、トイレは どこですか。",
+    "start": 0,
+    "end": 2.61
+   },
+   {
+    "speaker": "M",
+    "text": "あそこです。",
+    "start": 4.61,
+    "end": 5.4,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "トイレです。",
+    "start": 7.04,
+    "end": 7.82,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "はい、そうです。",
+    "start": 9.6,
+    "end": 10.87,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M4-02",
+  "test": 3,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "いいえ、とても むずかしいです。",
+   "はい、むずかしくないです。",
+   "いいえ、あまり むずかしくないです。"
+  ],
+  "answer": 3,
+  "explanation": "いいえ needs a negative answer: あまりむずかしくないです, not very difficult.",
+  "audioUrl": "/audio/mock/T3-listening-M4-02.mp3",
+  "transcript": [
+   {
+    "speaker": "M",
+    "text": "日本語は むずかしいですか。",
+    "start": 0,
+    "end": 1.67
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、とても むずかしいです。",
+    "start": 3.67,
+    "end": 6.21,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "はい、むずかしくないです。",
+    "start": 7.85,
+    "end": 9.95,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "いいえ、あまり むずかしくないです。",
+    "start": 11.74,
+    "end": 14.44,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M4-03",
+  "test": 3,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "はい、飲みました。",
+   "じゃ、おちゃを おねがいします。",
+   "いいえ、飲みたいです。"
+  ],
+  "answer": 2,
+  "explanation": "なにか飲みますか offers a drink. おちゃをおねがいします says what you would like.",
+  "audioUrl": "/audio/mock/T3-listening-M4-03.mp3",
+  "transcript": [
+   {
+    "speaker": "F",
+    "text": "なにか 飲みますか。",
+    "start": 0,
+    "end": 1.38
+   },
+   {
+    "speaker": "M",
+    "text": "はい、飲みました。",
+    "start": 3.37,
+    "end": 4.76,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "じゃ、おちゃを おねがいします。",
+    "start": 6.4,
+    "end": 8.28,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "いいえ、飲みたいです。",
+    "start": 10.06,
+    "end": 11.69,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M4-04",
+  "test": 3,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "きょねん 来ました。",
+   "来年 来ます。",
+   "ひこうきで 来ました。"
+  ],
+  "answer": 1,
+  "explanation": "いつ asks when, about the past, so きょねん来ました. ひこうきで says how.",
+  "audioUrl": "/audio/mock/T3-listening-M4-04.mp3",
+  "transcript": [
+   {
+    "speaker": "M",
+    "text": "いつ 日本へ 来ましたか。",
+    "start": 0,
+    "end": 1.79
+   },
+   {
+    "speaker": "F",
+    "text": "きょねん 来ました。",
+    "start": 3.79,
+    "end": 4.94,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "来年 来ます。",
+    "start": 6.58,
+    "end": 7.73,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "ひこうきで 来ました。",
+    "start": 9.52,
+    "end": 10.9,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M4-05",
+  "test": 3,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "どういたしまして。",
+   "いってらっしゃい。",
+   "はじめまして。山下です。よろしく おねがいします。"
+  ],
+  "answer": 3,
+  "explanation": "When someone introduces themselves, you do the same and add よろしくおねがいします.",
+  "audioUrl": "/audio/mock/T3-listening-M4-05.mp3",
+  "transcript": [
+   {
+    "speaker": "F",
+    "text": "はじめまして。リンです。よろしく おねがいします。",
+    "start": 0,
+    "end": 3.95
+   },
+   {
+    "speaker": "M",
+    "text": "どういたしまして。",
+    "start": 5.94,
+    "end": 7.02,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "いってらっしゃい。",
+    "start": 8.66,
+    "end": 9.57,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "はじめまして。山下です。よろしく おねがいします。",
+    "start": 11.35,
+    "end": 14.74,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T3-listening-M4-06",
+  "test": 3,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "一つ あります。",
+   "一つ 百円です。",
+   "りんごです。"
+  ],
+  "answer": 2,
+  "explanation": "いくら asks the price: 一つ百円です, one hundred yen each.",
+  "audioUrl": "/audio/mock/T3-listening-M4-06.mp3",
+  "transcript": [
+   {
+    "speaker": "M",
+    "text": "その りんご、いくらですか。",
+    "start": 0,
+    "end": 1.8
+   },
+   {
+    "speaker": "F",
+    "text": "一つ あります。",
+    "start": 3.8,
+    "end": 5.01,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "一つ 百円です。",
+    "start": 6.66,
+    "end": 8.55,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "りんごです。",
+    "start": 10.33,
+    "end": 11.26,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M4-01",
+  "test": 4,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "はい、しました。",
+   "来週 します。",
+   "友だちと テニスを しました。"
+  ],
+  "answer": 3,
+  "explanation": "何をしましたか asks what you did, so はい does not fit. She played tennis.",
+  "audioUrl": "/audio/mock/T4-listening-M4-01.mp3",
+  "transcript": [
+   {
+    "speaker": "F",
+    "text": "週まつは 何を しましたか。",
+    "start": 0,
+    "end": 2.05
+   },
+   {
+    "speaker": "M",
+    "text": "はい、しました。",
+    "start": 4.04,
+    "end": 5.32,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "来週 します。",
+    "start": 6.97,
+    "end": 7.96,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "友だちと テニスを しました。",
+    "start": 9.74,
+    "end": 11.41,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M4-02",
+  "test": 4,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "大学です。",
+   "山川さんです。",
+   "あそこです。"
+  ],
+  "answer": 2,
+  "explanation": "だれ asks who, so the answer is a name.",
+  "audioUrl": "/audio/mock/T4-listening-M4-02.mp3",
+  "transcript": [
+   {
+    "speaker": "M",
+    "text": "あの 人は だれですか。",
+    "start": 0,
+    "end": 1.27
+   },
+   {
+    "speaker": "F",
+    "text": "大学です。",
+    "start": 3.26,
+    "end": 4.33,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "山川さんです。",
+    "start": 5.97,
+    "end": 7.35,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "あそこです。",
+    "start": 9.13,
+    "end": 10.07,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M4-03",
+  "test": 4,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "はい、どうぞ。",
+   "はい、いただきます。",
+   "はい、とりました。"
+  ],
+  "answer": 1,
+  "explanation": "You are asked to pass the salt, and はい、どうぞ hands it over.",
+  "audioUrl": "/audio/mock/T4-listening-M4-03.mp3",
+  "transcript": [
+   {
+    "speaker": "F",
+    "text": "すみません、しおを とって ください。",
+    "start": 0,
+    "end": 2.67
+   },
+   {
+    "speaker": "M",
+    "text": "はい、どうぞ。",
+    "start": 4.66,
+    "end": 5.91,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "はい、いただきます。",
+    "start": 7.55,
+    "end": 9,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "はい、とりました。",
+    "start": 10.79,
+    "end": 12.12,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M4-04",
+  "test": 4,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "どういたしまして。",
+   "すわりません。",
+   "しつれいします。"
+  ],
+  "answer": 3,
+  "explanation": "しつれいします is the polite thing to say when you take a seat you are offered.",
+  "audioUrl": "/audio/mock/T4-listening-M4-04.mp3",
+  "transcript": [
+   {
+    "speaker": "M",
+    "text": "どうぞ、すわって ください。",
+    "start": 0,
+    "end": 1.76
+   },
+   {
+    "speaker": "F",
+    "text": "どういたしまして。",
+    "start": 3.75,
+    "end": 5.02,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "すわりません。",
+    "start": 6.67,
+    "end": 7.79,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "しつれいします。",
+    "start": 9.57,
+    "end": 10.8,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M4-05",
+  "test": 4,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "いただきます。",
+   "おつかれさまでした。",
+   "いってらっしゃい。"
+  ],
+  "answer": 2,
+  "explanation": "おさきにしつれいします is said when leaving work first. The reply is おつかれさまでした.",
+  "audioUrl": "/audio/mock/T4-listening-M4-05.mp3",
+  "transcript": [
+   {
+    "speaker": "F",
+    "text": "おさきに しつれいします。",
+    "start": 0,
+    "end": 1.66
+   },
+   {
+    "speaker": "M",
+    "text": "いただきます。",
+    "start": 3.66,
+    "end": 4.53,
+    "option": 1
+   },
+   {
+    "speaker": "M",
+    "text": "おつかれさまでした。",
+    "start": 6.18,
+    "end": 7.35,
+    "option": 2
+   },
+   {
+    "speaker": "M",
+    "text": "いってらっしゃい。",
+    "start": 9.13,
+    "end": 10.04,
+    "option": 3
+   }
+  ]
+ },
+ {
+  "id": "T4-listening-M4-06",
+  "test": 4,
+  "mondai": 4,
+  "type": "Quick response 即時応答",
+  "question": "Listen. Which answer fits?",
+  "options": [
+   "そうですね。",
+   "そうですか。",
+   "どうですか。"
+  ],
+  "answer": 1,
+  "explanation": "そうですね agrees. そうですか means oh, is that so, and is for news.",
+  "audioUrl": "/audio/mock/T4-listening-M4-06.mp3",
+  "transcript": [
+   {
+    "speaker": "M",
+    "text": "いい 天気ですね。",
+    "start": 0,
+    "end": 1.02
+   },
+   {
+    "speaker": "F",
+    "text": "そうですね。",
+    "start": 3.02,
+    "end": 4,
+    "option": 1
+   },
+   {
+    "speaker": "F",
+    "text": "そうですか。",
+    "start": 5.64,
+    "end": 6.58,
+    "option": 2
+   },
+   {
+    "speaker": "F",
+    "text": "どうですか。",
+    "start": 8.37,
+    "end": 9.24,
+    "option": 3
+   }
+  ]
+ }
+]

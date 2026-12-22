@@ -35,7 +35,7 @@ const EXAM_TYPES = ["JLPT", "JFT", "SKILL_TEST"];
 
 const questionFields = {
   id: true, question: true, passage: true, optionA: true, optionB: true, optionC: true, optionD: true,
-  correctAnswer: true, explanation: true, contentType: true, level: true, lessonId: true,
+  correctAnswer: true, explanation: true, contentType: true, level: true, lessonId: true, audioUrl: true, transcript: true,
 } as const;
 
 /** A readable name for a named question set such as "n5-mock-2" or "n4-review-3". */

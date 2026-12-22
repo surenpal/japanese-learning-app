@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
+import { SpeakButton } from "@/components/audio/speak-button";
 import { Delete, Lightbulb, Share2 } from "lucide-react";
 import { PokoSays } from "@/components/brand/poko";
 import { Button } from "@/components/ui/button";
@@ -131,7 +132,7 @@ export function KotobaPuzzle({ first }: { first: PuzzleView }) {
               {puzzle.solved ? PRAISE[puzzle.guesses.length - 1] : "Not today. Now it is a word you will never forget, which is the better prize."}
             </PokoSays>
             <div className="rounded-2xl bg-paper p-5">
-              <p lang="ja" className="font-study text-3xl font-semibold text-ink">{puzzle.word.word} <span className="text-lg text-ink-mute">{puzzle.word.reading}</span></p>
+              <p lang="ja" className="font-study text-3xl font-semibold text-ink">{puzzle.word.word} <span className="text-lg text-ink-mute">{puzzle.word.reading}</span> <SpeakButton text={puzzle.word.word} reading={puzzle.word.reading} /></p>
               <p className="mt-1 text-ink">{puzzle.word.meaning}</p>
               {puzzle.word.example && <p lang="ja" className="mt-3 text-ink">{puzzle.word.example}</p>}
               {puzzle.word.exampleTrans && <p className="text-sm text-ink-mute">{puzzle.word.exampleTrans}</p>}

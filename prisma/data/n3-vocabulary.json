@@ -478,7 +478,7 @@
     "reading": "ろうじん",
     "meaning": "old person; senior citizen; the aged",
     "example": "この町では、一人で暮らす老人が増えている。",
-    "hiragana": "このまちでは、いちにんでくらすろうじんがふえている。",
+    "hiragana": "このまちでは、ひとりでくらすろうじんがふえている。",
     "exampleTrans": "In this town, more and more old people live alone."
    },
    {
@@ -2192,9 +2192,9 @@
     "word": "節",
     "reading": "せつ",
     "meaning": "occasion; time",
-    "example": "竹には、ところどころに節がある。",
-    "hiragana": "たけには、ところどころにせつがある。",
-    "exampleTrans": "Bamboo has joints here and there."
+    "example": "その節は、大変お世話になりました。",
+    "hiragana": "そのせつは、たいへんおせわになりました。",
+    "exampleTrans": "Thank you so much for all your help on that occasion."
    },
    {
     "id": "n3-v-震える-ふるえる",
@@ -2902,7 +2902,7 @@
     "reading": "きれ",
     "meaning": "piece; slice; strip",
     "example": "パン一切れと牛乳だけの朝ごはんだった。",
-    "hiragana": "パンいちきれとぎゅうにゅうだけのあさごはんだった。",
+    "hiragana": "パンひときれとぎゅうにゅうだけのあさごはんだった。",
     "exampleTrans": "Breakfast was just a slice of bread and some milk."
    },
    {
@@ -3521,9 +3521,9 @@
     "word": "品",
     "reading": "しな",
     "meaning": "article; item; thing",
-    "example": "この店は品がいいので、少し高くても買う。",
-    "hiragana": "このみせはしながいいので、すこしたかくてもかう。",
-    "exampleTrans": "The goods at this shop are good, so I buy there even if it's a bit dear."
+    "example": "この店は、いい品をそろえている。",
+    "hiragana": "このみせは、いいしなをそろえている。",
+    "exampleTrans": "This shop has a good range of quality goods."
    },
    {
     "id": "n3-v-支払い-しはらい",
@@ -4142,7 +4142,7 @@
     "reading": "ちこく",
     "meaning": "lateness; tardiness; arriving late",
     "example": "電車が止まって、会社に十分遅刻しました。",
-    "hiragana": "でんしゃがとまって、かいしゃにじっぷんちこくしました。",
+    "hiragana": "でんしゃがとまって、かいしゃにじゅっぷんちこくしました。",
     "exampleTrans": "The train stopped, and I was ten minutes late for work."
    },
    {
@@ -4312,7 +4312,7 @@
     "reading": "あんき",
     "meaning": "memorization; memorisation; learning by heart",
     "example": "毎日、新しい単語を十個暗記している。",
-    "hiragana": "まいにち、あたらしいたんごをじゅうこあんきしている。",
+    "hiragana": "まいにち、あたらしいたんごをじゅっこあんきしている。",
     "exampleTrans": "I memorise ten new words every day."
    },
    {
@@ -4384,7 +4384,7 @@
     "reading": "がく",
     "meaning": "learning; scholarship; study",
     "example": "祖父は学はないが、とても賢い人だった。",
-    "hiragana": "そふはがくはないが、とてもかしこいじんだった。",
+    "hiragana": "そふはがくはないが、とてもかしこいひとだった。",
     "exampleTrans": "My grandfather had little schooling, but he was a very wise man."
    },
    {
@@ -8721,7 +8721,7 @@
     "reading": "かね",
     "meaning": "bell (often a large hanging bell); chime",
     "example": "大晦日の夜、お寺の鐘が百八回鳴る。",
-    "hiragana": "おおみそかのよる、おてらのかねがひゃくはちかいなる。",
+    "hiragana": "おおみそかのよる、おてらのかねがひゃくはっかいなる。",
     "exampleTrans": "On New Year's Eve the temple bell rings 108 times."
    },
    {
@@ -10652,7 +10652,7 @@
     "reading": "ふそく",
     "meaning": "insufficiency; deficiency; shortage",
     "example": "最近は寝不足で、授業中に眠くなる。",
-    "hiragana": "さいきんはねふそくで、じゅぎょうちゅうにねむくなる。",
+    "hiragana": "さいきんはねぶそくで、じゅぎょうちゅうにねむくなる。",
     "exampleTrans": "I haven't been sleeping enough lately and get sleepy in class."
    },
    {
@@ -12958,9 +12958,9 @@
     "word": "抱く",
     "reading": "いだく",
     "meaning": "to hold in one's arms (e.g. a baby); to embrace; to hug",
-    "example": "母親が、赤ちゃんを抱いている。",
-    "hiragana": "ははおやが、あかちゃんをいだいている。",
-    "exampleTrans": "The mother is holding her baby."
+    "example": "彼は、大きな夢を抱いている。",
+    "hiragana": "かれは、おおきなゆめをいだいている。",
+    "exampleTrans": "He has a big dream."
    },
    {
     "id": "n3-v-受け取る-うけとる",
@@ -13578,9 +13578,9 @@
     "word": "得る",
     "reading": "うる",
     "meaning": "to be able to ...; can ...",
-    "example": "旅行から、多くのことを得た。",
-    "hiragana": "りょこうから、おおくのことをうた。",
-    "exampleTrans": "I gained a lot from the trip."
+    "example": "それは、だれにでも起こり得ることだ。",
+    "hiragana": "それは、だれにでもおこりうることだ。",
+    "exampleTrans": "That could happen to anyone."
    },
    {
     "id": "n3-v-収める-おさめる",
@@ -14510,10 +14510,10 @@
    {
     "id": "n3-v-ぴったり-ピタリ",
     "word": "ぴったり",
-    "reading": "ピタリ",
+    "reading": "ぴったり",
     "meaning": "tightly; closely",
     "example": "この靴は、わたしの足にぴったりだ。",
-    "hiragana": "このくつは、わたしのあしにピタリだ。",
+    "hiragana": "このくつは、わたしのあしにぴったりだ。",
     "exampleTrans": "These shoes fit my feet perfectly."
    },
    {
@@ -15185,9 +15185,9 @@
     "word": "柄",
     "reading": "え",
     "meaning": "handle; grip",
-    "example": "この柄のシャツは、とても人気がある。",
-    "hiragana": "このえのシャツは、とてもにんきがある。",
-    "exampleTrans": "Shirts with this pattern are very popular."
+    "example": "傘の柄が、折れてしまった。",
+    "hiragana": "かさのえが、おれてしまった。",
+    "exampleTrans": "The handle of my umbrella broke."
    },
    {
     "id": "n3-v-型-かた",
@@ -15267,7 +15267,7 @@
     "reading": "こうせい",
     "meaning": "composition; construction; formation",
     "example": "この本は、五つの章で構成されている。",
-    "hiragana": "このほんは、ごつのしょうでこうせいされている。",
+    "hiragana": "このほんは、いつつのしょうでこうせいされている。",
     "exampleTrans": "This book is made up of five chapters."
    },
    {
@@ -15590,9 +15590,9 @@
     "word": "無",
     "reading": "ぶ",
     "meaning": "un-; non-",
-    "example": "このアプリは、無料で使える。",
-    "hiragana": "このアプリは、ぶりょうでつかえる。",
-    "exampleTrans": "This app is free to use."
+    "example": "地震のとき、家族はみんな無事だった。",
+    "hiragana": "じしんのとき、かぞくはみんなぶじだった。",
+    "exampleTrans": "My whole family was safe in the earthquake."
    },
    {
     "id": "n3-v-方法-ほうほう",
@@ -17094,9 +17094,9 @@
     "word": "金",
     "reading": "きん",
     "meaning": "gold (Au); golden (color); gold (medal, cup)",
-    "example": "車を持つのは、金がかかる。",
-    "hiragana": "くるまをもつのは、きんがかかる。",
-    "exampleTrans": "Owning a car costs a lot of money."
+    "example": "この指輪は、金でできている。",
+    "hiragana": "このゆびわは、きんでできている。",
+    "exampleTrans": "This ring is made of gold."
    },
    {
     "id": "n3-v-菌-きん",
@@ -17497,9 +17497,9 @@
     "word": "数",
     "reading": "すう",
     "meaning": "several; a number of",
-    "example": "今年は、留学生の数が増えた。",
-    "hiragana": "ことしは、りゅうがくせいのすうがふえた。",
-    "exampleTrans": "The number of international students rose this year."
+    "example": "数日前に、友だちから手紙が届いた。",
+    "hiragana": "すうじつまえに、ともだちからてがみがとどいた。",
+    "exampleTrans": "A letter from a friend arrived a few days ago."
    },
    {
     "id": "n3-v-角-すみ",
@@ -17706,9 +17706,9 @@
     "word": "球",
     "reading": "たま",
     "meaning": "ball; sphere; globe",
-    "example": "数学のテストに、球の体積を求める問題が出た。",
-    "hiragana": "すうがくのテストに、たまのたいせきをもとめるもんだいがでた。",
-    "exampleTrans": "The maths test had a question on finding the volume of a sphere."
+    "example": "バットで、速い球を打った。",
+    "hiragana": "バットで、はやいたまをうった。",
+    "exampleTrans": "I hit a fast ball with the bat."
    },
    {
     "id": "n3-v-大-だい",
@@ -17742,9 +17742,9 @@
     "word": "対",
     "reading": "つい",
     "meaning": "pair; couple; set",
-    "example": "試合は二対一で、わたしたちが勝った。",
-    "hiragana": "しあいはについいちで、わたしたちがかった。",
-    "exampleTrans": "We won the match two to one."
+    "example": "この二つの茶わんは、対になっている。",
+    "hiragana": "このふたつのちゃわんは、ついになっている。",
+    "exampleTrans": "These two rice bowls are a matching pair."
    },
    {
     "id": "n3-v-つぐ-つぐ",
@@ -18029,9 +18029,9 @@
     "word": "額",
     "reading": "ひたい",
     "meaning": "forehead; brow",
-    "example": "卒業証書を額に入れて飾った。",
-    "hiragana": "そつぎょうしょうしょをひたいにいれてかざった。",
-    "exampleTrans": "I framed my graduation certificate and put it on the wall."
+    "example": "走ったので、額に汗をかいた。",
+    "hiragana": "はしったので、ひたいにあせをかいた。",
+    "exampleTrans": "I'd been running, so my forehead was sweaty."
    },
    {
     "id": "n3-v-票-ひょう",
@@ -18056,9 +18056,9 @@
     "word": "品",
     "reading": "ひん",
     "meaning": "elegance; grace; refinement",
-    "example": "この店は品がいいので、少し高くても買う。",
-    "hiragana": "このみせはひんがいいので、すこしたかくてもかう。",
-    "exampleTrans": "The goods at this shop are good, so I buy there even if it's a bit dear."
+    "example": "あの人は、話し方に品がある。",
+    "hiragana": "あのひとは、はなしかたにひんがある。",
+    "exampleTrans": "There's something refined about the way that person speaks."
    },
    {
     "id": "n3-v-福-ふく",
@@ -18080,9 +18080,9 @@
     "word": "縁",
     "reading": "ふち",
     "meaning": "rim; brim; edge",
-    "example": "同じ町の出身だなんて、何か縁がありますね。",
-    "hiragana": "おなじまちのしゅっしんだなんて、なにかふちがありますね。",
-    "exampleTrans": "We come from the same town? We must be fated to meet."
+    "example": "カップの縁が、少し欠けている。",
+    "hiragana": "カップのふちが、すこしかけている。",
+    "exampleTrans": "The rim of the cup is slightly chipped."
    },
    {
     "id": "n3-v-殖やす-ふやす",
@@ -18115,9 +18115,9 @@
     "word": "不",
     "reading": "ぶ",
     "meaning": "un-; non-",
-    "example": "この町は、交通が不便だ。",
-    "hiragana": "このまちは、こうつうがぶべんだ。",
-    "exampleTrans": "Transport in this town is inconvenient."
+    "example": "わたしは不器用で、料理が苦手だ。",
+    "hiragana": "わたしはぶきようで、りょうりがにがてだ。",
+    "exampleTrans": "I'm clumsy with my hands and bad at cooking."
    },
    {
     "id": "n3-v-分-ぶん",
@@ -18136,18 +18136,18 @@
     "word": "方々",
     "reading": "ほうぼう",
     "meaning": "here and there; this way and that way; everywhere",
-    "example": "お世話になった方々に、お礼の手紙を書いた。",
-    "hiragana": "おせわになったほうぼうに、おれいのてがみをかいた。",
-    "exampleTrans": "I wrote thank-you letters to the people who had helped me."
+    "example": "なくした鍵を、方々探した。",
+    "hiragana": "なくしたかぎを、ほうぼうさがした。",
+    "exampleTrans": "I looked everywhere for the key I'd lost."
    },
    {
     "id": "n3-v-他-ほか",
     "word": "他",
     "reading": "ほか",
     "meaning": "other (place, thing, person); the rest",
-    "example": "飲み物、お菓子、その他を用意した。",
-    "hiragana": "のみもの、おかし、そのほかをよういした。",
-    "exampleTrans": "I got drinks, snacks and so on ready."
+    "example": "他の店も、見てみましょう。",
+    "hiragana": "ほかのみせも、みてみましょう。",
+    "exampleTrans": "Let's have a look at the other shops too."
    },
    {
     "id": "n3-v-保障-ほしょう",
@@ -18247,9 +18247,9 @@
     "word": "末",
     "reading": "まつ",
     "meaning": "the end (of)",
-    "example": "今月の末に、引っ越しをする。",
-    "hiragana": "こんげつのまつに、ひっこしをする。",
-    "exampleTrans": "I'm moving at the end of this month."
+    "example": "レポートは、今月末までに出してください。",
+    "hiragana": "レポートは、こんげつまつまでにだしてください。",
+    "exampleTrans": "Please hand in the report by the end of this month."
    },
    {
     "id": "n3-v-円-マル",

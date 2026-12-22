@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { SpeakButton } from "@/components/audio/speak-button";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { Poko, PokoSays } from "@/components/brand/poko";
@@ -161,6 +162,7 @@ function Bubble({ line, english, mine = false }: { line: Line; english: boolean;
       <div className={cn("max-w-[85%] rounded-2xl px-4 py-2.5", mine ? "rounded-br-sm bg-ink text-paper" : "rounded-bl-sm border border-line bg-surface text-ink")}>
         {!mine && <p lang="ja" className="text-xs font-bold text-ink-mute">{line.who}</p>}
         <JpText text={line.jp} className={cn("text-lg leading-loose", mine && "[&_rt]:text-paper/70")} />
+        <SpeakButton text={line.jp} className="float-right ml-2 mt-1" />
         {english && <p className={cn("text-sm", mine ? "text-paper/75" : "text-ink-mute")}>{line.en}</p>}
       </div>
     </div>
