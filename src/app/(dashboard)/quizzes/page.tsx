@@ -34,7 +34,7 @@ const EXAM_TYPES = ["JLPT", "JFT", "SKILL_TEST"];
 
 const questionFields = {
   id: true, question: true, passage: true, optionA: true, optionB: true, optionC: true, optionD: true,
-  correctAnswer: true, explanation: true, contentType: true,
+  correctAnswer: true, explanation: true, contentType: true, audioUrl: true, transcript: true,
 } as const;
 
 /** A readable name for a named question set such as "n5-mock-2" or "n4-review-3". */
@@ -110,7 +110,7 @@ async function loadQuiz(sp: SearchParams): Promise<Quiz | null> {
     const isMock = /-mock-/.test(sp.quizSet);
     return {
       title: quizSetTitle(sp.quizSet),
-      subtitle: isMock ? "Vocabulary, grammar and reading. The listening part needs audio and is not here yet." : undefined,
+      subtitle: isMock ? "Vocabulary, grammar, reading and listening. Turn your sound on for the last part." : undefined,
       questions: rows,
       examType: rows[0].examType,
       level: rows[0].level ?? undefined,
@@ -262,7 +262,7 @@ export default async function QuizzesPage({ searchParams }: { searchParams: Prom
         <Card id="mock-tests" className="scroll-mt-20">
           <CardHeader>
             <CardTitle as="h2">Mock tests</CardTitle>
-            <CardDescription>Vocabulary, grammar and reading in the order of the real JLPT. The listening part is not included yet.</CardDescription>
+            <CardDescription>Vocabulary, grammar, reading and listening, in the order of the real JLPT.</CardDescription>
           </CardHeader>
           <CardContent className="grid grid-cols-2 gap-3 sm:grid-cols-4">
             {mockSets.map((s) => (

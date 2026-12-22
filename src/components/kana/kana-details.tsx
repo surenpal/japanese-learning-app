@@ -1,5 +1,6 @@
 import type { KanaDetails } from "@/components/kana/kana-types";
 import { Card, CardContent } from "@/components/ui/card";
+import { SpeakButton } from "@/components/audio/speak-button";
 import { KANA_RULES } from "@/lib/content/kana-rules";
 
 /** One kana up close, inside its row: a memory picture, how to write and say it, look-alikes and example words. */
@@ -7,7 +8,10 @@ export function KanaDetailsCard({ character, details }: { character: string; det
   const tips = [...(details.notes ?? []), ...(details.lookalikes ?? [])];
   return (
     <div className="mt-3 space-y-3 border-t border-line pt-3 leading-relaxed text-ink-soft">
-      <p lang="ja" className="font-study text-7xl leading-none text-ink">{character}</p>
+      <div className="flex items-center gap-4">
+        <p lang="ja" className="font-study text-7xl leading-none text-ink">{character}</p>
+        <SpeakButton text={character} size="md" />
+      </div>
       {details.mnemonic && <p><strong className="text-ink">Remember it:</strong> {details.mnemonic}</p>}
       {tips.length > 0 && (
         <ul className="list-disc space-y-1 pl-5">
@@ -17,9 +21,12 @@ export function KanaDetailsCard({ character, details }: { character: string; det
       {details.examples && (
         <ul className="space-y-1">
           {details.examples.map((e) => (
-            <li key={e.kana}>
-              <span lang="ja" className="font-semibold text-ink">{e.kana}</span>
-              {e.word !== e.kana && <span lang="ja" className="text-ink-mute"> ({e.word})</span>} {e.meaning}
+            <li key={e.kana} className="flex items-center gap-2.5">
+              <SpeakButton text={e.word} reading={e.kana} />
+              <span>
+                <span lang="ja" className="font-semibold text-ink">{e.kana}</span>
+                {e.word !== e.kana && <span lang="ja" className="text-ink-mute"> ({e.word})</span>} {e.meaning}
+              </span>
             </li>
           ))}
         </ul>

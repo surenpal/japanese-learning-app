@@ -1,6 +1,9 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { DialoguePlayer } from "@/components/audio/dialogue-player";
+import { SpeakButton } from "@/components/audio/speak-button";
+import { isSpeakable } from "@/lib/audio/key";
 import { Card, CardContent } from "@/components/ui/card";
 import { JpText } from "@/components/ui/jp-text";
 
@@ -48,17 +51,7 @@ export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
 
         {dialogue && (
           <Section title={dialogue.title}>
-            <ol className="space-y-3">
-              {dialogue.lines.map((line, i) => (
-                <li key={i} className="flex gap-3">
-                  <span className="mt-1 w-5 shrink-0 text-sm font-semibold text-ink-mute">{line.who}</span>
-                  <div>
-                    <p lang="ja" className="text-base leading-loose text-ink"><JpText text={line.jp} /></p>
-                    <p className="text-sm text-ink-mute">{line.en}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
+            <DialoguePlayer lines={dialogue.lines} />
           </Section>
         )}
 
@@ -68,14 +61,15 @@ export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
               {everyday.map((e, i) => (
                 <li key={i} className="space-y-1">
                   <div className="grid gap-x-6 gap-y-1 sm:grid-cols-2">
-                    <p className="text-ink">
-                      <span className="block text-xs text-ink-mute">Textbook</span>
-                      <JpText text={e.textbook} />
-                    </p>
-                    <p className="text-ink">
-                      <span className="block text-xs text-ink-mute">Everyday</span>
-                      <JpText text={e.everyday} />
-                    </p>
+                    {[["Textbook", e.textbook], ["Everyday", e.everyday]].map(([label, text]) => (
+                      <div key={label} className="flex items-end justify-between gap-3">
+                        <p className="text-ink">
+                          <span className="block text-xs text-ink-mute">{label}</span>
+                          <JpText text={text} />
+                        </p>
+                        {isSpeakable(text) && <SpeakButton text={text} />}
+                      </div>
+                    ))}
                   </div>
                   <p className={body}><JpText text={e.note} /></p>
                 </li>
@@ -93,10 +87,13 @@ export function LessonGuide({ guide }: { guide: LessonGuideData | null }) {
                     <span className="mr-2 text-sm font-semibold text-bad">Not</span>
                     <JpText text={m.wrong} />
                   </p>
-                  <p className="text-ink">
-                    <span className="mr-2 text-sm font-semibold text-ok">Say</span>
-                    <JpText text={m.right} />
-                  </p>
+                  <div className="flex items-center justify-between gap-3">
+                    <p className="text-ink">
+                      <span className="mr-2 text-sm font-semibold text-ok">Say</span>
+                      <JpText text={m.right} />
+                    </p>
+                    {isSpeakable(m.right) && <SpeakButton text={m.right} />}
+                  </div>
                   <p className={body}><JpText text={m.why} /></p>
                 </li>
               ))}

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
 import { PageHeader } from "@/components/ui/page-header";
+import { SpeakButtons } from "@/components/audio/speak-button";
 import { JpText } from "@/components/ui/jp-text";
 import { ParticlePractice } from "@/components/lessons/particle-practice";
 import { CONTRASTS, PARTICLES } from "@/lib/content/particles";
@@ -30,7 +31,10 @@ export default function ParticlesPage() {
                 {p.uses.map((u) => (
                   <div key={u.when}>
                     <p className="text-sm text-ink-soft">{u.when}</p>
-                    <p lang="ja" className="leading-loose text-ink"><JpText text={u.example.jp} /></p>
+                    <div className="flex items-start justify-between gap-3">
+                      <p lang="ja" className="leading-loose text-ink"><JpText text={u.example.jp} /></p>
+                      <SpeakButtons text={u.example.jp} />
+                    </div>
                     <p className="text-sm text-ink-mute">{u.example.en}</p>
                   </div>
                 ))}
@@ -49,7 +53,10 @@ export default function ParticlesPage() {
               <p className="text-sm leading-relaxed text-ink-soft"><JpText text={c.text} /></p>
               {c.pairs.map((e) => (
                 <div key={e.jp}>
-                  <p lang="ja" className="leading-loose text-ink"><JpText text={e.jp} /></p>
+                  <div className="flex items-start justify-between gap-3">
+                    <p lang="ja" className="leading-loose text-ink"><JpText text={e.jp} /></p>
+                    <SpeakButtons text={e.jp} />
+                  </div>
                   <p className="text-sm text-ink-mute">{e.en}</p>
                 </div>
               ))}

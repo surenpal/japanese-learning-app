@@ -13,6 +13,7 @@ import { KanjiCardSection } from "@/components/kanji/kanji-card-section";
 import { LessonGuide, type LessonGuideData } from "@/components/lessons/lesson-guide";
 import { WordNote } from "@/components/lessons/word-note";
 import { GrammarPointCard, type GrammarUsage } from "@/components/lessons/grammar-point-card";
+import { SpeakButton, SpeakButtons } from "@/components/audio/speak-button";
 import { getLocale } from "@/lib/get-locale";
 import { DEFAULT_LOCALE } from "@/lib/i18n-config";
 import { loadMessages } from "@/lib/load-messages";
@@ -151,14 +152,20 @@ export default async function LessonDetailPage({
           {lesson.vocabularyItems.map((v) => (
             <Card key={v.id}>
               <CardContent className="space-y-3 pt-5 sm:pt-6">
-                <div>
-                  <p lang="ja" className="font-study text-4xl leading-tight">{v.word}</p>
-                  {v.reading !== v.word && <p lang="ja" className="mt-1 text-ink-mute">{v.reading}</p>}
+                <div className="flex items-start justify-between gap-3">
+                  <div className="min-w-0">
+                    <p lang="ja" className="font-study text-4xl leading-tight">{v.word}</p>
+                    {v.reading !== v.word && <p lang="ja" className="mt-1 text-ink-mute">{v.reading}</p>}
+                  </div>
+                  <SpeakButton text={v.word} reading={v.reading} size="md" />
                 </div>
                 <p className="text-lg font-bold leading-snug">{tVocab(messages, english, v.word, "meaning", v.meaning)}</p>
                 {v.example && (
                   <div className="space-y-0.5 border-t border-line pt-3">
-                    <JpText text={v.example} className="block text-[1.0625rem] leading-relaxed" />
+                    <div className="flex items-start justify-between gap-3">
+                      <JpText text={v.example} className="block text-[1.0625rem] leading-relaxed" />
+                      <SpeakButtons text={v.example} reading={v.hiragana} />
+                    </div>
                     {v.hiragana && <p lang="ja" className="text-sm text-ink-mute">{v.hiragana}</p>}
                     {v.exampleTrans && (
                       <p className="text-sm text-ink-soft">{tVocab(messages, english, v.word, "exampleTrans", v.exampleTrans)}</p>
@@ -193,7 +200,10 @@ export default async function LessonDetailPage({
 
                   {k.example && (
                     <div className="space-y-0.5 border-t border-line pt-4">
-                      <JpText text={k.example} className="block text-[1.0625rem] leading-relaxed" />
+                      <div className="flex items-start justify-between gap-3">
+                        <JpText text={k.example} className="block text-[1.0625rem] leading-relaxed" />
+                        <SpeakButtons text={k.example} reading={k.hiragana} />
+                      </div>
                       {k.hiragana && <p lang="ja" className="text-sm text-ink-mute">{k.hiragana}</p>}
                       {k.exampleTrans && (
                         <p className="text-sm text-ink-soft">{tStr(messages, "kanji", k.character, "exampleTrans") ?? k.exampleTrans}</p>

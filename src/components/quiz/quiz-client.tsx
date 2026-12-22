@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils";
 import { useRouter } from "next/navigation";
 import { CheckCircle, XCircle } from "lucide-react";
 import { JpText } from "@/components/ui/jp-text";
+import { AudioQuestion, type TranscriptLine } from "@/components/audio/audio-question";
 
 type Question = {
   id: string;
@@ -18,6 +19,9 @@ type Question = {
   optionD: string;
   correctAnswer: string;
   explanation?: string | null;
+  /** Listening questions: the recording, and what is said in it. */
+  audioUrl?: string | null;
+  transcript?: unknown;
 };
 
 interface Props {
@@ -58,6 +62,9 @@ export function QuizClient({
     C: q.optionC,
     D: q.optionD,
   };
+  const transcript = Array.isArray(q.transcript) ? (q.transcript as TranscriptLine[]) : [];
+  // Some answers are only heard, as in the real test. They are printed after the learner answers.
+  const heardOnly = transcript.some((line) => line.option);
 
   function handleSelect(opt: string) {
     if (answered) return;
@@ -146,7 +153,7 @@ export function QuizClient({
       {/* Reading passage, when the question has one */}
       {q.passage && (
         <Card>
-          <CardContent className="pt-5">
+          <CardContent className="pt-5 sm:pt-6">
             <JpText text={q.passage} className="block whitespace-pre-line leading-loose text-gray-800 dark:text-gray-200" />
           </CardContent>
         </Card>
@@ -154,13 +161,18 @@ export function QuizClient({
 
       {/* Question */}
       <Card>
-        <CardContent className="pt-6">
+        <CardContent className="pt-5 sm:pt-6">
           <JpText
             text={q.question}
             className="block whitespace-pre-line leading-loose text-lg font-semibold text-gray-900 dark:text-gray-100 mb-6"
           />
+          {q.audioUrl && (
+            <div className="mb-6">
+              <AudioQuestion key={q.id} url={q.audioUrl} transcript={transcript} showTranscript={answered} />
+            </div>
+          )}
           <div className="space-y-3">
-            {OPTIONS.map((opt) => {
+            {OPTIONS.filter((opt) => optionMap[opt]).map((opt, i) => {
               const isSelected = selected === opt;
               const isCorrect = opt === q.correctAnswer;
               const showResult = answered;
@@ -184,9 +196,9 @@ export function QuizClient({
                     showResult && isSelected && !isCorrect ? "border-red-400 bg-red-100 dark:bg-red-900 text-red-700 dark:text-red-300" :
                     "border-gray-200 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-500 dark:text-gray-400"
                   )}>
-                    {opt}
+                    {heardOnly ? i + 1 : opt}
                   </span>
-                  <JpText text={optionMap[opt]} className="flex-1 leading-loose" />
+                  <JpText text={heardOnly && !answered ? `Answer ${i + 1}` : optionMap[opt]} className="flex-1 leading-loose" />
                   {showResult && isCorrect && <CheckCircle className="w-4 h-4 text-green-500" />}
                   {showResult && isSelected && !isCorrect && <XCircle className="w-4 h-4 text-red-500" />}
                 </button>

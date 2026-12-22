@@ -4,6 +4,8 @@ import { PokoSays, type PokoMood } from "@/components/brand/poko";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
+import { SpeakButton } from "@/components/audio/speak-button";
+import { playJapanese } from "@/lib/audio/player";
 import { shuffle } from "@/lib/quiz";
 import { cn } from "@/lib/utils";
 import { KanaDetailsCard } from "@/components/kana/kana-details";
@@ -73,7 +75,7 @@ export function KanaTrainer({ hiragana, katakana }: { hiragana: KanaItem[]; kata
           </button>
         ))}
       </div>
-      <p className="text-ink-soft">Tap a character to see how to remember, write and use it.</p>
+      <p className="text-ink-soft">Tap a character to hear it and see how to remember, write and use it.</p>
 
       <div className="grid gap-4 md:grid-cols-2">
         {groups.map(({ group, chars }) => {
@@ -92,7 +94,10 @@ export function KanaTrainer({ hiragana, katakana }: { hiragana: KanaItem[]; kata
                   <button
                     type="button"
                     aria-expanded={k.id === openId}
-                    onClick={() => setOpenId(k.id === openId ? null : k.id)}
+                    onClick={() => {
+                      setOpenId(k.id === openId ? null : k.id);
+                      if (k.id !== openId) void playJapanese(k.character);
+                    }}
                     className="flex w-full flex-col items-center rounded-xl border border-transparent bg-paper py-2.5 hover:border-line aria-expanded:border-ink"
                   >
                     <span lang="ja" className={cn("whitespace-nowrap font-study leading-tight", k.character.length > 1 ? "text-2xl sm:text-3xl" : "text-3xl sm:text-4xl")}>{k.character}</span>
@@ -184,10 +189,13 @@ function KanaQuiz({ items, onRestart, onClose }: { items: KanaItem[]; onRestart:
         />
         <Button type="submit" className="h-12 min-w-24" disabled={!result && !typed.trim()}>{result ? "Next" : "Check"}</Button>
       </div>
-      <p aria-live="polite" className="min-h-6 text-center font-semibold">
-        {result === "right" && <span className="text-ok">Right, {item.romaji}.</span>}
-        {result === "wrong" && <span className="text-bad">This one is {item.romaji}.</span>}
-      </p>
+      <div className="flex min-h-8 items-center justify-center gap-3">
+        <p aria-live="polite" className="font-semibold">
+          {result === "right" && <span className="text-ok">Right, {item.romaji}.</span>}
+          {result === "wrong" && <span className="text-bad">This one is {item.romaji}.</span>}
+        </p>
+        {result && <SpeakButton text={item.character} />}
+      </div>
     </form>
   );
 }

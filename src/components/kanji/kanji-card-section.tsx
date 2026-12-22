@@ -4,6 +4,7 @@ import { useRef, useState } from 'react';
 import { Play } from 'lucide-react';
 import { KanjiStrokeOrder, KanjiStrokeOrderHandle } from './kanji-stroke-order';
 import { Button } from '@/components/ui/button';
+import { SpeakButton } from '@/components/audio/speak-button';
 
 interface Props {
   character: string;
@@ -55,7 +56,8 @@ export function KanjiCardSection({ character, meaning, onyomi, kunyomi, strokeCo
             <caption className="mb-1 text-left text-sm font-bold">Words that use it</caption>
             <tbody>
               {commonWords.map((w, i) => (
-                <tr key={i} className="align-baseline">
+                <tr key={i} className="align-middle">
+                  <td className="py-1 pr-3"><SpeakButton text={w[0]} reading={w[1]} /></td>
                   <td lang="ja" className="py-0.5 pr-4 text-[1.0625rem] font-semibold">{w[0]}</td>
                   <td lang="ja" className="py-0.5 pr-4 text-ink-mute">{w[1]}</td>
                   <td className="py-0.5">{w[2]}</td>
