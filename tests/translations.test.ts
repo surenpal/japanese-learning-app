@@ -6,13 +6,13 @@ import { kanjiQuestion, meaningQuestion, optionText, type Word } from "@/lib/qui
 import { translator, type Messages } from "@/lib/translate";
 
 const read = <T>(path: string): T => JSON.parse(readFileSync(path, "utf8"));
-type Row = { word: string; reading: string; meaning: string };
-type KanjiRow = { character: string; meaning: string; commonWords?: string[][] };
+type Row = { word: string; reading: string; meaning: string; exampleTrans?: string };
+type KanjiRow = { character: string; meaning: string; commonWords?: string[][]; exampleTrans?: string };
 
 const words = read<Row[]>("prisma/data/n5vocabulary.json");
 const topics = read<{ N5: { topics: { title: string }[] } }>("prisma/data/vocab-topics.json").N5.topics;
 const themes = read<{ N5: { theme: string; kanji: KanjiRow[] }[] }>("prisma/data/kanji-themes.json").N5;
-const grammar = read<{ lessons: { title: string }[]; points: { pattern: string; meaning: string; usage: string }[] }>("prisma/data/grammar-book-n5.json");
+const grammar = read<{ lessons: { title: string }[]; points: { pattern: string; meaning: string; usage: string; examples: { en: string }[] }[] }>("prisma/data/grammar-book-n5.json");
 const listed = read<KanjiRow[]>("prisma/data/n5kanji.json");
 // As in the seed: the themes only add the kanji that the list does not have.
 const kanji = [...listed, ...themes.flatMap((t) => t.kanji).filter((k) => !listed.some((l) => l.character === k.character))];
@@ -29,6 +29,8 @@ for (const locale of locales) {
       ...kanji.map((k) => `${k.character}|${k.meaning}`).filter((k) => !m.kanji[k]),
       ...grammar.points.map((p) => `${p.pattern}|${p.meaning}`).filter((k) => !m.grammar[k]),
       ...grammar.points.map((p) => p.usage).filter((k) => !m.text[k]),
+      ...[...words, ...kanji].flatMap((i) => i.exampleTrans ?? []).filter((k) => !m.text[k]),
+      ...grammar.points.flatMap((p) => p.examples.map((e) => e.en)).filter((k) => !m.text[k]),
       ...[...grammar.lessons, ...topics].map((l) => l.title).filter((k) => !m.text[k]),
       ...themes.map((t) => t.theme).filter((k) => !m.text[k]),
     ];
