@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Poko } from "@/components/brand/poko";
@@ -11,6 +12,8 @@ import { Button } from "@/components/ui/button";
 import { JpText } from "@/components/ui/jp-text";
 import { prisma } from "@/lib/db";
 import { LINES, type LineId } from "@/lib/levels";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 // The numbers on the map come from the lessons themselves, refreshed once a day.
 export const revalidate = 86400;
@@ -67,7 +70,7 @@ export default async function LandingPage() {
                 <Link href="/register">Start for free</Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
-                <a href="#lines">See the lines</a>
+                <Link href="/jlpt">Look at the lessons</Link>
               </Button>
             </div>
             <p className="mt-8 hidden max-w-sm text-ink-mute lg:block">
@@ -81,7 +84,7 @@ export default async function LandingPage() {
           <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-20">
             <h2 className="max-w-xl font-display text-3xl font-black leading-tight sm:text-4xl">Six lines. Get on wherever you are.</h2>
             <p className="mt-3 max-w-xl text-ink-mute">
-              The five numbered lines follow the JLPT, the Japanese exam that schools and employers recognise. Every one of them is open from the first day.
+              The five numbered lines follow the JLPT, the Japanese exam that schools and employers recognise. Read the kana and N5 lessons without an account.
             </p>
             <ol className="mt-10 grid gap-x-6 lg:grid-cols-6 lg:gap-x-0">
               {MAP.map((id, i) => {
@@ -93,7 +96,11 @@ export default async function LandingPage() {
                     {i === MAP.length - 1 && <span aria-hidden className="absolute bottom-0 left-5 top-12 w-2 bg-surface lg:hidden" />}
                     <StationCode line={id} className="relative" />
                     <div className="lg:mt-5">
-                      <h3 className="font-display text-lg font-black leading-tight">{line.name}</h3>
+                      <h3 className="font-display text-lg font-black leading-tight">
+                        <Link href={id === "kana" ? "/hiragana-katakana" : `/jlpt/${id}`} className="underline decoration-line decoration-2 underline-offset-4 hover:decoration-brand">
+                          {line.name}
+                        </Link>
+                      </h3>
                       <p className="text-sm text-ink-mute"><span lang="ja">{line.ja}</span>, {line.stage.toLowerCase()}</p>
                       <p className="mt-2 text-[0.9375rem] leading-snug text-ink-soft">{line.desc}</p>
                       {c && c.words > 0 && (

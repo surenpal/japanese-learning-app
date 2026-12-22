@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { prisma } from "@/lib/db";
 import { PATH_STEPS, type Level } from "@/lib/learning-path";
 import { JLPT_LEVELS } from "@/lib/utils";
@@ -15,14 +16,14 @@ export async function currentLevel(userId: string): Promise<Level> {
   return recent?.lesson.level ?? user?.startLevel ?? "N5";
 }
 
-/** Every lesson of a level grouped into its three tracks, with what is done and what comes next. */
-export async function levelTracks(userId: string, level: Level) {
+/** Every lesson of a level grouped into its three tracks, with what is done and what comes next. Without a learner, nothing is done yet. */
+export const levelTracks = cache(async (userId: string | null, level: Level) => {
   const lessons = await prisma.lesson.findMany({
     where: { examType: "JLPT", level },
     orderBy: { order: "asc" },
     select: {
       id: true, title: true, contentType: true,
-      userProgress: { where: { userId }, select: { completed: true, score: true } },
+      userProgress: { where: { userId: userId ?? "" }, select: { completed: true, score: true } },
       _count: { select: { vocabularyItems: true, kanjiItems: true, grammarItems: true } },
     },
   });
@@ -40,7 +41,7 @@ export async function levelTracks(userId: string, level: Level) {
       }));
     return { ...step, items, done: items.filter((i) => i.done).length, next: items.find((i) => !i.done) };
   });
-}
+});
 
 type Tracks = Awaited<ReturnType<typeof levelTracks>>;
 

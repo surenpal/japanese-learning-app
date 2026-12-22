@@ -1,6 +1,7 @@
+import { cache } from "react";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/db";
-import { auth } from "@/lib/auth";
 import { Card, CardContent } from "@/components/ui/card";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
@@ -14,10 +15,18 @@ import { LessonGuide, type LessonGuideData } from "@/components/lessons/lesson-g
 import { WordNote } from "@/components/lessons/word-note";
 import { GrammarPointCard, type GrammarUsage } from "@/components/lessons/grammar-point-card";
 import { SpeakButton, SpeakButtons } from "@/components/audio/speak-button";
+import { JsonLd } from "@/components/public/json-ld";
+import { SignUpInvite } from "@/components/public/sign-up-invite";
+import { Button } from "@/components/ui/button";
+import { lessonSeo, pageMeta, plainTitle } from "@/lib/lesson-seo";
+import { isOpenLesson } from "@/lib/public-access";
+import { getUserId } from "@/lib/session";
+import { absoluteUrl } from "@/lib/site";
+import { JLPT_LEVELS } from "@/lib/utils";
 import { getLocale } from "@/lib/get-locale";
 import { DEFAULT_LOCALE } from "@/lib/i18n-config";
 import { loadMessages } from "@/lib/load-messages";
-import { PATH_STEPS } from "@/lib/learning-path";
+import type { Level } from "@/lib/learning-path";
 
 type Messages = Record<string, unknown>;
 
@@ -44,17 +53,68 @@ function tVocab(msgs: Messages, english: Messages, word: string, field: string, 
   return tStr(msgs, "vocab", word, field) ?? text;
 }
 
-export default async function LessonDetailPage({
-  params,
-}: {
-  params: Promise<{ level: string; type: string; lessonId: string }>;
-}) {
-  const { level: levelParam, type, lessonId } = await params;
-  const level = levelParam.toUpperCase() as "N5" | "N4" | "N3" | "N2" | "N1";
-  const contentType = type.toUpperCase() as "GRAMMAR" | "VOCABULARY" | "KANJI";
+type Props = { params: Promise<{ level: string; type: string; lessonId: string }> };
 
-  const session = await auth();
-  const userId = session!.user!.id as string;
+/** The lesson at this address and its place in its track, or the "not found" page. */
+const findLesson = cache(async (levelParam: string, type: string, lessonId: string, userId: string | null) => {
+  const level = levelParam.toUpperCase() as Level;
+  if (!JLPT_LEVELS.includes(level)) notFound();
+  const tracks = await levelTracks(userId, level);
+  const track = tracks.find((t) => t.type === type);
+  const position = track?.items.findIndex((l) => l.id === lessonId) ?? -1;
+  if (!track || position < 0) notFound();
+  return { level, tracks, track, position, open: userId !== null || isOpenLesson(level, position + 1) };
+});
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { level: levelParam, type, lessonId } = await params;
+  const { level, track, position, open } = await findLesson(levelParam, type, lessonId, await getUserId());
+  const { title, href } = track.items[position];
+  if (!open) return { title: plainTitle(title), alternates: { canonical: href }, robots: { index: false } };
+
+  const order = [{ sortOrder: "asc" as const }, { id: "asc" as const }];
+  const items = await prisma.lesson.findUniqueOrThrow({
+    where: { id: lessonId },
+    select: {
+      vocabularyItems: { orderBy: order, select: { word: true, meaning: true } },
+      kanjiItems: { orderBy: order, select: { character: true, meaning: true } },
+      grammarItems: { orderBy: order, select: { pattern: true, meaning: true } },
+    },
+  });
+  const seo = lessonSeo(level, type, title, [
+    ...items.vocabularyItems.map((v) => ({ text: v.word, meaning: v.meaning })),
+    ...items.kanjiItems.map((k) => ({ text: k.character, meaning: k.meaning })),
+    ...items.grammarItems.map((g) => ({ text: g.pattern, meaning: g.meaning })),
+  ]);
+  return pageMeta(seo.title, seo.description, href);
+}
+
+export default async function LessonDetailPage({ params }: Props) {
+  const { level: levelParam, type, lessonId } = await params;
+  const userId = await getUserId();
+  const { level, tracks, track, position, open } = await findLesson(levelParam, type, lessonId, userId);
+  const { contentType } = track;
+  const here = track.items[position];
+  const line = lineOf(level);
+  const toLink = (l?: { href: string; title: string }) => (l ? { href: l.href, label: l.title } : null);
+  const neighbours = { prev: toLink(track.items[position - 1]), next: toLink(track.items[position + 1]) };
+  const back = (
+    <Link href={`/jlpt/${line.id}/${type}`} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-ink-soft hover:text-ink">
+      <ArrowLeft aria-hidden className="h-4 w-4" /> All {level} {track.one} lessons
+    </Link>
+  );
+
+  if (!open) {
+    return (
+      <div className="max-w-3xl mx-auto space-y-6">
+        {back}
+        <StationSign as="h1" line={line.id} number={position + 1} ja={line.ja} title={here.title} sub={countLabel(type, here.count)} {...neighbours} />
+        <SignUpInvite title="This lesson opens with a free account" text={`Create one to read it, take its quiz and keep your place in ${level}.`}>
+          <Button variant="outline" asChild><Link href={`/login?next=${encodeURIComponent(here.href)}`} rel="nofollow">Sign in</Link></Button>
+        </SignUpInvite>
+      </div>
+    );
+  }
 
   const locale = await getLocale();
   const messages = await loadMessages(locale);
@@ -66,23 +126,15 @@ export default async function LessonDetailPage({
       grammarItems: { orderBy: [{ sortOrder: "asc" }, { id: "asc" }] },
       vocabularyItems: { orderBy: [{ sortOrder: "asc" }, { id: "asc" }] },
       kanjiItems: { orderBy: [{ sortOrder: "asc" }, { id: "asc" }] },
-      userProgress: { where: { userId } },
       _count: { select: { quizQuestions: true } },
     },
   });
 
-  if (!lesson || !PATH_STEPS.some((s) => s.contentType === contentType)) notFound();
+  if (!lesson) notFound();
 
-  const done = lesson.userProgress[0]?.completed ?? false;
-  const lessonScore = lesson.userProgress[0]?.score ?? null;
-  const line = lineOf(level);
+  const { done, score: lessonScore } = here;
   const itemCount = lesson.grammarItems.length + lesson.vocabularyItems.length + lesson.kanjiItems.length;
 
-  const tracks = await levelTracks(userId, level);
-  const track = tracks.find((t) => t.contentType === contentType)!;
-  const position = track.items.findIndex((l) => l.id === lesson.id);
-  const toLink = (l?: { href: string; title: string }) => (l ? { href: l.href, label: l.title } : null);
-  const neighbours = { prev: toLink(track.items[position - 1]), next: toLink(track.items[position + 1]) };
   // Where to go afterwards: worked out as if this lesson were finished.
   const following = pickNext(
     tracks.map((t) => {
@@ -97,9 +149,8 @@ export default async function LessonDetailPage({
 
   return (
     <div className="max-w-3xl mx-auto space-y-6">
-      <Link href={`/jlpt/${levelParam}/${type}`} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-ink-soft hover:text-ink">
-        <ArrowLeft aria-hidden className="h-4 w-4" /> All {level} {track.one} lessons
-      </Link>
+      {back}
+      {!userId && <JsonLd data={lessonFacts(level, track, here)} />}
 
       <StationSign
         as="h1"
@@ -239,14 +290,56 @@ export default async function LessonDetailPage({
 
       <LessonGuide guide={lesson.guide as LessonGuideData | null} />
 
-      <CompleteLessonButton
-        lessonId={lessonId}
-        done={done}
-        cards={lesson.vocabularyItems.length + lesson.kanjiItems.length}
-        quizHref={hasQuiz ? `/quizzes?lessonId=${lesson.id}` : undefined}
-        next={following ? { href: following.href, title: following.title, detail: countLabel(following.track.type, following.count) } : null}
-        line={line.id}
-      />
+      {userId ? (
+        <CompleteLessonButton
+          lessonId={lessonId}
+          done={done}
+          cards={lesson.vocabularyItems.length + lesson.kanjiItems.length}
+          quizHref={hasQuiz ? `/quizzes?lessonId=${lesson.id}` : undefined}
+          next={following ? { href: following.href, title: following.title, detail: countLabel(following.track.type, following.count) } : null}
+          line={line.id}
+        />
+      ) : (
+        <SignUpInvite
+          title="Make this lesson stick"
+          text={
+            contentType === "GRAMMAR"
+              ? "A free account gives you a quiz on this lesson, remembers your place, and opens the other lessons and an N5 mock test with listening."
+              : `A free account turns these ${countLabel(type, itemCount)} into cards that come back just before you forget them, and gives you a quiz on this lesson.`
+          }
+        >
+          {neighbours.next && <Button variant="outline" asChild><Link href={neighbours.next.href}>Next lesson</Link></Button>}
+        </SignUpInvite>
+      )}
     </div>
   );
+}
+
+/** The lesson and where it sits in the course, for search engines. */
+function lessonFacts(level: Level, track: { type: string; label: string }, lesson: { title: string; href: string }) {
+  const base = `/jlpt/${level.toLowerCase()}`;
+  const crumbs = [
+    { name: `JLPT ${level}`, path: base },
+    { name: track.label, path: `${base}/${track.type}` },
+    { name: plainTitle(lesson.title), path: lesson.href },
+  ];
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LearningResource",
+        name: plainTitle(lesson.title),
+        url: absoluteUrl(lesson.href),
+        learningResourceType: "Lesson",
+        educationalLevel: `JLPT ${level}`,
+        inLanguage: "en",
+        about: "Japanese language",
+        isAccessibleForFree: true,
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: absoluteUrl(c.path) })),
+      },
+    ],
+  };
 }

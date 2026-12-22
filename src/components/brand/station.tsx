@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { LinkPending } from "@/components/ui/link-pending";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, Lock } from "lucide-react";
 import type { ReactNode } from "react";
 import { LINES, type LineId } from "@/lib/levels";
 import { cn } from "@/lib/utils";
@@ -99,6 +99,8 @@ export type RouteStop = {
   detail?: ReactNode;
   state: "done" | "next" | "ahead";
   aside?: ReactNode;
+  /** Needs an account, and the reader has none. */
+  locked?: boolean;
   className?: string;
 };
 
@@ -136,12 +138,12 @@ export function RouteList({ line, stops, className }: { line: LineId; stops: Rou
             <span className="min-w-0 flex-1">
               <span className="block font-bold leading-snug text-ink">
                 {stop.title}
-                <span className="sr-only">{stop.state === "done" ? " (done)" : stop.state === "next" ? " (up next)" : ""}</span>
+                <span className="sr-only">{stop.state === "done" ? " (done)" : stop.state === "next" ? " (up next)" : ""}{stop.locked && " (needs a free account)"}</span>
               </span>
               {stop.detail && <span className="mt-0.5 block text-sm text-ink-mute">{stop.detail}</span>}
             </span>
             {stop.aside}
-            <ChevronRight aria-hidden className="h-4 w-4 shrink-0 text-ink-mute" />
+            {stop.locked ? <Lock aria-hidden className="h-4 w-4 shrink-0 text-ink-mute" /> : <ChevronRight aria-hidden className="h-4 w-4 shrink-0 text-ink-mute" />}
             <LinkPending />
           </Link>
         </li>

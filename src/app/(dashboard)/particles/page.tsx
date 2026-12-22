@@ -5,11 +5,19 @@ import { PageHeader } from "@/components/ui/page-header";
 import { SpeakButtons } from "@/components/audio/speak-button";
 import { JpText } from "@/components/ui/jp-text";
 import { ParticlePractice } from "@/components/lessons/particle-practice";
+import { SignUpInvite } from "@/components/public/sign-up-invite";
+import { pageMeta } from "@/lib/lesson-seo";
+import { getUserId } from "@/lib/session";
 import { CONTRASTS, PARTICLES } from "@/lib/content/particles";
 
-export const metadata: Metadata = { title: "Particles" };
+export const metadata: Metadata = pageMeta(
+  "Japanese particles explained: は, が, を, に, で and more",
+  "Every basic Japanese particle on one page: what it does, example sentences with audio, the pairs people mix up (は and が, に and で), and a short practice.",
+  "/particles",
+);
 
-export default function ParticlesPage() {
+export default async function ParticlesPage() {
+  const userId = await getUserId();
   return (
     <div className="mx-auto max-w-3xl space-y-8">
       <PageHeader title="Particles on one page">
@@ -69,6 +77,10 @@ export default function ParticlesPage() {
         <h2 className="font-display text-xl font-black">Choose the particle</h2>
         <ParticlePractice />
       </section>
+
+      {!userId && (
+        <SignUpInvite title="Use them in real sentences" text="A free account gives you quizzes on every N5 grammar lesson and timed N5 mock tests that show which particles cost you points." />
+      )}
     </div>
   );
 }
