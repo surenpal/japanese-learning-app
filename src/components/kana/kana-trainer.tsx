@@ -3,6 +3,8 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
+import { SpeakButton } from "@/components/audio/speak-button";
+import { playJapanese } from "@/lib/audio/player";
 
 type KanaItem = { id: string; character: string; romaji: string; group: string; type: string };
 
@@ -77,7 +79,7 @@ export function KanaTrainer({ hiragana, katakana }: Props) {
       {mode === "learn" ? (
         <>
           <div className="flex justify-between items-center">
-            <p className="text-sm text-gray-500">{items.length} characters</p>
+            <p className="text-sm text-gray-500">{items.length} characters. Press one to hear it.</p>
             <Button onClick={startQuiz} variant="outline">
               Quiz yourself →
             </Button>
@@ -90,13 +92,16 @@ export function KanaTrainer({ hiragana, katakana }: Props) {
               </h3>
               <div className="grid grid-cols-5 sm:grid-cols-8 md:grid-cols-10 gap-2">
                 {chars.map((k) => (
-                  <div
+                  <button
+                    type="button"
                     key={k.id}
-                    className="flex flex-col items-center p-2 rounded-xl border border-gray-100 bg-white shadow-sm hover:shadow-md transition-shadow cursor-default"
+                    onClick={() => void playJapanese(k.character)}
+                    aria-label={`Play ${k.character} (${k.romaji})`}
+                    className="flex flex-col items-center p-2 rounded-xl border border-line bg-surface hover:border-ink-mute active:bg-info-tint transition-colors"
                   >
                     <span className="text-2xl font-bold text-gray-900">{k.character}</span>
                     <span className="text-xs text-gray-400 mt-0.5">{k.romaji}</span>
-                  </div>
+                  </button>
                 ))}
               </div>
             </div>
@@ -144,8 +149,9 @@ export function KanaTrainer({ hiragana, katakana }: Props) {
                   </Button>
                 </div>
                 {result === "wrong" && (
-                  <p className="text-sm text-red-600">
+                  <p className="flex items-center justify-center gap-2 text-sm text-red-600">
                     Correct: <strong>{items[quizIndex]?.romaji}</strong>
+                    <SpeakButton text={items[quizIndex].character} />
                   </p>
                 )}
                 <p className="text-xs text-gray-400">Score: {score}</p>

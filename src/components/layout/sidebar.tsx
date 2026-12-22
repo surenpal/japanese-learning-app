@@ -7,6 +7,7 @@ import {
   Brain,
   FileText,
   Flame,
+  Headphones,
   Home,
   LayoutGrid,
   Star,
@@ -23,6 +24,7 @@ const navItems = [
   { href: "/hiragana-katakana", label: "Hiragana / Katakana", icon: Type },
   { href: "/flashcards", label: "Flashcards", icon: Brain },
   { href: "/quizzes", label: "Quizzes", icon: LayoutGrid },
+  { href: "/listening", label: "Listening", icon: Headphones },
   { href: "/progress", label: "My Progress", icon: TrendingUp },
 ];
 

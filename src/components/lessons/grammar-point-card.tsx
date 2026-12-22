@@ -1,6 +1,7 @@
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { JpText } from "@/components/ui/jp-text";
+import { SpeakButtons } from "@/components/audio/speak-button";
 
 /**
  * Grammar point details. The first sample points only have `a` (meaning in use) and `b` (a note);
@@ -88,11 +89,14 @@ export function GrammarPointCard({
         {examples.length > 0 && (
           <div className="space-y-3">
             {examples.map((ex, i) => (
-              <div key={i} className="border-l-2 border-red-400 dark:border-red-500 pl-3 space-y-0.5">
+              <div key={i} className="flex items-start justify-between gap-3">
+              <div className="border-l-2 border-red-400 dark:border-red-500 pl-3 space-y-0.5">
                 <JpText text={ex.jp} className="block text-base leading-loose text-gray-800 dark:text-gray-200" />
                 {ex.hiragana && !rich && <p className="text-sm text-gray-500 dark:text-gray-400">{ex.hiragana}</p>}
                 {ex.romaji && <p className="text-xs text-gray-400 dark:text-gray-500">{ex.romaji.replace(/\*\*/g, "")}</p>}
                 <p className="text-xs text-gray-500 dark:text-gray-400">{ex.en}</p>
+              </div>
+              <SpeakButtons text={ex.jp} reading={ex.hiragana} />
               </div>
             ))}
           </div>

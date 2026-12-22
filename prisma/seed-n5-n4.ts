@@ -306,6 +306,11 @@ type MockTest = {
   tests: { no: number; questions: { id: string; section: string; type: string; question: string; passage: string | null; options: string[]; answer: number; explanation: string | null }[] }[];
 };
 
+type ListeningQuestion = {
+  id: string; test: number; type: string; question: string; options: string[]; answer: number; explanation: string;
+  audioUrl: string; transcript: Prisma.InputJsonValue;
+};
+
 async function seedMockTest(prisma: PrismaClient) {
   const { tests } = readData<MockTest>("n5-mock-test.json");
   const rows: QuizRow[] = tests.flatMap((t) =>
@@ -321,8 +326,21 @@ async function seedMockTest(prisma: PrismaClient) {
       isPracticeExam: true, setNumber: t.no, quizSet: `n5-mock-${t.no}`, sortOrder: i,
     })),
   );
-  await upsertQuestions(prisma, rows);
-  console.log(`  ✓ N5 mock tests — ${tests.length} tests, ${rows.length} questions`);
+  // Listening comes last in each test, as on the exam day. Made by `npm run audio:mock`.
+  // Parts 3 and 4 have three answers, so optionD is empty there.
+  const listening = readData<ListeningQuestion[]>("n5-mock-listening.json").map((q, i): QuizRow => ({
+    id: `n5-mock-${q.id}`,
+    question: q.question,
+    optionA: q.options[0], optionB: q.options[1], optionC: q.options[2], optionD: q.options[3] ?? "",
+    correctAnswer: LETTERS[q.answer - 1],
+    explanation: `${q.type} · ${q.explanation}`,
+    audioUrl: q.audioUrl,
+    transcript: q.transcript,
+    examType: "JLPT", level: "N5", contentType: "GRAMMAR",
+    isPracticeExam: true, setNumber: q.test, quizSet: `n5-mock-${q.test}`, sortOrder: 1000 + i,
+  }));
+  await upsertQuestions(prisma, [...rows, ...listening]);
+  console.log(`  ✓ N5 mock tests — ${tests.length} tests, ${rows.length} questions and ${listening.length} listening questions`);
 }
 
 export async function seedN5N4(prisma: PrismaClient) {

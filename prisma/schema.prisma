@@ -201,6 +201,9 @@ model QuizQuestion {
   setNumber     Int?
   // Reading passage or document shown above the question (mock tests, review tests)
   passage       String?     @db.Text
+  // Listening questions: the recording's path, and what is said in it (speaker, text, start, end)
+  audioUrl      String?
+  transcript    Json?
   // Named set the question belongs to, e.g. "n5-review-3" or "n5-mock-1"
   quizSet       String?
   // Lesson the question checks (grammar quick checks)

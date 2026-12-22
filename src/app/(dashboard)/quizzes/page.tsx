@@ -27,7 +27,7 @@ const EXAM_TYPES = ["JLPT", "JFT", "SKILL_TEST"];
 
 const questionFields = {
   id: true, question: true, passage: true, optionA: true, optionB: true, optionC: true, optionD: true,
-  correctAnswer: true, explanation: true, contentType: true,
+  correctAnswer: true, explanation: true, contentType: true, audioUrl: true, transcript: true,
 } as const;
 
 /** A readable name for a named question set such as "n5-mock-2" or "n4-review-3". */
@@ -103,7 +103,7 @@ async function loadQuiz(sp: SearchParams): Promise<Quiz | null> {
     const isMock = /-mock-/.test(sp.quizSet);
     return {
       title: quizSetTitle(sp.quizSet),
-      subtitle: isMock ? "Vocabulary, grammar and reading. The listening part needs audio and is not here yet." : undefined,
+      subtitle: isMock ? "Vocabulary, grammar, reading and listening. Turn your sound on for the last part." : undefined,
       questions: rows,
       examType: rows[0].examType,
       level: rows[0].level ?? undefined,
@@ -275,7 +275,7 @@ export default async function QuizzesPage({ searchParams }: { searchParams: Prom
               <GraduationCap className="w-4 h-4 text-purple-500" /> Mock tests
             </CardTitle>
             <p className="text-sm text-gray-500 dark:text-gray-400">
-              Full practice papers in the real JLPT format: vocabulary, grammar and reading. Listening is not included yet.
+              Full practice papers in the real JLPT format: vocabulary, grammar, reading and listening.
             </p>
           </CardHeader>
           <CardContent className="grid grid-cols-2 sm:grid-cols-4 gap-3">

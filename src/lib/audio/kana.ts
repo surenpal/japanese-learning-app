@@ -1,9 +1,10 @@
 /**
- * Compares what the voice engine is about to say with the reading written in the lesson.
+ * Compares Japanese by sound. Used to check the voice engine against the lesson's reading, and a
+ * learner's dictation against the sentence.
  */
-import { plainText } from "../../src/lib/audio/key";
+import { plainText } from "./key";
 
-const toKatakana = (s: string) => s.replace(/[ぁ-ゖ]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 0x60));
+export const toKatakana = (s: string) => s.replace(/[ぁ-ゖ]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 0x60));
 
 const ROWS: Record<string, string> = {
   ア: "アカガサザタダナハバパマヤラワァャヮ",
@@ -32,10 +33,14 @@ export function sound(kana: string): string {
   return out;
 }
 
+/** `sound`, with the particles は and へ and other spellings of one sound folded together. */
+export function looseSound(kana: string): string {
+  return sound(kana).replace(/ハ/g, "ワ").replace(/ヘ/g, "エ").replace(/イウ/g, "ユウ").replace(/ウウ/g, "ウオ");
+}
+
 /** True when both are said the same. は and へ in the lesson text may be the particles ワ and エ. */
 export function sameSound(spoken: string, written: string): boolean {
-  const loose = (s: string) => sound(s).replace(/ハ/g, "ワ").replace(/ヘ/g, "エ").replace(/イウ/g, "ユウ").replace(/ウウ/g, "ウオ");
-  return loose(spoken) === loose(written);
+  return looseSound(spoken) === looseSound(written);
 }
 
 /**

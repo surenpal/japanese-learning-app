@@ -3,6 +3,7 @@
 import { Fragment, useRef, useState } from 'react';
 import { KanjiStrokeOrder, KanjiStrokeOrderHandle } from './kanji-stroke-order';
 import { Button } from '@/components/ui/button';
+import { SpeakButton } from '@/components/audio/speak-button';
 
 interface Props {
   character: string;
@@ -57,9 +58,10 @@ export function KanjiCardSection({ character, meaning, onyomi, kunyomi, strokeCo
             <p className="text-sm font-semibold text-purple-600 dark:text-purple-400">Common Words：</p>
           )}
           {hasCommonWords && (
-            <div className="grid grid-cols-[auto_auto_1fr] gap-x-4 gap-y-1 text-sm text-gray-700 dark:text-gray-300">
+            <div className="grid grid-cols-[auto_auto_auto_1fr] items-center gap-x-4 gap-y-1 text-sm text-gray-700 dark:text-gray-300">
               {commonWords.map((w, i) => (
                 <Fragment key={i}>
+                  <SpeakButton text={w[0]} reading={w[1]} />
                   <span className="font-medium">{w[0]}</span>
                   <span className="text-gray-500 dark:text-gray-400">{w[1]}</span>
                   <span>{w[2]}</span>

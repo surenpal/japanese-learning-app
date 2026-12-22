@@ -9,6 +9,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { CompleteLessonButton } from "@/components/lessons/complete-lesson-button";
 import { KanjiCardSection } from "@/components/kanji/kanji-card-section";
 import { GrammarPointCard, type GrammarUsage } from "@/components/lessons/grammar-point-card";
+import { SpeakButton, SpeakButtons } from "@/components/audio/speak-button";
 import { getLocale } from "@/lib/get-locale";
 import { DEFAULT_LOCALE } from "@/lib/i18n-config";
 import { loadMessages } from "@/lib/load-messages";
@@ -137,14 +138,18 @@ export default async function LessonDetailPage({
           {lesson.vocabularyItems.map((v) => (
             <Card key={v.id} className="hover:shadow-md transition-all duration-200">
               <CardContent className="pt-5 space-y-3">
-                <div>
-                  <p className="text-3xl font-bold text-gray-900 dark:text-gray-100">{v.word}</p>
-                  <p className="text-sm text-indigo-500 dark:text-indigo-400 font-medium mt-0.5">{v.reading}</p>
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <p lang="ja" className="text-3xl font-bold text-gray-900 dark:text-gray-100">{v.word}</p>
+                    <p lang="ja" className="text-sm text-indigo-500 dark:text-indigo-400 font-medium mt-0.5">{v.reading}</p>
+                  </div>
+                  <SpeakButton text={v.word} reading={v.reading} size="md" />
                 </div>
                 <p className="text-sm text-gray-500 dark:text-gray-400 uppercase tracking-wide font-semibold">
                   {tVocab(messages, english, v.word, "meaning", v.meaning)}
                 </p>
                 {v.example && (
+                  <div className="flex items-start justify-between gap-3">
                   <div className="border-l-2 border-blue-400 dark:border-blue-500 pl-3 space-y-0.5">
                     <p className="text-sm text-gray-700 dark:text-gray-300">{v.example}</p>
                     {v.hiragana && (
@@ -155,6 +160,8 @@ export default async function LessonDetailPage({
                         {tVocab(messages, english, v.word, "exampleTrans", v.exampleTrans)}
                       </p>
                     )}
+                  </div>
+                  <SpeakButtons text={v.example} reading={v.hiragana} />
                   </div>
                 )}
               </CardContent>
@@ -185,7 +192,10 @@ export default async function LessonDetailPage({
                   {/* Sentence */}
                   {k.example && (
                     <div className="space-y-1">
-                      <p className="text-sm font-semibold text-purple-600 dark:text-purple-400">Sentence:</p>
+                      <div className="flex items-center justify-between gap-3">
+                        <p className="text-sm font-semibold text-purple-600 dark:text-purple-400">Sentence:</p>
+                        <SpeakButtons text={k.example} reading={k.hiragana} />
+                      </div>
                       <p className="text-sm text-gray-800 dark:text-gray-200">{k.example}</p>
                       {k.hiragana && (
                         <p className="text-sm text-gray-500 dark:text-gray-400">{k.hiragana}</p>

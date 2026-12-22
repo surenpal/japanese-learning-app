@@ -9,6 +9,8 @@ export type QuizQ = {
   optionD: string;
   correctAnswer: string;
   explanation?: string | null;
+  audioUrl?: string | null;
+  transcript?: unknown;
 };
 
 export const GENERATED_PREFIX = "gen-";

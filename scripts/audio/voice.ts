@@ -5,7 +5,7 @@
  */
 import { spawn } from "child_process";
 import { plainText } from "../../src/lib/audio/key";
-import { alignReading, sameSound, sound } from "./kana";
+import { alignReading, looseSound, sameSound } from "../../src/lib/audio/kana";
 
 /** One engine works on one line at a time. To go faster, start several and list them with commas. */
 const ENGINES = (process.env.VOICEVOX_URL ?? "http://127.0.0.1:50121").split(",");
@@ -69,10 +69,9 @@ async function queryWithReading(text: string, reading: string | undefined, voice
 
   const parts = alignReading(text, reading);
   if (parts) {
-    const loose = (s: string) => sound(s).replace(/ハ/g, "ワ").replace(/ヘ/g, "エ");
-    const target = loose(reading);
+    const target = looseSound(reading);
     const spoken = parts.map((p) => p.base);
-    let matched = commonPrefix(loose(first.kana), target);
+    let matched = commonPrefix(looseSound(first.kana), target);
     for (let i = 0; i < parts.length; i++) {
       const kana = parts[i].kana;
       if (!kana) continue;
@@ -80,7 +79,7 @@ async function queryWithReading(text: string, reading: string | undefined, voice
       attempt[i] = kana;
       const q = await query(attempt.join(""), voice);
       if (sameSound(q.kana, reading)) return q;
-      const now = commonPrefix(loose(q.kana), target);
+      const now = commonPrefix(looseSound(q.kana), target);
       if (now > matched) {
         matched = now;
         spoken[i] = kana;
