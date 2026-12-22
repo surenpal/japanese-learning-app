@@ -61,7 +61,7 @@ export function KanjiCardSection({ character, meaning, onyomi, kunyomi, strokeCo
               {commonWords.map((w, i) => (
                 <tr key={i} className="align-middle">
                   <td className="py-1 pr-3"><SpeakButton text={w[0]} reading={w[1]} /></td>
-                  <td lang="ja" className="py-0.5 pr-4 text-[1.0625rem] font-semibold">{w[0]}</td>
+                  <td lang="ja" className="whitespace-nowrap py-0.5 pr-4 text-[1.0625rem] font-semibold">{w[0]}</td>
                   <td lang="ja" className="py-0.5 pr-4 text-ink-mute">{w[1]}</td>
                   <td lang={lang} className="py-0.5">{w[2]}</td>
                 </tr>

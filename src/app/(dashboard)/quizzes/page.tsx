@@ -51,7 +51,7 @@ function quizSetTitle(set: string) {
 type Quiz = {
   /** Saved in the learner's history, so it is always in English. */
   title: string;
-  heading?: string;
+  lessonTitle?: { text: string; lang?: string };
   questions: QuizQ[];
   examType: string;
   level?: string;
@@ -97,7 +97,7 @@ async function loadQuiz(sp: SearchParams): Promise<Quiz | null> {
       : "/quizzes";
     return {
       title: `Quiz: ${lesson.title}`,
-      heading: `Quiz: ${t.title(lesson.title)}`,
+      lessonTitle: { text: t.title(lesson.title), lang: t.langOf(t.title(lesson.title), lesson.title) },
       questions,
       examType: lesson.examType,
       level: lesson.level ?? undefined,
@@ -193,7 +193,7 @@ export default async function QuizzesPage({ searchParams }: { searchParams: Prom
         <Link href={quiz?.backHref ?? "/quizzes"} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-ink-soft hover:text-ink">
           <ArrowLeft aria-hidden className="h-4 w-4" /> {quiz?.backLabel ?? "Back to quizzes"}
         </Link>
-        <PageHeader title={quiz?.heading ?? quiz?.title ?? "Quiz"} />
+        <PageHeader title={quiz?.lessonTitle ? <>Quiz: <span lang={quiz.lessonTitle.lang}>{quiz.lessonTitle.text}</span></> : quiz?.title ?? "Quiz"} />
 
         {!quiz || quiz.questions.length === 0 ? (
           <EmptyState title="No questions here yet" text="Try another quiz while we write them.">

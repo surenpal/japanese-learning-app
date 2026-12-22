@@ -82,7 +82,7 @@ export default async function LessonDetailPage({ params }: Props) {
     return (
       <div className="max-w-3xl mx-auto space-y-6">
         {back}
-        <StationSign as="h1" line={line.id} number={position + 1} ja={line.ja} title={t.title(here.title)} sub={countLabel(type, here.count)} {...neighbours} />
+        <StationSign as="h1" line={line.id} number={position + 1} ja={line.ja} title={t.title(here.title)} titleLang={t.langOf(t.title(here.title), here.title)} sub={countLabel(type, here.count)} {...neighbours} />
         <SignUpInvite title="This lesson opens with a free account" text={`Create one to read it, take its quiz and keep your place in ${level}.`}>
           <Button variant="outline" asChild><Link href={`/login?next=${encodeURIComponent(here.href)}`} rel="nofollow">Sign in</Link></Button>
         </SignUpInvite>
@@ -128,6 +128,7 @@ export default async function LessonDetailPage({ params }: Props) {
         number={position + 1}
         ja={line.ja}
         title={t.title(lesson.title)}
+        titleLang={t.langOf(t.title(lesson.title), lesson.title)}
         sub={<>{countLabel(type, itemCount)}{lessonScore != null && <>, last quiz {lessonScore}%</>}</>}
         {...neighbours}
       />

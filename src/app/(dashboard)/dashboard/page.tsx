@@ -74,6 +74,7 @@ export default async function DashboardPage() {
             number={stop.next.number}
             ja={line.ja}
             title={lessonText.title(stop.next.title)}
+            titleLang={lessonText.langOf(lessonText.title(stop.next.title), stop.next.title)}
             sub={countLabel(stop.next.track.type, stop.next.count)}
             prev={stop.next.prev && { href: stop.next.prev.href, label: lessonText.title(stop.next.prev.title) }}
             next={stop.next.after && { href: stop.next.after.href, label: lessonText.title(stop.next.after.title) }}
