@@ -3396,7 +3396,7 @@
     "reading": "しへい",
     "meaning": "paper money; note; bill",
     "example": "二〇二四年に、新しい紙幣が発行された。",
-    "hiragana": "に〇によんねんに、あたらしいしへいがはっこうされた。",
+    "hiragana": "にせんにじゅうよねんに、あたらしいしへいがはっこうされた。",
     "exampleTrans": "New banknotes were issued in 2024."
    },
    {
@@ -7185,7 +7185,7 @@
     "reading": "きあつ",
     "meaning": "atmospheric pressure",
     "example": "低気圧が近づいているので、明日は雨だろう。",
-    "hiragana": "ひくきあつがちかづいているので、あしたはあめだろう。",
+    "hiragana": "ていきあつがちかづいているので、あしたはあめだろう。",
     "exampleTrans": "A low-pressure system is coming, so it'll probably rain tomorrow."
    },
    {
@@ -7706,7 +7706,7 @@
     "reading": "タケ",
     "meaning": "bamboo (any grass of subfamily Bambusoideae)",
     "example": "京都の竹林を散歩した。",
-    "hiragana": "きょうとのたけばやしをさんぽした。",
+    "hiragana": "きょうとのちくりんをさんぽした。",
     "exampleTrans": "I walked through a bamboo grove in Kyoto."
    },
    {
@@ -9484,7 +9484,7 @@
     "reading": "てっぽう",
     "meaning": "gun",
     "example": "日本には一五四三年に鉄砲が伝わった。",
-    "hiragana": "にほんにはいちごよんさんねんにてっぽうがつたわった。",
+    "hiragana": "にほんにはせんごひゃくよんじゅうさんねんにてっぽうがつたわった。",
     "exampleTrans": "Guns came to Japan in 1543."
    },
    {
@@ -9644,9 +9644,9 @@
     "word": "琴",
     "reading": "きん",
     "meaning": "qin (7-stringed Chinese zither); guqin",
-    "example": "お正月になると、どこからか琴の音が聞こえる。",
-    "hiragana": "おしょうがつになると、どこからかきんのねがきこえる。",
-    "exampleTrans": "At New Year you hear the sound of the koto from somewhere."
+    "example": "琴は、中国の古い楽器だ。",
+    "hiragana": "きんは、ちゅうごくのふるいがっきだ。",
+    "exampleTrans": "The qin is an old Chinese instrument."
    },
    {
     "id": "n2-v-行事-ぎょうじ",
@@ -12618,7 +12618,7 @@
     "reading": "ずらす",
     "meaning": "to shift; to slide (e.g. something away from something else); to move (e.g. something out of the way)",
     "example": "会議を、一時間後にずらしてもらえますか。",
-    "hiragana": "かいぎを、いちじかんあとにずらしてもらえますか。",
+    "hiragana": "かいぎを、いちじかんごにずらしてもらえますか。",
     "exampleTrans": "Could we move the meeting back an hour?"
    },
    {
@@ -14333,7 +14333,7 @@
     "reading": "かん",
     "meaning": "publication; edition (e.g. morning, evening, special); published in (year)",
     "example": "父は、毎朝朝刊を読んでから会社に行く。",
-    "hiragana": "ちちは、まいあさあさかんをよんでからかいしゃにいく。",
+    "hiragana": "ちちは、まいあさちょうかんをよんでからかいしゃにいく。",
     "exampleTrans": "My father reads the morning paper every day before going to work."
    },
    {
@@ -14369,7 +14369,7 @@
     "reading": "き",
     "meaning": "period; time",
     "example": "今学期は、授業が多くて忙しい。",
-    "hiragana": "いまがくきは、じゅぎょうがおおくていそがしい。",
+    "hiragana": "こんがっきは、じゅぎょうがおおくていそがしい。",
     "exampleTrans": "I'm busy this term because I have a lot of classes."
    },
    {
@@ -14395,7 +14395,7 @@
     "reading": "き",
     "meaning": "device; instrument",
     "example": "台所に、新しい食器をそろえた。",
-    "hiragana": "だいどころに、あたらしいしょくきをそろえた。",
+    "hiragana": "だいどころに、あたらしいしょっきをそろえた。",
     "exampleTrans": "I got a new set of tableware for the kitchen."
    },
    {
@@ -14665,7 +14665,7 @@
     "reading": "じょ",
     "meaning": "woman; girl; daughter",
     "example": "わたしは三人兄弟の長女です。",
-    "hiragana": "わたしはさんにんきょうだいのながじょです。",
+    "hiragana": "わたしはさんにんきょうだいのちょうじょです。",
     "exampleTrans": "I'm the eldest daughter of three children."
    },
    {
@@ -14863,7 +14863,7 @@
     "reading": "てき",
     "meaning": "counter for drops of liquid",
     "example": "彼はお酒を一滴も飲まない。",
-    "hiragana": "かれはおさけをいちてきものまない。",
+    "hiragana": "かれはおさけをいってきものまない。",
     "exampleTrans": "He doesn't drink a single drop of alcohol."
    },
    {
@@ -14881,7 +14881,7 @@
     "reading": "とう",
     "meaning": "class; order; rank",
     "example": "くじで一等が当たった。",
-    "hiragana": "くじでいちとうがあたった。",
+    "hiragana": "くじでいっとうがあたった。",
     "exampleTrans": "I won first prize in the lottery."
    },
    {
@@ -15042,7 +15042,7 @@
     "reading": "へん",
     "meaning": "number of times",
     "example": "同じことを何遍も言わせないで。",
-    "hiragana": "おなじことをなにへんもいわせないで。",
+    "hiragana": "おなじことをなんべんもいわせないで。",
     "exampleTrans": "Don't make me say the same thing over and over."
    },
    {
@@ -15105,7 +15105,7 @@
     "reading": "めい",
     "meaning": "counter for people (usu. seating, reservations and such)",
     "example": "「何名様ですか。」「二人です。」",
-    "hiragana": "「なにめいさまですか。」「ふたりです。」",
+    "hiragana": "「なんめいさまですか。」「ふたりです。」",
     "exampleTrans": "\"How many in your party?\" \"Two.\""
    },
    {
@@ -15352,9 +15352,9 @@
     "word": "長",
     "reading": "なが",
     "meaning": "long",
-    "example": "部長に、会議の資料を渡した。",
-    "hiragana": "ぶながに、かいぎのしりょうをわたした。",
-    "exampleTrans": "I gave the meeting documents to the department head."
+    "example": "姉は、友だちとよく長電話をする。",
+    "hiragana": "あねは、ともだちとよくながでんわをする。",
+    "exampleTrans": "My older sister often has long phone calls with her friends."
    },
    {
     "id": "n2-v-何々-なになに",

@@ -1,5 +1,7 @@
 import { prisma } from "@/lib/db";
 import { KanaTrainer } from "@/components/kana/kana-trainer";
+import { KanaRules } from "@/components/kana/kana-details";
+import type { KanaDetails } from "@/components/kana/kana-types";
 
 export default async function HiraganaKatakanaPage() {
   const [hiragana, katakana] = await Promise.all([
@@ -18,7 +20,11 @@ export default async function HiraganaKatakanaPage() {
           </a>
         </p>
       </div>
-      <KanaTrainer hiragana={hiragana} katakana={katakana} />
+      <KanaTrainer
+        hiragana={hiragana.map((k) => ({ ...k, details: k.details as KanaDetails | null }))}
+        katakana={katakana.map((k) => ({ ...k, details: k.details as KanaDetails | null }))}
+      />
+      <KanaRules />
     </div>
   );
 }

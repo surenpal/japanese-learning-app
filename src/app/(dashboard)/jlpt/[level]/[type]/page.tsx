@@ -61,6 +61,11 @@ export default async function JLPTContentPage({
         <Button variant="secondary" asChild>
           <Link href="/flashcards">Study flashcards</Link>
         </Button>
+        {level === "N5" && contentType === "GRAMMAR" && (
+          <Button variant="secondary" asChild>
+            <Link href="/particles">Particles on one page</Link>
+          </Button>
+        )}
       </div>
 
       {lessons.length === 0 ? (

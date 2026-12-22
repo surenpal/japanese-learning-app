@@ -8,6 +8,8 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { CompleteLessonButton } from "@/components/lessons/complete-lesson-button";
 import { KanjiCardSection } from "@/components/kanji/kanji-card-section";
+import { LessonGuide, type LessonGuideData } from "@/components/lessons/lesson-guide";
+import { WordNote } from "@/components/lessons/word-note";
 import { GrammarPointCard, type GrammarUsage } from "@/components/lessons/grammar-point-card";
 import { getLocale } from "@/lib/get-locale";
 import { DEFAULT_LOCALE } from "@/lib/i18n-config";
@@ -157,6 +159,7 @@ export default async function LessonDetailPage({
                     )}
                   </div>
                 )}
+                <WordNote note={v.note} />
               </CardContent>
             </Card>
           ))}
@@ -223,6 +226,8 @@ export default async function LessonDetailPage({
           ).
         </p>
       )}
+
+      <LessonGuide guide={lesson.guide as LessonGuideData | null} />
 
       {/* Actions */}
       <div className="flex flex-wrap items-start gap-3 pt-2">

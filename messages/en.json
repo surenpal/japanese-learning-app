@@ -1256,7 +1256,7 @@
     },
     "四つ": {
       "meaning": "four (things)",
-      "exampleTrans": "Please count to four."
+      "exampleTrans": "There are four chairs."
     },
     "呼ぶ": {
       "meaning": "to call; to invite",
@@ -1360,7 +1360,7 @@
     },
     "六": {
       "meaning": "six",
-      "exampleTrans": "Please count to six."
+      "exampleTrans": "I get up at six o'clock."
     },
     "ワイシャツ": {
       "meaning": "business shirt",
@@ -1407,7 +1407,7 @@
       "exampleTrans": "The door opens."
     },
     "上がる": {
-      "meaning": "to rise; go up",
+      "meaning": "to go up; to rise",
       "exampleTrans": "The rain stopped and the temperature went up."
     },
     "上げる": {
@@ -1415,15 +1415,15 @@
       "exampleTrans": "I give a present."
     },
     "集まる": {
-      "meaning": "to gather",
+      "meaning": "to gather; to come together",
       "exampleTrans": "Children are gathering in the park."
     },
     "集める": {
-      "meaning": "to collect",
+      "meaning": "to collect; to gather",
       "exampleTrans": "My older brother likes collecting stamps."
     },
     "謝る": {
-      "meaning": "to apologize",
+      "meaning": "to apologise",
       "exampleTrans": "I was late, so I apologized to my friend."
     },
     "安心": {
@@ -1431,11 +1431,11 @@
       "exampleTrans": "I felt relieved after the test ended."
     },
     "案内": {
-      "meaning": "guide; information",
+      "meaning": "guidance; showing around",
       "exampleTrans": "I was guided to the way at the station."
     },
     "以下": {
-      "meaning": "less than; below",
+      "meaning": "below; under; or less",
       "exampleTrans": "You can buy this item for less than 1000 yen."
     },
     "以外": {
@@ -1443,19 +1443,19 @@
       "exampleTrans": "I am studying languages other than Japanese."
     },
     "以上": {
-      "meaning": "more than; above",
+      "meaning": "more than; or more; that is all",
       "exampleTrans": "This job requires more than three years of experience."
     },
     "以内": {
-      "meaning": "within",
+      "meaning": "within; less than",
       "exampleTrans": "I will return within ten minutes."
     },
     "田舎": {
-      "meaning": "countryside",
+      "meaning": "the countryside; one's home town",
       "exampleTrans": "I went to the countryside during summer vacation."
     },
     "祈る": {
-      "meaning": "to pray",
+      "meaning": "to pray; to wish",
       "exampleTrans": "I pray for my family’s health."
     },
     "植える": {
@@ -1463,15 +1463,15 @@
       "exampleTrans": "I planted flowers in the garden."
     },
     "受ける": {
-      "meaning": "to receive; to take (exam)",
+      "meaning": "to take (a test, a lesson); to receive",
       "exampleTrans": "I plan to take a Japanese exam next week."
     },
     "動く": {
-      "meaning": "to move",
+      "meaning": "to move; to work (machine)",
       "exampleTrans": "This robot now moves by voice."
     },
     "写す": {
-      "meaning": "to copy; to photograph",
+      "meaning": "to copy; to take (a photo)",
       "exampleTrans": "Is it okay if I copy your notes?"
     },
     "移る": {
@@ -1532,7 +1532,7 @@
     },
     "赤": {
       "meaning": "red",
-      "exampleTrans": "I can see red."
+      "exampleTrans": "I like red."
     },
     "赤い": {
       "meaning": "red",
@@ -1552,7 +1552,7 @@
     },
     "朝": {
       "meaning": "morning",
-      "exampleTrans": "I wake up in the morning."
+      "exampleTrans": "I drink coffee in the morning."
     },
     "朝御飯": {
       "meaning": "breakfast",
@@ -1707,7 +1707,7 @@
       "exampleTrans": "I sit on a chair."
     },
     "忙しい": {
-      "meaning": "busy; irritated",
+      "meaning": "busy",
       "exampleTrans": "I am busy today."
     },
     "痛い": {
@@ -1716,7 +1716,7 @@
     },
     "一": {
       "meaning": "one",
-      "exampleTrans": "Please give me one apple."
+      "exampleTrans": "I count from one to ten."
     },
     "一日": {
       "meaning": "first of the month",
@@ -1804,7 +1804,7 @@
     },
     "売る": {
       "meaning": "to sell",
-      "exampleTrans": "They sell vegetables at the store."
+      "exampleTrans": "That shop sells vegetables."
     },
     "煩い": {
       "meaning": "noisy; annoying",
@@ -1920,7 +1920,7 @@
     },
     "男": {
       "meaning": "man",
-      "exampleTrans": "That man is a teacher."
+      "exampleTrans": "There is a man in front of the station."
     },
     "男の子": {
       "meaning": "boy",
@@ -2172,7 +2172,7 @@
     },
     "五": {
       "meaning": "five",
-      "exampleTrans": "I bought five apples."
+      "exampleTrans": "I go home at five o'clock."
     },
     "公園": {
       "meaning": "park",
@@ -2316,7 +2316,7 @@
     },
     "三": {
       "meaning": "three",
-      "exampleTrans": "I bought three apples."
+      "exampleTrans": "Let's meet at three o'clock."
     },
     "散歩する": {
       "meaning": "to stroll",
@@ -2560,7 +2560,7 @@
     },
     "そちら": {
       "meaning": "over there",
-      "exampleTrans": "This way, please."
+      "exampleTrans": "Please go that way."
     },
     "そっち": {
       "meaning": "over there",
@@ -2648,7 +2648,7 @@
     },
     "頼む": {
       "meaning": "to ask",
-      "exampleTrans": "I asked the teacher for help."
+      "exampleTrans": "I asked a friend to do a job for me."
     },
     "たばこ": {
       "meaning": "tobacco; cigarettes",
@@ -2880,7 +2880,7 @@
     },
     "所": {
       "meaning": "place",
-      "exampleTrans": "This place is quiet."
+      "exampleTrans": "I study in a quiet place."
     },
     "年": {
       "meaning": "year",
@@ -2940,7 +2940,7 @@
     },
     "取る": {
       "meaning": "to take",
-      "exampleTrans": "Please take the notebook."
+      "exampleTrans": "Please pass me the salt."
     },
     "どれ": {
       "meaning": "which (of three or more)",
@@ -2972,7 +2972,7 @@
     },
     "七つ": {
       "meaning": "seven (things)",
-      "exampleTrans": "Please count to seven."
+      "exampleTrans": "There are seven apples."
     },
     "七日": {
       "meaning": "seven days; the seventh day",
@@ -3004,7 +3004,7 @@
     },
     "二": {
       "meaning": "two",
-      "exampleTrans": "Two apples, please."
+      "exampleTrans": "I have been in Japan for two years."
     },
     "賑やか": {
       "meaning": "lively; busy",
@@ -3112,7 +3112,7 @@
     },
     "八": {
       "meaning": "eight",
-      "exampleTrans": "Please count to eight."
+      "exampleTrans": "I get up at eight o'clock."
     },
     "二十日": {
       "meaning": "twenty days; twentieth",
@@ -3520,7 +3520,7 @@
     },
     "六つ": {
       "meaning": "six (things)",
-      "exampleTrans": "Please count to six."
+      "exampleTrans": "I use six eggs."
     },
     "村": {
       "meaning": "village",
@@ -3615,7 +3615,7 @@
       "exampleTrans": "I make dinner."
     },
     "裏": {
-      "meaning": "back side; reverse",
+      "meaning": "back; reverse side",
       "exampleTrans": "Please write your name on the back of the paper too."
     },
     "嬉しい": {
@@ -3627,11 +3627,11 @@
       "exampleTrans": "We don’t have much time, so please choose a menu quickly."
     },
     "遠慮": {
-      "meaning": "reservation; restraint",
+      "meaning": "holding back; please don't (…)",
       "exampleTrans": "Please don’t hesitate and eat."
     },
     "お祝い": {
-      "meaning": "celebration",
+      "meaning": "celebration; congratulatory gift",
       "exampleTrans": "I bought a gift for my friend’s wedding celebration."
     },
     "おかげ": {
@@ -3639,11 +3639,11 @@
       "exampleTrans": "Thanks to my teacher, I passed the exam."
     },
     "怒る": {
-      "meaning": "to get angry",
+      "meaning": "to get angry; to scold",
       "exampleTrans": "My father rarely gets angry."
     },
     "落ちる": {
-      "meaning": "to fall",
+      "meaning": "to fall; to drop; to fail (a test)",
       "exampleTrans": "Because of the heavy rain, many leaves fell."
     },
     "踊る": {
@@ -3655,11 +3655,11 @@
       "exampleTrans": "I was surprised when my friend suddenly came."
     },
     "お礼": {
-      "meaning": "thanks; gratitude",
+      "meaning": "thanks; thank-you gift",
       "exampleTrans": "I thanked the person who helped me."
     },
     "折れる": {
-      "meaning": "to break; to fold",
+      "meaning": "to break; to be folded",
       "exampleTrans": "A tree branch broke because of the strong wind."
     },
     "終わり": {
@@ -3667,19 +3667,19 @@
       "exampleTrans": "The ending of the movie was very moving."
     },
     "会場": {
-      "meaning": "venue; meeting place",
+      "meaning": "venue; hall",
       "exampleTrans": "More than 100 people gathered at the venue."
     },
     "帰り": {
-      "meaning": "return",
+      "meaning": "return; on the way home",
       "exampleTrans": "I stopped by the supermarket on my way home from school."
     },
     "変える": {
-      "meaning": "to change",
+      "meaning": "to change (something)",
       "exampleTrans": "I took a walk to change my mood."
     },
     "掛ける": {
-      "meaning": "to hang; to call; to sit",
+      "meaning": "to hang; to make (a call); to sit",
       "exampleTrans": "I called my mother and asked for advice."
     },
     "飾る": {
@@ -3687,11 +3687,11 @@
       "exampleTrans": "When you decorate a room with flowers, it becomes brighter."
     },
     "火事": {
-      "meaning": "fire",
+      "meaning": "fire (a building on fire)",
       "exampleTrans": "In case of fire, please go outside immediately."
     },
     "片付ける": {
-      "meaning": "to tidy up",
+      "meaning": "to tidy up; to put away",
       "exampleTrans": "I cleaned up the room after the meal."
     },
     "悲しい": {
@@ -3699,7 +3699,7 @@
       "exampleTrans": "My friend went back to their country, so I am very sad."
     },
     "構う": {
-      "meaning": "to mind; to care",
+      "meaning": "to mind; to care about",
       "exampleTrans": "I don’t mind if you are a little late."
     },
     "噛む": {
@@ -3707,15 +3707,15 @@
       "exampleTrans": "Please chew well when you eat."
     },
     "乾く": {
-      "meaning": "to dry",
+      "meaning": "to dry; to get dry",
       "exampleTrans": "The rain stopped, and my clothes dried quickly."
     },
     "代わり": {
-      "meaning": "substitute; replacement",
+      "meaning": "instead; substitute",
       "exampleTrans": "I was busy today, so my friend went instead of me."
     },
     "考える": {
-      "meaning": "to think",
+      "meaning": "to think about; to consider",
       "exampleTrans": "I am thinking a lot about my future."
     },
     "看護師": {
@@ -3723,7 +3723,7 @@
       "exampleTrans": "The nurse asked me about my condition."
     },
     "関係": {
-      "meaning": "relation; connection",
+      "meaning": "relationship; connection",
       "exampleTrans": "This job has a connection with Japanese."
     },
     "感じ": {
@@ -3731,7 +3731,7 @@
       "exampleTrans": "This town gives a quiet feeling."
     },
     "聞こえる": {
-      "meaning": "to be heard",
+      "meaning": "to be heard; can hear",
       "exampleTrans": "I can hear music from the next room."
     },
     "決まる": {
@@ -3743,7 +3743,7 @@
       "exampleTrans": "I decided what to study at university."
     },
     "急": {
-      "meaning": "sudden; urgent",
+      "meaning": "sudden; urgent; steep",
       "exampleTrans": "An urgent matter came up, so I have to go out."
     },
     "急行": {
@@ -3775,7 +3775,7 @@
       "exampleTrans": "I fell and injured my leg."
     },
     "景色": {
-      "meaning": "scenery",
+      "meaning": "scenery; view",
       "exampleTrans": "The scenery from this mountain is very beautiful."
     },
     "消しゴム": {
@@ -3783,7 +3783,7 @@
       "exampleTrans": "I lost my eraser, so I bought a new one."
     },
     "決して": {
-      "meaning": "never; by no means",
+      "meaning": "never (with a negative)",
       "exampleTrans": "I never tell lies."
     },
     "経験": {
@@ -3795,7 +3795,7 @@
       "exampleTrans": "I found a wallet on the street and took it to the police."
     },
     "下宿": {
-      "meaning": "boarding house",
+      "meaning": "boarding house; lodging",
       "exampleTrans": "I live in a boarding house near the university."
     },
     "見物": {
@@ -3815,7 +3815,7 @@
       "exampleTrans": "There is a Japanese history lecture this afternoon."
     },
     "工業": {
-      "meaning": "industry",
+      "meaning": "industry (manufacturing)",
       "exampleTrans": "Industry is very developed in this town."
     },
     "高校生": {
@@ -3823,11 +3823,11 @@
       "exampleTrans": "My younger brother became a high school student."
     },
     "交通": {
-      "meaning": "traffic",
+      "meaning": "traffic; transport",
       "exampleTrans": "Traffic is very crowded in the morning."
     },
     "講堂": {
-      "meaning": "auditorium",
+      "meaning": "hall; auditorium",
       "exampleTrans": "The entrance ceremony is held in the auditorium."
     },
     "心": {
@@ -3835,11 +3835,11 @@
       "exampleTrans": "Please calm your mind and speak."
     },
     "故障": {
-      "meaning": "breakdown",
+      "meaning": "breakdown; out of order",
       "exampleTrans": "The elevator is broken and cannot be used."
     },
     "ご存じ": {
-      "meaning": "knowing (honorific)",
+      "meaning": "to know (honorific)",
       "exampleTrans": "Do you know this store?"
     },
     "答え": {
@@ -3859,15 +3859,15 @@
       "exampleTrans": "This shop gets very crowded on weekends."
     },
     "怖い": {
-      "meaning": "scary",
+      "meaning": "scary; afraid",
       "exampleTrans": "The road at night is a little scary."
     },
     "壊す": {
-      "meaning": "to break",
+      "meaning": "to break; to destroy",
       "exampleTrans": "My younger brother broke the toy."
     },
     "壊れる": {
-      "meaning": "to be broken",
+      "meaning": "to break; to be broken",
       "exampleTrans": "The old clock is broken and doesn’t work."
     },
     "今度": {
@@ -3879,27 +3879,27 @@
       "exampleTrans": "My younger sister is afraid of big dogs."
     },
     "最近": {
-      "meaning": "recently",
+      "meaning": "recently; these days",
       "exampleTrans": "Recently, work has been very busy."
     },
     "最初": {
-      "meaning": "first; beginning",
+      "meaning": "first; the beginning",
       "exampleTrans": "Please write your name first."
     },
     "坂": {
-      "meaning": "hill; slope",
+      "meaning": "slope; hill",
       "exampleTrans": "This slope is very steep and hard to walk on."
     },
     "探す": {
-      "meaning": "to search",
+      "meaning": "to look for",
       "exampleTrans": "I have been searching for my lost key."
     },
     "下がる": {
-      "meaning": "to go down",
+      "meaning": "to go down; to fall; to step back",
       "exampleTrans": "The temperature suddenly went down."
     },
     "下げる": {
-      "meaning": "to lower",
+      "meaning": "to lower; to turn down",
       "exampleTrans": "Please lower the volume a little."
     },
     "差し上げる": {
@@ -3911,7 +3911,7 @@
       "exampleTrans": "Eating alone feels a little lonely."
     },
     "騒ぐ": {
-      "meaning": "to make noise",
+      "meaning": "to make noise; to make a fuss",
       "exampleTrans": "You must not make noise in the library."
     },
     "触る": {
@@ -3923,7 +3923,7 @@
       "exampleTrans": "The tourism industry is very large in this country."
     },
     "残念": {
-      "meaning": "regret; disappointing",
+      "meaning": "too bad; a pity",
       "exampleTrans": "It was disappointing that we lost the match."
     },
     "市": {
@@ -3935,7 +3935,7 @@
       "exampleTrans": "There is a soccer match tomorrow."
     },
     "仕方": {
-      "meaning": "way; method",
+      "meaning": "way (of doing); 仕方がない = it can't be helped",
       "exampleTrans": "I had no choice, so I walked home."
     },
     "叱る": {
@@ -3943,7 +3943,7 @@
       "exampleTrans": "My mother often scolds my younger brother."
     },
     "試験": {
-      "meaning": "exam",
+      "meaning": "exam; test",
       "exampleTrans": "I have an important exam next week."
     },
     "事故": {
@@ -3959,11 +3959,11 @@
       "exampleTrans": "He quit his company and returned to his country."
     },
     "支度": {
-      "meaning": "preparation",
+      "meaning": "getting ready; preparation",
       "exampleTrans": "I get ready before going out."
     },
     "親しい": {
-      "meaning": "intimate; close",
+      "meaning": "close; friendly",
       "exampleTrans": "I have been close with him since we were students."
     },
     "島": {
@@ -3983,11 +3983,11 @@
       "exampleTrans": "The company president explained the new plan."
     },
     "自由": {
-      "meaning": "freedom",
+      "meaning": "freedom; free",
       "exampleTrans": "At university, you have more freedom with your time."
     },
     "習慣": {
-      "meaning": "habit",
+      "meaning": "habit; custom",
       "exampleTrans": "Running every morning is my habit."
     },
     "住所": {
@@ -4003,11 +4003,11 @@
       "exampleTrans": "My older brother learns judo at school."
     },
     "出席": {
-      "meaning": "attendance",
+      "meaning": "attendance; attending",
       "exampleTrans": "There is high attendance in class today."
     },
     "出発": {
-      "meaning": "departure",
+      "meaning": "departure; leaving",
       "exampleTrans": "The train departs at nine."
     },
     "趣味": {
@@ -4023,7 +4023,7 @@
       "exampleTrans": "I introduced my friend to the teacher."
     },
     "小学校": {
-      "meaning": "elementary school",
+      "meaning": "primary school",
       "exampleTrans": "My younger sister goes to elementary school."
     },
     "小説": {
@@ -4031,11 +4031,11 @@
       "exampleTrans": "I like reading novels on my days off."
     },
     "将来": {
-      "meaning": "future",
+      "meaning": "the future",
       "exampleTrans": "In the future, I want to work in Japan."
     },
     "食料品": {
-      "meaning": "groceries",
+      "meaning": "food; groceries",
       "exampleTrans": "I bought groceries at the supermarket."
     },
     "女性": {
@@ -4043,11 +4043,11 @@
       "exampleTrans": "There are many female employees in this company."
     },
     "知らせる": {
-      "meaning": "to inform",
+      "meaning": "to let know; to inform",
       "exampleTrans": "Please let me know when the time is decided."
     },
     "調べる": {
-      "meaning": "to investigate",
+      "meaning": "to look up; to check",
       "exampleTrans": "I looked up the word I didn’t understand in the dictionary."
     },
     "人口": {
@@ -4055,11 +4055,11 @@
       "exampleTrans": "The population of this town increases every year."
     },
     "神社": {
-      "meaning": "shrine",
+      "meaning": "Shinto shrine",
       "exampleTrans": "I went to a shrine on New Year’s Day."
     },
     "親切": {
-      "meaning": "kindness",
+      "meaning": "kind",
       "exampleTrans": "He is a very kind person."
     },
     "心配": {
@@ -4079,7 +4079,7 @@
       "exampleTrans": "The math test was a little difficult."
     },
     "過ぎる": {
-      "meaning": "to pass; exceed",
+      "meaning": "to pass; to go past; too (much)",
       "exampleTrans": "It has already passed ten o’clock."
     },
     "凄い": {
@@ -4087,7 +4087,7 @@
       "exampleTrans": "That athlete’s running speed is really amazing."
     },
     "進む": {
-      "meaning": "to advance",
+      "meaning": "to go forward; to advance",
       "exampleTrans": "The construction is progressing faster than planned."
     },
     "捨てる": {
@@ -4099,19 +4099,19 @@
       "exampleTrans": "The sand on the beach is very white and beautiful."
     },
     "滑る": {
-      "meaning": "to slip",
+      "meaning": "to slip; to slide",
       "exampleTrans": "The road is slippery on rainy days."
     },
     "隅": {
-      "meaning": "corner",
+      "meaning": "corner (inside)",
       "exampleTrans": "Please put your bag in the corner of the room."
     },
     "済む": {
-      "meaning": "to finish; to end",
+      "meaning": "to be finished; to be over",
       "exampleTrans": "I finished work early, so I went home."
     },
     "生活": {
-      "meaning": "life; living",
+      "meaning": "life; daily life",
       "exampleTrans": "I have already gotten used to life in Japan."
     },
     "生産": {
@@ -4123,7 +4123,7 @@
       "exampleTrans": "I am reading a book about politics."
     },
     "西洋": {
-      "meaning": "Western countries",
+      "meaning": "the West; Western",
       "exampleTrans": "He is interested in Western culture."
     },
     "席": {
@@ -4135,11 +4135,11 @@
       "exampleTrans": "The teacher’s explanation is very easy to understand."
     },
     "背中": {
-      "meaning": "back (body)",
+      "meaning": "back (of the body)",
       "exampleTrans": "My back hurt, so I went to the hospital."
     },
     "世話": {
-      "meaning": "care; assistance",
+      "meaning": "care; looking after",
       "exampleTrans": "Taking care of a dog is fun."
     },
     "線": {
@@ -4151,15 +4151,15 @@
       "exampleTrans": "I watched a movie about war."
     },
     "先輩": {
-      "meaning": "senior",
+      "meaning": "senior (at school or work)",
       "exampleTrans": "I asked my senior for study advice."
     },
     "相談": {
-      "meaning": "consultation",
+      "meaning": "consultation; talking over",
       "exampleTrans": "If anything happens, please consult me."
     },
     "育てる": {
-      "meaning": "to raise; to grow",
+      "meaning": "to bring up; to grow",
       "exampleTrans": "My mother raised three children."
     },
     "卒業": {
@@ -4167,15 +4167,15 @@
       "exampleTrans": "I will graduate from university next month."
     },
     "祖父": {
-      "meaning": "grandfather",
+      "meaning": "grandfather (my)",
       "exampleTrans": "My grandfather takes a walk every morning."
     },
     "祖母": {
-      "meaning": "grandmother",
+      "meaning": "grandmother (my)",
       "exampleTrans": "My grandmother’s cooking is very delicious."
     },
     "それほど": {
-      "meaning": "that much",
+      "meaning": "(not) that much",
       "exampleTrans": "It’s not that cold today."
     },
     "退院": {
@@ -4187,19 +4187,19 @@
       "exampleTrans": "He studies economics in graduate school."
     },
     "大事": {
-      "meaning": "important",
+      "meaning": "important; precious",
       "exampleTrans": "This is a very important document."
     },
     "大体": {
-      "meaning": "mostly; roughly",
+      "meaning": "about; mostly",
       "exampleTrans": "The work is mostly finished."
     },
     "倒れる": {
-      "meaning": "to fall over",
+      "meaning": "to fall down; to collapse",
       "exampleTrans": "A tree fell over because of the strong wind."
     },
     "確か": {
-      "meaning": "if I remember correctly",
+      "meaning": "certain; if I remember rightly",
       "exampleTrans": "If I remember correctly, he lives in Osaka."
     },
     "足す": {
@@ -4215,7 +4215,7 @@
       "exampleTrans": "I asked for directions at the station."
     },
     "正しい": {
-      "meaning": "correct",
+      "meaning": "correct; right",
       "exampleTrans": "Please choose the correct answer."
     },
     "畳": {
@@ -4223,7 +4223,7 @@
       "exampleTrans": "This room smells like tatami."
     },
     "立てる": {
-      "meaning": "to stand up; to set up",
+      "meaning": "to set up; to make (a plan); to stand (something) up",
       "exampleTrans": "Please stand the umbrella here."
     },
     "建てる": {
@@ -4243,7 +4243,7 @@
       "exampleTrans": "A child knocked over the vase with a ball."
     },
     "楽しみ": {
-      "meaning": "pleasure; enjoyment",
+      "meaning": "pleasure; looking forward to",
       "exampleTrans": "I am really looking forward to the weekend trip."
     },
     "便り": {
@@ -4251,7 +4251,7 @@
       "exampleTrans": "I received a letter from my family back home."
     },
     "男性": {
-      "meaning": "man; male",
+      "meaning": "man",
       "exampleTrans": "There are three men in this class."
     },
     "泣く": {
@@ -4259,7 +4259,7 @@
       "exampleTrans": "The child fell and is crying."
     },
     "暖房": {
-      "meaning": "heater; heating",
+      "meaning": "heating",
       "exampleTrans": "It was cold, so I turned on the heater."
     },
     "血": {
@@ -4267,11 +4267,11 @@
       "exampleTrans": "I fell and bled a little."
     },
     "力": {
-      "meaning": "strength",
+      "meaning": "strength; power",
       "exampleTrans": "You need strength to carry heavy luggage."
     },
     "注意": {
-      "meaning": "caution; attention",
+      "meaning": "attention; care; warning",
       "exampleTrans": "The teacher warned the students."
     },
     "中学校": {
@@ -4283,7 +4283,7 @@
       "exampleTrans": "I received an injection at the hospital."
     },
     "駐車場": {
-      "meaning": "parking lot",
+      "meaning": "car park",
       "exampleTrans": "There is a large parking lot near the station."
     },
     "地理": {
@@ -4291,15 +4291,15 @@
       "exampleTrans": "I like studying geography."
     },
     "捕まえる": {
-      "meaning": "to catch; to arrest",
+      "meaning": "to catch",
       "exampleTrans": "The police caught the criminal."
     },
     "付き合う": {
-      "meaning": "to associate with",
+      "meaning": "to keep (someone) company; to go out with",
       "exampleTrans": "I accompanied my friend for shopping."
     },
     "付く": {
-      "meaning": "to be attached",
+      "meaning": "to be attached; to come with",
       "exampleTrans": "There is dirt on your shirt."
     },
     "漬ける": {
@@ -4307,7 +4307,7 @@
       "exampleTrans": "I pickled the vegetables in salt."
     },
     "都合": {
-      "meaning": "convenience",
+      "meaning": "convenience; circumstances",
       "exampleTrans": "Tomorrow is not convenient for me."
     },
     "伝える": {
@@ -4315,7 +4315,7 @@
       "exampleTrans": "I conveyed my feelings to the teacher."
     },
     "続く": {
-      "meaning": "to continue",
+      "meaning": "to continue; to go on",
       "exampleTrans": "Rainy days continued for three days."
     },
     "続ける": {
@@ -4327,23 +4327,23 @@
       "exampleTrans": "I wrapped the present in pretty paper."
     },
     "妻": {
-      "meaning": "wife",
+      "meaning": "wife (my)",
       "exampleTrans": "My wife is very good at cooking."
     },
     "釣る": {
-      "meaning": "to fish",
+      "meaning": "to fish; to catch (a fish)",
       "exampleTrans": "I caught fish in the river."
     },
     "連れる": {
-      "meaning": "to take along",
+      "meaning": "to take (someone) along",
       "exampleTrans": "I took my child to the park."
     },
     "丁寧": {
-      "meaning": "polite",
+      "meaning": "polite; careful",
       "exampleTrans": "He always speaks politely."
     },
     "適当": {
-      "meaning": "appropriate",
+      "meaning": "suitable; random, careless",
       "exampleTrans": "Please choose the appropriate answer."
     },
     "手伝う": {
@@ -4355,15 +4355,15 @@
       "exampleTrans": "It was cold, so I wore gloves."
     },
     "寺": {
-      "meaning": "temple",
+      "meaning": "Buddhist temple",
       "exampleTrans": "There are many old temples in Kyoto."
     },
     "点": {
-      "meaning": "point; score",
+      "meaning": "point; mark; score",
       "exampleTrans": "I got a good score on the test."
     },
     "店員": {
-      "meaning": "store clerk",
+      "meaning": "shop assistant",
       "exampleTrans": "I asked the store clerk about the size."
     },
     "天気予報": {
@@ -4379,11 +4379,11 @@
       "exampleTrans": "An exhibition is being held at the art museum."
     },
     "通る": {
-      "meaning": "to pass through",
+      "meaning": "to go through; to pass",
       "exampleTrans": "I pass through this road every morning."
     },
     "特急": {
-      "meaning": "limited express",
+      "meaning": "limited express (train)",
       "exampleTrans": "If you take the limited express, you will arrive faster."
     },
     "特別": {
@@ -4391,7 +4391,7 @@
       "exampleTrans": "Today is a special day."
     },
     "届ける": {
-      "meaning": "to deliver",
+      "meaning": "to deliver; to hand in",
       "exampleTrans": "I delivered the forgotten item to the teacher."
     },
     "泊まる": {
@@ -4399,23 +4399,23 @@
       "exampleTrans": "I stayed overnight at my friend’s house."
     },
     "止める": {
-      "meaning": "to stop (something)",
+      "meaning": "to stop (something); to park",
       "exampleTrans": "Please stop the car here."
     },
     "取り替える": {
-      "meaning": "to exchange",
+      "meaning": "to exchange; to replace",
       "exampleTrans": "I replaced the old batteries with new ones."
     },
     "泥棒": {
-      "meaning": "thief",
+      "meaning": "thief; burglar",
       "exampleTrans": "I heard a thief broke into the house."
     },
     "直す": {
-      "meaning": "to fix; to repair",
+      "meaning": "to fix; to correct",
       "exampleTrans": "I fixed the broken clock."
     },
     "治る": {
-      "meaning": "to be cured",
+      "meaning": "to get better (illness)",
       "exampleTrans": "My cold finally got better."
     },
     "無くなる": {
@@ -4423,7 +4423,7 @@
       "exampleTrans": "My key disappeared."
     },
     "亡くなる": {
-      "meaning": "to pass away",
+      "meaning": "to die; to pass away",
       "exampleTrans": "My grandfather passed away last year."
     },
     "投げる": {
@@ -4447,7 +4447,7 @@
       "exampleTrans": "This medicine is very bitter."
     },
     "逃げる": {
-      "meaning": "to escape",
+      "meaning": "to run away; to escape",
       "exampleTrans": "The cat escaped through the window."
     },
     "日記": {
@@ -4455,15 +4455,15 @@
       "exampleTrans": "I write a little in my diary every day."
     },
     "入院": {
-      "meaning": "hospitalization",
+      "meaning": "going into hospital",
       "exampleTrans": "My father has been hospitalized since yesterday."
     },
     "入学": {
-      "meaning": "school admission",
+      "meaning": "entering a school",
       "exampleTrans": "My younger sister will enter high school in April."
     },
     "似る": {
-      "meaning": "to resemble",
+      "meaning": "to look like; to resemble",
       "exampleTrans": "He resembles his father a lot."
     },
     "人形": {
@@ -4495,15 +4495,15 @@
       "exampleTrans": "The baby is sleeping quietly."
     },
     "残る": {
-      "meaning": "to remain",
+      "meaning": "to remain; to be left",
       "exampleTrans": "There is a little food left."
     },
     "乗り換える": {
-      "meaning": "to transfer (trains)",
+      "meaning": "to change (trains, buses)",
       "exampleTrans": "I transfer trains at Tokyo Station."
     },
     "乗り物": {
-      "meaning": "vehicle",
+      "meaning": "vehicle; ride",
       "exampleTrans": "There are many kinds of vehicles in this town."
     },
     "葉": {
@@ -4515,11 +4515,11 @@
       "exampleTrans": "In case of rain, the match will be canceled."
     },
     "倍": {
-      "meaning": "double",
+      "meaning": "double; times (×)",
       "exampleTrans": "This year's sales are double last year's."
     },
     "拝見": {
-      "meaning": "seeing (humble)",
+      "meaning": "seeing; looking at (humble)",
       "exampleTrans": "I have looked at the documents."
     },
     "歯医者": {
@@ -4531,7 +4531,7 @@
       "exampleTrans": "I carried the heavy box to the second floor."
     },
     "始める": {
-      "meaning": "to begin (something)",
+      "meaning": "to start; to begin (something)",
       "exampleTrans": "I started a new job."
     },
     "場所": {
@@ -4539,7 +4539,7 @@
       "exampleTrans": "Please tell me the meeting place."
     },
     "恥ずかしい": {
-      "meaning": "embarrassing",
+      "meaning": "embarrassed; shy",
       "exampleTrans": "Singing in front of people is embarrassing."
     },
     "発音": {
@@ -4547,7 +4547,7 @@
       "exampleTrans": "I want to practice Japanese pronunciation more."
     },
     "花見": {
-      "meaning": "flower viewing",
+      "meaning": "cherry-blossom viewing",
       "exampleTrans": "I went flower viewing with friends in spring."
     },
     "払う": {
@@ -4555,11 +4555,11 @@
       "exampleTrans": "I paid money at the restaurant."
     },
     "番組": {
-      "meaning": "TV program",
+      "meaning": "programme (TV, radio)",
       "exampleTrans": "This TV program is very popular."
     },
     "反対": {
-      "meaning": "opposition",
+      "meaning": "opposite; against",
       "exampleTrans": "I am against that opinion."
     },
     "日": {
@@ -4587,15 +4587,15 @@
       "exampleTrans": "Experience is necessary for this job."
     },
     "久しぶり": {
-      "meaning": "long time no see",
+      "meaning": "after a long time",
       "exampleTrans": "I met my friend for the first time in a long time."
     },
     "美術館": {
-      "meaning": "art museum",
+      "meaning": "art museum; gallery",
       "exampleTrans": "I went to an art museum on my day off."
     },
     "非常に": {
-      "meaning": "extremely",
+      "meaning": "extremely; very",
       "exampleTrans": "This movie was extremely interesting."
     },
     "引っ張る": {
@@ -4607,7 +4607,7 @@
       "exampleTrans": "It becomes very hot during the daytime."
     },
     "拾う": {
-      "meaning": "to pick up",
+      "meaning": "to pick up; to find",
       "exampleTrans": "I picked up a small piece of paper on the street."
     },
     "増える": {
@@ -4627,7 +4627,7 @@
       "exampleTrans": "I review a little every day."
     },
     "袋": {
-      "meaning": "bag",
+      "meaning": "bag; sack",
       "exampleTrans": "Please give me two bags."
     },
     "不幸": {
@@ -4643,7 +4643,7 @@
       "exampleTrans": "I usually wake up at six."
     },
     "太る": {
-      "meaning": "to gain weight",
+      "meaning": "to put on weight",
       "exampleTrans": "I gained a little weight recently."
     },
     "布団": {
@@ -4679,19 +4679,19 @@
       "exampleTrans": "Studying grammar is important."
     },
     "別": {
-      "meaning": "separate; different",
+      "meaning": "different; another; separate",
       "exampleTrans": "Please put this in a different box."
     },
     "変": {
-      "meaning": "strange",
+      "meaning": "strange; odd",
       "exampleTrans": "That sound is a little strange."
     },
     "返事": {
-      "meaning": "reply",
+      "meaning": "reply; answer",
       "exampleTrans": "I haven’t written a reply to the email yet."
     },
     "貿易": {
-      "meaning": "trade",
+      "meaning": "trade (foreign)",
       "exampleTrans": "Trade is active in this country."
     },
     "法律": {
@@ -4699,7 +4699,7 @@
       "exampleTrans": "I am reading a book about law."
     },
     "僕": {
-      "meaning": "I (male)",
+      "meaning": "I; me (used by men and boys)",
       "exampleTrans": "I am going on a trip next month."
     },
     "星": {
@@ -4731,7 +4731,7 @@
       "exampleTrans": "Please be sure to keep your promises."
     },
     "間に合う": {
-      "meaning": "to be on time",
+      "meaning": "to be in time",
       "exampleTrans": "If you hurry, you can catch the train."
     },
     "真面目": {
@@ -4739,7 +4739,7 @@
       "exampleTrans": "He is a very serious student."
     },
     "間違える": {
-      "meaning": "to make a mistake",
+      "meaning": "to make a mistake; to get wrong",
       "exampleTrans": "I wrote the kanji incorrectly."
     },
     "真っ直ぐ": {
@@ -4755,11 +4755,11 @@
       "exampleTrans": "I passed the ball to my friend."
     },
     "味": {
-      "meaning": "taste",
+      "meaning": "taste; flavour",
       "exampleTrans": "This dish has a good taste."
     },
     "見える": {
-      "meaning": "to be visible",
+      "meaning": "can be seen; to come (honorific)",
       "exampleTrans": "You can see the sea from here."
     },
     "湖": {
@@ -4767,31 +4767,31 @@
       "exampleTrans": "I took photos near the lake."
     },
     "店長": {
-      "meaning": "store manager",
+      "meaning": "shop manager",
       "exampleTrans": "The store manager decided the new menu."
     },
     "向かう": {
-      "meaning": "to head toward",
+      "meaning": "to head for; to face",
       "exampleTrans": "I am walking toward the school."
     },
     "迎える": {
-      "meaning": "to welcome",
+      "meaning": "to meet; to welcome",
       "exampleTrans": "I welcomed my friend at the station."
     },
     "昔": {
-      "meaning": "old times",
+      "meaning": "long ago; the old days",
       "exampleTrans": "In the old days, I often swam in this river."
     },
     "虫": {
-      "meaning": "insect",
+      "meaning": "insect; bug",
       "exampleTrans": "In summer, many insects appear."
     },
     "息子": {
-      "meaning": "son",
+      "meaning": "son (my)",
       "exampleTrans": "My son loves soccer."
     },
     "娘": {
-      "meaning": "daughter",
+      "meaning": "daughter (my)",
       "exampleTrans": "My daughter is learning piano."
     },
     "無理": {
@@ -4799,11 +4799,11 @@
       "exampleTrans": "I’m busy today, so it’s impossible."
     },
     "召し上がる": {
-      "meaning": "to eat (honorific)",
+      "meaning": "to eat; to drink (honorific)",
       "exampleTrans": "Please enjoy this."
     },
     "珍しい": {
-      "meaning": "rare",
+      "meaning": "rare; unusual",
       "exampleTrans": "I saw a rare bird in the park."
     },
     "申し上げる": {
@@ -4811,11 +4811,11 @@
       "exampleTrans": "I would like to contact you."
     },
     "申す": {
-      "meaning": "to say (humble)",
+      "meaning": "to say; to be called (humble)",
       "exampleTrans": "My name is Yamada."
     },
     "戻る": {
-      "meaning": "to return",
+      "meaning": "to return; to come back",
       "exampleTrans": "I will do my homework when I return home."
     },
     "戻す": {
@@ -4827,7 +4827,7 @@
       "exampleTrans": "I walked slowly through the forest."
     },
     "焼く": {
-      "meaning": "to bake; to grill",
+      "meaning": "to grill; to bake; to burn",
       "exampleTrans": "I grilled the fish with soy sauce."
     },
     "役に立つ": {
@@ -4835,7 +4835,7 @@
       "exampleTrans": "This book is useful for studying."
     },
     "約束": {
-      "meaning": "promise",
+      "meaning": "promise; appointment",
       "exampleTrans": "I made a plan with my friend for tomorrow."
     },
     "柔らかい": {
@@ -4843,7 +4843,7 @@
       "exampleTrans": "This bread is very soft."
     },
     "指": {
-      "meaning": "finger",
+      "meaning": "finger; toe",
       "exampleTrans": "I injured my finger."
     },
     "指輪": {
@@ -4859,7 +4859,7 @@
       "exampleTrans": "The trees are swaying in the wind."
     },
     "用": {
-      "meaning": "business; task",
+      "meaning": "something to do; business",
       "exampleTrans": "I have something to do today, so I will go home early."
     },
     "用意": {
@@ -4875,7 +4875,7 @@
       "exampleTrans": "My white shirt got dirty quickly."
     },
     "予習": {
-      "meaning": "preparation (study)",
+      "meaning": "preparing for a lesson",
       "exampleTrans": "I prepare for class beforehand."
     },
     "予定": {
@@ -4883,11 +4883,11 @@
       "exampleTrans": "I checked my schedule for tomorrow."
     },
     "寄る": {
-      "meaning": "to stop by",
+      "meaning": "to drop in; to stop by",
       "exampleTrans": "I stopped by the convenience store on the way home."
     },
     "喜ぶ": {
-      "meaning": "to be pleased",
+      "meaning": "to be glad; to be pleased",
       "exampleTrans": "I was very happy to receive the present."
     },
     "理由": {
@@ -4895,7 +4895,7 @@
       "exampleTrans": "I explained the reason for being late."
     },
     "利用": {
-      "meaning": "use; utilization",
+      "meaning": "use",
       "exampleTrans": "Anyone can use this library."
     },
     "両方": {
@@ -4903,11 +4903,11 @@
       "exampleTrans": "I like both meat and fish."
     },
     "旅館": {
-      "meaning": "Japanese inn",
+      "meaning": "Japanese-style inn",
       "exampleTrans": "I stayed at a famous Japanese inn during my trip."
     },
     "留守": {
-      "meaning": "absence",
+      "meaning": "being out; away from home",
       "exampleTrans": "No one was home; the house was empty."
     },
     "冷房": {
@@ -4919,11 +4919,11 @@
       "exampleTrans": "I am studying Japanese history."
     },
     "連絡": {
-      "meaning": "contact",
+      "meaning": "contact; getting in touch",
       "exampleTrans": "If anything happens, please contact me."
     },
     "割合": {
-      "meaning": "rate; proportion",
+      "meaning": "rate; proportion; fairly",
       "exampleTrans": "The proportion of foreign students in this class is high."
     },
     "割れる": {
@@ -4939,11 +4939,11 @@
       "exampleTrans": "I ran and became out of breath."
     },
     "忘れ物": {
-      "meaning": "lost item",
+      "meaning": "thing left behind",
       "exampleTrans": "I left something behind on the train."
     },
     "笑う": {
-      "meaning": "to laugh",
+      "meaning": "to laugh; to smile",
       "exampleTrans": "My friend’s story was funny, so I laughed."
     },
     "割る": {
@@ -4951,11 +4951,11 @@
       "exampleTrans": "I divided the apple into two pieces."
     },
     "冷える": {
-      "meaning": "to become cold",
+      "meaning": "to get cold; to cool",
       "exampleTrans": "At night, the temperature becomes cold."
     },
     "光る": {
-      "meaning": "to shine",
+      "meaning": "to shine; to flash",
       "exampleTrans": "The stars are shining brightly in the sky."
     },
     "引っ越し": {
@@ -5011,7 +5011,7 @@
       "exampleTrans": "I had a cavity and went to the dentist."
     },
     "娘さん": {
-      "meaning": "daughter (polite)",
+      "meaning": "(someone's) daughter",
       "exampleTrans": "The teacher’s daughter is a high school student."
     },
     "無理に": {
@@ -5035,7 +5035,7 @@
       "exampleTrans": "I walked slowly in the forest."
     },
     "焼ける": {
-      "meaning": "to be burned; to be baked",
+      "meaning": "to be grilled; to burn; to get a tan",
       "exampleTrans": "The bread baked nicely."
     },
     "役所": {
@@ -5055,7 +5055,7 @@
       "exampleTrans": "My fingertips became cold."
     },
     "夢中": {
-      "meaning": "absorbed in",
+      "meaning": "absorbed in; crazy about",
       "exampleTrans": "My younger brother is absorbed in games."
     },
     "揺れ": {
@@ -5063,7 +5063,7 @@
       "exampleTrans": "I felt the shaking of the earthquake."
     },
     "用事": {
-      "meaning": "errand",
+      "meaning": "errand; things to do",
       "exampleTrans": "I had an errand, so I went home early."
     },
     "様子": {
@@ -5103,7 +5103,7 @@
       "exampleTrans": "I want to save travel expenses and go abroad."
     },
     "留守番": {
-      "meaning": "house‑sitting",
+      "meaning": "looking after the house",
       "exampleTrans": "My younger brother is house‑sitting at home."
     },
     "冷房中": {
@@ -5115,7 +5115,7 @@
       "exampleTrans": "Kyoto has many historical buildings."
     },
     "連絡先": {
-      "meaning": "contact information",
+      "meaning": "contact details",
       "exampleTrans": "I wrote my contact information on a note and gave it."
     },
     "割合に": {
@@ -5135,11 +5135,11 @@
       "exampleTrans": "I showed them around the town."
     },
     "安全": {
-      "meaning": "safety",
+      "meaning": "safe; safety",
       "exampleTrans": "At night, I walk on bright streets for safety."
     },
     "意見": {
-      "meaning": "opinion",
+      "meaning": "opinion; view",
       "exampleTrans": "I shared my opinion in the meeting."
     },
     "石": {
@@ -5183,7 +5183,7 @@
       "exampleTrans": "I was filled with happiness when I heard I passed."
     },
     "選択": {
-      "meaning": "selection",
+      "meaning": "choice; selection",
       "exampleTrans": "Making the right choice is difficult."
     },
     "遠慮する": {
@@ -5199,7 +5199,7 @@
       "exampleTrans": "I could see anger on his face."
     },
     "落とす": {
-      "meaning": "to drop",
+      "meaning": "to drop; to lose",
       "exampleTrans": "I dropped my wallet on the street."
     },
     "踊り": {
@@ -5211,7 +5211,7 @@
       "exampleTrans": "That news was a big surprise."
     },
     "折る": {
-      "meaning": "to fold; to break",
+      "meaning": "to break; to fold",
       "exampleTrans": "Please fold the paper in half."
     },
     "終える": {
@@ -5219,7 +5219,7 @@
       "exampleTrans": "I finished my work early."
     },
     "会議": {
-      "meaning": "meeting",
+      "meaning": "meeting; conference",
       "exampleTrans": "There is a meeting this afternoon."
     },
     "帰国": {
@@ -5627,7 +5627,7 @@
       "exampleTrans": "My friend encouraged me and pushed me forward."
     },
     "世話になる": {
-      "meaning": "to be taken care of",
+      "meaning": "to be looked after; to receive help",
       "exampleTrans": "My teacher took great care of me while I studied abroad."
     },
     "線路": {
@@ -5691,7 +5691,7 @@
       "exampleTrans": "I can’t buy it because I don’t have enough money."
     },
     "訪問": {
-      "meaning": "visit",
+      "meaning": "visit (formal)",
       "exampleTrans": "I will visit my friend’s house tomorrow."
     },
     "尋ねる人": {
@@ -5783,7 +5783,7 @@
       "exampleTrans": "Japanese pickles go well with rice."
     },
     "都合がいい": {
-      "meaning": "convenient",
+      "meaning": "(a time) suits; convenient",
       "exampleTrans": "Tomorrow afternoon is convenient for me."
     },
     "伝言": {
@@ -5823,7 +5823,7 @@
       "exampleTrans": "If you drive in a hurry, you may cause an accident."
     },
     "事務員": {
-      "meaning": "office worker",
+      "meaning": "office clerk",
       "exampleTrans": "The office worker is organizing the documents."
     },
     "辞めたい": {
@@ -6027,7 +6027,7 @@
       "exampleTrans": "I asked a senior about something I didn’t understand."
     },
     "相談に乗る": {
-      "meaning": "to give advice",
+      "meaning": "to listen to a problem and give advice",
       "exampleTrans": "I listened to my friend’s worries and gave advice."
     },
     "育て方": {
@@ -6175,7 +6175,7 @@
       "exampleTrans": "My grandmother often makes pickles."
     },
     "都合が悪い": {
-      "meaning": "inconvenient",
+      "meaning": "(a time) does not suit; inconvenient",
       "exampleTrans": "Today is inconvenient for me, so I can’t go."
     },
     "続けられる": {
@@ -6427,7 +6427,7 @@
       "exampleTrans": "I oppose that opinion."
     },
     "日が暮れる": {
-      "meaning": "day ends",
+      "meaning": "to get dark; the sun sets",
       "exampleTrans": "I went home before the day ended."
     },
     "火をつける": {
@@ -6439,7 +6439,7 @@
       "exampleTrans": "I can see a small light in the distance."
     },
     "引き出す": {
-      "meaning": "to withdraw; pull out",
+      "meaning": "to withdraw (money); to pull out",
       "exampleTrans": "I withdrew money at the bank."
     },
     "引っ越しする": {
@@ -6711,7 +6711,7 @@
       "exampleTrans": "I bought a ring for her."
     },
     "夢を見る": {
-      "meaning": "to dream",
+      "meaning": "to have a dream",
       "exampleTrans": "I had a strange dream last night."
     },
     "揺れが大きい": {

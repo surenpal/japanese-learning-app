@@ -3,8 +3,10 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
+import { KanaDetailsCard } from "@/components/kana/kana-details";
+import { KANA_SETS, type KanaDetails, type KanaSet } from "@/components/kana/kana-types";
 
-type KanaItem = { id: string; character: string; romaji: string; group: string; type: string };
+type KanaItem = { id: string; character: string; romaji: string; group: string; type: string; details: KanaDetails | null };
 
 interface Props {
   hiragana: KanaItem[];
@@ -22,7 +24,21 @@ export function KanaTrainer({ hiragana, katakana }: Props) {
   const [score, setScore] = useState(0);
   const [quizDone, setQuizDone] = useState(false);
 
-  const items = tab === "hiragana" ? hiragana : katakana;
+  const [set, setSet] = useState<KanaSet>("basic");
+  const [openId, setOpenId] = useState<string | null>(null);
+
+  const all = tab === "hiragana" ? hiragana : katakana;
+  const setOf = (k: KanaItem) => k.details?.set ?? "basic";
+  const sets = KANA_SETS.filter((s) => all.some((k) => setOf(k) === s.set));
+  const items = all.filter((k) => setOf(k) === set);
+  const open = items.find((k) => k.id === openId);
+
+  function show(nextTab: "hiragana" | "katakana", nextSet: KanaSet) {
+    setTab(nextTab);
+    setSet(nextSet);
+    setMode("learn");
+    setOpenId(null);
+  }
 
   // Group by "group" field
   const groups = items.reduce<Record<string, KanaItem[]>>((acc, k) => {
@@ -62,22 +78,29 @@ export function KanaTrainer({ hiragana, katakana }: Props) {
       <div className="flex gap-2">
         <Button
           variant={tab === "hiragana" ? "default" : "secondary"}
-          onClick={() => { setTab("hiragana"); setMode("learn"); }}
+          onClick={() => show("hiragana", set === "loanword" ? "basic" : set)}
         >
           Hiragana (ひらがな)
         </Button>
         <Button
           variant={tab === "katakana" ? "default" : "secondary"}
-          onClick={() => { setTab("katakana"); setMode("learn"); }}
+          onClick={() => show("katakana", set)}
         >
           Katakana (カタカナ)
         </Button>
+      </div>
+      <div className="flex flex-wrap gap-2">
+        {sets.map((s) => (
+          <Button key={s.set} size="sm" variant={s.set === set ? "default" : "outline"} aria-pressed={s.set === set} onClick={() => show(tab, s.set)}>
+            {s.label}
+          </Button>
+        ))}
       </div>
 
       {mode === "learn" ? (
         <>
           <div className="flex justify-between items-center">
-            <p className="text-sm text-gray-500">{items.length} characters</p>
+            <p className="text-sm text-gray-500 dark:text-gray-400">{items.length} characters. Tap one to see how to remember, write and use it.</p>
             <Button onClick={startQuiz} variant="outline">
               Quiz yourself →
             </Button>
@@ -90,15 +113,23 @@ export function KanaTrainer({ hiragana, katakana }: Props) {
               </h3>
               <div className="grid grid-cols-5 sm:grid-cols-8 md:grid-cols-10 gap-2">
                 {chars.map((k) => (
-                  <div
+                  <button
                     key={k.id}
-                    className="flex flex-col items-center p-2 rounded-xl border border-gray-100 bg-white shadow-sm hover:shadow-md transition-shadow cursor-default"
+                    type="button"
+                    aria-expanded={k.id === openId}
+                    onClick={() => setOpenId(k.id === openId ? null : k.id)}
+                    className="flex flex-col items-center p-2 rounded-xl border border-gray-100 bg-white shadow-sm hover:shadow-md transition-shadow aria-expanded:border-indigo-500 dark:border-gray-700 dark:bg-gray-800"
                   >
-                    <span className="text-2xl font-bold text-gray-900">{k.character}</span>
-                    <span className="text-xs text-gray-400 mt-0.5">{k.romaji}</span>
-                  </div>
+                    <span lang="ja" className="text-2xl font-bold whitespace-nowrap text-gray-900 dark:text-gray-100">{k.character}</span>
+                    <span className="text-xs text-gray-500 mt-0.5 dark:text-gray-400">{k.romaji}</span>
+                  </button>
                 ))}
               </div>
+              {open?.details && open.group === group && (
+                <div className="mt-3">
+                  <KanaDetailsCard character={open.character} romaji={open.romaji} details={open.details} />
+                </div>
+              )}
             </div>
           ))}
         </>
