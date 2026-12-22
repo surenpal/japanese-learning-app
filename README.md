@@ -50,6 +50,7 @@ Then open [http://localhost:3000](http://localhost:3000) and register an account
 | `npm run build` | Generate the Prisma client and build for production |
 | `npm run lint` | Run ESLint |
 | `npm run db:seed` | Load study content into the database |
+| `npm run db:deploy` | Migrate and seed, on Vercel production builds only. Pull request previews never change a database |
 | `npm run db:studio` | Open Prisma Studio to browse the data |
 | `npm run i18n:build-en` | Rebuild `messages/en.json` from the database |
 | `npm run i18n:translate` | Translate the English messages into the other languages |
