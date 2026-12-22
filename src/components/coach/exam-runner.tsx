@@ -179,6 +179,7 @@ function Paper({ first, storageKey }: { first: Run; storageKey: string }) {
 
   return (
     <div className="mx-auto max-w-3xl space-y-4" data-line={exam.level.toLowerCase()}>
+      <h1 className="sr-only">{exam.title}</h1>
       <div className="sticky top-0 z-20 -mx-2 flex items-center justify-between gap-3 rounded-2xl border border-line bg-surface px-4 py-2.5">
         <p className="min-w-0 truncate font-bold text-ink">
           {section.name} <span className="font-normal text-ink-mute">{run.index + 1} of {section.questions.length}</span>
@@ -199,7 +200,7 @@ function Paper({ first, storageKey }: { first: Run; storageKey: string }) {
               aria-pressed={flagged}
               onClick={() => setRun((r) => ({ ...r, flags: flagged ? r.flags.filter((f) => f !== q.id) : [...r.flags, q.id] }))}
             >
-              <Flag className={cn("h-4 w-4", flagged && "fill-warn text-warn")} /> <span className="hidden sm:inline">{flagged ? "Marked" : "Look again later"}</span>
+              <Flag className={cn("h-4 w-4", flagged && "fill-warn text-warn")} /> <span className="max-sm:sr-only">{flagged ? "Marked" : "Look again later"}</span>
             </Button>
             {run.index + 1 < section.questions.length ? (
               <Button onClick={() => go(run.index + 1)}>Next <ChevronRight className="h-4 w-4" /></Button>

@@ -12,6 +12,8 @@ import { MAX_CHARMS, studyToday } from "./streak";
 const DAY_MS = 86_400_000;
 /** A mistake is fixed after this many right answers on different days. */
 export const WINS_TO_FIX = 2;
+/** A new mistake waits this long. Right after the quiz the answer is still in the ear, which proves nothing. */
+const REST_MS = DAY_MS / 2;
 
 const XP = { right: 2, tried: 1, reviewed: 1, rematchWon: 3 };
 
@@ -139,13 +141,13 @@ async function trackMistakes(tx: Tx, userId: string, answers: LearnAnswer[], now
       await tx.mistake.update({
         where: { id: old.id },
         data: {
-          wrongCount: { increment: 1 }, rightInRow: 0, fixedAt: null, dueAt: now, lastWrongAt: now,
+          wrongCount: { increment: 1 }, rightInRow: 0, fixedAt: null, dueAt: new Date(now.getTime() + REST_MS), lastWrongAt: now,
           lastAnswer: a.selected ?? null, trap: a.trap ?? null, level: a.level ?? old.level,
         },
       });
     } else if (!created.has(`${a.key}|${a.skill}`)) {
       created.add(`${a.key}|${a.skill}`);
-      fresh.push({ userId, itemKey: a.key, skill: a.skill, level: a.level ?? null, trap: a.trap ?? null, lastAnswer: a.selected ?? null, dueAt: now, lastWrongAt: now });
+      fresh.push({ userId, itemKey: a.key, skill: a.skill, level: a.level ?? null, trap: a.trap ?? null, lastAnswer: a.selected ?? null, dueAt: new Date(now.getTime() + REST_MS), lastWrongAt: now });
     }
   }
   if (fresh.length) await tx.mistake.createMany({ data: fresh, skipDuplicates: true });
@@ -239,7 +241,9 @@ export async function recordLearning(userId: string, event: LearnEvent): Promise
 
   const answers = event.answers ?? [];
   const right = answers.filter((a) => a.correct).length;
-  const tried = answers.filter((a) => !a.correct && a.trap !== "unanswered").length;
+  // A question left empty says nothing about what the learner knows, so it is not a mistake to repeat.
+  const attempted = answers.filter((a) => a.trap !== "unanswered");
+  const tried = attempted.length - right;
 
   const result = await prisma.$transaction(
     async (tx) => {
@@ -247,15 +251,15 @@ export async function recordLearning(userId: string, event: LearnEvent): Promise
       await tx.$queryRaw`SELECT "userId" FROM "LearnerProfile" WHERE "userId" = ${userId} FOR UPDATE`;
       const before = await tx.learnerProfile.findUniqueOrThrow({ where: { userId } });
 
-      const { won, fixed } = event.trackMistakes === false ? { won: 0, fixed: 0 } : await trackMistakes(tx, userId, answers, now);
-      await trackSkills(tx, userId, answers);
+      const { won, fixed } = event.trackMistakes === false ? { won: 0, fixed: 0 } : await trackMistakes(tx, userId, attempted, now);
+      await trackSkills(tx, userId, attempted);
 
       const counts: LearnEvent["counts"] = {
         ...event.counts,
-        answers: answers.length,
+        answers: attempted.length,
         correct: right,
         fixed: won,
-        listening: answers.filter((a) => a.skill === "listening").length,
+        listening: attempted.filter((a) => a.skill === "listening").length,
       };
       const increments = Object.fromEntries(Object.entries(counts).filter(([, n]) => n).map(([k, n]) => [k, { increment: n }]));
       const day = await tx.dailyActivity.update({ where: { userId_day: { userId, day: today } }, data: increments });

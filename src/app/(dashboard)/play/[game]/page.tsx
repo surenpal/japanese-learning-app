@@ -22,7 +22,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function GamePage({ params, searchParams }: Props) {
   const { game } = await params;
-  if (!GAMES.some((g) => g.id === game)) notFound();
+  const name = GAMES.find((g) => g.id === game)?.name;
+  if (!name) notFound();
   const userId = await requireUserId();
   const level = await currentLevel(userId, (await searchParams).level);
 
@@ -41,6 +42,7 @@ export default async function GamePage({ params, searchParams }: Props) {
 
   return (
     <div className="mx-auto max-w-2xl space-y-5" data-line={level.toLowerCase()}>
+      <h1 className="sr-only">{name}</h1>
       <Button variant="ghost" size="sm" asChild><Link href={`/play?level=${level}`}><ArrowLeft className="h-4 w-4" /> All games, {level}</Link></Button>
       {screen ?? <EmptyState title={`Nothing to play at ${level} yet`} text="This game needs more material at this level."><Button asChild><Link href="/play?level=N5">Play it at N5</Link></Button></EmptyState>}
     </div>

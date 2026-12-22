@@ -16,13 +16,13 @@ export default async function KotobaPage() {
     <div className="mx-auto max-w-2xl space-y-4 sm:space-y-6">
       <PageHeader title="Word of the day">
         <p>Four kana, six tries. Tap the kana or type in romaji.</p>
-        <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
-          <Key className="bg-ok">Right place</Key>
-          <Key className="border border-info bg-info-tint">Right kana, wrong ゛゜ or size</Key>
-          <Key className="border border-warn bg-warn-tint">In the word, other place</Key>
-        </ul>
       </PageHeader>
       {run ? <KotobaPuzzle first={await puzzleView(run)} /> : <EmptyState title="No word today" text="The word list is empty right now." />}
+      <ul aria-label="What the colours mean" className="flex justify-center flex-wrap gap-x-4 gap-y-1 text-sm">
+        <Key className="bg-ok">Right place</Key>
+        <Key className="border border-info bg-info-tint">Right kana, wrong ゛゜ or size</Key>
+        <Key className="border border-warn bg-warn-tint">In the word, other place</Key>
+      </ul>
     </div>
   );
 }

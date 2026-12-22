@@ -67,6 +67,8 @@ export async function POST(req: NextRequest) {
       questions: { create: graded.filter((a) => a.stored).map((a) => ({ questionId: a.questionId, selectedAnswer: a.selected, isCorrect: a.correct })) },
     },
   });
-  const reward = await recordLearning(userId, { answers: graded.map((a) => a.learn), counts: { tests: 1 }, bonusXp: kind === "mock" ? 40 : 15 });
+  // A test handed in nearly empty gets its report, but does not count as a test taken.
+  const taken = rows.filter((r) => r.selected).length >= rows.length / 3;
+  const reward = await recordLearning(userId, { answers: graded.map((a) => a.learn), ...(taken ? { counts: { tests: 1 }, bonusXp: kind === "mock" ? 40 : 15 } : {}) });
   return NextResponse.json({ id: attempt.id, reward });
 }

@@ -64,7 +64,7 @@ export const TRAPS = {
     name: "Answered too fast",
     ja: "早とちり",
     why: "You answered in under 3 seconds, probably before reading every option.",
-    tip: "Read all four options before you choose. The second one is often there for people in a hurry.",
+    tip: "Read all four options before you choose. A wrong answer that is almost right often comes first.",
   },
   unanswered: {
     name: "No answer",

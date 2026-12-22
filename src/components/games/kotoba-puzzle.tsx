@@ -144,14 +144,8 @@ export function KotobaPuzzle({ first }: { first: PuzzleView }) {
         </Card>
       ) : (
         <>
-          {puzzle.hint ? (
-            <p className="text-center text-ink">It means: <strong>{puzzle.hint}</strong></p>
-          ) : (
-            <div className="text-center">
-              <Button variant="ghost" size="sm" disabled={busy} onClick={() => send({ hint: true })}><Lightbulb className="h-4 w-4" /> Show the meaning (half the XP)</Button>
-            </div>
-          )}
-          <div className="mx-auto max-w-lg space-y-1.5">
+          {/* The keys never take the focus, so Enter on a real keyboard still guesses. */}
+          <div className="mx-auto max-w-lg space-y-1.5" onMouseDown={(e) => e.preventDefault()}>
             {KEYS.map((row, r) => (
               <div key={r} className="grid grid-cols-10 gap-1 sm:gap-1.5">
                 {[...row].map((c, i) =>
@@ -175,6 +169,13 @@ export function KotobaPuzzle({ first }: { first: PuzzleView }) {
               <Button className="flex-[2]" disabled={busy} onClick={guess}>Guess</Button>
             </div>
           </div>
+          {puzzle.hint ? (
+            <p className="text-center text-ink">It means: <strong>{puzzle.hint}</strong></p>
+          ) : (
+            <div className="text-center">
+              <Button variant="ghost" size="sm" disabled={busy} onClick={() => send({ hint: true })}><Lightbulb className="h-4 w-4" /> Show the meaning (half the XP)</Button>
+            </div>
+          )}
         </>
       )}
     </div>

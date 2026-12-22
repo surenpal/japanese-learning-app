@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "prisma generate && next build",
-    "vercel-build": "prisma generate && prisma migrate deploy && tsx prisma/seed.ts && next build",
+    "vercel-build": "prisma generate && npm run db:deploy && next build",
+    "db:deploy": "if [ \"$VERCEL_ENV\" = production ]; then prisma migrate deploy && tsx prisma/seed.ts; else echo 'Not a production build: the database is left alone.'; fi",
     "start": "next start",
     "lint": "eslint",
     "test": "tsx --test tests/*.test.ts",

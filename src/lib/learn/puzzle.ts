@@ -44,7 +44,8 @@ export async function todaysPuzzle(userId: string, day: string) {
   if (found) return found;
   const word = await wordOf(day);
   if (!word) return null;
-  await prisma.puzzleRun.createMany({ data: { userId, day, vocabularyId: word.id, answer: word.reading }, skipDuplicates: true });
+  await prisma.puzzleRun.createMany({ // guesses must be given: left out, the column is NULL and the first guess finds no row to update.
+    data: { userId, day, vocabularyId: word.id, answer: word.reading, guesses: [] }, skipDuplicates: true });
   return prisma.puzzleRun.findUnique({ where: key });
 }
 

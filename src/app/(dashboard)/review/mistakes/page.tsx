@@ -35,8 +35,8 @@ export default async function MistakesPage() {
       ) : (
         <EmptyState
           mood={open > 0 ? "sleep" : "happy"}
-          title={open > 0 ? "No rematch today" : "No open mistakes"}
-          text={open > 0 ? "You won today's round. The next one waits until tomorrow, because remembering later is the real test." : "Mistakes from quizzes, tests and games are kept here, so you can beat them later."}
+          title={open > 0 ? "No rematch right now" : "No open mistakes"}
+          text={open > 0 ? "Your open mistakes come back later or tomorrow. Remembering after a break is the real test." : "Mistakes from quizzes, tests and games are kept here, so you can beat them later."}
         >
           <Button asChild><Link href="/coach">Go to the coach</Link></Button>
         </EmptyState>

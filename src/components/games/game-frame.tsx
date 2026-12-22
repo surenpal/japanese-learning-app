@@ -30,7 +30,7 @@ export function GameIntro({ title, ja, children, onStart }: { title: string; ja:
         <Poko mood="hello" className="w-28" />
         <div>
           <p lang="ja" className="text-ink-mute">{ja}</p>
-          <h1 className="font-display text-3xl font-black text-ink">{title}</h1>
+          <h2 className="font-display text-3xl font-black text-ink">{title}</h2>
         </div>
         <div className="max-w-md space-y-2 text-ink-soft">{children}</div>
         <Button size="lg" onClick={onStart} autoFocus>Start</Button>
