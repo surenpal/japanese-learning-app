@@ -16,6 +16,7 @@
     "data:n3-n2": "tsx scripts/build-n3-n2-data.ts",
     "data:n1": "tsx scripts/build-n1-data.ts",
     "data:kanji-strokes": "tsx scripts/build-kanji-strokes.ts",
+    "predb:deploy": "if [ -z \"$VERCEL_ENV\" ]; then echo 'VERCEL_ENV is not set, so this build cannot tell production from a preview. Turn on system environment variables in the Vercel project settings.' >&2; exit 1; fi",
     "db:studio": "prisma studio",
     "i18n:build-en": "tsx scripts/build-en-messages.ts",
     "i18n:translate": "tsx scripts/translate-messages.ts"
