@@ -48,6 +48,18 @@ function Assistant() {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages]);
 
+  const speakText = useCallback((text: string) => {
+    if (typeof window === "undefined" || !window.speechSynthesis) return;
+    window.speechSynthesis.cancel();
+    const clean = text.replace(/【|】/g, "").replace(/[*_]/g, "");
+    const utterance = new SpeechSynthesisUtterance(clean);
+    utterance.lang = "ja-JP";
+    utterance.rate = 0.85;
+    utterance.onstart = () => setIsSpeaking(true);
+    utterance.onend = () => setIsSpeaking(false);
+    window.speechSynthesis.speak(utterance);
+  }, []);
+
   const sendMessage = useCallback(
     async (text: string) => {
       if (!text.trim() || isLoading) return;
@@ -81,20 +93,8 @@ function Assistant() {
         setIsLoading(false);
       }
     },
-    [messages, isLoading, voiceEnabled]
+    [messages, isLoading, voiceEnabled, speakText]
   );
-
-  const speakText = (text: string) => {
-    if (typeof window === "undefined" || !window.speechSynthesis) return;
-    window.speechSynthesis.cancel();
-    const clean = text.replace(/【|】/g, "").replace(/[*_]/g, "");
-    const utterance = new SpeechSynthesisUtterance(clean);
-    utterance.lang = "ja-JP";
-    utterance.rate = 0.85;
-    utterance.onstart = () => setIsSpeaking(true);
-    utterance.onend = () => setIsSpeaking(false);
-    window.speechSynthesis.speak(utterance);
-  };
 
   const stopSpeaking = () => {
     window.speechSynthesis?.cancel();
