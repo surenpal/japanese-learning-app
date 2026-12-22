@@ -39,6 +39,8 @@ EMAIL_ADDRESS="..."
 EMAIL_PASSWORD="..."
 ```
 
+If a reset email does not arrive, look for `[EMAIL]` and `[PASSWORD RESET]` in the Vercel logs. They say whether the email account refused the sign-in, the address has no account, or the email was sent. Visitors are told only when emails can't be sent at all.
+
 Gmail allows 500 emails a day. Once the app has its own domain, any email service with an SMTP login can take over: set `EMAIL_HOST`, `EMAIL_USER` (when the login is not the address), and `EMAIL_PORT` (465 by default). Update the list of services on the privacy page (`src/app/privacy/page.tsx`) at the same time.
 
 On hosts with a connection pooler (such as Vercel with Neon), you can also set `DATABASE_URL_UNPOOLED` to a direct connection. Prisma migrations use it when it is set.

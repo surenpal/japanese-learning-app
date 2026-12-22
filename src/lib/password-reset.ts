@@ -27,7 +27,11 @@ export async function createResetToken(typedEmail: string): Promise<{ email: str
   });
   const user =
     matches.find((u) => u.email === typedEmail) ?? matches.find((u) => u.email.toLowerCase() === typedEmail.toLowerCase());
-  if (!user) return null;
+  // The reasons go to the log only, without the address. Visitors always get the same answer.
+  if (!user) {
+    console.info("[PASSWORD RESET] No email sent: no account uses the address that was typed.");
+    return null;
+  }
 
   const now = Date.now();
   // Expired links are kept for a day because they count towards the limits.
@@ -37,8 +41,14 @@ export async function createResetToken(typedEmail: string): Promise<{ email: str
     prisma.passwordResetToken.findFirst({ where: { userId: user.id }, orderBy: { createdAt: "desc" }, select: { createdAt: true } }),
     prisma.passwordResetToken.count(),
   ]);
-  if (latest && now - latest.createdAt.getTime() < WAIT_BETWEEN_LINKS) return null;
-  if (sentToday >= LINKS_PER_LEARNER_PER_DAY) return null;
+  if (latest && now - latest.createdAt.getTime() < WAIT_BETWEEN_LINKS) {
+    console.info("[PASSWORD RESET] No email sent: this account got a link less than a minute ago.");
+    return null;
+  }
+  if (sentToday >= LINKS_PER_LEARNER_PER_DAY) {
+    console.info(`[PASSWORD RESET] No email sent: this account already had ${LINKS_PER_LEARNER_PER_DAY} links in the last day.`);
+    return null;
+  }
   if (sentToAll >= LINKS_PER_DAY) {
     console.error("[PASSWORD RESET] The daily limit for reset emails is used up.");
     return null;

@@ -14,7 +14,7 @@ export async function POST(req: NextRequest) {
     if (!email) return NextResponse.json({ error: "This link has expired or was already used." }, { status: 410 });
 
     if (emailReady) {
-      after(() => sendPasswordChanged(email).catch((err) => console.error("[PASSWORD CHANGED EMAIL ERROR]", err)));
+      after(() => sendPasswordChanged(email));
     }
     // Whoever has the link reads this mailbox, so the address is no secret to them. The page signs in with it.
     return NextResponse.json({ email });
