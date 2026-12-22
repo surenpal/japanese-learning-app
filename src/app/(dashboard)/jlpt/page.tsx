@@ -5,8 +5,10 @@ import { StationCode } from "@/components/brand/station";
 import { Badge } from "@/components/ui/badge";
 import { PageHeader } from "@/components/ui/page-header";
 import { Progress } from "@/components/ui/progress";
+import { LinkPending } from "@/components/ui/link-pending";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
+import { PATH_STEPS } from "@/lib/learning-path";
 import { LINES, lineOf } from "@/lib/levels";
 import { currentLevel } from "@/lib/next-station";
 import { JLPT_LEVELS } from "@/lib/utils";
@@ -18,7 +20,7 @@ export default async function LearnPage() {
   const userId = session!.user!.id as string;
 
   const [totals, finished, here] = await Promise.all([
-    prisma.lesson.groupBy({ by: ["level"], where: { examType: "JLPT" }, _count: true }),
+    prisma.lesson.groupBy({ by: ["level", "contentType"], where: { examType: "JLPT" }, _count: true }),
     prisma.userProgress.findMany({
       where: { userId, completed: true, lesson: { examType: "JLPT" } },
       select: { lesson: { select: { level: true } } },
@@ -29,13 +31,14 @@ export default async function LearnPage() {
   const lines = JLPT_LEVELS.map((level) => ({
     level,
     line: lineOf(level),
-    total: totals.find((t) => t.level === level)?._count ?? 0,
+    total: totals.filter((t) => t.level === level).reduce((n, t) => n + t._count, 0),
+    tracks: PATH_STEPS.map((s) => ({ ...s, count: totals.find((t) => t.level === level && t.contentType === s.contentType)?._count ?? 0 })),
     done: finished.filter((p) => p.lesson.level === level).length,
   }));
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
-      <PageHeader title="Choose a line">All lines are open. Change whenever a lesson feels too easy or too hard.</PageHeader>
+      <PageHeader title="Choose a level">Open a level to see its full course, or go straight to its vocabulary, kanji or grammar. Every level is open.</PageHeader>
 
       <Link href="/hiragana-katakana" data-line="kana" className="flex items-center gap-4 rounded-2xl border border-line bg-surface p-4 hover:border-ink-mute sm:p-5">
         <StationCode line="kana" />
@@ -47,27 +50,39 @@ export default async function LearnPage() {
       </Link>
 
       <ul className="space-y-3">
-        {lines.map(({ level, line, total, done }) => (
-          <li key={level} data-line={line.id}>
-            <Link href={`/jlpt/${line.id}`} className="flex items-stretch overflow-hidden rounded-2xl border border-line bg-surface hover:border-ink-mute">
-              <span aria-hidden className="w-2.5 shrink-0 bg-(--line-color)" />
-              <span className="flex min-w-0 flex-1 items-center gap-4 p-4 sm:p-5">
+        {lines.map(({ level, line, total, done, tracks }) => (
+          <li key={level} data-line={line.id} className="overflow-hidden rounded-2xl border border-l-[10px] border-line border-l-(--line-color) bg-surface">
+            <Link href={`/jlpt/${line.id}`} className="block hover:bg-ink/3">
+              <span className="flex min-w-0 items-center gap-4 p-4 sm:p-5">
                 <StationCode line={line.id} />
                 <span className="min-w-0 flex-1">
                   <span className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
-                    <span className="font-display text-lg font-black leading-tight">{line.name}</span>
+                    <span className="font-display text-lg font-black leading-tight">{level} {line.stage}</span>
                     {level === here && <Badge variant="brand">You are here</Badge>}
                     {total > 0 && done === total && <Badge variant="ok">Complete</Badge>}
                   </span>
-                  <span className="mt-1 block text-sm text-ink-mute">{line.stage}. {line.desc}</span>
+                  <span className="mt-1 block text-sm text-ink-mute">{line.name}. {line.desc}</span>
                   <span className="mt-3 flex items-center gap-3">
                     <Progress value={done} max={total} label={`${level} lessons done`} className="h-2" />
                     <span className="shrink-0 text-sm tabular-nums text-ink-mute">{done} of {total}</span>
                   </span>
                 </span>
                 <ChevronRight aria-hidden className="h-5 w-5 shrink-0 text-ink-mute" />
+                <LinkPending />
               </span>
             </Link>
+            <ul className="grid grid-cols-3 gap-2 px-4 pb-4 sm:px-5 sm:pb-5">
+              {tracks.map((t) => (
+                <li key={t.type}>
+                  <Link href={`/jlpt/${line.id}/${t.type}`} className="flex min-h-12 flex-col items-center justify-center rounded-xl border border-line px-1 py-1.5 text-center hover:border-ink-mute hover:bg-ink/3">
+                    <span className="sr-only">{level} </span>
+                    <span className="text-sm font-bold sm:text-base">{t.label}</span>
+                    <span className="text-xs text-ink-mute">{t.count} lessons</span>
+                    <LinkPending />
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </li>
         ))}
       </ul>
