@@ -7,6 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { EmptyState } from "@/components/ui/empty-state";
 import { PageHeader } from "@/components/ui/page-header";
 import { prisma } from "@/lib/db";
+import { getTranslator } from "@/lib/get-translator";
 import { nextCards, reviewLoad } from "@/lib/flashcards";
 import { addDays, dayIn } from "@/lib/learn/days";
 import { ensureProfile } from "@/lib/learn/record";
@@ -37,9 +38,10 @@ export default async function FlashcardsPage({ searchParams }: { searchParams: P
     return { day, count: coming.filter((c) => dayIn(profile.timezone, c.nextReviewAt) === day).length };
   });
   const most = Math.max(1, ...week.map((d) => d.count));
+  const t = await getTranslator();
   const list: ReviewCard[] = cards.map((c) => ({
     id: c.id, repetitions: c.repetitions, easeFactor: c.easeFactor, interval: c.interval, lapses: c.lapses, isNew: !c.lastReviewedAt,
-    vocabulary: c.vocabulary, kanji: c.kanji,
+    vocabulary: c.vocabulary && t.wordItem(c.vocabulary), kanji: c.kanji && t.kanjiItem(c.kanji),
   }));
 
   return (
@@ -94,7 +96,7 @@ export default async function FlashcardsPage({ searchParams }: { searchParams: P
               {sticky.map((c) => (
                 <li key={c.id} className="flex items-baseline justify-between gap-4 py-2.5">
                   <span lang="ja" className="font-study text-xl font-semibold text-ink">{c.vocabulary?.word ?? c.kanji?.character} <span className="font-sans text-sm font-normal text-ink-mute">{c.vocabulary?.reading}</span></span>
-                  <span className="text-right text-ink-soft">{c.vocabulary?.meaning ?? c.kanji?.meaning}</span>
+                  <span className="text-right text-ink-soft">{c.vocabulary ? t.wordItem(c.vocabulary).meaning : c.kanji && t.kanjiItem(c.kanji).meaning}</span>
                 </li>
               ))}
             </ul>

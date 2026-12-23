@@ -305,6 +305,7 @@ function Assistant() {
                 {voiceInputLang === "en-US" ? "EN" : "日本語"}
               </button>
               <Button
+                data-quiet
                 variant="ghost"
                 size="icon"
                 className={`w-9 h-9 flex-shrink-0 rounded-xl transition-colors ${

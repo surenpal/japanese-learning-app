@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { VoiceCredit } from "@/components/audio/voice-credit";
 import { Logo } from "@/components/layout/logo";
+import { EffectToggles } from "@/components/effects/effect-toggles";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { Button } from "@/components/ui/button";
 
@@ -20,7 +21,7 @@ export function PublicShell({ children }: { children: React.ReactNode }) {
             <Button variant="ghost" asChild><Link href="/jlpt">Lessons</Link></Button>
             <Button variant="ghost" asChild><Link href="/hiragana-katakana">Kana</Link></Button>
           </nav>
-          <span className="hidden sm:block"><ThemeToggle /></span>
+          <span className="hidden items-center sm:flex"><EffectToggles /><ThemeToggle /></span>
           <Button variant="ghost" asChild className="px-3 sm:px-5"><Link href="/login">Sign in</Link></Button>
           <Button variant="ink" asChild className="hidden sm:inline-flex"><Link href="/register">Create account</Link></Button>
         </div>
@@ -35,6 +36,8 @@ export function PublicShell({ children }: { children: React.ReactNode }) {
           <Link href="/terms" className="underline underline-offset-2">Terms</Link>
           <Link href="/credits" className="underline underline-offset-2">Sources and credits</Link>
           <VoiceCredit />
+          {/* On phones the top bar has no room for these. */}
+          <div className="-mx-3 flex w-full items-center sm:hidden"><EffectToggles /><ThemeToggle /></div>
         </div>
       </footer>
     </div>

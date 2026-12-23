@@ -32,6 +32,7 @@ export function StationSign({
   number,
   ja,
   title,
+  titleLang,
   as: Heading = "h2",
   sub,
   prev,
@@ -43,6 +44,8 @@ export function StationSign({
   number?: number;
   ja?: string;
   title: string;
+  /** The language of the title, when it is not English. */
+  titleLang?: string;
   as?: "h1" | "h2" | "h3";
   sub?: ReactNode;
   prev?: Neighbour;
@@ -58,7 +61,7 @@ export function StationSign({
           <StationCode line={line} number={number} />
           {ja && <p lang="ja" className="font-display text-lg font-black text-ink-soft">{ja}</p>}
         </div>
-        <Heading className="font-display text-2xl font-black leading-tight text-ink sm:text-3xl">{title}</Heading>
+        <Heading lang={titleLang} className="font-display text-2xl font-black leading-tight text-ink sm:text-3xl">{title}</Heading>
         {sub && <div className="text-sm text-ink-mute">{sub}</div>}
         {children}
       </div>

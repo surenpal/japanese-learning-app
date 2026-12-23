@@ -4,6 +4,7 @@ import { redirect } from "next/navigation";
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { Stamp } from "@/components/brand/stamp";
 import { StationSign } from "@/components/brand/station";
+import { JourneyCard } from "@/components/journey/journey-card";
 import { PokoSays } from "@/components/brand/poko";
 import { LevelTabs } from "@/components/learn/level-tabs";
 import { TodayPanel } from "@/components/learn/today-panel";
@@ -12,6 +13,7 @@ import { Progress } from "@/components/ui/progress";
 import { LinkPending } from "@/components/ui/link-pending";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
+import { getTranslator } from "@/lib/get-translator";
 import { reviewLoad } from "@/lib/flashcards";
 import { LINES, lineOf } from "@/lib/levels";
 import { countLabel, nextStation } from "@/lib/next-station";
@@ -22,6 +24,7 @@ export default async function DashboardPage() {
   const session = await auth();
   const userId = session!.user!.id as string;
 
+  const lessonText = await getTranslator();
   const [user, stop, { due }, recent] = await Promise.all([
     prisma.user.findUnique({ where: { id: userId }, select: { name: true, onboardedAt: true, startLevel: true, dailyMinutes: true } }),
     nextStation(userId),
@@ -70,10 +73,11 @@ export default async function DashboardPage() {
             line={line.id}
             number={stop.next.number}
             ja={line.ja}
-            title={stop.next.title}
+            title={lessonText.title(stop.next.title)}
+            titleLang={lessonText.langOf(lessonText.title(stop.next.title), stop.next.title)}
             sub={countLabel(stop.next.track.type, stop.next.count)}
-            prev={stop.next.prev && { href: stop.next.prev.href, label: stop.next.prev.title }}
-            next={stop.next.after && { href: stop.next.after.href, label: stop.next.after.title }}
+            prev={stop.next.prev && { href: stop.next.prev.href, label: lessonText.title(stop.next.prev.title) }}
+            next={stop.next.after && { href: stop.next.after.href, label: lessonText.title(stop.next.after.title) }}
           >
             <Button size="lg" asChild className="mt-2 min-w-52">
               <Link href={stop.next.href}>{stop.done > 0 ? "Next lesson" : "Start lesson"} <ArrowRight aria-hidden className="h-5 w-5" /><LinkPending /></Link>
@@ -121,6 +125,8 @@ export default async function DashboardPage() {
         </div>
       </div>
 
+      <JourneyCard userId={userId} />
+
       {isNew && <TodayPanel userId={userId} />}
 
       {recent.length > 0 && (
@@ -135,7 +141,7 @@ export default async function DashboardPage() {
                   className="flex min-h-11 items-center gap-2.5 rounded-full border border-line bg-surface px-4 text-sm font-semibold hover:border-ink-mute"
                 >
                   <span aria-hidden className="h-3 w-3 rounded-full bg-(--line-color)" />
-                  {lesson.title}
+                  {lessonText.title(lesson.title)}
                 </Link>
               </li>
             ))}

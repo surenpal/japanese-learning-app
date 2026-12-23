@@ -63,7 +63,7 @@ export default function PrivacyPage() {
         <ul>
           <li>Sign-in cookies, which keep you signed in and protect the sign-in form.</li>
           <li>A cookie for your language and one for your time zone.</li>
-          <li>Storage in your browser for light or dark mode, for a test you have not finished yet, and to remember that you confirmed your age for voice calls.</li>
+          <li>Storage in your browser for light or dark mode, for turning snow and click sounds on or off, for a test you have not finished yet, and to remember that you confirmed your age for voice calls.</li>
         </ul>
       </Section>
 

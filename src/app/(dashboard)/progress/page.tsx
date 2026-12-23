@@ -38,7 +38,7 @@ export default async function ProgressPage() {
     prisma.streak.findUnique({ where: { userId } }),
     prisma.dailyActivity.findMany({ where: { userId, day: { gte: calendarStart(today) } }, select: { day: true, xp: true, answers: true, correct: true, reviews: true, lessons: true } }),
     weakPoints(userId, level),
-    prisma.learnerStamp.findMany({ where: { userId } }),
+    prisma.learnerStamp.findMany({ where: { userId, key: { in: STAMPS.map((s) => s.key) } } }),
     prisma.quizAttempt.findMany({ where: { userId }, orderBy: { createdAt: "desc" }, take: 10, omit: { detail: true } }),
     prisma.lesson.groupBy({ by: ["level"], where: { examType: "JLPT" }, _count: true }),
     prisma.userProgress.findMany({ where: { userId, completed: true, lesson: { examType: "JLPT" } }, select: { lesson: { select: { level: true } } } }),
@@ -149,7 +149,7 @@ export default async function ProgressPage() {
       <Card id="stamps" className="scroll-mt-20">
         <CardHeader>
           <CardTitle as="h2">Stamp book</CardTitle>
-          <CardDescription>{earned.length} of {STAMPS.length} stamps. Japanese stations keep an ink stamp for travellers to collect. So does Poko.</CardDescription>
+          <CardDescription>{earned.length} of {STAMPS.length} stamps. Japanese stations keep an ink stamp for travellers to collect. So does Poko. The stamps of cities are in your <Link href="/journey" className="font-bold text-ink underline">journey</Link>.</CardDescription>
         </CardHeader>
         <CardContent>
           <ul className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 md:grid-cols-4">

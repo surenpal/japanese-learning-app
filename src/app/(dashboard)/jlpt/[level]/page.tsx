@@ -10,6 +10,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { LinkPending } from "@/components/ui/link-pending";
 import { prisma } from "@/lib/db";
+import { getTranslator } from "@/lib/get-translator";
 import { SignUpInvite } from "@/components/public/sign-up-invite";
 import { pageMeta } from "@/lib/lesson-seo";
 import { lineOf } from "@/lib/levels";
@@ -43,6 +44,7 @@ export default async function LevelPage({ params }: Props) {
     prisma.quizQuestion.count({ where: { level, contentType: "GRAMMAR", isPracticeExam: false } }),
   ]);
 
+  const t = await getTranslator();
   const line = lineOf(level);
   const next = pickNext(tracks);
   const total = tracks.reduce((n, t) => n + t.items.length, 0);
@@ -113,7 +115,7 @@ export default async function LevelPage({ params }: Props) {
                     stops={track.items.map((l, i) => ({
                       id: l.id,
                       href: l.href,
-                      title: l.title,
+                      title: t.title(l.title),
                       detail: l.score != null ? `Quiz ${l.score}%` : countLabel(track.type, l.count),
                       className: nearNext(track, i) ? undefined : "max-lg:hidden",
                       locked: !userId && !isOpenLesson(level, l.number),

@@ -39,6 +39,15 @@
   --line-jft: #0f9d94;
   --line-skills: #93703a;
 
+  /* The winter background. Pale enough for quiet text to stay readable on top. */
+  --winter-sky: #dce8f6;
+  --winter-far: #e3ebf4;
+  --winter-fuji: #dbe7f3;
+  --winter-snow: #ffffff;
+  --winter-ground: #fafcfe;
+  --winter-flake: #ffffff;
+  --winter-flake-edge: #a9c4e2;
+
   /* Neutrals behind the gray-* classes, tinted towards the ink. */
   --g50: #f5f7fa;
   --g100: #e9edf2;
@@ -77,6 +86,14 @@
   --line-n1: #a57be0;
   --line-jft: #2fbdb3;
   --line-skills: #bd9658;
+
+  --winter-sky: #16203c;
+  --winter-far: #141c33;
+  --winter-fuji: #1d294a;
+  --winter-snow: #2b385c;
+  --winter-ground: #182240;
+  --winter-flake: #dfe9f8;
+  --winter-flake-edge: transparent;
 
   --g400: #a3aec5;
   --g500: #929eb7;
@@ -129,6 +146,79 @@
   /* Starts late, so quick page changes show nothing, and never claims to be finished. */
   --animate-page-load: page-load 8s 150ms cubic-bezier(0.1, 0.7, 0.2, 1) both;
 
+  --animate-winter-in: winter-in 700ms ease-out both;
+
+  /* The city scenes of the train journey (components/journey). */
+  --animate-train-in: train-in 2.8s 300ms cubic-bezier(0.12, 0.75, 0.25, 1) both;
+  --animate-drift: drift 16s ease-in-out infinite alternate;
+  --animate-sway: sway 4s ease-in-out infinite alternate;
+  --animate-float-sway: float-sway 5s ease-in-out infinite alternate;
+  --animate-bob: bob 3s ease-in-out infinite alternate;
+  --animate-hop: hop 440ms ease-out infinite alternate;
+  --animate-swell: swell 5s ease-in-out infinite alternate;
+  --animate-twinkle: twinkle 2.4s ease-in-out infinite alternate;
+  --animate-smoke: smoke 6s linear infinite;
+  --animate-crossing: crossing 22s linear infinite;
+  --animate-cable: cable 24s ease-in-out infinite alternate;
+  --animate-turn: turn 9s linear infinite;
+  --animate-burst: burst 3.2s ease-out infinite;
+  --animate-snowfall: snowfall 10s linear infinite;
+
+  @keyframes winter-in {
+    from { opacity: 0; }
+  }
+  @keyframes train-in {
+    from { transform: translateX(-660px); }
+  }
+  @keyframes drift {
+    from { transform: translateX(-18px); }
+    to { transform: translateX(22px); }
+  }
+  @keyframes sway {
+    from { transform: rotate(-3deg); }
+    to { transform: rotate(3deg); }
+  }
+  @keyframes float-sway {
+    from { transform: rotate(-1.2deg); }
+    to { transform: rotate(1.2deg); }
+  }
+  @keyframes bob {
+    to { transform: translateY(-4px); }
+  }
+  @keyframes hop {
+    to { transform: translateY(-9px); }
+  }
+  @keyframes swell {
+    to { transform: translateX(40px); }
+  }
+  @keyframes twinkle {
+    to { opacity: 0.35; }
+  }
+  @keyframes smoke {
+    from { transform: translateY(0) scale(0.5); opacity: 0; }
+    20% { opacity: 1; }
+    to { transform: translate(12px, -46px) scale(2.1); opacity: 0; }
+  }
+  @keyframes crossing {
+    from { transform: translateX(-480px); }
+    to { transform: translateX(820px); }
+  }
+  @keyframes cable {
+    from { transform: translate(-300px, 94.5px); }
+    to { transform: translate(90px, -28.4px); }
+  }
+  @keyframes turn {
+    to { transform: rotate(1turn); }
+  }
+  @keyframes burst {
+    from { transform: scale(0.1); opacity: 0; }
+    25% { opacity: 1; }
+    70% { transform: scale(1.25); opacity: 0.8; }
+    to { transform: scale(1.4); opacity: 0; }
+  }
+  @keyframes snowfall {
+    to { transform: translate(24px, 436px); }
+  }
   @keyframes page-load {
     from { transform: scaleX(0); }
     to { transform: scaleX(0.92); }
@@ -179,6 +269,10 @@
 [data-line="jft"] { --line-color: var(--line-jft); }
 [data-line="skills"] { --line-color: var(--line-skills); }
 
+/* Parts of the city scenes turn and swing around their own box, not the whole picture. */
+svg [class*="origin-"], svg .animate-smoke { transform-box: fill-box; }
+svg .animate-smoke { transform-origin: center; }
+
 /* The raised dots of a platform edge. Decoration only. */
 @utility tactile {
   background-color: var(--brand);
@@ -194,4 +288,10 @@
     transition-duration: 1ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* The heading font has only some of the letters of these languages, which would mix two fonts in one word. */
+.font-display:is(:lang(vi), :lang(zh)),
+.font-display :is(:lang(vi), :lang(zh)) {
+  font-family: system-ui, "Noto Sans", sans-serif;
 }

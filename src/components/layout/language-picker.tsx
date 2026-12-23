@@ -16,17 +16,8 @@ function saveLocaleCookie(code: string) {
 
 export function LanguagePicker({ currentLocale }: Props) {
   const [open, setOpen] = useState(false);
-  const [query, setQuery] = useState("");
   const [isPending, startTransition] = useTransition();
   const containerRef = useRef<HTMLDivElement>(null);
-
-  const filtered = query.trim()
-    ? LOCALES.filter(
-        (l) =>
-          l.label.toLowerCase().includes(query.toLowerCase()) ||
-          l.code.toLowerCase().includes(query.toLowerCase())
-      )
-    : LOCALES;
 
   useEffect(() => {
     function handleClick(e: MouseEvent) {
@@ -34,8 +25,16 @@ export function LanguagePicker({ currentLocale }: Props) {
         setOpen(false);
       }
     }
-    if (open) document.addEventListener("mousedown", handleClick);
-    return () => document.removeEventListener("mousedown", handleClick);
+    function handleKey(e: KeyboardEvent) {
+      if (e.key === "Escape") setOpen(false);
+    }
+    if (!open) return;
+    document.addEventListener("mousedown", handleClick);
+    document.addEventListener("keydown", handleKey);
+    return () => {
+      document.removeEventListener("mousedown", handleClick);
+      document.removeEventListener("keydown", handleKey);
+    };
   }, [open]);
 
   function selectLocale(code: string) {
@@ -62,22 +61,9 @@ export function LanguagePicker({ currentLocale }: Props) {
 
       {open && (
         <div className="absolute bottom-12 left-0 z-50 w-64 overflow-hidden rounded-2xl border border-line bg-surface shadow-xl">
-          <div className="border-b border-line p-2">
-            <input
-              autoFocus
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              aria-label="Search language"
-              onKeyDown={(e) => { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); setOpen(false); } }}
-              placeholder="Search language"
-              className="h-10 w-full rounded-lg border border-line bg-paper px-3 text-sm text-ink placeholder:text-ink-mute"
-            />
-          </div>
-          <div className="max-h-56 overflow-y-auto">
-            {filtered.length === 0 && (
-              <p className="px-4 py-3 text-sm text-ink-mute">No language found.</p>
-            )}
-            {filtered.map((locale) => (
+          <p className="border-b border-line px-4 py-2.5 text-xs text-ink-mute">Language of the N5 and N4 lessons. The rest of the app is still in English.</p>
+          <div className="max-h-[min(24rem,60dvh)] overflow-y-auto">
+            {LOCALES.map((locale) => (
               <button
                 key={locale.code}
                 onClick={() => selectLocale(locale.code)}
@@ -89,7 +75,8 @@ export function LanguagePicker({ currentLocale }: Props) {
                 )}
               >
                 <span className="text-base">{locale.flag}</span>
-                <span>{locale.label}</span>
+                <span lang={locale.code}>{locale.label}</span>
+                {locale.english !== locale.label && <span className="text-xs font-normal text-ink-mute">{locale.english}</span>}
                 {locale.code === currentLocale && (
                   <span className="ml-auto text-ink" aria-label="Current">✓</span>
                 )}
