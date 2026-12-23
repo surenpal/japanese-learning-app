@@ -11,6 +11,7 @@ A web app for learning Japanese and preparing for the JLPT. Learners can:
 - Travel across Japan by train: every finished lesson moves them on, and 18 cities each have a scene, a local dish, a dialect phrase and a stamp (see `docs/JOURNEY.md`).
 - Search words, kanji and grammar in English, romaji, kana or kanji.
 - Ask an AI assistant questions about Japanese.
+- Call Poko and talk out loud in Japanese, in real time (off until `OPENAI_API_KEY` is set).
 - Read the N5 and N4 lessons in Nepali, Vietnamese, Burmese, Indonesian, Korean, Filipino or Chinese.
 
 It is built with Next.js 16 (App Router), React 19, Tailwind CSS 4, Prisma 7 with PostgreSQL, and Auth.js (NextAuth v5) for email and password sign-in. The AI assistant uses Groq and looks up related words, kanji and grammar in the lesson data.
@@ -43,6 +44,19 @@ EMAIL_PASSWORD="..."
 If a reset email does not arrive, look for `[EMAIL]` and `[PASSWORD RESET]` in the Vercel logs. They say whether the email account refused the sign-in, the address has no account, or the email was sent. Visitors are told only when emails can't be sent at all.
 
 Gmail allows 500 emails a day. Once the app has its own domain, any email service with an SMTP login can take over: set `EMAIL_HOST`, `EMAIL_USER` (when the login is not the address), and `EMAIL_PORT` (465 by default). Update the list of services on the privacy page (`src/app/privacy/page.tsx`) at the same time.
+
+To open voice calls, add an OpenAI key. Without it, the Talk page and its links stay hidden:
+
+```bash
+# From https://platform.openai.com/api-keys. Voice calls are paid: buy credit first, and leave auto-recharge off to cap the cost
+OPENAI_API_KEY="..."
+
+# Optional limits on talking time. These are the values used when they are not set
+VOICE_DAILY_MINUTES="10"     # for each learner
+VOICE_MONTHLY_MINUTES="120"  # for the whole app
+```
+
+Browsers connect to OpenAI directly over WebRTC, and the server only starts and ends calls. If calls fail, look for `[VOICE]` in the Vercel logs. The model, voice and instructions are in `src/lib/talk/session.ts`, and the topics are in `src/lib/talk/topics.ts`.
 
 On hosts with a connection pooler (such as Vercel with Neon), you can also set `DATABASE_URL_UNPOOLED` to a direct connection. Prisma migrations use it when it is set.
 

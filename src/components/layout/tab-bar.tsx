@@ -13,7 +13,7 @@ const items = NAV.flatMap((g) => g.items);
 const tabs = items.filter((i) => i.tab).slice(0, 4);
 
 /** The bottom bar on phones and tablets: the four main places, and the full menu under "More". */
-export function TabBar({ user, locale }: { user?: { name?: string | null; email?: string | null }; locale: string }) {
+export function TabBar({ user, locale, voice }: { user?: { name?: string | null; email?: string | null }; locale: string; voice: boolean }) {
   const pathname = usePathname();
   const menu = useRef<HTMLDialogElement>(null);
   const inMore = !tabs.some((t) => isActive(pathname, t.href)) && items.some((i) => isActive(pathname, i.href));
@@ -52,7 +52,7 @@ export function TabBar({ user, locale }: { user?: { name?: string | null; email?
               <X aria-hidden className="h-5 w-5" />
             </button>
           </div>
-          <NavList onNavigate={() => menu.current?.close()} />
+          <NavList voice={voice} onNavigate={() => menu.current?.close()} />
           <AccountRow user={user} locale={locale} />
         </div>
       </dialog>

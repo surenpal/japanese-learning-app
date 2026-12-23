@@ -4,6 +4,7 @@ import { DashboardShell } from "@/components/layout/dashboard-shell";
 import { AIAssistant } from "@/components/ai-assistant/ai-assistant";
 import { RewardToast } from "@/components/learn/reward-toast";
 import { getLocale } from "@/lib/get-locale";
+import { voiceIsOn } from "@/lib/talk/calls";
 
 export default async function DashboardLayout({ children }: { children: React.ReactNode }) {
   const session = await auth();
@@ -14,7 +15,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
 
   return (
     <>
-      <DashboardShell user={session.user} locale={locale}>
+      <DashboardShell user={session.user} locale={locale} voice={voiceIsOn()}>
         {children}
       </DashboardShell>
       <RewardToast />
