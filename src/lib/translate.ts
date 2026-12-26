@@ -40,12 +40,12 @@ export function translator(locale: string, m: Messages | null) {
     kanjiItem,
     word: (word: string, english: string) => find("words", `${word}|${english}`) ?? english,
     grammar: (pattern: string, english: string) => find("grammar", `${pattern}|${english}`) ?? english,
-    /** "Lesson 3: Verb forms" and "Food (1 of 2)" are looked up without their number. */
+    /** "Lesson 3: Verb forms", "N3 Vocabulary 7: Feelings 2" and "Food (1 of 2)" are looked up without their numbers. */
     title(english: string): string {
-      const [, lesson, name, part] = english.match(/^(Lesson \d+: )?(.*?)( \(\d+ of \d+\))?$/) ?? [];
+      const [, lesson, name, part] = english.match(/^((?:Lesson|N\d (?:Vocabulary|Kanji|Grammar)) \d+: )?(.*?)( \(\d+ of \d+\)| \d+)?$/) ?? [];
       const found = name && find("text", name);
       if (!found) return english;
-      return `${lesson ? `${lesson.match(/\d+/)![0]}. ` : ""}${found}${part ? part.replace(" of ", "/") : ""}`;
+      return `${lesson ? `${lesson.match(/(\d+): /)![1]}. ` : ""}${found}${part ? part.replace(" of ", "/") : ""}`;
     },
     /** The `lang` attribute for a text that may still be in English. */
     langOf: (shown: string, english: string) => (shown === english ? undefined : locale),

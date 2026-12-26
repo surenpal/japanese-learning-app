@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { VoiceCredit } from "@/components/audio/voice-credit";
+import { LanguagePicker } from "@/components/layout/language-picker";
 import { Logo } from "@/components/layout/logo";
 import { EffectToggles } from "@/components/effects/effect-toggles";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { Button } from "@/components/ui/button";
 
 /** The frame around lesson pages for people who are not signed in. */
-export function PublicShell({ children }: { children: React.ReactNode }) {
+export function PublicShell({ locale, children }: { locale: string; children: React.ReactNode }) {
   return (
     <div className="flex min-h-dvh flex-col">
       <a href="#main" className="sr-only z-60 rounded-xl bg-ink px-4 py-2 font-bold text-paper focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
@@ -22,6 +23,7 @@ export function PublicShell({ children }: { children: React.ReactNode }) {
             <Button variant="ghost" asChild><Link href="/hiragana-katakana">Kana</Link></Button>
           </nav>
           <span className="hidden items-center sm:flex"><EffectToggles /><ThemeToggle /></span>
+          <LanguagePicker currentLocale={locale} />
           <Button variant="ghost" asChild className="px-3 sm:px-5"><Link href="/login">Sign in</Link></Button>
           <Button variant="ink" asChild className="hidden sm:inline-flex"><Link href="/register">Create account</Link></Button>
         </div>

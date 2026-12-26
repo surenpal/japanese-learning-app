@@ -18,9 +18,9 @@ export function DashboardShell({ user, locale = "en", voice = false, children }:
       <a href="#main" className="sr-only z-60 rounded-xl bg-ink px-4 py-2 font-bold text-paper focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
         Skip to content
       </a>
-      <Sidebar user={user} locale={locale} voice={voice} />
+      <Sidebar user={user} voice={voice} />
       <div className="flex min-h-dvh min-w-0 flex-col">
-        <Navbar />
+        <Navbar locale={locale} />
         <main id="main" tabIndex={-1} className="flex-1 px-4 pb-10 pt-6 outline-none sm:px-6 lg:px-10 lg:pt-9">
           {children}
         </main>
@@ -32,7 +32,7 @@ export function DashboardShell({ user, locale = "en", voice = false, children }:
           <VoiceCredit />
         </footer>
       </div>
-      <TabBar user={user} locale={locale} voice={voice} />
+      <TabBar user={user} voice={voice} />
     </div>
   );
 }

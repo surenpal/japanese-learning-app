@@ -107,6 +107,8 @@ test("lesson titles keep their number", () => {
   assert.equal(t.title(`Lesson 1: ${title}`), `1. ${messages.ko.text[title]}`);
   assert.equal(t.title(`${topics[0].title} (1 of 2)`), `${messages.ko.text[topics[0].title]} (1/2)`);
   assert.equal(t.title("Not translated (1 of 2)"), "Not translated (1 of 2)");
+  const feelings = translator("ko", { ...messages.ko, text: { Feelings: "감정" } });
+  assert.equal(feelings.title("N3 Vocabulary 7: Feelings 2"), "7. 감정 2");
 });
 
 test("quizzes never mix languages", () => {

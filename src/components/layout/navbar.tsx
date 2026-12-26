@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { Search } from "lucide-react";
+import { LanguagePicker } from "@/components/layout/language-picker";
 import { Logo } from "@/components/layout/logo";
 
-/** The top bar: the name on small screens, and search everywhere. */
-export function Navbar() {
+/** The top bar: the name on small screens, search and the lesson language everywhere. */
+export function Navbar({ locale }: { locale: string }) {
   return (
     <header className="sticky top-0 z-30 flex h-16 items-center gap-3 border-b border-line bg-surface px-4 sm:px-6 lg:px-10">
       <Link href="/dashboard" className="mr-auto rounded-xl lg:hidden">
@@ -22,6 +23,9 @@ export function Navbar() {
       <Link href="/search" aria-label="Search" className="flex h-11 w-11 items-center justify-center rounded-xl text-ink-soft hover:bg-ink/6 sm:hidden">
         <Search aria-hidden className="h-5 w-5" />
       </Link>
+      <div className="sm:ml-auto">
+        <LanguagePicker currentLocale={locale} />
+      </div>
     </header>
   );
 }
