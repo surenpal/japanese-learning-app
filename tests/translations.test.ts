@@ -48,7 +48,7 @@ type Lessons<T> = { title: string; items: T[] }[];
 type AdvancedPoint = { pattern: string; meaning: string; usage?: { a?: string; b?: string }; commonMistakes?: string; examples: { en: string }[] };
 
 /** From N3 the lessons are stored as the app shows them, with their numbers in the titles. */
-function advancedTexts(level: "N3") {
+function advancedTexts(level: "N3" | "N2") {
   const file = <T,>(type: string) => read<Lessons<T>>(`prisma/data/${level.toLowerCase()}-${type}.json`);
   const vocabulary = file<Row>("vocabulary");
   const kanjiLessons = file<KanjiRow>("kanji");
@@ -62,7 +62,7 @@ function advancedTexts(level: "N3") {
 }
 
 const beginner = [lessonTexts("N5"), lessonTexts("N4")];
-const advanced = [advancedTexts("N3")];
+const advanced = [advancedTexts("N3"), advancedTexts("N2")];
 const levels = [...beginner, ...advanced];
 const [{ words, topics, grammar }] = beginner;
 
