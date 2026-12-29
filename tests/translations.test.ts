@@ -44,13 +44,32 @@ function lessonTexts(level: Level) {
   return { level, words, topics, themes, grammar, kanji, explanations };
 }
 
-const levels = [lessonTexts("N5"), lessonTexts("N4")];
-const [{ words, topics, grammar }] = levels;
+type Lessons<T> = { title: string; items: T[] }[];
+type AdvancedPoint = { pattern: string; meaning: string; usage?: { a?: string; b?: string }; commonMistakes?: string; examples: { en: string }[] };
+
+/** From N3 the lessons are stored as the app shows them, with their numbers in the titles. */
+function advancedTexts(level: "N3" | "N2") {
+  const file = <T,>(type: string) => read<Lessons<T>>(`prisma/data/${level.toLowerCase()}-${type}.json`);
+  const vocabulary = file<Row>("vocabulary");
+  const kanjiLessons = file<KanjiRow>("kanji");
+  const grammarLessons = file<AdvancedPoint>("grammar");
+  const words = vocabulary.flatMap((l) => l.items);
+  const points = grammarLessons.flatMap((l) => l.items);
+  const explanations = [...words.map((w) => w.note), ...points.flatMap((p) => [p.usage?.a, p.usage?.b, p.commonMistakes])]
+    .filter((s): s is string => !!s && /[a-z]{2}/i.test(s));
+  const titles = [...vocabulary, ...kanjiLessons, ...grammarLessons].map((l) => l.title);
+  return { level, words, points, titles, kanji: kanjiLessons.flatMap((l) => l.items), explanations };
+}
+
+const beginner = [lessonTexts("N5"), lessonTexts("N4")];
+const advanced = [advancedTexts("N3"), advancedTexts("N2")];
+const levels = [...beginner, ...advanced];
+const [{ words, topics, grammar }] = beginner;
 
 const locales = LOCALE_CODES.filter((l) => l !== DEFAULT_LOCALE);
 const messages = Object.fromEntries(locales.map((l) => [l, read<Messages>(`messages/${l}.json`)]));
 
-for (const { level, words, topics, themes, grammar, kanji, explanations } of levels) for (const locale of locales) {
+for (const { level, words, topics, themes, grammar, kanji, explanations } of beginner) for (const locale of locales) {
   test(`every ${level} lesson text is translated: ${locale}`, () => {
     const m = messages[locale];
     const missing = [
@@ -63,6 +82,24 @@ for (const { level, words, topics, themes, grammar, kanji, explanations } of lev
       ...grammar.points.flatMap((p) => p.examples.map((e) => e.en)).filter((k) => !m.text[k]),
       ...[...grammar.lessons, ...topics].map((l) => l.title).filter((k) => !m.text[k]),
       ...themes.map((t) => t.theme).filter((k) => !m.text[k]),
+      ...explanations.filter((k) => !m.text[k]),
+    ];
+    assert.deepEqual(missing, []);
+  });
+}
+
+for (const { level, words, points, titles, kanji, explanations } of advanced) for (const locale of locales) {
+  test(`every ${level} lesson text is translated: ${locale}`, () => {
+    const m = messages[locale];
+    const t = translator(locale, m);
+    const missing = [
+      ...words.map((w) => `${w.word}|${w.meaning}`).filter((k) => !m.words[k]),
+      ...kanji.flatMap((k) => k.commonWords ?? []).map((w) => `${w[0]}|${w[2]}`).filter((k) => !m.words[k]),
+      ...kanji.map((k) => `${k.character}|${k.meaning}`).filter((k) => !m.kanji[k]),
+      ...points.map((p) => `${p.pattern}|${p.meaning}`).filter((k) => !m.grammar[k]),
+      ...[...words, ...kanji].flatMap((i) => i.exampleTrans ?? []).filter((k) => !m.text[k]),
+      ...points.flatMap((p) => p.examples.map((e) => e.en)).filter((k) => !m.text[k]),
+      ...titles.filter((title) => t.title(title) === title),
       ...explanations.filter((k) => !m.text[k]),
     ];
     assert.deepEqual(missing, []);
@@ -107,6 +144,8 @@ test("lesson titles keep their number", () => {
   assert.equal(t.title(`Lesson 1: ${title}`), `1. ${messages.ko.text[title]}`);
   assert.equal(t.title(`${topics[0].title} (1 of 2)`), `${messages.ko.text[topics[0].title]} (1/2)`);
   assert.equal(t.title("Not translated (1 of 2)"), "Not translated (1 of 2)");
+  const feelings = translator("ko", { ...messages.ko, text: { Feelings: "감정" } });
+  assert.equal(feelings.title("N3 Vocabulary 7: Feelings 2"), "7. 감정 2");
 });
 
 test("quizzes never mix languages", () => {

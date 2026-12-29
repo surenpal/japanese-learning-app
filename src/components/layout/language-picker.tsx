@@ -14,9 +14,11 @@ function saveLocaleCookie(code: string) {
   document.cookie = `${LOCALE_COOKIE}=${code};path=/;max-age=${60 * 60 * 24 * 365};SameSite=Lax`;
 }
 
+/** The language of the lessons, in the top bar so that everyone finds it, signed in or not. */
 export function LanguagePicker({ currentLocale }: Props) {
   const [open, setOpen] = useState(false);
   const [isPending, startTransition] = useTransition();
+  const current = LOCALES.find((l) => l.code === currentLocale) ?? LOCALES[0];
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -49,19 +51,20 @@ export function LanguagePicker({ currentLocale }: Props) {
     <div ref={containerRef} className="relative">
       <Button
         variant="ghost"
-        size="icon"
+        className="px-3"
         title="Change language"
-        aria-label="Change language"
+        aria-label={`Change language, now ${current.english}`}
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
         disabled={isPending}
       >
-        <Globe className="w-5 h-5" />
+        <Globe aria-hidden className="h-5 w-5" />
+        <span lang={current.code} className="hidden max-w-28 truncate min-[360px]:inline">{current.label}</span>
       </Button>
 
       {open && (
-        <div className="absolute bottom-12 left-0 z-50 w-64 overflow-hidden rounded-2xl border border-line bg-surface shadow-xl">
-          <p className="border-b border-line px-4 py-2.5 text-xs text-ink-mute">Language of the N5 and N4 lessons. The rest of the app is still in English.</p>
+        <div className="fixed right-2 top-15 z-50 w-64 sm:absolute sm:right-0 sm:top-12 overflow-hidden rounded-2xl border border-line bg-surface shadow-xl">
+          <p className="border-b border-line px-4 py-2.5 text-xs text-ink-mute">Language of the N5, N4, N3 and N2 lessons. The rest of the app is still in English.</p>
           <div className="max-h-[min(24rem,60dvh)] overflow-y-auto">
             {LOCALES.map((locale) => (
               <button

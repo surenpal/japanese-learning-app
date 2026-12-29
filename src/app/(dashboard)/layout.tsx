@@ -7,11 +7,9 @@ import { getLocale } from "@/lib/get-locale";
 import { voiceIsOn } from "@/lib/talk/calls";
 
 export default async function DashboardLayout({ children }: { children: React.ReactNode }) {
-  const session = await auth();
+  const [session, locale] = await Promise.all([auth(), getLocale()]);
   // src/proxy.ts lets only the open lesson pages through without an account.
-  if (!session?.user) return <PublicShell>{children}</PublicShell>;
-
-  const locale = await getLocale();
+  if (!session?.user) return <PublicShell locale={locale}>{children}</PublicShell>;
 
   return (
     <>
